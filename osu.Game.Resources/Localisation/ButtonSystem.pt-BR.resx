@@ -68,8 +68,7 @@
     <value>playlists</value>
   </data>
   <data name="play" xml:space="preserve">
-    <value>play
-</value>
+    <value>jogar</value>
   </data>
   <data name="edit" xml:space="preserve">
     <value>editar</value>
