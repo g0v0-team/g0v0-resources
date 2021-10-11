@@ -76,4 +76,10 @@
   <data name="height" xml:space="preserve">
     <value>縦幅</value>
   </data>
+  <data name="downloading" xml:space="preserve">
+    <value>ダウンロード中…</value>
+  </data>
+  <data name="importing" xml:space="preserve">
+    <value>インポート中...</value>
+  </data>
 </root>
