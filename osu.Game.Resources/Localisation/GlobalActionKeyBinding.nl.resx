@@ -152,7 +152,7 @@
     <value>Timing-modus</value>
   </data>
   <data name="editor_cycle_grid_display_mode" xml:space="preserve">
-    <value>Wissel grootte raster</value>
+    <value>Grootte raster wisselen</value>
   </data>
   <data name="hold_for_hud" xml:space="preserve">
     <value>Vasthouden voor HUD</value>
