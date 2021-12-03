@@ -86,6 +86,6 @@
     <value>커서 감도</value>
   </data>
   <data name="high_precision_platform_warning" xml:space="preserve">
-    <value>이 설정은 이 플랫폼에서 문제가 있는 것으로 알려졌습니다. 이 설정을 사용할 때 문제가 발생한다면, osu! 외부에서 감도를 조정하고 이 설정을 꺼두는 것을 추천합니다.</value>
+    <value>이 설정은 이 플랫폼에서 문제가 있는 것으로 알려져 있습니다. 이 설정을 사용할 때 문제가 발생한다면, 지금은 이 옵션을 꺼두고 osu! 외부에서 감도를 조정하는 것을 추천합니다.</value>
   </data>
 </root>
