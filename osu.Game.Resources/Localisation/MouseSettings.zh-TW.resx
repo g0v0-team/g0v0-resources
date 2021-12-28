@@ -73,8 +73,11 @@
   <data name="confine_mouse_mode" xml:space="preserve">
     <value>限制滑鼠游標只能在視窗移動</value>
   </data>
-  <data name="disable_mouse_wheel" xml:space="preserve">
-    <value>遊戲時停用滑鼠滾輪</value>
+  <data name="disable_mouse_wheel_volume_adjust" xml:space="preserve">
+    <value>遊戲時停用滑鼠滾輪調整音量</value>
+  </data>
+  <data name="disable_mouse_wheel_volume_adjust_tooltip" xml:space="preserve">
+    <value>音量仍可以透過按下 "Alt" 鍵加上滑鼠滾輪來調整</value>
   </data>
   <data name="disable_mouse_buttons" xml:space="preserve">
     <value>遊戲時停用滑鼠按鍵</value>
