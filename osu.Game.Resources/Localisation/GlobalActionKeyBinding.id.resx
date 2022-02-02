@@ -83,16 +83,16 @@
     <value>Perkecil volume</value>
   </data>
   <data name="toggle_mute" xml:space="preserve">
-    <value>Hidupkan/matikan suara lagu</value>
+    <value>Hidupkan/sunyikan lagu</value>
   </data>
   <data name="skip_cutscene" xml:space="preserve">
     <value>Lewati cutscene</value>
   </data>
   <data name="quick_retry" xml:space="preserve">
-    <value>Ulang beatmap (tahan)</value>
+    <value>Ulang permainan (tahan)</value>
   </data>
   <data name="take_screenshot" xml:space="preserve">
-    <value>Ambil screenshot</value>
+    <value>Ambil tangkapan layar</value>
   </data>
   <data name="toggle_gameplay_mouse_buttons" xml:space="preserve">
     <value>Aktifkan/nonaktifkan tombol mouse</value>
@@ -113,7 +113,7 @@
     <value>Keluar dari permainan (tahan)</value>
   </data>
   <data name="music_next" xml:space="preserve">
-    <value>Lagu selanjutnya</value>
+    <value>Lagu berikutnya</value>
   </data>
   <data name="music_prev" xml:space="preserve">
     <value>Lagu sebelumnya</value>
@@ -128,7 +128,7 @@
     <value>Pilihan sebelumnya</value>
   </data>
   <data name="select_next" xml:space="preserve">
-    <value>Pilihan selanjutnya</value>
+    <value>Pilihan berikutnya</value>
   </data>
   <data name="home" xml:space="preserve">
     <value>Menu utama</value>
@@ -137,7 +137,7 @@
     <value>Tampilkan/sembunyikan notifikasi</value>
   </data>
   <data name="pause_gameplay" xml:space="preserve">
-    <value>Hentikan permainan</value>
+    <value>Jeda permainan</value>
   </data>
   <data name="editor_setup_mode" xml:space="preserve">
     <value>Mode Setup</value>
@@ -158,16 +158,16 @@
     <value>Uji beatmap</value>
   </data>
   <data name="hold_for_hud" xml:space="preserve">
-    <value>Tahan untuk memunculkan HUD</value>
+    <value>Munculkan HUD (tahan)</value>
   </data>
   <data name="random_skin" xml:space="preserve">
     <value>Skin acak</value>
   </data>
   <data name="toggle_pause_replay" xml:space="preserve">
-    <value>Hentikan/lanjutkan pemutaran tayangan ulang</value>
+    <value>Jeda/lanjutkan pemutaran tayangan ulang</value>
   </data>
   <data name="toggle_in_game_interface" xml:space="preserve">
-    <value>Tampilkan/sembunyikan grafik antarmuka permainan</value>
+    <value>Tampilkan/sembunyikan antarmuka permainan</value>
   </data>
   <data name="toggle_mod_selection" xml:space="preserve">
     <value>Tampilkan/sembunyikan menu Mod Select</value>
@@ -191,10 +191,10 @@
     <value>Geser objek ke kanan</value>
   </data>
   <data name="editor_flip_horizontally" xml:space="preserve">
-    <value>Cerminkan objek-objek yang dipilih secara horizontal</value>
+    <value>Cerminkan pilihan secara horizontal</value>
   </data>
   <data name="editor_flip_vertically" xml:space="preserve">
-    <value>Cerminkan objek-objek yang dipilih secara vertikal</value>
+    <value>Cerminkan pilihan secara vertikal</value>
   </data>
   <data name="toggle_skin_editor" xml:space="preserve">
     <value>Tampilkan/sembunyikan editor skin</value>
