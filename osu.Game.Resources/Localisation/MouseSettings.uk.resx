@@ -74,21 +74,21 @@
     <value>Обмежити курсор миші в вікні</value>
   </data>
   <data name="disable_mouse_wheel_volume_adjust" xml:space="preserve">
-    <value>Відключити налаштування звуку колесом миші під час гри</value>
+    <value>Вимкнути колесо миші під час гри</value>
   </data>
   <data name="disable_mouse_wheel_volume_adjust_tooltip" xml:space="preserve">
-    <value>Гучність все ще можна змінити за допомогою миші утримуючи клавішу "Alt"</value>
+    <value>Гучність все ще можна змінити за допомогою коліщатка миші утримуючи клавішу "Alt"</value>
   </data>
   <data name="disable_mouse_buttons" xml:space="preserve">
     <value>Вимкнути кнопки миші під час гри</value>
   </data>
   <data name="enable_high_precision_for_sensitivity_adjust" xml:space="preserve">
-    <value>Ввікнути високоточність миші для налаштування чутливості</value>
+    <value>Увімкнути високоточність миші для налаштувань чутливості</value>
   </data>
   <data name="cursor_sensitivity" xml:space="preserve">
     <value>Чутливість курсора</value>
   </data>
   <data name="high_precision_platform_warning" xml:space="preserve">
-    <value>Цей параметр має проблеми на вашій платформі. У разі виникнення проблем, рекомендується налаштувати чутливість поза грою, і залишити цю опцію вимкненою.</value>
+    <value>Цей параметр має проблеми на вашій платформі. Якщо ви стикаєтесь з проблемами, рекомендується налаштувати чутливість ззовні гри й залишити цю опцію вимкненою.</value>
   </data>
 </root>
