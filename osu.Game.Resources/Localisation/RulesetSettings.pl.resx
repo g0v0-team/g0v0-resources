@@ -71,7 +71,7 @@
     <value>Ślad kursora</value>
   </data>
   <data name="cursor_ripples" xml:space="preserve">
-    <value>Falowanie kursora</value>
+    <value>Pulsowanie kursora</value>
   </data>
   <data name="playfield_border_style" xml:space="preserve">
     <value>Styl obramowania pola gry</value>
