@@ -71,9 +71,9 @@
     <value>descubre quién es el mejor en este momento</value>
   </data>
   <data name="news_description" xml:space="preserve">
-    <value>ponte al día sobre eventos de la comunidad</value>
+    <value>ponte al día sobre los eventos de la comunidad</value>
   </data>
   <data name="wiki_description" xml:space="preserve">
-    <value>base de conocimiento</value>
+    <value>base de conocimientos</value>
   </data>
 </root>
