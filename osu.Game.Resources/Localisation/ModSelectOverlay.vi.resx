@@ -59,10 +59,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="mod_select_title" xml:space="preserve">
-    <value>Lựa chọn Mod</value>
+    <value>Lựa chọn chế độ</value>
   </data>
   <data name="mods" xml:space="preserve">
-    <value>{0} mod</value>
+    <value>{0} chế độ</value>
   </data>
   <data name="mod_select_description" xml:space="preserve">
     <value>Mod đem lại nhiều cách khác nhau để chơi game. Một số có thể ảnh hưởng tới điểm bạn nhận được khi chơi các bài hát xếp hạng. Phần còn lại chỉ để cho vui.</value>
