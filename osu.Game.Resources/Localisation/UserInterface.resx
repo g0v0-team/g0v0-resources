@@ -295,4 +295,10 @@
   <data name="legacy_skip" xml:space="preserve">
     <value>legacy_skip</value>
   </data>
+  <data name="legacy_fps_counter" xml:space="preserve">
+    <value>legacy_fps_counter</value>
+  </data>
+  <data name="legacy_fps_counter_description" xml:space="preserve">
+    <value>legacy_fps_counter_description</value>
+  </data>
 </root>

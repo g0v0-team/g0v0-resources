@@ -295,4 +295,10 @@
   <data name="legacy_skip" xml:space="preserve">
     <value>略過</value>
   </data>
+  <data name="legacy_fps_counter" xml:space="preserve">
+    <value>舊版幀率計數器</value>
+  </data>
+  <data name="legacy_fps_counter_description" xml:space="preserve">
+    <value>依 stable 的樣式顯示幀率計數器。</value>
+  </data>
 </root>
