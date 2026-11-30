@@ -1,5 +1,15 @@
 # How to create binary font files
 
+## TrueType fonts
+
+Fonts which ship a `.ttf` / `.otf` file are rendered by the client at runtime and need no generated pages;
+`Figtree/` is the first of those. Keep the static weight instances named after the weights the client asks for
+(`Light`, `Regular`, `Medium`, `SemiBold`, `Bold`, `Black`) and keep the licence file beside them.
+
+The steps below only apply to fonts which are pre-rendered instead.
+
+## Pre-rendered fonts
+
 There are two options:
 
 ## When generating
