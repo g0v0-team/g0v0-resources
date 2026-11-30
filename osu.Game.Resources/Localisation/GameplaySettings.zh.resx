@@ -148,4 +148,16 @@
   <data name="use_mod_specific_calculation_description" xml:space="preserve">
     <value>启用部分模组（如 Relax）的专用算法。已有分数不会重算。</value>
   </data>
+  <data name="apply_default_mod_presets" xml:space="preserve">
+    <value>自动应用默认模组预设</value>
+  </data>
+  <data name="apply_default_mod_presets_description" xml:space="preserve">
+    <value>启动时以及切换规则集时，自动为每个规则集启用所选的模组预设。</value>
+  </data>
+  <data name="default_mod_preset_for_ruleset" xml:space="preserve">
+    <value>默认预设（{0}）</value>
+  </data>
+  <data name="no_mod_presets_hint" xml:space="preserve">
+    <value>在现代模组选择界面创建模组预设（例如 ScoreV1 或 Classic + ScoreV1），以便在此处选择。</value>
+  </data>
 </root>
