@@ -265,4 +265,34 @@
   <data name="legacy_options_restart_required" xml:space="preserve">
     <value>重新啟動遊戲以套用此變更。</value>
   </data>
+  <data name="legacy_gameplay_screens" xml:space="preserve">
+    <value>舊版遊玩畫面</value>
+  </data>
+  <data name="legacy_gameplay_screens_description" xml:space="preserve">
+    <value>依 stable 的樣式顯示載入、暫停和失敗畫面，並使用皮膚中的暫停與失敗材質。下次遊玩時生效。</value>
+  </data>
+  <data name="legacy_visual_settings_background_dim" xml:space="preserve">
+    <value>背景變暗：</value>
+  </data>
+  <data name="legacy_visual_settings_dim_tooltip" xml:space="preserve">
+    <value>已變暗 {0}%</value>
+  </data>
+  <data name="legacy_visual_settings_toggles" xml:space="preserve">
+    <value>開關</value>
+  </data>
+  <data name="legacy_visual_settings_disable_storyboard" xml:space="preserve">
+    <value>停用故事板</value>
+  </data>
+  <data name="legacy_visual_settings_ignore_beatmap_skin" xml:space="preserve">
+    <value>忽略譜面皮膚</value>
+  </data>
+  <data name="legacy_visual_settings_ignore_beatmap_hitsounds" xml:space="preserve">
+    <value>忽略譜面打擊音效</value>
+  </data>
+  <data name="legacy_fail_view_replay" xml:space="preserve">
+    <value>按 F1 檢視重播</value>
+  </data>
+  <data name="legacy_skip" xml:space="preserve">
+    <value>略過</value>
+  </data>
 </root>
