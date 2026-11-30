@@ -361,4 +361,16 @@
   <data name="close_dialog" xml:space="preserve">
     <value>2. 关闭</value>
   </data>
+  <data name="legacy_main_menu" xml:space="preserve">
+    <value>旧版主菜单</value>
+  </data>
+  <data name="legacy_main_menu_description" xml:space="preserve">
+    <value>使用 stable 经典主菜单，带圆形 logo 按钮、两级子菜单与右上角音乐控制。</value>
+  </data>
+  <data name="legacy_online_prompt" xml:space="preserve">
+    <value>请登录以启用在线功能。</value>
+  </data>
+  <data name="legacy_beatmap_count" xml:space="preserve">
+    <value>你有 {0} 张谱面可用！</value>
+  </data>
 </root>

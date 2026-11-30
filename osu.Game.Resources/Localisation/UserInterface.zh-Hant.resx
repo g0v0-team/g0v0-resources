@@ -361,4 +361,16 @@
   <data name="close_dialog" xml:space="preserve">
     <value>2. 關閉</value>
   </data>
+  <data name="legacy_main_menu" xml:space="preserve">
+    <value>舊版主選單</value>
+  </data>
+  <data name="legacy_main_menu_description" xml:space="preserve">
+    <value>使用 stable 經典主選單，帶圓形 logo 按鈕、兩級子選單與右上角音樂控制。</value>
+  </data>
+  <data name="legacy_online_prompt" xml:space="preserve">
+    <value>請登入以啟用在線功能。</value>
+  </data>
+  <data name="legacy_beatmap_count" xml:space="preserve">
+    <value>你有 {0} 張圖譜可用！</value>
+  </data>
 </root>
