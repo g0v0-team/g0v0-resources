@@ -265,4 +265,34 @@
   <data name="legacy_options_restart_required" xml:space="preserve">
     <value>legacy_options_restart_required</value>
   </data>
+  <data name="legacy_gameplay_screens" xml:space="preserve">
+    <value>legacy_gameplay_screens</value>
+  </data>
+  <data name="legacy_gameplay_screens_description" xml:space="preserve">
+    <value>legacy_gameplay_screens_description</value>
+  </data>
+  <data name="legacy_visual_settings_background_dim" xml:space="preserve">
+    <value>legacy_visual_settings_background_dim</value>
+  </data>
+  <data name="legacy_visual_settings_dim_tooltip" xml:space="preserve">
+    <value>legacy_visual_settings_dim_tooltip</value>
+  </data>
+  <data name="legacy_visual_settings_toggles" xml:space="preserve">
+    <value>legacy_visual_settings_toggles</value>
+  </data>
+  <data name="legacy_visual_settings_disable_storyboard" xml:space="preserve">
+    <value>legacy_visual_settings_disable_storyboard</value>
+  </data>
+  <data name="legacy_visual_settings_ignore_beatmap_skin" xml:space="preserve">
+    <value>legacy_visual_settings_ignore_beatmap_skin</value>
+  </data>
+  <data name="legacy_visual_settings_ignore_beatmap_hitsounds" xml:space="preserve">
+    <value>legacy_visual_settings_ignore_beatmap_hitsounds</value>
+  </data>
+  <data name="legacy_fail_view_replay" xml:space="preserve">
+    <value>legacy_fail_view_replay</value>
+  </data>
+  <data name="legacy_skip" xml:space="preserve">
+    <value>legacy_skip</value>
+  </data>
 </root>

@@ -265,4 +265,34 @@
   <data name="legacy_options_restart_required" xml:space="preserve">
     <value>重启游戏以应用此更改。</value>
   </data>
+  <data name="legacy_gameplay_screens" xml:space="preserve">
+    <value>旧版游戏画面</value>
+  </data>
+  <data name="legacy_gameplay_screens_description" xml:space="preserve">
+    <value>按 stable 的样式显示加载、暂停和失败画面，并使用皮肤中的暂停与失败贴图。下次游玩时生效。</value>
+  </data>
+  <data name="legacy_visual_settings_background_dim" xml:space="preserve">
+    <value>背景变暗：</value>
+  </data>
+  <data name="legacy_visual_settings_dim_tooltip" xml:space="preserve">
+    <value>已变暗 {0}%</value>
+  </data>
+  <data name="legacy_visual_settings_toggles" xml:space="preserve">
+    <value>开关</value>
+  </data>
+  <data name="legacy_visual_settings_disable_storyboard" xml:space="preserve">
+    <value>禁用故事板</value>
+  </data>
+  <data name="legacy_visual_settings_ignore_beatmap_skin" xml:space="preserve">
+    <value>忽略谱面皮肤</value>
+  </data>
+  <data name="legacy_visual_settings_ignore_beatmap_hitsounds" xml:space="preserve">
+    <value>忽略谱面打击音效</value>
+  </data>
+  <data name="legacy_fail_view_replay" xml:space="preserve">
+    <value>按 F1 查看回放</value>
+  </data>
+  <data name="legacy_skip" xml:space="preserve">
+    <value>跳过</value>
+  </data>
 </root>
