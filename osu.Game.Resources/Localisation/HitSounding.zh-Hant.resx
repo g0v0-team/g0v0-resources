@@ -301,4 +301,16 @@
   <data name="no_matching_files" xml:space="preserve">
     <value>沒有檔案符合你的搜尋</value>
   </data>
+  <data name="expand_gallery_layout" xml:space="preserve">
+    <value>展開樣本庫</value>
+  </data>
+  <data name="remove_set_confirmation" xml:space="preserve">
+    <value>刪除音效組 {0} 並清除其指派？打擊物件的指派與其他音效組使用的來源音訊將保留。</value>
+  </data>
+  <data name="restore_gallery_layout" xml:space="preserve">
+    <value>還原分割版面</value>
+  </data>
+  <data name="tooltip_remove_set" xml:space="preserve">
+    <value>刪除音效組</value>
+  </data>
 </root>
