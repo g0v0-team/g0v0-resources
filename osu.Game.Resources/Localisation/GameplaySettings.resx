@@ -148,4 +148,16 @@
   <data name="use_mod_specific_calculation_description" xml:space="preserve">
     <value>Whether to enable the algorithm specific to mods such as Relax. Existing scores will not be recalculated.</value>
   </data>
+  <data name="apply_default_mod_presets" xml:space="preserve">
+    <value>apply_default_mod_presets</value>
+  </data>
+  <data name="apply_default_mod_presets_description" xml:space="preserve">
+    <value>apply_default_mod_presets_description</value>
+  </data>
+  <data name="default_mod_preset_for_ruleset" xml:space="preserve">
+    <value>default_mod_preset_for_ruleset</value>
+  </data>
+  <data name="no_mod_presets_hint" xml:space="preserve">
+    <value>no_mod_presets_hint</value>
+  </data>
 </root>
