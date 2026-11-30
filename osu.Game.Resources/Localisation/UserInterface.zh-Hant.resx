@@ -256,4 +256,13 @@
   <data name="background_editor" xml:space="preserve">
     <value>背景編輯</value>
   </data>
+  <data name="legacy_options" xml:space="preserve">
+    <value>舊版選項選單</value>
+  </data>
+  <data name="legacy_options_description" xml:space="preserve">
+    <value>還原 stable 經典滑動選項側邊欄的外觀與樣式。</value>
+  </data>
+  <data name="legacy_options_restart_required" xml:space="preserve">
+    <value>重新啟動遊戲以套用此變更。</value>
+  </data>
 </root>
