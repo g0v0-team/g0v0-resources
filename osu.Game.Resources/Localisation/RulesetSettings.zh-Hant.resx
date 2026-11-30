@@ -139,4 +139,64 @@
   <data name="touch_overlay" xml:space="preserve">
     <value>觸控疊加層</value>
   </data>
+  <data name="keep_overlap_circles_visible" xml:space="preserve">
+    <value>使用 Stable 風格的 2B 繪製</value>
+  </data>
+  <data name="keep_overlap_circles_visible_description" xml:space="preserve">
+    <value>依 Stable 的繪製優先度分別排列滑條軌道、圓圈和標記。不會改變命中判定。下次進入遊玩時生效。</value>
+  </data>
+  <data name="show_hidden_sliders" xml:space="preserve">
+    <value>顯示隱藏滑條</value>
+  </data>
+  <data name="show_hidden_sliders_description" xml:space="preserve">
+    <value>顯示短於 1 毫秒的滑條，包括其圓圈和標記。不會改變命中判定。</value>
+  </data>
+  <data name="slider_viewport_size" xml:space="preserve">
+    <value>滑條視口尺寸</value>
+  </data>
+  <data name="slider_viewport_size_description" xml:space="preserve">
+    <value>滑條軌道影格緩衝區的最大尺寸（像素）。路徑會被裁切而非縮放。0 表示使用視窗尺寸。</value>
+  </data>
+  <data name="hidden_hit_feedback" xml:space="preserve">
+    <value>使用 Hidden 時顯示命中回饋</value>
+  </data>
+  <data name="hidden_hit_feedback_description" xml:space="preserve">
+    <value>使用 Hidden 時，在圓圈和滑條頭成功命中後播放皮膚的命中動畫。需要命中動畫。停用時保留 lazer 的 Hidden 淡出效果。</value>
+  </data>
+  <data name="legacy_slider_tick_visibility" xml:space="preserve">
+    <value>使用 stable 的滑條刻度可見性</value>
+  </data>
+  <data name="legacy_slider_tick_visibility_description" xml:space="preserve">
+    <value>遊玩時隱藏位於滑條兩端圓圈內的刻度。刻度仍會被判定。停用時使用 lazer 的可見刻度。</value>
+  </data>
+  <data name="legacy_slider_tick_fading" xml:space="preserve">
+    <value>使用 stable 的滑條刻度淡入</value>
+  </data>
+  <data name="legacy_slider_tick_fading_description" xml:space="preserve">
+    <value>在重複段使用 200ms 淡入，包括 Hidden 的淡出時機。停用時使用 lazer 的 150ms。</value>
+  </data>
+  <data name="slider_viewport_default" xml:space="preserve">
+    <value>預設</value>
+  </data>
+  <data name="slider_viewport_custom" xml:space="preserve">
+    <value>自訂</value>
+  </data>
+  <data name="slider_viewport_custom_size" xml:space="preserve">
+    <value>自訂視口尺寸</value>
+  </data>
+  <data name="slider_viewport_custom_size_description" xml:space="preserve">
+    <value>輸入一個數字表示正方形視口，或輸入「寬 x 高」（每個維度 1–65536 像素）。提交時會正規化輸入。無效輸入將保留上次有效的尺寸。</value>
+  </data>
+  <data name="legacy_holds_as_spinners" xml:space="preserve">
+    <value>將長按音符轉換為轉盤</value>
+  </data>
+  <data name="legacy_holds_as_spinners_description" xml:space="preserve">
+    <value>將標準模式譜面中的長按音符轉換為位於自身位置的轉盤，與 lazer 的行為一致。停用時保留 stable 的行為，即作為圓圈遊玩。對之後載入的譜面生效。</value>
+  </data>
+  <data name="negative_spinners_interrupt_snaking" xml:space="preserve">
+    <value>負時長轉盤會打斷滑條伸入</value>
+  </data>
+  <data name="negative_spinners_interrupt_snaking_description" xml:space="preserve">
+    <value>與 stable 一致，允許結束時間早於開始時間的轉盤阻止後續滑條軌道繪製或伸入。停用時，此類轉盤被視為在開始時間結束。</value>
+  </data>
 </root>
