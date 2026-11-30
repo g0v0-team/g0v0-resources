@@ -307,4 +307,58 @@
   <data name="legacy_notifications_description" xml:space="preserve">
     <value>以 stable 的 toast 形式在右下角顯示通知。通知仍會保留在通知面板中。</value>
   </data>
+  <data name="legacy_song_select_aspect_ratio" xml:space="preserve">
+    <value>皮膚長寬比</value>
+  </data>
+  <data name="legacy_song_select_aspect_ratio_description" xml:space="preserve">
+    <value>讓舊版歌曲選擇、載入、遊玩與舊版結算使用相同的長寬比，以符合你的皮膚。</value>
+  </data>
+  <data name="legacy_song_select_follow_window" xml:space="preserve">
+    <value>跟隨視窗</value>
+  </data>
+  <data name="legacy_beatmap_options_prompt" xml:space="preserve">
+    <value>你想對這張圖譜做什麼？</value>
+  </data>
+  <data name="legacy_beatmap_options_remove_from_unplayed" xml:space="preserve">
+    <value>從「未遊玩」中移除</value>
+  </data>
+  <data name="legacy_beatmap_options_clear_local_scores" xml:space="preserve">
+    <value>清除本機成績</value>
+  </data>
+  <data name="legacy_mod_select" xml:space="preserve">
+    <value>舊版模組選擇</value>
+  </data>
+  <data name="legacy_mod_select_description" xml:space="preserve">
+    <value>使用 stable 經典的三分類模組選擇視窗，附分數倍率顯示與快速鍵。</value>
+  </data>
+  <data name="legacy_mods_description" xml:space="preserve">
+    <value>模組提供不同的遊玩方式。部分模組會影響你在排名遊玩中可獲得的分數，其餘則僅供娛樂。</value>
+  </data>
+  <data name="legacy_guest" xml:space="preserve">
+    <value>訪客</value>
+  </data>
+  <data name="legacy_sign_in" xml:space="preserve">
+    <value>點擊登入！</value>
+  </data>
+  <data name="legacy_score_multiplier" xml:space="preserve">
+    <value>分數倍率：{0}</value>
+  </data>
+  <data name="more_mods" xml:space="preserve">
+    <value>3. 更多模組</value>
+  </data>
+  <data name="special_mods" xml:space="preserve">
+    <value>特殊</value>
+  </data>
+  <data name="reset_all_mods" xml:space="preserve">
+    <value>1. 重設所有模組</value>
+  </data>
+  <data name="difficulty_reduction" xml:space="preserve">
+    <value>難度降低</value>
+  </data>
+  <data name="difficulty_increase" xml:space="preserve">
+    <value>難度提升</value>
+  </data>
+  <data name="close_dialog" xml:space="preserve">
+    <value>2. 關閉</value>
+  </data>
 </root>

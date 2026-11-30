@@ -307,4 +307,58 @@
   <data name="legacy_notifications_description" xml:space="preserve">
     <value>legacy_notifications_description</value>
   </data>
+  <data name="legacy_song_select_aspect_ratio" xml:space="preserve">
+    <value>Skin aspect ratio</value>
+  </data>
+  <data name="legacy_song_select_aspect_ratio_description" xml:space="preserve">
+    <value>Use the same aspect ratio for legacy song select, loading, gameplay and legacy results to match your skin.</value>
+  </data>
+  <data name="legacy_song_select_follow_window" xml:space="preserve">
+    <value>Follow window</value>
+  </data>
+  <data name="legacy_beatmap_options_prompt" xml:space="preserve">
+    <value>What do you want to do with this beatmap?</value>
+  </data>
+  <data name="legacy_beatmap_options_remove_from_unplayed" xml:space="preserve">
+    <value>Remove from Unplayed</value>
+  </data>
+  <data name="legacy_beatmap_options_clear_local_scores" xml:space="preserve">
+    <value>Clear local scores</value>
+  </data>
+  <data name="legacy_mod_select" xml:space="preserve">
+    <value>Legacy mod select</value>
+  </data>
+  <data name="legacy_mod_select_description" xml:space="preserve">
+    <value>Use the stable classic 3-category mod selection dialog with score multiplier display and hotkeys.</value>
+  </data>
+  <data name="legacy_mods_description" xml:space="preserve">
+    <value>Mods provide different ways to enjoy gameplay. Some have an effect on the score you can achieve during ranked play. Others are just for fun.</value>
+  </data>
+  <data name="legacy_guest" xml:space="preserve">
+    <value>Guest</value>
+  </data>
+  <data name="legacy_sign_in" xml:space="preserve">
+    <value>Click to sign in!</value>
+  </data>
+  <data name="legacy_score_multiplier" xml:space="preserve">
+    <value>Score Multiplier: {0}</value>
+  </data>
+  <data name="more_mods" xml:space="preserve">
+    <value>3. More mods</value>
+  </data>
+  <data name="special_mods" xml:space="preserve">
+    <value>Special</value>
+  </data>
+  <data name="reset_all_mods" xml:space="preserve">
+    <value>1. Reset all mods</value>
+  </data>
+  <data name="difficulty_reduction" xml:space="preserve">
+    <value>Difficulty Reduction</value>
+  </data>
+  <data name="difficulty_increase" xml:space="preserve">
+    <value>Difficulty Increase</value>
+  </data>
+  <data name="close_dialog" xml:space="preserve">
+    <value>2. Close</value>
+  </data>
 </root>
