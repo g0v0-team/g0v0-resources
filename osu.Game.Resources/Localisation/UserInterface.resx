@@ -361,4 +361,16 @@
   <data name="close_dialog" xml:space="preserve">
     <value>2. Close</value>
   </data>
+  <data name="legacy_main_menu" xml:space="preserve">
+    <value>Legacy main menu</value>
+  </data>
+  <data name="legacy_main_menu_description" xml:space="preserve">
+    <value>Use the stable classic main menu with circular logo button, two-tier submenu, and top-right music controls.</value>
+  </data>
+  <data name="legacy_online_prompt" xml:space="preserve">
+    <value>Please sign in to enable online facilities.</value>
+  </data>
+  <data name="legacy_beatmap_count" xml:space="preserve">
+    <value>You have {0} beatmaps available!</value>
+  </data>
 </root>
