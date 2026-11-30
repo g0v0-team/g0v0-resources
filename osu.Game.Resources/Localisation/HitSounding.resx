@@ -301,4 +301,16 @@
   <data name="no_matching_files" xml:space="preserve">
     <value>No files match your search</value>
   </data>
+  <data name="expand_gallery_layout" xml:space="preserve">
+    <value>Expand Sample Gallery</value>
+  </data>
+  <data name="remove_set_confirmation" xml:space="preserve">
+    <value>Delete sample set {0} and clear its assignments? Hit object assignments and source audio used by other sets will be kept.</value>
+  </data>
+  <data name="restore_gallery_layout" xml:space="preserve">
+    <value>Restore split layout</value>
+  </data>
+  <data name="tooltip_remove_set" xml:space="preserve">
+    <value>Delete sample set</value>
+  </data>
 </root>

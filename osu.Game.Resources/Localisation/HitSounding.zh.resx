@@ -301,4 +301,16 @@
   <data name="no_matching_files" xml:space="preserve">
     <value>没有文件匹配你的搜索</value>
   </data>
+  <data name="expand_gallery_layout" xml:space="preserve">
+    <value>展开样本库</value>
+  </data>
+  <data name="remove_set_confirmation" xml:space="preserve">
+    <value>删除音效组 {0} 并清除其分配？击打物件的分配与其他音效组使用的源音频将保留。</value>
+  </data>
+  <data name="restore_gallery_layout" xml:space="preserve">
+    <value>还原分栏布局</value>
+  </data>
+  <data name="tooltip_remove_set" xml:space="preserve">
+    <value>删除音效组</value>
+  </data>
 </root>
