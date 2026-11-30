@@ -301,4 +301,10 @@
   <data name="legacy_fps_counter_description" xml:space="preserve">
     <value>按 stable 的样式显示帧率计数器。</value>
   </data>
+  <data name="legacy_notifications" xml:space="preserve">
+    <value>旧版通知</value>
+  </data>
+  <data name="legacy_notifications_description" xml:space="preserve">
+    <value>以 stable 的 toast 形式在右下角显示通知。通知仍会保留在通知面板中。</value>
+  </data>
 </root>

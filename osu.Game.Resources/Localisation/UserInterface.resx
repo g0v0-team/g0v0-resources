@@ -301,4 +301,10 @@
   <data name="legacy_fps_counter_description" xml:space="preserve">
     <value>legacy_fps_counter_description</value>
   </data>
+  <data name="legacy_notifications" xml:space="preserve">
+    <value>legacy_notifications</value>
+  </data>
+  <data name="legacy_notifications_description" xml:space="preserve">
+    <value>legacy_notifications_description</value>
+  </data>
 </root>
