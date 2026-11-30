@@ -256,4 +256,13 @@
   <data name="background_editor" xml:space="preserve">
     <value>Background editor</value>
   </data>
+  <data name="legacy_options" xml:space="preserve">
+    <value>legacy_options</value>
+  </data>
+  <data name="legacy_options_description" xml:space="preserve">
+    <value>legacy_options_description</value>
+  </data>
+  <data name="legacy_options_restart_required" xml:space="preserve">
+    <value>legacy_options_restart_required</value>
+  </data>
 </root>
