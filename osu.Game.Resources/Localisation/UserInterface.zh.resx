@@ -184,6 +184,60 @@
   <data name="legacy_results_style" xml:space="preserve">
     <value>Torii（旧版）</value>
   </data>
+  <data name="interface_style_header" xml:space="preserve">
+    <value>界面风格</value>
+  </data>
+  <data name="interface_style_description" xml:space="preserve">
+    <value>集中调整游戏各界面的风格</value>
+  </data>
+  <data name="interface_style_open_button" xml:space="preserve">
+    <value>打开界面风格</value>
+  </data>
+  <data name="style_new_badge" xml:space="preserve">
+    <value>新</value>
+  </data>
+  <data name="main_menu_style_group" xml:space="preserve">
+    <value>主菜单</value>
+  </data>
+  <data name="song_select_style_group" xml:space="preserve">
+    <value>选歌界面</value>
+  </data>
+  <data name="notifications_style_group" xml:space="preserve">
+    <value>通知</value>
+  </data>
+  <data name="gameplay_style_group" xml:space="preserve">
+    <value>游戏界面</value>
+  </data>
+  <data name="results_style_group" xml:space="preserve">
+    <value>成绩界面</value>
+  </data>
+  <data name="modern_style" xml:space="preserve">
+    <value>现代</value>
+  </data>
+  <data name="legacy_style" xml:space="preserve">
+    <value>旧版</value>
+  </data>
+  <data name="modern_style_description" xml:space="preserve">
+    <value>lazer 布局。</value>
+  </data>
+  <data name="legacy_style_description" xml:space="preserve">
+    <value>stable 布局。</value>
+  </data>
+  <data name="auto_results_style" xml:space="preserve">
+    <value>跟随皮肤</value>
+  </data>
+  <data name="auto_results_style_description" xml:space="preserve">
+    <value>呈现当前皮肤提供的布局。</value>
+  </data>
+  <data name="default_results_style_description" xml:space="preserve">
+    <value>成绩面板轮播与其统计信息。</value>
+  </data>
+  <data name="v2_results_style_description" xml:space="preserve">
+    <value>大号分数与评级圆环。</value>
+  </data>
+  <data name="legacy_results_style_description" xml:space="preserve">
+    <value>可由皮肤自定义的 stable 风格排名面板。</value>
+  </data>
   <data name="results_header" xml:space="preserve">
     <value>成绩</value>
   </data>
@@ -191,7 +245,7 @@
     <value>成绩界面样式</value>
   </data>
   <data name="results_screen_style_description" xml:space="preserve">
-    <value>选择默认布局：现代成绩与分数环，或可使用皮肤的 stable 风格排名面板。对新打开的成绩界面生效。</value>
+    <value>跟随皮肤提供的布局，或始终使用默认布局、现代成绩与分数环，或可使用皮肤的 stable 风格排名面板。对新打开的成绩界面生效。</value>
   </data>
   <data name="use_v2_results_screen" xml:space="preserve">
     <value>使用 V2 成绩界面</value>
