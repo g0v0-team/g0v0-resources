@@ -1,0 +1,415 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="account_restricted" xml:space="preserve">
+    <value>Your account is restricted and cannot perform this action.</value>
+  </data>
+  <data name="achievement_not_found" xml:space="preserve">
+    <value>Achievement not found</value>
+  </data>
+  <data name="already_in_team" xml:space="preserve">
+    <value>You are already in a team</value>
+  </data>
+  <data name="api_key_not_found" xml:space="preserve">
+    <value>API key not found</value>
+  </data>
+  <data name="audio_file_too_large" xml:space="preserve">
+    <value>Audio file too large</value>
+  </data>
+  <data name="audio_preview_not_available" xml:space="preserve">
+    <value>Audio preview not available for this beatmapset</value>
+  </data>
+  <data name="audio_preview_not_found" xml:space="preserve">
+    <value>Audio preview not found for this beatmapset</value>
+  </data>
+  <data name="auth_code_required" xml:space="preserve">
+    <value>Authorization code required</value>
+  </data>
+  <data name="beatmap_id_mismatch_playlist_item" xml:space="preserve">
+    <value>Beatmap ID mismatch in playlist item</value>
+  </data>
+  <data name="beatmap_lookup_args_missing" xml:space="preserve">
+    <value>At least one of 'id', 'checksum', or 'filename' must be provided.</value>
+  </data>
+  <data name="beatmap_not_found" xml:space="preserve">
+    <value>Beatmap not found</value>
+  </data>
+  <data name="beatmapset_has_been_rated" xml:space="preserve">
+    <value>You've already rated this beatmap set</value>
+  </data>
+  <data name="beatmapset_has_not_been_played" xml:space="preserve">
+    <value>You have not played this beatmap set yet</value>
+  </data>
+  <data name="beatmapset_ids_too_many" xml:space="preserve">
+    <value>beatmapset_ids cannot exceed 50 items</value>
+  </data>
+  <data name="beatmapset_not_found" xml:space="preserve">
+    <value>Beatmapset not found</value>
+  </data>
+  <data name="beatmapset_rating_forbidden" xml:space="preserve">
+    <value>User Cannot Rate This Beatmapset</value>
+  </data>
+  <data name="cannot_add_relationship_to_self" xml:space="preserve">
+    <value>Cannot add relationship to yourself</value>
+  </data>
+  <data name="cannot_calculate_difficulty" xml:space="preserve">
+    <value>Cannot calculate difficulty for the specified ruleset</value>
+  </data>
+  <data name="cannot_check_relationship_with_self" xml:space="preserve">
+    <value>Cannot check relationship with yourself</value>
+  </data>
+  <data name="cannot_delete_current_session" xml:space="preserve">
+    <value>Cannot delete the current session</value>
+  </data>
+  <data name="cannot_delete_current_trusted_device" xml:space="preserve">
+    <value>Cannot delete the current trusted device</value>
+  </data>
+  <data name="cannot_leave_as_team_leader" xml:space="preserve">
+    <value>You cannot leave because you are the team leader</value>
+  </data>
+  <data name="channel_not_found" xml:space="preserve">
+    <value>Channel not found</value>
+  </data>
+  <data name="error_processing_image" xml:space="preserve">
+    <value>Error processing image: {0}</value>
+  </data>
+  <data name="failed_connect_osu_servers" xml:space="preserve">
+    <value>Failed to connect to osu! servers</value>
+  </data>
+  <data name="fields_missing" xml:space="preserve">
+    <value>The following fields are required: {0}</value>
+  </data>
+  <data name="file_empty" xml:space="preserve">
+    <value>File cannot be empty</value>
+  </data>
+  <data name="file_size_exceeds_limit" xml:space="preserve">
+    <value>File size exceeds 10MB limit</value>
+  </data>
+  <data name="forbidden" xml:space="preserve">
+    <value>You are not permitted to perform this action</value>
+  </data>
+  <data name="forbidden_not_owner" xml:space="preserve">
+    <value>Forbidden: Not the owner of this app</value>
+  </data>
+  <data name="image_dimensions_exceed_limit" xml:space="preserve">
+    <value>Image size exceeds the limit of {0}</value>
+  </data>
+  <data name="incorrect_signin" xml:space="preserve">
+    <value>Incorrect sign-in</value>
+  </data>
+  <data name="insufficient_scope" xml:space="preserve">
+    <value>Insufficient scope</value>
+  </data>
+  <data name="internal_error_fetching_audio" xml:space="preserve">
+    <value>Internal server error while fetching audio</value>
+  </data>
+  <data name="invalid_api_key" xml:space="preserve">
+    <value>Invalid API key</value>
+  </data>
+  <data name="invalid_auth_client" xml:space="preserve">
+    <value>Invalid client credentials</value>
+  </data>
+  <data name="invalid_auth_code" xml:space="preserve">
+    <value>Invalid authorization code</value>
+  </data>
+  <data name="invalid_beatmapset_type" xml:space="preserve">
+    <value>Invalid beatmapset type</value>
+  </data>
+  <data name="invalid_client_hash" xml:space="preserve">
+    <value>invalid client hash</value>
+  </data>
+  <data name="invalid_image_format" xml:space="preserve">
+    <value>Invalid image format</value>
+  </data>
+  <data name="invalid_or_expired_token" xml:space="preserve">
+    <value>Invalid or expired token</value>
+  </data>
+  <data name="invalid_or_missing_beatmap_hash" xml:space="preserve">
+    <value>invalid or missing beatmap_hash</value>
+  </data>
+  <data name="invalid_password" xml:space="preserve">
+    <value>Invalid password</value>
+  </data>
+  <data name="invalid_profile_colour_hex" xml:space="preserve">
+    <value>Invalid profile colour hex value</value>
+  </data>
+  <data name="invalid_profile_order" xml:space="preserve">
+    <value>Invalid profile order</value>
+  </data>
+  <data name="invalid_refresh_token" xml:space="preserve">
+    <value>Invalid refresh token</value>
+  </data>
+  <data name="invalid_ruleset_id" xml:space="preserve">
+    <value>Invalid ruleset ID</value>
+  </data>
+  <data name="invalid_scope" xml:space="preserve">
+    <value>The requested scope is invalid, unknown, or malformed. The client may not request more than one scope at a time.</value>
+  </data>
+  <data name="invalid_totp_code" xml:space="preserve">
+    <value>Invalid TOTP code</value>
+  </data>
+  <data name="invalid_totp_format" xml:space="preserve">
+    <value>Invalid TOTP code format. Expected 6-digit code or {0}-character backup code.</value>
+  </data>
+  <data name="invalid_totp_or_backup_code" xml:space="preserve">
+    <value>Invalid TOTP code or backup code</value>
+  </data>
+  <data name="invalid_username" xml:space="preserve">
+    <value>Invalid username</value>
+  </data>
+  <data name="invalid_verification_token" xml:space="preserve">
+    <value>Invalid or expired verification token</value>
+  </data>
+  <data name="join_request_already_exists" xml:space="preserve">
+    <value>Join request already exists</value>
+  </data>
+  <data name="join_request_not_found" xml:space="preserve">
+    <value>Join request not found</value>
+  </data>
+  <data name="leader_not_found" xml:space="preserve">
+    <value>Leader not found</value>
+  </data>
+  <data name="leader_not_team_member" xml:space="preserve">
+    <value>Leader is not a member of the team</value>
+  </data>
+  <data name="max_attempts_reached" xml:space="preserve">
+    <value>You have reached the maximum attempts for this room</value>
+  </data>
+  <data name="messaging_restricted" xml:space="preserve">
+    <value>You are restricted from sending messages.</value>
+  </data>
+  <data name="mismatch_scope" xml:space="preserve">
+    <value>The requested scope does not match the client's allowed scopes</value>
+  </data>
+  <data name="missing_api_key" xml:space="preserve">
+    <value>Missing API key</value>
+  </data>
+  <data name="missing_beatmap_id_playlist" xml:space="preserve">
+    <value>beatmap_id is missing for some playlist items</value>
+  </data>
+  <data name="name_already_exists" xml:space="preserve">
+    <value>Name already exists</value>
+  </data>
+  <data name="no_download_endpoints_available" xml:space="preserve">
+    <value>No download endpoints available</value>
+  </data>
+  <data name="no_totp_setup_or_invalid_data" xml:space="preserve">
+    <value>No TOTP setup in progress or invalid data</value>
+  </data>
+  <data name="not_authenticated" xml:space="preserve">
+    <value>Not authenticated</value>
+  </data>
+  <data name="not_found" xml:space="preserve">
+    <value>Not found</value>
+  </data>
+  <data name="not_team_leader" xml:space="preserve">
+    <value>You are not the team leader</value>
+  </data>
+  <data name="oauth_app_not_found" xml:space="preserve">
+    <value>OAuth app not found</value>
+  </data>
+  <data name="password_incorrect" xml:space="preserve">
+    <value>Current password is incorrect</value>
+  </data>
+  <data name="password_required" xml:space="preserve">
+    <value>Password required</value>
+  </data>
+  <data name="playlist_empty_on_creation" xml:space="preserve">
+    <value>At least one playlist item is required to create a room</value>
+  </data>
+  <data name="playlist_item_already_played" xml:space="preserve">
+    <value>Playlist item has already been played</value>
+  </data>
+  <data name="playlist_item_expired" xml:space="preserve">
+    <value>Playlist item has expired</value>
+  </data>
+  <data name="playlist_item_not_found" xml:space="preserve">
+    <value>Playlist item not found</value>
+  </data>
+  <data name="playlist_not_found" xml:space="preserve">
+    <value>Playlist not found</value>
+  </data>
+  <data name="playlist_win_condition_invalid" xml:space="preserve">
+    <value>Invalid win condition for playlist item (maybe freestyle is enabled?)</value>
+  </data>
+  <data name="redirect_uri_not_allowed" xml:space="preserve">
+    <value>Redirect URI not allowed for this client</value>
+  </data>
+  <data name="refresh_token_required" xml:space="preserve">
+    <value>Refresh token required</value>
+  </data>
+  <data name="relationship_not_found" xml:space="preserve">
+    <value>Relationship not found</value>
+  </data>
+  <data name="relationship_type_mismatch" xml:space="preserve">
+    <value>Relationship type mismatch</value>
+  </data>
+  <data name="replay_file_not_found" xml:space="preserve">
+    <value>Replay file not found</value>
+  </data>
+  <data name="room_ended_cannot_accept_new" xml:space="preserve">
+    <value>Room has ended and cannot accept new participants</value>
+  </data>
+  <data name="room_has_ended" xml:space="preserve">
+    <value>Room has ended</value>
+  </data>
+  <data name="room_invalid_password" xml:space="preserve">
+    <value>Invalid password</value>
+  </data>
+  <data name="room_not_found" xml:space="preserve">
+    <value>Room not found</value>
+  </data>
+  <data name="room_password_required" xml:space="preserve">
+    <value>Password required</value>
+  </data>
+  <data name="ruleset_mismatch_playlist_item" xml:space="preserve">
+    <value>Ruleset mismatch in playlist item</value>
+  </data>
+  <data name="ruleset_version_check_failed" xml:space="preserve">
+    <value>Ruleset version check failed</value>
+  </data>
+  <data name="scope_not_allowed" xml:space="preserve">
+    <value>Scope not allowed for this method</value>
+  </data>
+  <data name="score_not_pinned" xml:space="preserve">
+    <value>Score is not pinned</value>
+  </data>
+  <data name="score_token_not_found" xml:space="preserve">
+    <value>Score token not found</value>
+  </data>
+  <data name="score_token_playlist_item_mismatch" xml:space="preserve">
+    <value>Score token playlist item mismatch</value>
+  </data>
+  <data name="score_token_room_mismatch" xml:space="preserve">
+    <value>Score token room mismatch</value>
+  </data>
+  <data name="score_token_user_mismatch" xml:space="preserve">
+    <value>Score token user mismatch</value>
+  </data>
+  <data name="screenshot_not_found" xml:space="preserve">
+    <value>Screenshot not found</value>
+  </data>
+  <data name="session_fallback_unneeded" xml:space="preserve">
+    <value>Fallback is unnecessary for the current session</value>
+  </data>
+  <data name="session_not_found" xml:space="preserve">
+    <value>Session not found</value>
+  </data>
+  <data name="short_name_already_exists" xml:space="preserve">
+    <value>Short name already exists</value>
+  </data>
+  <data name="signin_info_required" xml:space="preserve">
+    <value>Username and password required</value>
+  </data>
+  <data name="tag_not_found" xml:space="preserve">
+    <value>Tag not found</value>
+  </data>
+  <data name="target_user_not_found" xml:space="preserve">
+    <value>Target user not found</value>
+  </data>
+  <data name="team_not_found" xml:space="preserve">
+    <value>Team not found</value>
+  </data>
+  <data name="too_many_failed_attempts" xml:space="preserve">
+    <value>Too many failed attempts. Please start over.</value>
+  </data>
+  <data name="totp_already_enabled" xml:space="preserve">
+    <value>TOTP is already enabled for this user</value>
+  </data>
+  <data name="totp_code_required" xml:space="preserve">
+    <value>TOTP code is required. Please provide 6-digit code or backup code.</value>
+  </data>
+  <data name="totp_not_enabled" xml:space="preserve">
+    <value>TOTP is not enabled for this user</value>
+  </data>
+  <data name="trusted_device_not_found" xml:space="preserve">
+    <value>Trusted device not found</value>
+  </data>
+  <data name="unknown" xml:space="preserve">
+    <value>Something bad has happened, please try again later.</value>
+  </data>
+  <data name="user_already_team_member" xml:space="preserve">
+    <value>User is already a member of the team</value>
+  </data>
+  <data name="user_not_found" xml:space="preserve">
+    <value>User not found</value>
+  </data>
+  <data name="user_not_team_member" xml:space="preserve">
+    <value>User is not a member of the team</value>
+  </data>
+  <data name="username_exists" xml:space="preserve">
+    <value>Username Exists</value>
+  </data>
+  <data name="you_are_not_in_channel" xml:space="preserve">
+    <value>You are not in this channel</value>
+  </data>
+  <data name="you_cannot_end_realtime_room_by_api" xml:space="preserve">
+    <value>You cannot end a realtime room by API</value>
+  </data>
+  <data name="you_cannot_end_room" xml:space="preserve">
+    <value>You cannot end this room</value>
+  </data>
+  <data name="you_cannot_join_or_leave_realtime_room_by_api" xml:space="preserve">
+    <value>You cannot join or leave a realtime room by API</value>
+  </data>
+  <data name="you_cannot_let_others_join_or_remove" xml:space="preserve">
+    <value>You cannot let others join or remove from this room</value>
+  </data>
+</root>
