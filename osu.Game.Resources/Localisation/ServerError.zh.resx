@@ -1,0 +1,415 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="account_restricted" xml:space="preserve">
+    <value>你的账号已被限制，无法执行此操作。</value>
+  </data>
+  <data name="achievement_not_found" xml:space="preserve">
+    <value>未找到成就</value>
+  </data>
+  <data name="already_in_team" xml:space="preserve">
+    <value>你已经加入了一个团队</value>
+  </data>
+  <data name="api_key_not_found" xml:space="preserve">
+    <value>未找到 API 密钥</value>
+  </data>
+  <data name="audio_file_too_large" xml:space="preserve">
+    <value>音频文件过大</value>
+  </data>
+  <data name="audio_preview_not_available" xml:space="preserve">
+    <value>此谱面集没有可用的音频预览</value>
+  </data>
+  <data name="audio_preview_not_found" xml:space="preserve">
+    <value>未找到此谱面集的音频预览</value>
+  </data>
+  <data name="auth_code_required" xml:space="preserve">
+    <value>需要授权码</value>
+  </data>
+  <data name="beatmap_id_mismatch_playlist_item" xml:space="preserve">
+    <value>播放列表项中的谱面 ID 不匹配</value>
+  </data>
+  <data name="beatmap_lookup_args_missing" xml:space="preserve">
+    <value>必须至少提供 'id'、'checksum' 或 'filename' 之一。</value>
+  </data>
+  <data name="beatmap_not_found" xml:space="preserve">
+    <value>未找到谱面</value>
+  </data>
+  <data name="beatmapset_has_been_rated" xml:space="preserve">
+    <value>你已经评价过此谱面集</value>
+  </data>
+  <data name="beatmapset_has_not_been_played" xml:space="preserve">
+    <value>你还没有玩过此谱面集</value>
+  </data>
+  <data name="beatmapset_ids_too_many" xml:space="preserve">
+    <value>beatmapset_ids 不能超过 50 项</value>
+  </data>
+  <data name="beatmapset_not_found" xml:space="preserve">
+    <value>未找到谱面集</value>
+  </data>
+  <data name="beatmapset_rating_forbidden" xml:space="preserve">
+    <value>用户无法评价此谱面集</value>
+  </data>
+  <data name="cannot_add_relationship_to_self" xml:space="preserve">
+    <value>不能与自己建立关系</value>
+  </data>
+  <data name="cannot_calculate_difficulty" xml:space="preserve">
+    <value>无法为指定的规则集计算难度</value>
+  </data>
+  <data name="cannot_check_relationship_with_self" xml:space="preserve">
+    <value>不能查看与自己的关系</value>
+  </data>
+  <data name="cannot_delete_current_session" xml:space="preserve">
+    <value>无法删除当前会话</value>
+  </data>
+  <data name="cannot_delete_current_trusted_device" xml:space="preserve">
+    <value>无法删除当前受信任设备</value>
+  </data>
+  <data name="cannot_leave_as_team_leader" xml:space="preserve">
+    <value>你是团队队长，无法退出</value>
+  </data>
+  <data name="channel_not_found" xml:space="preserve">
+    <value>未找到频道</value>
+  </data>
+  <data name="error_processing_image" xml:space="preserve">
+    <value>处理图像时出错：{0}</value>
+  </data>
+  <data name="failed_connect_osu_servers" xml:space="preserve">
+    <value>无法连接到 osu! 服务器</value>
+  </data>
+  <data name="fields_missing" xml:space="preserve">
+    <value>以下字段为必填项：{0}</value>
+  </data>
+  <data name="file_empty" xml:space="preserve">
+    <value>文件不能为空</value>
+  </data>
+  <data name="file_size_exceeds_limit" xml:space="preserve">
+    <value>文件大小超过 10MB 限制</value>
+  </data>
+  <data name="forbidden" xml:space="preserve">
+    <value>你没有权限执行此操作</value>
+  </data>
+  <data name="forbidden_not_owner" xml:space="preserve">
+    <value>禁止访问：你不是此应用的拥有者</value>
+  </data>
+  <data name="image_dimensions_exceed_limit" xml:space="preserve">
+    <value>图像尺寸超过 {0} 的限制</value>
+  </data>
+  <data name="incorrect_signin" xml:space="preserve">
+    <value>登录信息不正确</value>
+  </data>
+  <data name="insufficient_scope" xml:space="preserve">
+    <value>权限范围不足</value>
+  </data>
+  <data name="internal_error_fetching_audio" xml:space="preserve">
+    <value>获取音频时服务器内部错误</value>
+  </data>
+  <data name="invalid_api_key" xml:space="preserve">
+    <value>API 密钥无效</value>
+  </data>
+  <data name="invalid_auth_client" xml:space="preserve">
+    <value>客户端凭证无效</value>
+  </data>
+  <data name="invalid_auth_code" xml:space="preserve">
+    <value>授权码无效</value>
+  </data>
+  <data name="invalid_beatmapset_type" xml:space="preserve">
+    <value>谱面集类型无效</value>
+  </data>
+  <data name="invalid_client_hash" xml:space="preserve">
+    <value>客户端哈希无效</value>
+  </data>
+  <data name="invalid_image_format" xml:space="preserve">
+    <value>图像格式无效</value>
+  </data>
+  <data name="invalid_or_expired_token" xml:space="preserve">
+    <value>令牌无效或已过期</value>
+  </data>
+  <data name="invalid_or_missing_beatmap_hash" xml:space="preserve">
+    <value>beatmap_hash 无效或缺失</value>
+  </data>
+  <data name="invalid_password" xml:space="preserve">
+    <value>密码无效</value>
+  </data>
+  <data name="invalid_profile_colour_hex" xml:space="preserve">
+    <value>个人资料颜色十六进制值无效</value>
+  </data>
+  <data name="invalid_profile_order" xml:space="preserve">
+    <value>个人资料排序无效</value>
+  </data>
+  <data name="invalid_refresh_token" xml:space="preserve">
+    <value>刷新令牌无效</value>
+  </data>
+  <data name="invalid_ruleset_id" xml:space="preserve">
+    <value>规则集 ID 无效</value>
+  </data>
+  <data name="invalid_scope" xml:space="preserve">
+    <value>请求的权限范围无效、未知或格式错误。客户端不能同时请求多个权限范围。</value>
+  </data>
+  <data name="invalid_totp_code" xml:space="preserve">
+    <value>TOTP 验证码无效</value>
+  </data>
+  <data name="invalid_totp_format" xml:space="preserve">
+    <value>TOTP 验证码格式无效。需要 6 位验证码或 {0} 位备用码。</value>
+  </data>
+  <data name="invalid_totp_or_backup_code" xml:space="preserve">
+    <value>TOTP 验证码或备用码无效</value>
+  </data>
+  <data name="invalid_username" xml:space="preserve">
+    <value>用户名无效</value>
+  </data>
+  <data name="invalid_verification_token" xml:space="preserve">
+    <value>验证令牌无效或已过期</value>
+  </data>
+  <data name="join_request_already_exists" xml:space="preserve">
+    <value>加入申请已存在</value>
+  </data>
+  <data name="join_request_not_found" xml:space="preserve">
+    <value>未找到加入申请</value>
+  </data>
+  <data name="leader_not_found" xml:space="preserve">
+    <value>未找到队长</value>
+  </data>
+  <data name="leader_not_team_member" xml:space="preserve">
+    <value>队长不是团队成员</value>
+  </data>
+  <data name="max_attempts_reached" xml:space="preserve">
+    <value>你已达到此房间的最大尝试次数</value>
+  </data>
+  <data name="messaging_restricted" xml:space="preserve">
+    <value>你已被限制发送消息。</value>
+  </data>
+  <data name="mismatch_scope" xml:space="preserve">
+    <value>请求的权限范围与客户端允许的范围不匹配</value>
+  </data>
+  <data name="missing_api_key" xml:space="preserve">
+    <value>缺少 API 密钥</value>
+  </data>
+  <data name="missing_beatmap_id_playlist" xml:space="preserve">
+    <value>部分播放列表项缺少 beatmap_id</value>
+  </data>
+  <data name="name_already_exists" xml:space="preserve">
+    <value>名称已存在</value>
+  </data>
+  <data name="no_download_endpoints_available" xml:space="preserve">
+    <value>没有可用的下载节点</value>
+  </data>
+  <data name="no_totp_setup_or_invalid_data" xml:space="preserve">
+    <value>没有正在进行的 TOTP 设置，或数据无效</value>
+  </data>
+  <data name="not_authenticated" xml:space="preserve">
+    <value>未通过身份验证</value>
+  </data>
+  <data name="not_found" xml:space="preserve">
+    <value>未找到</value>
+  </data>
+  <data name="not_team_leader" xml:space="preserve">
+    <value>你不是队长</value>
+  </data>
+  <data name="oauth_app_not_found" xml:space="preserve">
+    <value>未找到 OAuth 应用</value>
+  </data>
+  <data name="password_incorrect" xml:space="preserve">
+    <value>当前密码不正确</value>
+  </data>
+  <data name="password_required" xml:space="preserve">
+    <value>需要密码</value>
+  </data>
+  <data name="playlist_empty_on_creation" xml:space="preserve">
+    <value>创建房间至少需要一个播放列表项</value>
+  </data>
+  <data name="playlist_item_already_played" xml:space="preserve">
+    <value>播放列表项已经播放过</value>
+  </data>
+  <data name="playlist_item_expired" xml:space="preserve">
+    <value>播放列表项已过期</value>
+  </data>
+  <data name="playlist_item_not_found" xml:space="preserve">
+    <value>未找到播放列表项</value>
+  </data>
+  <data name="playlist_not_found" xml:space="preserve">
+    <value>未找到播放列表</value>
+  </data>
+  <data name="playlist_win_condition_invalid" xml:space="preserve">
+    <value>播放列表项的胜利条件无效（可能启用了自由选图？）</value>
+  </data>
+  <data name="redirect_uri_not_allowed" xml:space="preserve">
+    <value>此客户端不允许使用该重定向 URI</value>
+  </data>
+  <data name="refresh_token_required" xml:space="preserve">
+    <value>需要刷新令牌</value>
+  </data>
+  <data name="relationship_not_found" xml:space="preserve">
+    <value>未找到关系</value>
+  </data>
+  <data name="relationship_type_mismatch" xml:space="preserve">
+    <value>关系类型不匹配</value>
+  </data>
+  <data name="replay_file_not_found" xml:space="preserve">
+    <value>未找到回放文件</value>
+  </data>
+  <data name="room_ended_cannot_accept_new" xml:space="preserve">
+    <value>房间已结束，无法接受新参与者</value>
+  </data>
+  <data name="room_has_ended" xml:space="preserve">
+    <value>房间已结束</value>
+  </data>
+  <data name="room_invalid_password" xml:space="preserve">
+    <value>密码无效</value>
+  </data>
+  <data name="room_not_found" xml:space="preserve">
+    <value>未找到房间</value>
+  </data>
+  <data name="room_password_required" xml:space="preserve">
+    <value>需要密码</value>
+  </data>
+  <data name="ruleset_mismatch_playlist_item" xml:space="preserve">
+    <value>播放列表项的规则集不匹配</value>
+  </data>
+  <data name="ruleset_version_check_failed" xml:space="preserve">
+    <value>规则集版本校验失败</value>
+  </data>
+  <data name="scope_not_allowed" xml:space="preserve">
+    <value>此方法不允许该权限范围</value>
+  </data>
+  <data name="score_not_pinned" xml:space="preserve">
+    <value>成绩未被置顶</value>
+  </data>
+  <data name="score_token_not_found" xml:space="preserve">
+    <value>未找到成绩令牌</value>
+  </data>
+  <data name="score_token_playlist_item_mismatch" xml:space="preserve">
+    <value>成绩令牌与播放列表项不匹配</value>
+  </data>
+  <data name="score_token_room_mismatch" xml:space="preserve">
+    <value>成绩令牌与房间不匹配</value>
+  </data>
+  <data name="score_token_user_mismatch" xml:space="preserve">
+    <value>成绩令牌与用户不匹配</value>
+  </data>
+  <data name="screenshot_not_found" xml:space="preserve">
+    <value>未找到截图</value>
+  </data>
+  <data name="session_fallback_unneeded" xml:space="preserve">
+    <value>当前会话无需使用备用验证方式</value>
+  </data>
+  <data name="session_not_found" xml:space="preserve">
+    <value>未找到会话</value>
+  </data>
+  <data name="short_name_already_exists" xml:space="preserve">
+    <value>简称已存在</value>
+  </data>
+  <data name="signin_info_required" xml:space="preserve">
+    <value>需要用户名和密码</value>
+  </data>
+  <data name="tag_not_found" xml:space="preserve">
+    <value>未找到标签</value>
+  </data>
+  <data name="target_user_not_found" xml:space="preserve">
+    <value>未找到目标用户</value>
+  </data>
+  <data name="team_not_found" xml:space="preserve">
+    <value>未找到团队</value>
+  </data>
+  <data name="too_many_failed_attempts" xml:space="preserve">
+    <value>失败次数过多，请重新开始。</value>
+  </data>
+  <data name="totp_already_enabled" xml:space="preserve">
+    <value>此用户已启用 TOTP</value>
+  </data>
+  <data name="totp_code_required" xml:space="preserve">
+    <value>需要 TOTP 验证码。请提供 6 位验证码或备用码。</value>
+  </data>
+  <data name="totp_not_enabled" xml:space="preserve">
+    <value>此用户未启用 TOTP</value>
+  </data>
+  <data name="trusted_device_not_found" xml:space="preserve">
+    <value>未找到受信任设备</value>
+  </data>
+  <data name="unknown" xml:space="preserve">
+    <value>出了点问题，请稍后重试。</value>
+  </data>
+  <data name="user_already_team_member" xml:space="preserve">
+    <value>用户已是团队成员</value>
+  </data>
+  <data name="user_not_found" xml:space="preserve">
+    <value>未找到用户</value>
+  </data>
+  <data name="user_not_team_member" xml:space="preserve">
+    <value>用户不是团队成员</value>
+  </data>
+  <data name="username_exists" xml:space="preserve">
+    <value>用户名已存在</value>
+  </data>
+  <data name="you_are_not_in_channel" xml:space="preserve">
+    <value>你不在此频道中</value>
+  </data>
+  <data name="you_cannot_end_realtime_room_by_api" xml:space="preserve">
+    <value>无法通过 API 结束实时房间</value>
+  </data>
+  <data name="you_cannot_end_room" xml:space="preserve">
+    <value>你无法结束此房间</value>
+  </data>
+  <data name="you_cannot_join_or_leave_realtime_room_by_api" xml:space="preserve">
+    <value>无法通过 API 加入或离开实时房间</value>
+  </data>
+  <data name="you_cannot_let_others_join_or_remove" xml:space="preserve">
+    <value>你无法让他人加入或将其移除此房间</value>
+  </data>
+</root>
