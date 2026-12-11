@@ -239,7 +239,7 @@
     <value>样本组</value>
   </data>
   <data name="add_set_button" xml:space="preserve">
-    <value>+  添加样本组</value>
+    <value>添加样本组</value>
   </data>
   <data name="tooltip_add_set" xml:space="preserve">
     <value>添加样本组</value>
@@ -263,7 +263,7 @@
     <value>样本文件</value>
   </data>
   <data name="add_files_button" xml:space="preserve">
-    <value>+  添加文件</value>
+    <value>添加文件</value>
   </data>
   <data name="tooltip_add_files" xml:space="preserve">
     <value>将样本文件添加到此谱面</value>

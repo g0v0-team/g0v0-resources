@@ -252,7 +252,7 @@
     <value>滑條視口尺寸</value>
   </data>
   <data name="slider_viewport_size_description" xml:space="preserve">
-    <value>滑條軌道影格緩衝區的最大尺寸（像素）。路徑會被裁切而非縮放。0 表示使用視窗尺寸。</value>
+    <value>大型滑條軌道的視口上限。預設使用 32768x32768，自訂則使用指定的寬度與高度。</value>
   </data>
   <data name="hidden_hit_feedback" xml:space="preserve">
     <value>使用 Hidden 時顯示命中回饋</value>
