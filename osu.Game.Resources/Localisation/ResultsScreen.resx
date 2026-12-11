@@ -201,4 +201,28 @@ Unstable Rate: {2:0.00}</value>
   <data name="play_again_footer_button_text" xml:space="preserve">
     <value>Play again</value>
   </data>
+  <data name="mod_score_multiplier_caption" xml:space="preserve">
+    <value>Multiplier</value>
+  </data>
+  <data name="no_replay_data_placeholder" xml:space="preserve">
+    <value>Extended statistics are only available after watching a replay!</value>
+  </data>
+  <data name="global_statistics_update_panel_header" xml:space="preserve">
+    <value>Overall Ranking</value>
+  </data>
+  <data name="timing_statistics_panel_header" xml:space="preserve">
+    <value>Timing</value>
+  </data>
+  <data name="timing_distribution_graph_panel_header" xml:space="preserve">
+    <value>Timing Distribution</value>
+  </data>
+  <data name="health_graph_panel_header" xml:space="preserve">
+    <value>Health</value>
+  </data>
+  <data name="performance_breakdown_panel_header" xml:space="preserve">
+    <value>Performance Breakdown</value>
+  </data>
+  <data name="performance_breakdown_achieved_pp" xml:space="preserve">
+    <value>Achieved PP</value>
+  </data>
 </root>

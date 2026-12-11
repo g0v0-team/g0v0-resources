@@ -134,6 +134,12 @@
 <data name="random_description" xml:space="preserve">
     <value>It never gets boring!</value>
   </data>
+  <data name="relax_perfect_timing_label" xml:space="preserve">
+    <value>完美時機</value>
+  </data>
+  <data name="relax_perfect_timing_description" xml:space="preserve">
+    <value>只在物件的開始時間精確觸發擊打，讓遊戲更具挑戰。</value>
+  </data>
 <data name="single_tap_description" xml:space="preserve">
     <value>You must only use one key!</value>
   </data>

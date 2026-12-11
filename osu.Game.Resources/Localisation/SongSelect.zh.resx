@@ -217,6 +217,9 @@
   <data name="no_matching_beatmaps_description" xml:space="preserve">
     <value>没有符合筛选条件的谱面！</value>
   </data>
+  <data name="temporarily_showing_all_difficulties_in" xml:space="preserve">
+    <value>暂时显示此谱面的所有难度：</value>
+  </data>
   <data name="temporarily_showing_all_beatmaps_in" xml:space="preserve">
     <value>临时展示这张谱面下的所有难度</value>
   </data>

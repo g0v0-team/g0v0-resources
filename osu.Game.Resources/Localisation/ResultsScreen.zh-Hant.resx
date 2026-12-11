@@ -58,6 +58,9 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="achieved_on_date" xml:space="preserve">
+    <value>達成於 {0:g}</value>
+  </data>
   <data name="no_pp_for_unranked_beatmaps" xml:space="preserve">
     <value>因為這個圖譜沒有進榜，無法在本次遊玩中獲得 pp。</value>
   </data>
@@ -95,5 +98,29 @@
   </data>
   <data name="play_again_footer_button_text" xml:space="preserve">
     <value>再次遊玩</value>
+  </data>
+  <data name="mod_score_multiplier_caption" xml:space="preserve">
+    <value>倍率</value>
+  </data>
+  <data name="no_replay_data_placeholder" xml:space="preserve">
+    <value>觀看重播後才能查看詳細統計資料！</value>
+  </data>
+  <data name="global_statistics_update_panel_header" xml:space="preserve">
+    <value>綜合排名</value>
+  </data>
+  <data name="timing_statistics_panel_header" xml:space="preserve">
+    <value>打擊時機</value>
+  </data>
+  <data name="timing_distribution_graph_panel_header" xml:space="preserve">
+    <value>打擊時機分布</value>
+  </data>
+  <data name="health_graph_panel_header" xml:space="preserve">
+    <value>血量</value>
+  </data>
+  <data name="performance_breakdown_panel_header" xml:space="preserve">
+    <value>表現分明細</value>
+  </data>
+  <data name="performance_breakdown_achieved_pp" xml:space="preserve">
+    <value>獲得的 PP</value>
   </data>
 </root>

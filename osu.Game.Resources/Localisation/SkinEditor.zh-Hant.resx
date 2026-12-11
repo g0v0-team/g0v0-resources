@@ -73,6 +73,24 @@
   <data name="gameplay" xml:space="preserve">
     <value>遊玩介面</value>
   </data>
+  <data name="main_hud_components" xml:space="preserve">
+    <value>HUD</value>
+  </data>
+  <data name="playfield" xml:space="preserve">
+    <value>遊玩區域</value>
+  </data>
+  <data name="results" xml:space="preserve">
+    <value>結算介面</value>
+  </data>
+  <data name="results_background" xml:space="preserve">
+    <value>結算介面（背景）</value>
+  </data>
+  <data name="results_foreground" xml:space="preserve">
+    <value>結算介面（前景）</value>
+  </data>
+  <data name="working_layer_of_ruleset" xml:space="preserve">
+    <value>{0}（僅限「{1}」）</value>
+  </data>
   <data name="settings" xml:space="preserve">
     <value>設定 ({0})</value>
   </data>

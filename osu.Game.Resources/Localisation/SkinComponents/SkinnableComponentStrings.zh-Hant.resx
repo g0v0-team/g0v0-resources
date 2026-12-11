@@ -76,6 +76,12 @@
   <data name="show_label" xml:space="preserve">
     <value>顯示標籤</value>
   </data>
+  <data name="show_labels" xml:space="preserve">
+    <value>顯示標籤</value>
+  </data>
+  <data name="visible_range" xml:space="preserve">
+    <value>可見時間範圍</value>
+  </data>
   <data name="colour" xml:space="preserve">
     <value>顏色</value>
   </data>
@@ -93,5 +99,17 @@
   </data>
   <data name="if_enabled_the_leaderboard_will" xml:space="preserve">
     <value>如果啟用，排行榜將在遊玩時變得更精簡。</value>
+  </data>
+  <data name="wireframe_opacity" xml:space="preserve">
+    <value>線框不透明度</value>
+  </data>
+  <data name="wireframe_opacity_description" xml:space="preserve">
+    <value>控制數字後方線框的不透明度。</value>
+  </data>
+  <data name="inverted_shear" xml:space="preserve">
+    <value>反向傾斜</value>
+  </data>
+  <data name="bar_height" xml:space="preserve">
+    <value>血條高度</value>
   </data>
 </root>
