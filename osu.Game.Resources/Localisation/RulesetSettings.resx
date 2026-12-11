@@ -255,45 +255,45 @@ Warning: the download URL is provided by the server. Beware of potentially malic
     <value>Maximum slider-body framebuffer size in pixels. The path is clipped, not scaled. 0 uses the window size.</value>
   </data>
   <data name="hidden_hit_feedback" xml:space="preserve">
-    <value>hidden_hit_feedback</value>
+    <value>Show successful-hit feedback with Hidden</value>
   </data>
   <data name="hidden_hit_feedback_description" xml:space="preserve">
-    <value>hidden_hit_feedback_description</value>
+    <value>Show the skin's hit animations after successful circle and slider-head hits with Hidden. Requires hit animations. Disabled preserves lazer's Hidden fading.</value>
   </data>
   <data name="legacy_slider_tick_visibility" xml:space="preserve">
-    <value>legacy_slider_tick_visibility</value>
+    <value>Use legacy slider tick visibility</value>
   </data>
   <data name="legacy_slider_tick_visibility_description" xml:space="preserve">
-    <value>legacy_slider_tick_visibility_description</value>
+    <value>Hide ticks inside either slider endpoint circle during gameplay. Ticks are still judged. Disabled uses lazer's visible ticks.</value>
   </data>
   <data name="legacy_slider_tick_fading" xml:space="preserve">
-    <value>legacy_slider_tick_fading</value>
+    <value>Use legacy slider tick fading</value>
   </data>
   <data name="legacy_slider_tick_fading_description" xml:space="preserve">
-    <value>legacy_slider_tick_fading_description</value>
+    <value>Use 200ms fade-in on repeat spans, including Hidden fade-out timing. Disabled uses lazer's 150ms.</value>
   </data>
   <data name="slider_viewport_default" xml:space="preserve">
-    <value>slider_viewport_default</value>
+    <value>Default</value>
   </data>
   <data name="slider_viewport_custom" xml:space="preserve">
-    <value>slider_viewport_custom</value>
+    <value>Custom</value>
   </data>
   <data name="slider_viewport_custom_size" xml:space="preserve">
-    <value>slider_viewport_custom_size</value>
+    <value>Custom viewport size</value>
   </data>
   <data name="slider_viewport_custom_size_description" xml:space="preserve">
-    <value>slider_viewport_custom_size_description</value>
+    <value>Enter a number for a square viewport, or width x height (1–65536 pixels per dimension). Input is normalised on commit. Invalid input keeps the last valid size.</value>
   </data>
   <data name="legacy_holds_as_spinners" xml:space="preserve">
-    <value>legacy_holds_as_spinners</value>
+    <value>Convert hold notes to spinners</value>
   </data>
   <data name="legacy_holds_as_spinners_description" xml:space="preserve">
-    <value>legacy_holds_as_spinners_description</value>
+    <value>Turn hold notes in standard-mode beatmaps into spinners at their own positions, as lazer does. Disabled keeps legacy behaviour, which plays them as hit circles. Applies to beatmaps loaded afterwards.</value>
   </data>
   <data name="negative_spinners_interrupt_snaking" xml:space="preserve">
-    <value>negative_spinners_interrupt_snaking</value>
+    <value>Negative spinners interrupt slider snaking</value>
   </data>
   <data name="negative_spinners_interrupt_snaking_description" xml:space="preserve">
-    <value>negative_spinners_interrupt_snaking_description</value>
+    <value>Like legacy, let spinners that end before they start stop later slider bodies from drawing or snaking in. Disabled treats such spinners as ending at their start time.</value>
   </data>
 </root>

@@ -311,55 +311,55 @@
     <value>Background editor</value>
   </data>
   <data name="legacy_options" xml:space="preserve">
-    <value>legacy_options</value>
+    <value>Legacy options menu</value>
   </data>
   <data name="legacy_options_description" xml:space="preserve">
-    <value>legacy_options_description</value>
+    <value>Restore legacy classic sliding options sidebar appearance and styling.</value>
   </data>
   <data name="legacy_options_restart_required" xml:space="preserve">
-    <value>legacy_options_restart_required</value>
+    <value>Restart the game to apply this change.</value>
   </data>
   <data name="legacy_gameplay_screens" xml:space="preserve">
-    <value>legacy_gameplay_screens</value>
+    <value>Legacy gameplay screens</value>
   </data>
   <data name="legacy_gameplay_screens_description" xml:space="preserve">
-    <value>legacy_gameplay_screens_description</value>
+    <value>Show the loading, pause and fail screens as legacy draws them, using the skin's pause and fail textures. Applies from the next play.</value>
   </data>
   <data name="legacy_visual_settings_background_dim" xml:space="preserve">
-    <value>legacy_visual_settings_background_dim</value>
+    <value>Background dim:</value>
   </data>
   <data name="legacy_visual_settings_dim_tooltip" xml:space="preserve">
-    <value>legacy_visual_settings_dim_tooltip</value>
+    <value>{0}% dimmed</value>
   </data>
   <data name="legacy_visual_settings_toggles" xml:space="preserve">
-    <value>legacy_visual_settings_toggles</value>
+    <value>Toggles</value>
   </data>
   <data name="legacy_visual_settings_disable_storyboard" xml:space="preserve">
-    <value>legacy_visual_settings_disable_storyboard</value>
+    <value>Disable storyboard</value>
   </data>
   <data name="legacy_visual_settings_ignore_beatmap_skin" xml:space="preserve">
-    <value>legacy_visual_settings_ignore_beatmap_skin</value>
+    <value>Ignore beatmap skin</value>
   </data>
   <data name="legacy_visual_settings_ignore_beatmap_hitsounds" xml:space="preserve">
-    <value>legacy_visual_settings_ignore_beatmap_hitsounds</value>
+    <value>Ignore beatmap hitsounds</value>
   </data>
   <data name="legacy_fail_view_replay" xml:space="preserve">
-    <value>legacy_fail_view_replay</value>
+    <value>Press F1 to view replay</value>
   </data>
   <data name="legacy_skip" xml:space="preserve">
-    <value>legacy_skip</value>
+    <value>Skip</value>
   </data>
   <data name="legacy_fps_counter" xml:space="preserve">
-    <value>legacy_fps_counter</value>
+    <value>Legacy FPS counter</value>
   </data>
   <data name="legacy_fps_counter_description" xml:space="preserve">
-    <value>legacy_fps_counter_description</value>
+    <value>Show the frame rate counter as legacy draws it.</value>
   </data>
   <data name="legacy_notifications" xml:space="preserve">
-    <value>legacy_notifications</value>
+    <value>Legacy notifications</value>
   </data>
   <data name="legacy_notifications_description" xml:space="preserve">
-    <value>legacy_notifications_description</value>
+    <value>Show notifications as legacy toasts in the bottom right corner. They are still kept in the notification panel.</value>
   </data>
   <data name="legacy_song_select_aspect_ratio" xml:space="preserve">
     <value>Skin aspect ratio</value>
