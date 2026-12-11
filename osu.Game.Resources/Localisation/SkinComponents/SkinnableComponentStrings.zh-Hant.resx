@@ -100,6 +100,12 @@
   <data name="if_enabled_the_leaderboard_will" xml:space="preserve">
     <value>如果啟用，排行榜將在遊玩時變得更精簡。</value>
   </data>
+  <data name="opacity" xml:space="preserve">
+    <value>不透明度</value>
+  </data>
+  <data name="animation_sequence" xml:space="preserve">
+    <value>動畫序列</value>
+  </data>
   <data name="wireframe_opacity" xml:space="preserve">
     <value>線框不透明度</value>
   </data>

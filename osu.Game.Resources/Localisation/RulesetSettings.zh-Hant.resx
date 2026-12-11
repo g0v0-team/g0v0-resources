@@ -139,6 +139,103 @@
   <data name="touch_overlay" xml:space="preserve">
     <value>觸控疊加層</value>
   </data>
+  <data name="ruleset_management" xml:space="preserve">
+    <value>模式管理</value>
+  </data>
+  <data name="ruleset_management_subheading" xml:space="preserve">
+    <value>管理支援的遊戲模式！</value>
+  </data>
+  <data name="local_rulesets" xml:space="preserve">
+    <value>本機模式</value>
+  </data>
+  <data name="unknown_version_placeholder" xml:space="preserve">
+    <value>&lt;未知版本&gt;</value>
+  </data>
+  <data name="builtin_prefix" xml:space="preserve">
+    <value>(內建)</value>
+  </data>
+  <data name="show_assembly_in_file_manager" xml:space="preserve">
+    <value>在檔案管理員中顯示來源檔案</value>
+  </data>
+  <data name="local_ruleset_restart_note" xml:space="preserve">
+    <value>對本機模式的變更將在重新啟動遊戲用戶端後生效。</value>
+  </data>
+  <data name="trusted_mode" xml:space="preserve">
+    <value>信任模式</value>
+  </data>
+  <data name="trusted_mode_tooltip" xml:space="preserve">
+    <value>新加入的模式預設不會啟用。</value>
+  </data>
+  <data name="broken_rulesets_note" xml:space="preserve">
+    <value>以下模式曾導致遊戲當機，因此已被暫時停用。</value>
+  </data>
+  <data name="broken_rulesets" xml:space="preserve">
+    <value>損壞的模式</value>
+  </data>
+  <data name="loaded_rulesets" xml:space="preserve">
+    <value>已載入的模式</value>
+  </data>
+  <data name="restore" xml:space="preserve">
+    <value>還原</value>
+  </data>
+  <data name="online_rulesets" xml:space="preserve">
+    <value>線上模式</value>
+  </data>
+  <data name="online_rulesets_source" xml:space="preserve">
+    <value>伺服器：{0}</value>
+  </data>
+  <data name="online_rulesets_fetching" xml:space="preserve">
+    <value>正在從伺服器取得模式資訊……</value>
+  </data>
+  <data name="refresh_online_rulesets" xml:space="preserve">
+    <value>重新整理</value>
+  </data>
+  <data name="online_rulesets_unsupported_server" xml:space="preserve">
+    <value>此伺服器不提供模式資訊。</value>
+  </data>
+  <data name="online_rulesets_fetch_failed" xml:space="preserve">
+    <value>無法從伺服器取得模式資訊，請重新整理後再試一次。</value>
+  </data>
+  <data name="online_rulesets_login_required" xml:space="preserve">
+    <value>登入後即可查看伺服器提供的模式。</value>
+  </data>
+  <data name="ruleset_builtin" xml:space="preserve">
+    <value>內建</value>
+  </data>
+  <data name="ruleset_provided_by_server" xml:space="preserve">
+    <value>由伺服器提供</value>
+  </data>
+  <data name="ruleset_not_installed" xml:space="preserve">
+    <value>未安裝</value>
+  </data>
+  <data name="ruleset_no_version_information" xml:space="preserve">
+    <value>沒有可用的版本資訊</value>
+  </data>
+  <data name="ruleset_unsupported" xml:space="preserve">
+    <value>不支援的版本</value>
+  </data>
+  <data name="ruleset_update_available" xml:space="preserve">
+    <value>有可用更新</value>
+  </data>
+  <data name="download_ruleset" xml:space="preserve">
+    <value>下載</value>
+  </data>
+  <data name="download_ruleset_confirmation_header" xml:space="preserve">
+    <value>要下載 {0}（{1}）嗎？</value>
+  </data>
+  <data name="download_ruleset_confirmation_body" xml:space="preserve">
+    <value>下載網址：{0}
+警告：下載網址由伺服器提供。請留意潛在的惡意程式碼。</value>
+  </data>
+  <data name="ruleset_version" xml:space="preserve">
+    <value>v{0}</value>
+  </data>
+  <data name="show_slider_head_judgements" xml:space="preserve">
+    <value>顯示滑條頭判定</value>
+  </data>
+  <data name="show_slider_head_judgements_description" xml:space="preserve">
+    <value>命中滑條頭時顯示準確率判定。</value>
+  </data>
   <data name="keep_overlap_circles_visible" xml:space="preserve">
     <value>使用 Stable 風格的 2B 繪製</value>
   </data>

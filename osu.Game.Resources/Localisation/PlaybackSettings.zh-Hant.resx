@@ -103,4 +103,16 @@
   <data name="analysis_settings_title" xml:space="preserve">
     <value>分析設定</value>
   </data>
+  <data name="seek_to_next_miss" xml:space="preserve">
+    <value>跳至下一個 Miss 的前一秒</value>
+  </data>
+  <data name="seek_to_previous_miss" xml:space="preserve">
+    <value>跳至上一個 Miss 的前一秒</value>
+  </data>
+  <data name="next_miss" xml:space="preserve">
+    <value>下一個 Miss</value>
+  </data>
+  <data name="previous_miss" xml:space="preserve">
+    <value>上一個 Miss</value>
+  </data>
 </root>

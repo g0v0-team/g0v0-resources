@@ -59,10 +59,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="toggle_toolbar_shortcut" xml:space="preserve">
-    <value>在任何地方按下 Ctrl-T 來切換工具欄！</value>
+    <value>在任何地方按下 {0} 來切換工具欄！</value>
   </data>
   <data name="game_settings_shortcut" xml:space="preserve">
-    <value>在任何地方按下 Ctrl-O 來開啟設定！</value>
+    <value>在任何地方按下 {0} 來開啟設定！</value>
   </data>
   <data name="dynamic_settings" xml:space="preserve">
     <value>所有設定皆為動態且即時奏效。試試在觀看自動播放時變更 skin！</value>
@@ -98,13 +98,13 @@
     <value>按下 Ctrl-F11 可以切換進階的 FPS/執行緒統計資料！</value>
   </data>
   <data name="replay_pausing" xml:space="preserve">
-    <value>你可以按下空白鍵來暫停重播！</value>
+    <value>你可以按下 {0} 來暫停重播！</value>
   </data>
   <data name="configurable_hotkeys" xml:space="preserve">
     <value>遊戲中大部分的快捷鍵都可以自行設定。去輸入設定中的按鍵綁定面板看看吧！</value>
   </data>
   <data name="skin_editor" xml:space="preserve">
-    <value>你可以使用 skin 版面配置編輯器來調整您的遊戲 HUD。按下 Ctrl-Shift-S 就可以隨時開啟編輯器！</value>
+    <value>你可以使用 skin 版面配置編輯器來調整您的遊戲 HUD。按下 {0} 就可以隨時開啟編輯器！</value>
   </data>
   <data name="mod_presets" xml:space="preserve">
     <value>您可以創造模組預設來更簡單地開啟您最喜歡的模組組合！</value>
@@ -113,10 +113,10 @@
     <value>許多模組具有自訂設定，可以大幅改變它們的功能。在模組選擇畫面中點擊「自訂」按鈕來查看設定！</value>
   </data>
   <data name="random_skin_shortcut" xml:space="preserve">
-    <value>按下 Ctrl-Shift-R 可以切換到隨機 skin！</value>
+    <value>按下 {0} 可以切換到隨機 skin！你也可以使用 {1} 和 {2} 來輪流切換 skin。</value>
   </data>
   <data name="toggle_replay_settings_shortcut" xml:space="preserve">
-    <value>在觀看重播時按 Ctrl-H 可以切換重播設定！</value>
+    <value>在觀看重播時按 {0} 可以切換重播設定！</value>
   </data>
   <data name="copy_mods_from_score" xml:space="preserve">
     <value>您可以對排行榜的分數按右鍵來輕鬆地複製 mod！</value>
@@ -134,7 +134,7 @@
     <value>深入了解效能計數器，並使用 Ctrl-F2 啟用詳細效能記錄！</value>
   </data>
   <data name="peek_hud_when_hidden" xml:space="preserve">
-    <value>當您的遊戲 HUD 隱藏時，可以按住 Ctrl 以暫時顯示！</value>
+    <value>當您的遊戲 HUD 隱藏時，可以按住 {0} 以暫時顯示！</value>
   </data>
   <data name="drag_and_drop_image_in_skin_editor" xml:space="preserve">
     <value>把任何圖片拖曳到 Skin 編輯器裡可以快速地載入！</value>
