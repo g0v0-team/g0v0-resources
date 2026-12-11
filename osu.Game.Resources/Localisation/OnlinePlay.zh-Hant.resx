@@ -58,6 +58,27 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="multiplayer_screen_title" xml:space="preserve">
+    <value>多人遊戲</value>
+  </data>
+  <data name="playlists_screen_title" xml:space="preserve">
+    <value>歌單</value>
+  </data>
+  <data name="lounge_title" xml:space="preserve">
+    <value>大廳</value>
+  </data>
+  <data name="room_title" xml:space="preserve">
+    <value>房間</value>
+  </data>
+  <data name="playlist_title" xml:space="preserve">
+    <value>歌單</value>
+  </data>
+  <data name="song_selection_title" xml:space="preserve">
+    <value>選歌</value>
+  </data>
+  <data name="style_selection_title" xml:space="preserve">
+    <value>風格選擇</value>
+  </data>
   <data name="supporter_only_duration_notice" xml:space="preserve">
     <value>超過兩週的播放清單需要有效的支持者身分。</value>
   </data>
@@ -69,6 +90,24 @@
   </data>
   <data name="footer_button_playlist_add" xml:space="preserve">
     <value>加入至歌單</value>
+  </data>
+  <data name="footer_button_playlist_close_past_grace_period" xml:space="preserve">
+    <value>歌單只能在建立後 5 分鐘內關閉。</value>
+  </data>
+  <data name="footer_button_playlist_close_already_closed" xml:space="preserve">
+    <value>你已經關閉了此歌單。</value>
+  </data>
+  <data name="footer_button_playlist_play" xml:space="preserve">
+    <value>開始遊玩！</value>
+  </data>
+  <data name="footer_button_beatmap_not_downloaded" xml:space="preserve">
+    <value>譜面未下載</value>
+  </data>
+  <data name="footer_button_playlist_play_no_time" xml:space="preserve">
+    <value>沒有剩餘時間了！</value>
+  </data>
+  <data name="footer_button_playlist_play_no_attempts" xml:space="preserve">
+    <value>嘗試次數已用完！</value>
   </data>
   <data name="footer_button_freemods" xml:space="preserve">
     <value>自選 Mod</value>

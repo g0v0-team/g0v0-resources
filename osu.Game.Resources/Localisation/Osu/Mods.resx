@@ -162,6 +162,12 @@
   <data name="relax_description" xml:space="preserve">
     <value>You don't need to click. Give your clicking/tapping fingers a break from the heat of things.</value>
   </data>
+  <data name="relax_perfect_timing_label" xml:space="preserve">
+    <value>Perfect timing</value>
+  </data>
+  <data name="relax_perfect_timing_description" xml:space="preserve">
+    <value>Make things harder by only triggering hits precisely at objects' start times.</value>
+  </data>
   <data name="single_tap_description" xml:space="preserve">
     <value>You must only use one key!</value>
   </data>

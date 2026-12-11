@@ -162,6 +162,12 @@
   <data name="relax_description" xml:space="preserve">
     <value>你不用点击，只需移动。让你点击/敲击用的手指放松一下。</value>
   </data>
+  <data name="relax_perfect_timing_label" xml:space="preserve">
+    <value>完美时机</value>
+  </data>
+  <data name="relax_perfect_timing_description" xml:space="preserve">
+    <value>只在物件的开始时间精确触发击打，让游戏更具挑战。</value>
+  </data>
   <data name="single_tap_description" xml:space="preserve">
     <value>只能用一个键！</value>
   </data>

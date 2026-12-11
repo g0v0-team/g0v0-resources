@@ -112,4 +112,7 @@
   <data name="clear_binding_button" xml:space="preserve">
     <value>清除按鍵綁定</value>
   </data>
+  <data name="auto_cursor_size" xml:space="preserve">
+    <value>游標大小會依圓圈大小自動縮放。</value>
+  </data>
 </root>

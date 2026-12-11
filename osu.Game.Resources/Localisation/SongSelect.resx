@@ -217,6 +217,9 @@
   <data name="no_matching_beatmaps_description" xml:space="preserve">
     <value>No beatmaps match your filter criteria!</value>
   </data>
+  <data name="temporarily_showing_all_difficulties_in" xml:space="preserve">
+    <value>Temporarily showing all difficulties in</value>
+  </data>
   <data name="temporarily_showing_all_beatmaps_in" xml:space="preserve">
     <value>Temporarily showing all beatmaps in</value>
   </data>
