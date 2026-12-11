@@ -121,4 +121,31 @@
   <data name="legacy_audio_tooltip" xml:space="preserve">
     <value>如果你有音訊方面的問題就開啟它。請留意在開啟這模式時會有較高的音訊延遲。</value>
   </data>
+  <data name="restart_audio_engine" xml:space="preserve">
+    <value>重新啟動音訊引擎</value>
+  </data>
+  <data name="exclusive_audio_mode" xml:space="preserve">
+    <value>獨佔音訊模式</value>
+  </data>
+  <data name="exclusive_audio_mode_tooltip" xml:space="preserve">
+    <value>繞過系統音訊混音器，以獲得盡可能低的音訊延遲。啟用後，其他應用程式將無法同時播放音訊。</value>
+  </data>
+  <data name="buffer_size" xml:space="preserve">
+    <value>緩衝區大小（毫秒）</value>
+  </data>
+  <data name="buffer_size_tooltip" xml:space="preserve">
+    <value>音訊緩衝區長度，單位為毫秒。設為 0 以使用支援的最小緩衝區大小。如果遇到音訊卡頓或斷音，請增大此值。</value>
+  </data>
+  <data name="auto_shared_audio_on_background" xml:space="preserve">
+    <value>在背景時自動切換為共享音訊</value>
+  </data>
+  <data name="auto_shared_audio_on_background_tooltip" xml:space="preserve">
+    <value>遊戲失去焦點時，自動退出獨佔音訊模式並切換為共享模式。</value>
+  </data>
+  <data name="period" xml:space="preserve">
+    <value>週期（毫秒）</value>
+  </data>
+  <data name="period_tooltip" xml:space="preserve">
+    <value>音訊更新的輪詢間隔，單位為毫秒。設為 0 以要求裝置支援的最小週期。如果音訊播放不穩定，請增大此值。</value>
+  </data>
 </root>

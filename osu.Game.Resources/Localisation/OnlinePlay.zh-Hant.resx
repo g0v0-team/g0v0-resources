@@ -115,11 +115,17 @@
   <data name="footer_button_freestyle" xml:space="preserve">
     <value>自由模式</value>
   </data>
+  <data name="footer_button_win_condition" xml:space="preserve">
+    <value>勝利條件</value>
+  </data>
   <data name="playlist_tray_description" xml:space="preserve">
     <value>回上一頁來管理歌單</value>
   </data>
   <data name="multiplayer_beatmap_queue" xml:space="preserve">
     <value>點歌單</value>
+  </data>
+  <data name="win_condition_badge_tooltip" xml:space="preserve">
+    <value>以 {0} 取勝</value>
   </data>
   <data name="playlist_progress" xml:space="preserve">
     <value>進度</value>

@@ -109,6 +109,13 @@
   <data name="report_issue_tooltip" xml:space="preserve">
     <value>與開發者回報遊戲的問題。</value>
   </data>
+  <data name="issue_report_dialog_header" xml:space="preserve">
+    <value>回報問題</value>
+  </data>
+  <data name="issue_report_dialog_text" xml:space="preserve">
+    <value>這將開啟本專案在 GitHub 上的問題頁面，你可以在那裡查看與建立問題回報（需要 GitHub 帳號）。
+回報問題前，我們建議先搜尋是否已有相同的問題，並匯出用戶端日誌以供日後參考。</value>
+  </data>
   <data name="change_release_stream_package_warning" xml:space="preserve">
     <value>請透過您的套件管理器或供應商，處理其他發行管道。</value>
   </data>
@@ -123,5 +130,8 @@
   </data>
   <data name="running_latest_release" xml:space="preserve">
     <value>您目前執行的是最新版本 ({0})</value>
+  </data>
+  <data name="disable_automatic_updates" xml:space="preserve">
+    <value>停用自動更新</value>
   </data>
 </root>
