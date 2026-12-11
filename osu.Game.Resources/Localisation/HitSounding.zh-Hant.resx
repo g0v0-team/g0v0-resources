@@ -239,7 +239,7 @@
     <value>音效組</value>
   </data>
   <data name="add_set_button" xml:space="preserve">
-    <value>+  新增音效組</value>
+    <value>新增音效組</value>
   </data>
   <data name="tooltip_add_set" xml:space="preserve">
     <value>新增音效組</value>
@@ -263,7 +263,7 @@
     <value>樣本檔案</value>
   </data>
   <data name="add_files_button" xml:space="preserve">
-    <value>+  新增檔案</value>
+    <value>新增檔案</value>
   </data>
   <data name="tooltip_add_files" xml:space="preserve">
     <value>將樣本檔案新增到此圖譜</value>

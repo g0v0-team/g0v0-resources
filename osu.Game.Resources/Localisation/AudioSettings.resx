@@ -131,10 +131,10 @@
     <value>Bypasses the system audio mixer to achieve the lowest possible audio latency. When enabled, other applications will not be able to play audio simultaneously.</value>
   </data>
   <data name="buffer_size" xml:space="preserve">
-    <value>Buffer size (s)</value>
+    <value>Buffer size (ms)</value>
   </data>
   <data name="buffer_size_tooltip" xml:space="preserve">
-    <value>Length of the audio buffer in seconds. Set to 0 to use the lowest supported buffer size. Increase this value if you experience audio stuttering or dropouts.</value>
+    <value>Length of the audio buffer in milliseconds. Set to 0 to use the lowest supported buffer size. Increase this value if you experience audio stuttering or dropouts.</value>
   </data>
   <data name="auto_shared_audio_on_background" xml:space="preserve">
     <value>Auto switch to shared audio in background</value>
@@ -143,9 +143,9 @@
     <value>Automatically releases exclusive audio mode and switches to shared mode when the game loses focus.</value>
   </data>
   <data name="period" xml:space="preserve">
-    <value>Period (s)</value>
+    <value>Period (ms)</value>
   </data>
   <data name="period_tooltip" xml:space="preserve">
-    <value>Polling interval for audio updates in seconds. Set to 0 to request the minimum supported device period. Increase this value if audio playback is unstable.</value>
+    <value>Polling interval for audio updates in milliseconds. Set to 0 to request the minimum supported device period. Increase this value if audio playback is unstable.</value>
   </data>
 </root>

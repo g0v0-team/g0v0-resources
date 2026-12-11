@@ -253,7 +253,7 @@
     <value>滑条视口尺寸</value>
   </data>
   <data name="slider_viewport_size_description" xml:space="preserve">
-    <value>滑条轨道帧缓冲区的最大尺寸（像素）。路径会被裁剪而非缩放。0 表示使用窗口尺寸。</value>
+    <value>大型滑条轨道的视口上限。默认使用 32768x32768，自定义则使用指定的宽度和高度。</value>
   </data>
   <data name="hidden_hit_feedback" xml:space="preserve">
     <value>使用 Hidden 时显示命中反馈</value>

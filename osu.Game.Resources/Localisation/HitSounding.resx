@@ -239,7 +239,7 @@
     <value>Sample sets</value>
   </data>
   <data name="add_set_button" xml:space="preserve">
-    <value>+  Add set</value>
+    <value>Add set</value>
   </data>
   <data name="tooltip_add_set" xml:space="preserve">
     <value>Add a sample set</value>
@@ -263,7 +263,7 @@
     <value>Sample files</value>
   </data>
   <data name="add_files_button" xml:space="preserve">
-    <value>+  Add files</value>
+    <value>Add files</value>
   </data>
   <data name="tooltip_add_files" xml:space="preserve">
     <value>Add sample files to this beatmap</value>

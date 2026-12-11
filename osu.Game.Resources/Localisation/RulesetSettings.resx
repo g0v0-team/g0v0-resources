@@ -252,7 +252,7 @@ Warning: the download URL is provided by the server. Beware of potentially malic
     <value>Slider viewport size</value>
   </data>
   <data name="slider_viewport_size_description" xml:space="preserve">
-    <value>Maximum slider-body framebuffer size in pixels. The path is clipped, not scaled. 0 uses the window size.</value>
+    <value>Viewport limit for large slider bodies. Default uses 32768x32768. Custom uses the specified width and height.</value>
   </data>
   <data name="hidden_hit_feedback" xml:space="preserve">
     <value>Show successful-hit feedback with Hidden</value>
