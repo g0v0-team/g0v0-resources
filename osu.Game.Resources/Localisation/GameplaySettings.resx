@@ -149,15 +149,15 @@
     <value>Whether to enable the algorithm specific to mods such as Relax. Existing scores will not be recalculated.</value>
   </data>
   <data name="apply_default_mod_presets" xml:space="preserve">
-    <value>apply_default_mod_presets</value>
+    <value>Apply default mod presets automatically</value>
   </data>
   <data name="apply_default_mod_presets_description" xml:space="preserve">
-    <value>apply_default_mod_presets_description</value>
+    <value>Automatically activate the selected mod preset for each ruleset on startup and when switching rulesets.</value>
   </data>
   <data name="default_mod_preset_for_ruleset" xml:space="preserve">
-    <value>default_mod_preset_for_ruleset</value>
+    <value>Default preset ({0})</value>
   </data>
   <data name="no_mod_presets_hint" xml:space="preserve">
-    <value>no_mod_presets_hint</value>
+    <value>Create mod presets in the modern mod select screen (for example ScoreV1 or Classic + ScoreV1) to select them here.</value>
   </data>
 </root>
