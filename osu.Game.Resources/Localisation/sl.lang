@@ -83,7 +83,6 @@ revert_to_default=Povrni na privzeto
 
 [osu.Game.Resources.Localisation.ContextMenu]
 view_profile=Ogled profila
-view_beatmap=Ogled beatmape
 
 [osu.Game.Resources.Localisation.DebugSettings]
 import_files=Uvozi datoteke

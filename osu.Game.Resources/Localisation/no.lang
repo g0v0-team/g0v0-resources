@@ -142,7 +142,6 @@ copy_link=Kopier lenke
 
 [osu.Game.Resources.Localisation.ContextMenu]
 view_profile=Vis profil
-view_beatmap=Vis beatmap
 invite_player=Inviter til rommet
 spectate_player=Se på
 confirm_block_user=Er du sikker på at du vil blokkere {0}?

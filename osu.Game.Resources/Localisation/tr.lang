@@ -238,7 +238,6 @@ beatmaps_count={0} harita|{0} harita
 
 [osu.Game.Resources.Localisation.ContextMenu]
 view_profile=Profili görüntüle
-view_beatmap=Ritim haritasını görüntüle
 invite_player=Davet et
 spectate_player=İzle
 duel_player=Duello

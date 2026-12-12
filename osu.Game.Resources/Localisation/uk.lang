@@ -222,7 +222,6 @@ beatmaps_count={0} бітмапа|{0} бітмапи|{0} бітмап
 
 [osu.Game.Resources.Localisation.ContextMenu]
 view_profile=Переглянути профіль
-view_beatmap=Переглянути мапу
 invite_player=Запросити гравця
 spectate_player=Спостерігати
 duel_player=Двобій

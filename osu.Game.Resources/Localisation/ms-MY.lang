@@ -175,7 +175,6 @@ copy_link=Salin pautan
 
 [osu.Game.Resources.Localisation.ContextMenu]
 view_profile=Lihat profil
-view_beatmap=Lihat peta rentak
 invite_player=Jemput ke bilik
 spectate_player=Tonton
 confirm_block_user=Adakah anda pasti anda ingin menyekat {0}?

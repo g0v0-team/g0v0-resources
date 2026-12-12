@@ -233,7 +233,6 @@ beatmaps_count={0} mapa|{0} mapes
 
 [osu.Game.Resources.Localisation.ContextMenu]
 view_profile=Veure perfil
-view_beatmap=Mostra el mapa
 invite_player=Invitar jugador
 spectate_player=Observar
 duel_player=Duel

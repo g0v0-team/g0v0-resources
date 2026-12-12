@@ -150,7 +150,6 @@ delete_with_confrmation=ลบ...
 
 [osu.Game.Resources.Localisation.ContextMenu]
 view_profile=ดูโปรไฟล์
-view_beatmap=ดูบีทแมพ
 invite_player=เชิญผู้เล่น
 spectate_player=ชมเกม
 confirm_block_user=คุณแน่ใจหรือไม่ว่าคุณต้องการบล็อก {0}?

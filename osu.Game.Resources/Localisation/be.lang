@@ -171,7 +171,6 @@ copy_link=Скапіяваць спасылку
 
 [osu.Game.Resources.Localisation.ContextMenu]
 view_profile=Адкрыць профіль
-view_beatmap=Адкрыць карту
 
 [osu.Game.Resources.Localisation.DailyChallenge]
 todays_daily_challenge_has_concluded=Сённяшні штодзённы чэлендж завершаны – дзякуй за гульню!\n\nЗаўтрашні чэлендж зараз рыхтуецца і хутка з'явіцца.

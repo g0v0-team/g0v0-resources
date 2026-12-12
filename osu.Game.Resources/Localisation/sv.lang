@@ -170,7 +170,6 @@ delete_with_confrmation=Radera...
 
 [osu.Game.Resources.Localisation.ContextMenu]
 view_profile=Visa profil
-view_beatmap=Visa beatmap
 invite_player=Bjud in till rum
 spectate_player=Åskåda
 duel_player=Duell

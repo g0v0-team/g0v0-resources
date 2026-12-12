@@ -116,7 +116,6 @@ general=Опште
 
 [osu.Game.Resources.Localisation.ContextMenu]
 view_profile=Погледај профил
-view_beatmap=Погледај мапу
 invite_player=Позовите у собу
 spectate_player=Посматрајте играча
 

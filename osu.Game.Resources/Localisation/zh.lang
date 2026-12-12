@@ -339,7 +339,6 @@ off_state_label=关
 
 [osu.Game.Resources.Localisation.ContextMenu]
 view_profile=查看用户资料
-view_beatmap=查看谱面
 invite_player=邀请玩家
 spectate_player=旁观
 duel_player=发起对决
@@ -1695,6 +1694,11 @@ timing_distribution_graph_panel_header=打击时机分布
 health_graph_panel_header=血量
 performance_breakdown_panel_header=表现分明细
 performance_breakdown_achieved_pp=获得的 PP
+rate_beatmap_panel_header=为谱面评分
+rate_beatmap_panel_like=喜欢
+rate_beatmap_panel_dislike=不喜欢
+rate_beatmap_panel_favourite=收藏
+rate_beatmap_panel_cannot_rate_offline=只能为已提交的谱面评分或将其收藏。
 
 [osu.Game.Resources.Localisation.RoomStatusPill]
 ended=已结束

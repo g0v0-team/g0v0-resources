@@ -173,7 +173,6 @@ details=Λεπτομέρειες...
 
 [osu.Game.Resources.Localisation.ContextMenu]
 view_profile=Προβολή προφίλ
-view_beatmap=Προβολή beatmap
 invite_player=Πρόσκληση στο δωμάτιο
 spectate_player=Παρακολούθηση
 confirm_block_user=Είσαι σίγουρος ότι θέλεις να μπλοκάρεις το {0}

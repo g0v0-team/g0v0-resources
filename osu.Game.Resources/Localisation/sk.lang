@@ -72,7 +72,6 @@ revert_to_default=Vrátiť späť na predvolené
 
 [osu.Game.Resources.Localisation.ContextMenu]
 view_profile=Zobraziť profil
-view_beatmap=Zobraziť beatmapu
 
 [osu.Game.Resources.Localisation.DebugSettings]
 import_files=Importovať súbory
