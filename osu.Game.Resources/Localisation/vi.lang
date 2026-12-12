@@ -1,0 +1,1895 @@
+# vi. Keys must exist in en.lang; the English text lives in the code.
+
+[osu.Game.Resources.Localisation.AccountCreation]
+new_player_registration=Đăng ký người chơi mới
+lets_get_you_started=Hãy cùng bắt đầu nào
+lets_create_an_account=Cùng tạo tài khoản nào!
+multi_account_warning_help=Giúp với, tôi không thể truy cập vào tài khoản của mình!
+multi_account_warning_accept=Tôi hiểu rồi. Tài khoản này không phải dành cho tôi.
+username_description=Đây sẽ là tên công khai của bạn. Không chứa từ ngữ tục tĩu và mạo danh người khác. Và cũng tránh làm lộ thông tin cá nhân của bạn nữa!
+email_description_1=Sẽ được sử dụng để thông báo, xác nhận tài khoản và trong trường hợp bạn quên mật khẩu. Không bao giờ có thư rác.
+email_description_2=\u0020Hãy chắc chắn là bạn nhập đúng nhé!\u0020
+
+[osu.Game.Resources.Localisation.AudioSettings]
+audio_section_header=Âm thanh
+audio_devices_header=Thiết bị
+volume_header=Âm lượng
+output_device=Thiết bị đầu ra
+positional_hitsound_audio_level=Tách tiếng bấm sang hai bên
+master_volume=Tổng
+master_volume_inactive=Tổng (ngoài cửa sổ)
+effect_volume=Hiệu ứng
+music_volume=Nhạc
+offset_header=Điều chỉnh độ trễ
+audio_offset=Độ trễ âm thanh
+suggested_offset_note=Hãy chơi một vài beatmap để biết được độ trễ đề xuất!
+suggested_offset_correct=Dựa vào {0} lần chơi cuối, độ trễ của bạn đã được thiết lập chính xác!
+suggested_offset_value_received=Dựa vào {0} lần chơi cuối, độ trễ đề xuất là {1} ms.
+apply_suggested_offset=Áp dụng độ trễ đề xuất
+offset_wizard=Trình hiệu chỉnh độ trễ
+adjust_beatmap_offset_automatically=Tự động điều chỉnh độ trễ beatmap
+adjust_beatmap_offset_automatically_tooltip=Nếu bật, độ trễ beatmap đề xuất từ lần chơi trước sẽ được tự động áp dụng cho beatmap đó.
+legacy_audio_label=Dùng chế độ âm thanh cũ
+legacy_audio_tooltip=Bật tùy chọn này nếu bạn gặp sự cố về âm thanh. Lưu ý rằng sau khi bật thì độ trễ âm thanh sẽ cao hơn.
+
+[osu.Game.Resources.Localisation.BeatmapCarouselFilterGrouping]
+never_played=Chưa bao giờ
+other_symbols=Khác
+today=Hôm nay
+yesterday=Hôm qua
+last_week=Tuần trước
+last_month=Tháng trước
+months_ago={0} tháng trước|{0} tháng trước
+over_months_ago=Hơn {0} tháng trước|Hơn{0} tháng trước
+unranked=Chưa xếp hàng
+under_bpm=Dưới {0} BPM
+range_bpm={0} - {1} BPM
+over_bpm=Hơn {0} BPM
+below_stars=Dưới {0} sao|Dưới {0} sao
+stars={0} sao|{0} sao
+over_stars=Hơn {0} sao|Hơn {0} sao
+minutes_or_less={0} phút trở xuống|{0} phút trở xuống
+over_minutes=Trên {0} phút|Trên {0} phút
+unsourced=Chưa dẫn nguồn
+not_in_collection=Không trong bộ sưu tập
+my_maps=Map của tôi
+unplayed=Chưa chơi
+favourites=Yêu thích
+
+[osu.Game.Resources.Localisation.BeatmapLeaderboardWedge]
+scope=Phạm vi
+local=Nội Bộ
+global=Toàn Cầu
+country=Quốc Gia
+friend=Bạn Bè
+team=Đội
+sort=Sắp Xếp Theo
+score=Điểm Số
+accuracy=Độ Chính Xác
+max_combo=Combo Tối Đa
+misses=Số Lượng Miss
+date=Ngày
+personal_best=Kỷ lục cá nhân
+personal_best_with_position=Kỷ Lục Cá Nhân (#{0:N0} trong {1:N0})
+
+[osu.Game.Resources.Localisation.BeatmapOffsetControl]
+beatmap_offset=Độ trễ âm thanh (cho beatmap này)
+previous_play=Lần chơi trước:
+previous_play_too_short_to_use_for_calibration=Lần chơi trước quá ngắn để sử dụng cho việc điều chỉnh
+calibrate_using_last_play=Điều chỉnh dựa vào lần chơi trước
+hit_objects_appear_later=(các nốt bấm xuất hiện muộn hơn)
+hit_objects_appear_earlier=(các nốt bấm xuất hiện sớm hơn)
+beatmap_offset_was_adjusted_to=Độ lệch beatmap đã được chỉnh thành {0} ms.
+
+[osu.Game.Resources.Localisation.BeatmapOverlayStrings]
+understood=Tôi hiểu
+
+[osu.Game.Resources.Localisation.BeatmapStatisticStrings]
+circles=Nốt tròn
+sliders=Nốt trượt
+spinners=Nốt quay
+hits=Bấm
+drumrolls=Gõ trống
+swells=Swell
+fruits=Hoa quả
+juice_streams=Juice stream
+banana_showers=Mây chuối
+notes=Nốt
+hold_notes=Nốt giữ
+
+[osu.Game.Resources.Localisation.BeatmapSubmission]
+beatmap_submission_title=Đăng tải beatmap
+beatmap_submission_description=Chia sẻ beatmap của bạn cho cả thế giới nào!
+content_permissions=Quyền sử dụng nội dung
+content_permissions_acknowledgement=Tôi hiểu
+frequently_asked_questions=Câu hỏi thường gặp
+submission_settings=Cài đặt đăng tải
+confirm_submission=Đăng tải beatmap!
+exporting=Đang xuất beatmap để cho tương thích...
+preparing=Đang chuẩn bị tải lên...
+uploading=Đang tải lên nội dung beatmap...
+finishing=Đang hoàn tất...
+content_permissions_disclaimer=Trước khi tiếp tục, chúng tôi yêu cầu bạn kiểm tra xem liệu nội dung bạn đang tải lên có phù hợp và được phép đăng tải hay không. Xin hãy hiểu rằng bạn phải chịu trách nhiệm cho nội dung mà bạn tải lên nền tảng và nếu có nghi ngờ, bạn nên xin phép người sáng tạo trước khi tải lên!
+check_content_usage_guidelines=Kiểm tra hướng dẫn sử dụng nội dung để biết thêm thông tin chi tiết
+beatmap_ranking_criteria=Tiêu chí xếp hạng beatmap
+beatmap_ranking_criteria_description=Bạn không chắc mình đáp ứng các yêu cầu ư? Kiểm tra danh sách này và tăng tốc quá trình xếp hạng!
+submission_process=Quy trình đăng tải
+submission_process_description=Không chắc chắn về quy trình đăng tải? Hãy tham khảo bài viết trên wiki!
+mapping_help_forum=Diễn đàn hỗ trợ Mapping
+mapping_help_forum_description=Có câu hỏi nào về mapping và đăng tải không? Hãy đặt câu hỏi trên diễn đàn!
+modding_queues_forum=Diễn đàn hàng chờ modding
+modding_queues_forum_description=Gặp khó khăn trong việc nhận phản hồi? Tại sao không thử hỏi trong hàng chờ mod!
+beatmap_submission_target_caption=Bạn muốn đăng beatmap của mình ở đâu?
+beatmap_submission_target_wip=Đang hoàn thiện / Cần trợ giúp (chưa hoàn thành, chưa sẵn sàng để xếp hạng)\n
+beatmap_submission_target_pending=Đang chờ (hoàn thiện, sẵn sàng để xếp hạng)
+notify_for_discussion_replies=Nhận thông báo khi có phản hồi ở thảo luận
+load_in_browser_after_submission=Mở trong trình duyệt sau khi đăng
+legacy_export_disclaimer=Lưu ý: Để người dùng của tất cả các phiên bản g0v0! có thể thưởng thức beatmap của bạn, nó sẽ được xuất ở định dạng tương thích ngược. Mặc dù chúng tôi đã nỗ lực để đảm bảo quá trình này giữ cho beatmap có thể chơi được ở dạng dự định, một số dữ liệu liên quan đến các tính năng mà các phiên bản trước của g0v0! không hỗ trợ có thể bị mất.
+empty_beatmaps_cannot_be_submitted=Beatmap trống không thể đăng lên.
+update_beatmap=Cập nhật beatmap!
+upload_new_beatmap=Tải lên beatmap MỚI!
+
+[osu.Game.Resources.Localisation.BindingSettings]
+shortcut_and_gameplay_bindings=Phím tắt và gán phím trong gameplay
+configure=Thiết lập
+change_bindings_button=thay đổi các phím tắt và gán phím trong gameplay
+
+[osu.Game.Resources.Localisation.BreakInfo]
+current_progress_title=Tiến Trình Hiện Tại
+show_info_grade=Hạng
+
+[osu.Game.Resources.Localisation.ButtonSystem]
+solo=chơi đơn
+multi=nhiều người
+playlists=danh sách
+play=chơi
+edit=chỉnh sửa
+browse=duyệt
+settings=cài đặt
+back=trở lại
+exit=thoát
+daily_challenge=thử thách hằng ngày
+lounge=phòng chờ
+quick_play=chơi nhanh
+ranked_play=chơi xếp hạng
+mobile_disclaimer_header=Đôi lời quan trọng từ nhóm phát triển của bạn!
+mobile_disclaimer_body=Mặc dù chúng tôi đã phát hành g0v0! trên các nền tảng di động để nhiều người có thể tận hưởng trò chơi nhất có thể, trọng tâm chính của chúng tôi vẫn là ở phiên bản PC.\n\nTrải nghiệm của bạn sẽ không hoàn hảo, và thậm chí sẽ phèn hơn so với những trờ chơi được thiết kế trước tiên cho di động.\n\nXin hãy kiên nhẫn trong khi chúng tôi tiếp tục cải tiến trò chơi này cho bạn!
+mobile_disclaimer_ok_button=Đã hiểu
+
+[osu.Game.Resources.Localisation.Catch.Action]
+move_left=Di chuyển qua trái
+move_right=Di chuyển qua phải
+dash=Kích hoạt lướt
+
+[osu.Game.Resources.Localisation.Catch.CatchEditor]
+fruit_tool=Hoa quả
+juice_stream_tool=Dòng nước hoa quả
+banana_shower_tool=Mưa chuối
+
+[osu.Game.Resources.Localisation.Catch.CatchRuleset]
+circle_size_description=Ảnh hưởng kích cỡ của hoa quả.
+fruit_radius=Bán kính hoa quả
+approach_rate_description=Quyết định thời điểm hoa quả hiện dần trên màn hình.
+fade_in_time=Thời gian xuất hiện dần
+
+[osu.Game.Resources.Localisation.Chat]
+header_title=trò chuyện
+header_description=tham gia cuộc thảo luận thời gian thực
+mention_user=Nhắc đến
+in_game_input_placeholder=ấn {0} để trò chuyện...
+
+[osu.Game.Resources.Localisation.Collections]
+manage_collections_title=Quản lý Bộ sưu tập
+collection=Bộ sưu tập
+all_beatmaps=Tất cả beatmap
+manage_collections=Quản lý bộ sưu tập...
+create_new=Tạo bộ sưu tập mới
+remove_selected_beatmap=Bỏ beatmap khỏi bộ sưu tập
+add_selected_beatmap=Thêm beatmap vào bộ sưu tập
+
+[osu.Game.Resources.Localisation.Common]
+back=Trở lại
+next=Tiếp theo
+finish=Hoàn thành
+enabled=Bật
+disabled=Tắt
+default=Mặc định
+rename=Đổi tên
+export=Xuất
+width=Chiều rộng
+height=Chiều cao
+download=Tải xuống
+downloading=Đang tải xuống...
+importing=Đang nhập...
+deselect_all=Bỏ Chọn Tất Cả
+select_all=Chọn Tất Cả
+beatmaps=Beatmap
+scores=Điểm số
+skins=Skin
+collections=Bộ sưu tập
+mod_presets=Thiết lập Mod
+name=Tên
+description=Mô tả
+menu_bar_file=Tập tin
+menu_bar_edit=Chỉnh sửa
+menu_bar_view=Hiển thị
+undo=Hoàn tác
+redo=Làm lại
+cut=Cắt
+copy=Sao chép
+paste=Dán
+clone=Nhân bản
+exit=Thoát
+caps_lock=Khóa chữ hoa
+caps_lock_is_active=Caps lock đang bật
+revert_to_default=Khôi phục mặc định
+general=Chung
+open_link=Mở
+copy_link=Sao chép liên kết
+manage=Quản lý bộ sưu tập...
+details=Thông tin chi tiết...
+mapper=Người tạo map
+delete_with_confrmation=Xóa...
+go_to_beatmap=Đi đến beatmap
+view_in_browser=Xem trong trình duyệt
+create_copy=Tạo bản sao
+items_count={0} mục|{0} mục
+beatmaps_count={0} beatmap|{0} beatmap
+
+[osu.Game.Resources.Localisation.ContextMenu]
+view_profile=Xem trang cá nhân
+view_beatmap=Xem beatmap
+invite_player=Mời người chơi
+spectate_player=Quan sát
+duel_player=Đấu
+confirm_block_user=Bạn có chắc chắn muộn chặn {0}?
+confirm_unblock_user=Bạn có chắc chắn muộn bỏ chặn {0}?
+
+[osu.Game.Resources.Localisation.DailyChallenge]
+todays_daily_challenge_has_concluded=Thử thách hằng ngày của hôm nay đã kết thúc – cảm ơn vì đã tham gia!\n\nThử thách ngày mai đang được chuẩn bị và sẽ sớm xuất hiện.
+todays_daily_challenge_is_now=Thử thách hằng ngày của hôm nay đã bắt đầu! Nhấp vào đây để chơi.
+todays_challenge=Thử thách hôm nay
+difficulty_info=Độ khó: {0}
+section_time_remaining=Thời gian còn lại
+section_score_breakdown=Phân tích điểm số
+section_total_passes=Tổng số lần chơi qua
+section_cumulative_score=Tổng điểm tích luỹ
+section_events=Sự kiện
+you=Bạn
+score_breakdown_bar_tooltip={0:N0} chơi qua với điểm trong khoảng {1:N0} - {2:N0}
+
+[osu.Game.Resources.Localisation.DailyChallengeStatsDisplay]
+unit_day={0}ng
+unit_week={0}tn
+
+[osu.Game.Resources.Localisation.DebugSettings]
+import_files=Nhập tệp
+import_selected_file=Nhập các tệp đã chọn
+import_all_files_from_directory=Nhập toàn bộ tệp từ đường dẫn
+import_all_files_from_directory_tooltip=Nhập toàn bộ tệp g0v0! từ đường dẫn đã chọn
+select_file=Chọn têp
+run_latency_certifier=Khởi chạy trình kiểm tra độ trễ
+
+[osu.Game.Resources.Localisation.DefaultRankDisplay]
+play_samples_on_rank_change=Phát âm thanh khi thay đổi hạng
+
+[osu.Game.Resources.Localisation.DeleteConfirmationContent]
+beatmaps=Bạn có chắc chắn muốn xoá tất cả beatmap không?
+beatmap_videos=Bạn có chắc chắn muốn xóa tất cả video của beatmap không?  Hành động này không thể hoàn tác!
+offsets=Bạn có chắc chắn muốn đặt lại tất cả độ lệch cục bộ của beatmap không?  Hành động này không thể hoàn tác!
+skins=Bạn có chắc chắn bạn muốn xóa tất cả skin không? Hành động này không thể hoàn tác!
+collections=Bạn có chắc chắn muốn xoá tất cả bộ sưu tập không? Hành động này không thể hoàn tác!
+scores=Bạn có chắc chắn bạn muốn xóa tất cả điểm số không? Hành động này không thể hoàn tác!
+mod_presets=Bạn có chắc chắn muốn xóa tất cả thiết lập mod không?
+
+[osu.Game.Resources.Localisation.Dialog]
+header_text=Thận trọng
+deletion_header_text=Bạn có chắc chắn muốn xóa cái sau đây:
+confirm=Được. Cứ làm đi.
+cancel=Không! Huỷ bỏ nhiệm vụ\n
+stable_directory_location_header_text=Không tìm thấy bản cài đặt stable.
+stable_directory_location_body_text=Không thể xác định bản cài đặt hiện có. Nếu bạn biết vị trí của nó, bạn có thể giúp xác định nó.
+stable_directory_location_ok_button=Tôi biết vị trí của nó!
+stable_directory_location_cancel_button=Thực ra tôi chưa cài stable.
+beatmap_clear_scores_body_text=Tất cả điểm cục bộ của {0}
+close_playlist_header_text=Bạn có chắc chắn muốn đóng danh sách phát sau không:
+confirm_abort_match_header_text=Bạn có chắc chắn muốn huỷ bỏ trận đấu này không?
+confirm_exit_header_text=Bạn có chắc chắn muốn thoát g0v0!?
+confirm_exit_body_text=Cơ hội cuối cùng để quay lại
+confirm_exit_body_text_ongoing_operations=Hiện tại đang có một số hoạt động chạy nền sẽ bị huỷ bỏ nếu bạn tiếp tục:\n\n{0}
+confirm_exit_body_text_other_ongoing_operations=Hiện tại đang có một số hoạt động chạy nền sẽ bị huỷ bỏ nếu bạn tiếp tục:\n\n{0}\n\nvà {1} hoạt động khác.
+confirm_exit_ok_button=Cho tôi ra!
+confirm_exit_cancel_button=Chỉ một chút nữa thôi...
+confirm_discard_changes_header_text=Bạn có chắc chắn muốn quay lại không?
+confirm_discard_changes_body_text=Hành động này sẽ loại bỏ mọi thay đổi chưa được lưu
+confirm_discard_changes_cancel_button=Không tôi không có ý đó
+external_link_body_text=Bạn có chắc chắn muốn mở liên kết sau bằng trình duyệt web không?\n\n{0}
+external_link_ok_button=Mở bằng trình duyệt
+delete_comment_body_text=Bạn có chắc chắn muốn xoá bình luận của bạn không?
+confirm_exit_multiplayer_match_body_text=Bạn có chắc chắn muốn rời trận đấu này không?
+
+[osu.Game.Resources.Localisation.DrawableRoomPlaylistItem]
+completed_tooltip=Bạn đã hoàn thành beatmap này
+
+[osu.Game.Resources.Localisation.Editor]
+beatmap_editor=Chỉnh sửa beatmap
+waveform_opacity=Độ mờ phổ âm thanh
+show_storyboard=Hiển thị storyboard
+show_hit_markers=Hiện các mốc đánh dấu trúng
+auto_seek_on_placement=Tự động di chuyển con trỏ sau khi đặt nốt
+timing=Căn nhịp
+set_preview_point_to_current=Đặt mốc thời gian hiện tại làm điểm xem trước
+snap_all_notes_to_current_snap_divisor=Căn tất cả nốt theo mức chia nhịp hiện tại
+adjust_existing_objects_on_timing_changes=Di chuyển các nốt đã đặt khi thay đổi thời gian
+export_for_editing=Cho việc chỉnh sửa (.olz)
+export_for_compatibility=Cho tính tương thích (.osz)
+export_guest_difficulty=Độ khó khách mời (.osu)
+create_new_difficulty=Tạo độ khó mới
+change_difficulty=Thay đổi độ khó
+delete_difficulty=Xóa độ khó
+edit_externally=Sửa ở bên ngoài
+submit_beatmap=Đăng tải beatmap
+setup_screen=thiết lập
+compose_screen=soạn
+design_screen=thiết kế
+timing_screen=căn nhịp
+verify_screen=xác minh
+playback_speed=Tốc độ phát lại
+test_beatmap=Thử!
+rotation_unsnapped={0:0}°
+rotation_snapped={0:0}° (đã snap)
+limit_placement_to_current_time=Chỉ đặt vật thể tại mốc thời gian hiện tại
+contract_sidebars=Thu gọn các thanh bên khi không di chuột vào
+must_be_in_editor_to_handle_links=Phải ở chế độ chỉnh sửa để xử lý các liên kết của trình chỉnh sửa
+failed_to_parse_edtior_link=Không thể phân tích liên kết của trình chỉnh sửa
+timeline=Dòng thời gian
+timeline_show_timing_changes=Hiện thay đổi timing
+Finish editing and import changes=Hoàn thành chỉnh sửa và nhập thay đổi
+timeline_show_breaks=Hiện phiên nghỉ
+timeline_show_ticks=Hiện mốc chia nhịp
+bookmarks=Các dấu trang
+add_bookmark=Thêm dấu trang
+remove_closest_bookmark=Xoá dấu trang gần nhất
+seek_to_previous_bookmark=Chuyển về dấu trang trước
+seek_to_next_bookmark=Chuyển sang dấu trang tiếp theo
+reset_bookmarks...=Xóa toàn bộ đánh dấu...
+open_info_page=Mở trang thông tin beatmap
+open_discussion_page=Mở trang thảo luận beatmap
+check_current_difficulty=Độ khó hiện tại
+check_entire_beatmap_set=Cả bộ beatmap
+ruleset_not_support_saving=Chưa hỗ trợ lưu cho chế độ chơi này, xin lỗi!
+export_failed=Xuất thất bại!
+import_failed=Nhập thất bại!
+open_folder=Mở thư mục
+external_edit_cleaning_up=Đang dọn dẹp...
+external_edit_exporting=Đang xuất để chỉnh sửa...
+beatmap_mounted_externally=Beatmap đang liên kết với thư mục bên ngoài
+external_edit_mounted_explanation=Mọi thay đổi được thực hiện đối với thư mục đã xuất sẽ được nhập vào trò chơi, bao gồm việc thêm, sửa đổi và xóa tệp.
+new_combo=Combo mới
+bank=Bộ âm
+normal_bank=Bộ âm chính
+addition_bank=Bộ âm bổ sung
+sample_volume=Âm lượng
+sample=Âm
+sample_set=Bộ mẫu
+select_tool=Chọn
+synchronise=Đồng bộ hoá...
+seek_backwards=Tua ngược
+seek_forwards=Tua đi
+seek_to_previous_timing_point=Tua đến mốc căn nhịp trước
+seek_to_next_timing_point=Tua đến mốc căn nhịp tiếp theo
+seek_to_start=Tua về vật thể đầu tiên / đầu bài nhạc
+play_from_start=Phát từ đầu bài nhạc
+toggle_pause=Bật/tắt tạm dừng
+seek_to_end=Tua đến vật thể cuối cùng / cuối bài nhạc
+toggle_new_combo=Bật/tắt combo mới
+toggle_whistle_sound=Bật/tắt âm huýt sáo
+toggle_finish_sound=Bật/tắt âm kết thúc
+toggle_clap_sound=Bật/tắt âm vỗ tay
+toggle_normal_auto_bank=Đặt bộ mẫu cơ bản sang tự động
+toggle_normal_normal_bank=Đặt bộ mẫu cơ bản sang mặc định
+toggle_normal_soft_bank=Đặt bộ mẫu cơ bản sang soft
+toggle_normal_drum_bank=Đặt bộ mẫu cơ bản sang tiếng trống
+toggle_addition_auto_bank=Đặt bộ mẫu bổ sung sang tự động
+toggle_addition_normal_bank=Đặt bộ mẫu bổ sung sang mặc định
+toggle_addition_soft_bank=Đặt bộ mẫu bổ sung sang êm dịu
+toggle_addition_drum_bank=Đặt bộ mẫu bổ sung sang tiếng trống
+toggle_distance_snap=Bật/tắt lưới căn khoảng cách
+
+[osu.Game.Resources.Localisation.EditorDialogs]
+new_difficulty_dialog_header=Bạn có muốn tạo một độ khó trống không?
+create_new=Có, hãy bắt đầu từ đầu!
+create_copy=Không, tạo một bản sao của độ khó này
+keep_editing=Tôi muôn tiếp tục chỉnh sửa độ khó này
+save_dialog_header=Bạn có muốn các lưu thay đổi của mình?
+save=Lưu tuyệt tác của tôi!
+forget_all_changes=Hủy bỏ tất cả thay đổi
+continue_editing=Ôi, tiếp tục chỉnh sửa
+editor_reload_dialog_header=Trình chỉnh sửa phải được tải lại để áp dụng thay đổi này. Beatmap sẽ được lưu lại.
+discard_unsaved_changes_dialog_header=Bỏ tất cả thay đổi chưa lưu? Hành động này không thể hoàn tác.
+save_required_dialog_header=Beatmap sẽ được lưu lại để tiếp tục thao tác này.
+sounds_good=Nghe hay đấy, triển thôi!
+delete_difficulty_details=Độ khó "{0}" với {1} đối tượng
+sync_metadata_confirmation_body=Thao tác này sẽ ghi đè tên nghệ sĩ, tiêu đề, nguồn, và thẻ lên tất cả các độ khó khác. Hành động này không thể hoàn tác.
+all_bookmarks=Tất cả dấu trang
+snap_all_notes_confirmation_header=Căn tất cả nốt theo mức chia nhịp hiện tại?
+snap_all_notes_confirmation_body=Toàn bộ nốt trong độ khó này sẽ được dời về mốc chia nhịp gần nhất theo mức chia nhịp hiện tại. Thời lượng của nốt trượt và giữ có thể đổi. Bạn có thể hoàn tác thao tác này trong lịch sử chỉnh sửa.
+sync_timing_confirmation_header=Đồng bộ hóa các thuộc tính căn nhịp?
+sync_timing_confirmation_body=Chọn các thuộc tính căn nhịp cần đồng bộ từ độ khó này sang tất cả các độ khó khác. Thao tác này không thể hoàn tác.
+sync_timing_option_bookmarks=Đánh dấu
+sync_timing_option_preview_point=Đoạn nghe thử
+
+[osu.Game.Resources.Localisation.EditorSetup]
+beatmap_setup=Thiết lập Beatmap
+beatmap_setup_description=thay đổi cài đặt chung beatmap của bạn\u0020
+colours_header=Màu sắc
+accent_colours_in_beatmap_background=Màu nhấn từ ảnh nền beatmap:
+hit_circle_slider_combos=Combo nốt tròn /  nốt trượt
+design_header=Thiết kế
+enable_countdown=Bật đếm ngược
+countdown_description=Nếu được bật, dòng đếm ngược "Sẵn sàng chưa? 3, 2, 1, BẮT ĐẦU!" sẽ được đặt vào đầu màn chơi, nếu có đủ thời gian để làm điều đó.
+countdown_speed=Tốc độ đếm ngược
+countdown_offset_description=Nếu như âm thanh đếm ngược bị lệch, dùng cái này để làm nó xuất hiện sớm hơn một hoặc nhiều nhịp.
+countdown_offset=Độ lệch đếm ngược
+widescreen_support=Hỗ trợ màn hình rộng\u0020
+widescreen_support_description=Cho phép các storyboard sử dụng toàn bộ không gian màn hình, thay vì sử dụng khu vực tỉ lệ 4:3.
+epilepsy_warning=Cảnh báo động kinh
+epilepsy_warning_description=Được khuyên dùng khi storyboard hoặc video có chứa những cảnh có hình ảnh nhấp nháy mạnh.
+letterbox_during_breaks=Letterbox trong lúc giải lao
+letterbox_during_breaks_description=Thêm letterbox nằm ngang để tạo sự sống động trong lúc giải lao.
+samples_match_playback_rate=Sample chơi lại cùng tốc độ với bản nhạc
+samples_match_playback_rate_description=Nếu được bật, mọi sample sẽ tăng hoặc giảm tốc độ khi các mod thay đổi tốc độ được bật.
+circle_size_description=Kích cỡ của các nốt bấm
+drain_rate_description=Tốc độ giảm máu nền trong lúc chơi
+approach_rate_description=Tốc độ xuất hiện của các nốt
+overall_difficulty_description=Độ khắt khe của cửa sổ bấm và độ khó của các nốt đặc biệt (nốt quay chẳng hạn)
+tick_rate=Tần suất Tick
+tick_rate_description=Quyết định số lượng "tick" được sinh ra trong các nốt dài. Tỉ lệ tick là 1 sẽ sinh ra các tick ở mỗi phách, 2 sẽ là hai tick mỗi phách, vân vân.
+base_velocity=Tốc Độ Gốc
+base_velocity_description=Tốc độ gốc của beatmap, ảnh hưởng đến tốc độ của nốt trượt hoặc tốc độ cuộn trong một vài chế độ chơi khác.
+metadata_header=Siêu dữ liệu
+romanised_artist=Tên nghệ sĩ dạng La tinh hóa
+romanised_title=Tiêu đề dạng La tinh hoá
+creator=Tác giả
+source=Nguồn
+difficulty_name=Tên độ khó
+resources_header=Tài nguyên
+audio_track=Đoạn nhạc
+video=Video
+video_hint=Video sẽ được sử dụng thay cho ảnh nền tĩnh, nếu có. Beatmap được cung cấp dưới cả hai dạng có và không có video, vì vậy nếu thêm video thì cũng cần phải cung cấp ảnh nền tương ứng.
+custom_sample_sets=Bộ sample tuỳ chỉnh
+click_to_select_track=Nhấn để chọn nhạc
+click_to_select_video=Nhấn để chọn video
+click_to_select_background=Nhấn để chọn ảnh nền
+application_scope_selection_title=Áp dụng thay đổi cho mọi độ khó?
+apply_to_all_difficulties=Áp dụng cho tất cả độ khó
+apply_to_this_difficulty=Áp dụng cho mỗi độ khó này
+sync_metadata_with_all_difficulties=Đồng bộ thông tin bài nhạc với tất cả độ khó
+sync_metadata_with_all_difficulties_tooltip=Sao chép tên nghệ sĩ, tiêu đề, nguồn, và thẻ cho tất cả độ khó.
+ruleset=Quy luật ({0})
+combo_colour_prefix=Combo
+artist=Tác giả
+title=Tên
+difficulty_header=Độ khó
+drag_to_set_background=Kéo ảnh vào đây để đặt ảnh nền beatmap!
+drag_to_set_video=Kéo video vào đây để đặt video cho beatmap!
+
+[osu.Game.Resources.Localisation.FirstRunSetupBeatmapScreen]
+header=Tải Beatmap
+description="Beatmap" là cách chúng tôi gọi những ván bạn chơi được. g0v0! không đi kèm sẵn với bất cứ beatmap nào. Bước này sẽ giúp bạn bắt đầu quá trình sưu tầm beatmap.
+bundled_description=Để giúp bạn bắt đầu, chúng tôi có một vài beatmap gợi ý.
+bundled_button=Tải beatmap gợi ý
+downloading_in_background=Các beatmap đang được tải xuống dưới nền. Bạn có thể tiếp tục thiết lập trong khi chờ!
+obtain_more_beatmaps=Bạn có thể tải thêm beatmap trong mục "danh sách beatmap" bất cứ lúc nào.
+currently_loaded_beatmaps=Bạn đang có {0} beatmap!
+
+[osu.Game.Resources.Localisation.FirstRunSetupOverlay]
+get_started=Bắt đầu
+click_to_resume_first_run_setup_at_any_point=Nhấn vào đây để tiếp tục quá trình thiết lập lần đầu bất cứ lúc nào
+first_run_setup_title=Thiết lập lần đầu
+first_run_setup_description=Cài đặt g0v0! để phù hợp với bạn
+welcome_title=Chào mừng
+welcome_description=Chào mừng đến với hướng dẫn thiết lập lần đầu!\n\ng0v0! là game có tính tuỳ chỉnh cao, nên việc vào phần cài đặt bây giờ có thể khiến bạn choáng ngợp. Hướng dẫn này sẽ giúp bạn chọn những thiết lập quan trọng để có trải nghiệm ban đầu tốt nhất!
+ui_scale_description=Kích thước giao diện g0v0! có thể đặt theo cách bạn muốn.
+behaviour=Hành vi
+behaviour_description=Một số thiết lập mặc định mới cho các hành vi của trò chơi đã được áp dụng, nhằm cải thiện trải nghiệm chơi và giúp game dễ tiếp cận hơn\n\nChúng tôi khuyến nghị bạn thử những thiết lập mặc định mới, nhưng nếu bạn muốn có trải nghiệm gần với phiên bản cổ điển của g0v0! hơn, bạn cũng có thể chọn các thiết lập dưới đây.
+new_defaults=Thiết lập mặc định mới
+classic_defaults=Thiết lập mặc định cổ điển
+
+[osu.Game.Resources.Localisation.GameplayMenuOverlay]
+continue=Tiếp tục
+retry=Thử lại
+quit=Thoát
+failed_header=thất bại
+paused_header=tạm dừng
+retry_count=Số lần thử lại:\u0020
+song_progress=Tiến trình bài hát:\u0020
+
+[osu.Game.Resources.Localisation.GameplaySettings]
+gameplay_section_header=Lối chơi
+beatmap_header=Beatmap
+audio=Âm thanh
+h_u_d=HUD
+input=Đầu vào
+background=Nền
+dim=Độ tối hình nền
+blur=Độ mờ hình nền
+lighten_during_breaks=Làm sáng nền trong khoảng nghỉ
+hud_visibility_mode=Chế độ hiển thị HUD
+show_health_display_when_cant_fail=Hiện thanh máu kể cả khi không thể thất bại
+show_replay_settings_overlay=Hiện giao diện cài đặt chế độ phát lại
+fade_playfield_when_health_low=Làm mờ vùng chơi sang màu đỏ khi máu còn ít
+star_fountains=Thác sao
+key_overlay=Luôn hiện giao diện lớp phủ phím nhấn
+gameplay_leaderboard=Luôn hiển thị bảng xếp hạng
+always_show_hold_for_menu_button=Luôn hiện nút giữ để hiển thị menu
+require_holding_key_to_pause_gameplay=Yêu cầu giữ phím để tạm dừng trò chơi
+always_play_first_combo_break=Luôn phát tiếng combo break đầu
+score_display_mode=Chế độ hiển thị điểm
+disable_win_key=Vô hiệu hoá phím Windows trong khi chơi
+mods_header=Mod
+increase_first_object_visibility=Tăng mức hiển thị của nốt đầu tiên khi các mod hạn chế tầm nhìn được bật
+hide_during_gameplay=Ẩn trong khi chơi
+always_show_hud=Luôn luôn
+never_show_hud=Không bao giờ
+standardised_score_display=Được chuẩn hoá
+classic_score_display=Cổ điển
+
+[osu.Game.Resources.Localisation.GeneralSettings]
+language_header=Ngôn ngữ
+language_dropdown=Ngôn ngữ
+prefer_original=Ưu tiên thông tin dưới dạng ngôn ngữ gốc
+prefer_24_hour_time_display=Sử dụng định dạng 24 giờ
+installation_header=Bản cài đặt
+quick_actions_header=Hành động nhanh
+update_header=Cập nhật
+release_stream=Phiên bản
+check_update=Kiểm tra cập nhật
+checking_for_updates=Đang kiểm tra cập nhật
+open_osu_folder=Mở thư mục g0v0!
+export_logs=Xuất nhật ký
+change_folder_location=Thay đổi vị trí thư mục...
+change_folder_location_tooltip=Di chuyển dữ liệu hiện tại đến thư mục mới, hoặc trỏ g0v0! đến dữ liệu được sao lưu tại một địa điểm có sẵn.
+run_setup_wizard=Chạy trình thiết lập
+report_issue=Báo cáo sự cố
+report_issue_tooltip=Báo cáo sự cố của game cho các lập trình viên.
+change_release_stream_package_warning=Kiểm tra với trình quản lý / cung cấp gói cho những phiên bản khác.
+change_release_stream_confirmation=Bạn có chắc chắn muốn chạy phiên bản không ổn định không?
+change_release_stream_confirmation_info=Nếu bạn gặp sự cố khi khởi động trò chơi, bạn thường có thể sử dụng trình cài đặt từ trang web chính thức để khôi phục.
+release_stream_non_stable_upgrade_information=Lưu ý khi sử dụng phiên bản không ổn định, trò chơi vẫn có thể cập nhật đến phiên bản ổn định nếu nó mới hơn.
+running_latest_release=Bạn đang chạy phiên bản mới nhất ({0})
+
+[osu.Game.Resources.Localisation.GlobalActionKeyBinding]
+toggle_chat=Bật/tắt giao diện trò chuyện
+toggle_social=Bật / tắt giao diện xã hội
+reset_input_settings=Đặt lại thiết lập đầu vào
+toggle_toolbar=Bật / tắt thanh công cụ
+toggle_settings=Bật / tắt thanh cài đặt
+toggle_beatmap_listing=Bật/tắt danh sách beatmap
+increase_volume=Tăng âm lượng
+decrease_volume=Giảm âm lượng
+toggle_mute=Bật / tắt tiếng
+skip_cutscene=Bỏ qua cắt cảnh
+quick_retry=Chơi lại nhanh (giữ)
+take_screenshot=Chụp màn hình
+toggle_gameplay_mouse_buttons=Sử dụng chuột trong trò chơi
+back=Trở lại
+increase_scroll_speed=Tăng tốc độ lăn
+decrease_scroll_speed=Giảm tốc độ lăn
+select=Chọn
+quick_exit=Thoát nhanh (giữ)
+music_next=Bài nhạc tiếp theo
+music_prev=Bài nhạc trước
+music_play=Phát / tạm dừng
+toggle_now_playing=Bật / tắt giao diện phát nhạc
+select_previous=Mục trước
+select_next=Mục sau
+activate_previous_set=Kích hoạt tập trước đó
+activate_next_set=Kích hoạt tập sau đó
+expand_previous_group=Mở rộng nhóm trước
+expand_next_group=Mở rộng nhóm tiếp theo
+toggle_current_group=Mở rộng / thu gọn nhóm hiện tại
+home=Màn hình chính
+toggle_notifications=Bật / tắt thông báo
+toggle_profile=Hiện / ẩn trang cá nhân
+pause_gameplay=Dừng / tiếp tục chơi
+editor_setup_mode=Chế độ thiết lập
+editor_compose_mode=Chế độ soạn thảo
+editor_design_mode=Chế độ thiết kế
+editor_timing_mode=Chế độ canh nhịp
+editor_tap_for_bpm=Nhấn để tính BPM
+editor_clone_selection=Nhân đôi phần được chọn
+editor_cycle_grid_spacing=Chuyển đổi độ rộng lưới
+editor_cycle_grid_type=Chuyển đổi loại lưới
+editor_test_gameplay=Chơi thử
+hold_for_hud=Giữ để mở HUD
+random_skin=Skin ngẫu nhiên\n
+previous_skin=Skin trước đó
+next_skin=Skin tiếp theo
+toggle_pause_replay=Dừng / tiếp tục phát lại
+toggle_in_game_interface=Bật / tắt giao diện trò chơi
+toggle_in_game_leaderboard=Bật / tắt bảng xếp hạng trong trò chơi
+toggle_mod_selection=Bật / tắt chọn mod
+deselect_all_mods=Bỏ chọn mọi mod
+select_next_random=Ngẫu nhiên
+select_previous_random=Tua lại
+toggle_beatmap_options=Thiết lập beatmap
+editor_verify_mode=Chế độ duyệt
+editor_nudge_left=Cong sang trái
+editor_nudge_right=Cong sang phải
+editor_flip_horizontally=Lật ngang phần được chọn
+editor_flip_vertically=Lật dọc phần được chọn
+editor_increase_distance_spacing=Tăng khoảng cách
+editor_decrease_distance_spacing=Giảm khoảng cách
+editor_cycle_previous_beat_snap_divisor=Chuyển sang kiểu chia nhịp trước đó
+editor_cycle_next_snap_divisor=Chuyển sang kiểu chia nhịp tiếp theo
+toggle_skin_editor=Mở/đóng giao diện sửa skin
+toggle_fps_counter=Hiện bộ đếm FPS
+previous_volume_meter=Thanh âm lượng trước đó
+next_volume_meter=Thanh âm lượng sau
+seek_replay_forward=Tua tiếp replay
+seek_replay_backward=Tua lùi replay
+step_replay_forward=Tiến một khung hình
+step_replay_backward=Lùi một khung hình
+fast_forward_replay=Tua nhanh bản phát lại
+toggle_chat_focus=Tập trung vào chat
+toggle_replay_settings=Hiện giao diện chế độ phát lại
+save_replay=Lưu replay
+export_replay=Xuất replay
+increase_offset=Tăng độ trễ
+decrease_offset=Giảm độ trễ
+editor_toggle_rotate_control=Thay đổi chế độ xoay
+editor_toggle_scale_control=Bật tắt điều khiển quy mô
+editor_test_play_toggle_autoplay=Bật/tắt tự động chơi
+editor_test_play_toggle_quick_pause=Bật/tắt tạm dừng nhanh
+editor_test_play_quick_exit_to_initial_time=Thoát nhanh về thời điểm ban đầu
+editor_test_play_quick_exit_to_current_time=Thoát nhanh về thời điểm hiện tại
+increase_mod_speed=Tăng tốc độ mod
+decrease_mod_speed=Giảm tốc độ mod
+editor_seek_to_previous_hit_object=Nhảy đến nốt bấm trước đó
+editor_seek_to_next_hit_object=Nhảy đến nốt bấm tiếp theo
+editor_seek_to_previous_sample_point=Nhảy đến điểm sample trước đó
+editor_seek_to_next_sample_point=Nhảy đến điểm sample tiếp theo
+editor_add_bookmark=Thêm dấu trang
+editor_remove_closest_bookmark=Xoá dấu trang gần nhất
+editor_seek_to_previous_bookmark=Chuyển về dấu trang trước đó
+editor_seek_to_next_bookmark=Chuyển tới dấu trang tiếp theo
+absolute_scroll_song_list=Cuộn danh sách bài hát toàn phần
+editor_toggle_move_control=Chuyển đổi điều khiển chuyển động
+editor_discard_unsaved_changes=Bỏ qua các thay đổi chưa lưu
+
+[osu.Game.Resources.Localisation.GraphicsSettings]
+graphics_section_header=Đồ hoạ
+renderer_header=Trình kết xuất
+renderer=Trình kết xuất
+frame_limiter=Giới hạn khung hình
+threading_mode=Chế độ luồng
+show_fps=Hiển thị FPS
+layout_header=Bố cục
+screen_mode=Chế độ màn hình
+resolution=Độ phân giải
+display=Hiển thị
+ui_scaling=Kích thước giao diện
+screen_scaling=Tỉ lệ màn hình
+horizontal_position=Vị trí chiều ngang
+vertical_position=Vị trí chiều dọc
+horizontal_scale=Tỷ lệ chiều ngang
+vertical_scale=Tỷ lệ chiều dọc
+not_fullscreen_note=Không sử dụng chế độ toàn màn hình sẽ tăng độ trễ đầu vào của bạn!
+detail_settings_header=Cài đặt chi tiết
+storyboard_video=Storyboard / video
+combo_colour_normalisation=Chuẩn hóa màu các Combo
+hit_lighting=Hiệu ứng bấm
+screenshots=Ảnh chụp màn hình
+screenshot_format=Định dạng ảnh chụp màn hình
+show_cursor_in_screenshots=Hiển thị con trỏ trong ảnh chụp màn hình
+video_header=Phát video
+use_hardware_acceleration=Sử dụng tăng tốc phần cứng
+jpg_web_friendly=JPG (thân thiện với web)
+png_lossless=PNG (không nén)
+change_renderer_configuration=Trò chơi sẽ tự đóng lại để thay đổi trình kết xuất. Xin vui lòng tự mở lại.\u0020
+minimise_on_focus_loss=Thu nhỏ g0v0! khi chuyển sang ứng dụng khác
+shrink_game_to_safe_area=Thu nhỏ game lại để tránh cụm máy ảnh và vết cắt điện thoại
+
+[osu.Game.Resources.Localisation.HUD.AimErrorMeterStrings]
+hit_marker_size=Kích cỡ mốc đánh dấu
+hit_marker_size_description=Tuỳ chỉnh kích cỡ của các mốc đánh dấu xuất hiện sau mỗi lần bấm.
+hit_marker_style=Kiểu dáng mốc đánh dấu trúng
+hit_marker_style_description=Kiểu dáng hình ảnh của các mốc đánh dấu trúng.
+average_marker_size=Trung bình kích thước đánh dấu
+average_marker_size_description=Tuỳ chỉnh kích cỡ của mốc đánh dấu vị trí trung bình của các lần bấm.
+average_marker_style=Kiểu dáng của mốc đánh dấu vị trí trung bình
+average_marker_style_description=Kiểu dáng của mốc đánh dấu vị trí trung bình của các lần bấm.
+position_style=Kiểu hiển thị vị trí
+position_style_description=Điều chỉnh vị trí trên thanh là tuyệt đối (như trên màn hình) hay chuẩn hóa (theo hướng của nốt trước đó).
+absolute=Tuyệt đối
+normalised=Chuẩn hoá
+
+[osu.Game.Resources.Localisation.HUD.BarHitErrorMeter]
+judgement_line_thickness=Độ dày thanh đánh giá
+judgement_line_thickness_description=Chỉnh độ dày của các đường kẻ trên thanh đánh giá.
+colour_bar_visibility=Hiển thị thanh màu
+show_moving_average=Hiển thị mũi tên chỉ mức sai số trung bình
+show_moving_average_description=Lựa chọn giữa việc có một mũi tên biểu thị độ sai số trung bình hay không.
+centre_marker_style=Kiểu đánh dấu ở giữa thanh đánh giá
+centre_marker_style_description=Cách hiển thị mốc chính giữa thanh đánh giá
+centre_marker_styles_none=Không
+centre_marker_styles_circle=Tròn
+centre_marker_styles_line=Đường thẳng
+label_style=Kiểu hiển thị chữ
+label_style_description=Cách hiển thị mức độ sớm/chậm
+label_styles_none=Không
+label_styles_icons=Biểu tượng
+label_styles_text=Chữ
+
+[osu.Game.Resources.Localisation.HUD.ColourHitError]
+judgement_count=Số lượng đánh giá
+judgement_count_description=Số lượng lượt đánh giá được hiển thị
+judgement_spacing=Độ giãn cách đánh giá
+judgement_spacing_description=hoảng cách giữa mỗi lượt đánh giá được hiển thị
+judgement_shape=Hình dáng đánh giá
+judgement_shape_description=Kiểu hình được hiển thị
+shape_style_cricle=Tròn
+shape_style_square=Vuông
+
+[osu.Game.Resources.Localisation.HUD.GameplayAccuracyCounter]
+accuracy_display=Chế độ hiển thị độ chính xác
+accuracy_display_description=Chế độ độ chính xác nào sẽ được hiển thị.
+accuracy_display_mode_standard=Tiêu chuẩn
+accuracy_display_mode_max=Tối đa có thể đạt được
+accuracy_display_mode_min=Tối thiểu có thể đạt được
+
+[osu.Game.Resources.Localisation.HUD.JudgementCounterDisplay]
+judgement_display_mode=Chế độ hiển thị
+flow_direction=Hướng của bộ đếm
+show_judgement_names=Hiện tên mức độ đánh giá
+show_max_judgement=Hiện mức đánh giá cao nhất
+judgement_display_mode_simple=Đơn giản
+judgement_display_mode_misses_only=Chỉ hiển thị Miss
+judgement_display_mode_normal=Bình thường
+judgement_display_mode_all=Tất cả
+
+[osu.Game.Resources.Localisation.HUD.SongProgress]
+show_graph=Hiển thị biểu đồ độ khó
+show_graph_description=Hiển thị biểu đồ độ khó của beatmap
+show_time=Hiển thị thời gian
+show_time_description=Hiển thị thời gian đã qua và thời gian còn lại
+
+[osu.Game.Resources.Localisation.HUD.SpectatorList]
+spectator_count=Khán giả ({0})
+
+[osu.Game.Resources.Localisation.InputSettings]
+input_section_header=Đầu vào
+device=Thiết bị: {0}
+global_key_binding_header=Chung
+overlays_section=Giao diện
+song_select_section=Chọn bài
+replay_section=Phát lại
+audio_section=Âm thanh
+editor_section=Trình chỉnh sửa
+editor_test_play_section=Trình chỉnh sửa: Chơi thử
+reset_section_button=Đặt lại tất cả phím tắt trong mục
+key_binding_panel_header=tuỳ chỉnh phím
+key_binding_panel_description=Tuỳ chỉnh phím của bạn!
+key_binding_conflict_detected=Gán phím bạn đã chọn xung đột với một gán phím hiện có khác.
+keep_existing_binding=Giữ hiện có
+apply_new_binding=Áp dụng mới
+action_has_no_key_binding=(trống)
+press_akey_combination_to=Nhấn một tổ hợp phím để thiết lập phím tắt mới...
+clear_binding_button=Xoá gán phím
+
+[osu.Game.Resources.Localisation.JoystickSettings]
+joystick_gamepad=Cần điều khiển / Tay cầm
+deadzone_threshold=Khu vực chết
+
+[osu.Game.Resources.Localisation.LayoutSettings]
+checking_for_fullscreen_capabilities=Kiểm tra khả năng toàn màn hình...\u0020
+osu_is_running_exclusive_fullscreen=g0v0! đang chạy toàn màn hình riêng biệt, đảm bảo độ trễ thấp!\u0020
+unable_to_run_exclusive_fullscreen=Không thể chạy ở chế độ toàn màn hình độc quyền. Độ trễ đầu vào có thể tăng lên.
+fullscreen_macos_note=Sử dụng toàn màn hình trên macOS làm cho việc tương tác với thanh menu và nút cách không còn hoạt động nữa và có thể dẫn đến treo máy nếu hộp thoại hệ thống được hiển thị. Khuyến nghị sử dụng chế độ không viền.
+scale_everything_excluding_overlays=Trừ giao diện ra
+scale_everything=Mọi thứ
+scale_gameplay=Gameplay
+scaling_off=Tắt
+
+[osu.Game.Resources.Localisation.Leaderboard]
+couldnt_fetch_scores=Không thể lấy dữ liệu điểm số!
+please_select_a_beatmap=Hãy chọn một beatmap!
+leaderboards_are_not_available_for_this_ruleset=Bảng xếp hạng không khả dụng cho chế độ này!
+leaderboards_are_not_available_for_this_beatmap=Bảng xếp hạng không khả dụng cho beatmap này!
+no_records_yet=Chưa có điểm số nào được ghi nhận!
+please_sign_in_to_view_online_leaderboards=Vui lòng đăng nhập để xem bảng xếp hạng trực tuyến!
+no_team=Bạn không trong đội nào cả. Có lẽ bạn nên vào một đội nào đó!
+
+[osu.Game.Resources.Localisation.LoginPanel]
+do_not_disturb=Không làm phiền
+appear_offline=Xuất hiện ngoại tuyến
+signed_in=Đã đăng nhập
+sign_out=Đăng xuất
+account=Tài khoản
+remember_username=Nhớ tên người dùng
+stay_signed_in=Giữ trạng thái đăng nhập
+register=Đăng ký
+code_sent=Bạn đã nhận được một email với mã xác minh. Vui lòng nhập mã.
+enter_code=Nhập mã
+
+[osu.Game.Resources.Localisation.LoungeSubScreen]
+room_filter_privacy_setting=Cài đặt quyền riêng tư
+room_filter_in_progress=Hiển thị các phòng đang trong quá trình chơi
+room_filter_in_progress_description=Bạn vẫn có thể tham gia các phòng chơi nhiều người khi trận đấu đang diễn ra, và chọn theo dõi hoặc chờ vòng tiếp theo.
+room_filter_full_rooms=Hiển thị phòng đã đầy
+room_filter_full_rooms_description=Một số phòng có thể có giới hạn số lượng người chơi tối đa do chủ phòng thiết lập.
+playlist_filter_category=Phân loại
+room_filter_state=Trạng thái
+
+[osu.Game.Resources.Localisation.MaintenanceSettings]
+maintenance_section_header=Bảo trì
+select_directory=Chọn thư mục
+migration_in_progress=Đang trong quá trình di chuyển dữ liệu
+migration_description=Việc này sẽ mất vài phút tuỳ thuộc vào tốc độ ổ đĩa của bạn.
+prohibited_interact_during_migration=Xin đừng tương tác với trò chơi!
+select_new_location=Vui lòng chọn vị trí mới
+target_directory_already_installed_osu=Thư mục đích đến có vẻ như đã chứa bản cài đặt g0v0!. Dùng dữ liệu trong đó không? g0v0! sẽ khởi động lại.
+delete_all_beatmaps=Xoá TẤT CẢ các beatmap
+delete_all_beatmap_videos=Xóa TẤT CẢ video của beatmap
+reset_all_offsets=Đặt lại TẤT CẢ độ lệch beatmap
+delete_all_scores=Xoá TẤT CẢ điểm số
+delete_all_skins=Xoá TẤT CẢ skin
+delete_all_collections=Xoá TẤT CẢ bộ sưu tập
+restore_all_hidden_difficulties=Khôi phục tất cả độ khó bị ẩn
+restore_all_recently_deleted_beatmaps=Khôi phục tất cả beatmap bị xoá gần đây
+delete_all_mod_presets=Xóa TẤT CẢ thiết lập mod
+restore_all_recently_deleted_mod_presets=Khôi phục tất cả thiết lập mod đã xoá gần đây
+deleted_all_collections=Đã xoá tất cả bộ sưu tập!
+no_collections_found_to_delete=Không tìm thấy bộ sưu tập nào để xoá!
+deleted_all_mod_presets=Đã xóa tất cả thiết lập Mod!
+no_mod_presets_found_to_delete=Không tìm thấy thiết lập mod nào để xoá!
+restored_all_deleted_mod_presets=Đã khôi phục tất cả thiết lập Mod!
+no_mod_presets_found_to_restore=Không tìm thấy thiết lập mod nào để khôi phục!
+stable_directory_select_header=Vui lòng chọn địa điểm cài đặt stable của bạn
+all_offsets_reset=Đã đặt lại tất cả độ trễ!
+no_videos_found_to_delete=Không tìm thấy video để xoá!
+
+[osu.Game.Resources.Localisation.Mania.Action]
+key=Phím {0}
+
+[osu.Game.Resources.Localisation.Mania.ManiaEditor]
+note_tool=Nốt
+hold_note_tool=Nốt giữ
+
+[osu.Game.Resources.Localisation.Mania.ManiaRuleset]
+key_count_description=Ảnh hưởng đến số cột phím trên khu vực chơi.
+accuracy_description=Ảnh hưởng đến độ chính xác thời gian gõ nốt.
+variant_description=Phím
+
+[osu.Game.Resources.Localisation.MenuTip]
+toggle_toolbar_shortcut=Nhấn {0} ở bất kỳ đâu trong trò chơi để bật/tắt thanh công cụ!
+game_settings_shortcut=Nhấn {0} ở bất kỳ đâu trong trò chơi để mở cài đặt!
+dynamic_settings=Mọi cài đặt đều được áp dụng ngay lập tức. Hãy thử thay đổi skin trong lúc xem tự động chơi!
+new_features_are_coming_online=Các tính năng mới sẽ được cập nhật trong mỗi phiên bản. Hãy đảm bảo luôn cập nhật phiên bản mới nhất!
+ui_scaling_settings=Nếu bạn thấy giao diện quá lớn hoặc quá nhỏ, hãy thử điều chỉnh kích thước giao diện trong phần cài đặt!
+screen_scaling_settings=Hãy thử điều chỉnh chế độ 'Tỷ lệ màn hình' để thay đổi khu vực chơi hoặc giao diện, ngay cả khi ở chế độ toàn màn hình!
+free_osu_direct=Chức năng trước đây là 'direct' hiện có sẵn cho tất cả người dùng giống như trên trang web. Bạn có thể truy cập nó ở bất kỳ đâu bằng cách nhấn {0}!
+replay_seeking=Tua replay bằng cách kéo thanh tiến trình ở dưới cùng màn hình hoặc sử dụng phím mũi tên trái và phải!
+try_new_mods=Hãy thử cuộn sang phải trong phần chọn mod để tìm thấy nhiều mod thú vị mới!
+embedded_web_content=Hầu hết nội dung web (trang cá nhân, bảng xếp hạng, v.v.) có sẵn trực tiếp trong trò chơi từ các biểu tượng trên thanh công cụ!
+beatmap_right_click=Để xem thêm chi tiết, ẩn hoặc xóa beatmap bằng cách nhấp chuột phải vào panel của nó trong phần chọn bài hát!
+discover_playlists=Khám phá hệ thống 'danh sách phát', cho phép người dùng tạo bảng xếp hạng tùy chỉnh và vĩnh viễn của riêng mình!
+toggle_advanced_fps_counter=Bật/tắt thông số khung hình / luồng nâng cao bằng Ctrl-F11!
+replay_pausing=Bạn có thể tạm dừng trong khi xem replay bằng cách nhấn phím {0}!
+configurable_hotkeys=Hầu hết các phím tắt trong trò chơi đều có thể cấu hình và thay đổi theo ý muốn của bạn. Hãy kiểm tra bảng gán phím trong phần cài đặt đầu vào!
+skin_editor=HUD khi chơi có thể được tùy chỉnh bằng cách sử dụng trình chỉnh sửa bố cục skin. Mở nó bất kỳ lúc nào bằng {0}!
+mod_presets=Bạn có thể tạo các preset mod để dễ dàng bật/tắt các kết hợp mod yêu thích của mình!
+mod_customisation_settings=Nhiều mod có cài đặt tùy chỉnh thay đổi mạnh mẽ cách thức hoạt động của chúng. Nhấn nút Tùy chỉnh trong phần chọn mod để xem các cài đặt!
+random_skin_shortcut=Nhấn {0} để chuyển sang một skin ngẫu nhiên! Bạn có thể dùng {1} và {2} để chuyển qua lại các skin.
+toggle_replay_settings_shortcut=Khi xem replay, nhấn {0} để bật / tắt cài đặt replay!
+copy_mods_from_score=Bạn có thể dễ dàng sao chép các mod từ điểm số trên bảng xếp hạng bằng cách nhấp chuột phải vào chúng!
+autoplay_beatmap_shortcut=Nhấn Ctrl-Enter trong phần chọn bài hát để bắt đầu beatmap ở chế độ autoplay!
+multithreading_support=Hỗ trợ đa luồng có nghĩa là ngay cả khi 'FPS' thấp, các đầu vào và đánh giá điểm của bạn vẫn sẽ chính xác!
+temporary_delete_operations=Tất cả các thao tác xóa là tạm thời cho đến khi thoát game. Khôi phục nội dung bị xóa nhầm tại mục bảo trì trong phần cài đặt!
+global_statistics_shortcut=Nhấn Ctrl-F2 để kiểm tra chi tiết các thông số hiệu năng và bật tính năng ghi nhật ký hiệu năng nâng cao!
+peek_hud_when_hidden=Khi HUD bị ẩn, bạn có thể nhấn và giữ {0} để xem nó tạm thời!
+drag_and_drop_image_in_skin_editor=Kéo và thả bất kỳ hình ảnh nào vào trình chỉnh sửa skin để mở nhanh!
+right_mouse_absolute_scroll=Thử nhấn giữ chuột phải gần danh sách beatmap để cuộn nhanh đến một vị trí bất kỳ!
+shift_click_in_beatmap_overlay=Giữ shift và bấm vào một beatmap trên bảng trong danh sách beatmap để nhanh chóng tải hoặc xem beatmap trong phần chọn nhạc!
+menu_tip_title=một mẹo dành cho bạn:
+
+[osu.Game.Resources.Localisation.ModSelectOverlay]
+mod_select_title=Lựa chọn Mod
+mods={0} mod
+all_mods=tất cả mod
+mod_select_description=Mod đem lại nhiều cách khác nhau để chơi. Một số có thể ảnh hưởng tới điểm bạn nhận được khi chơi các beatmap được xếp hạng. Phần còn lại chỉ để cho vui.
+mod_customisation=Tuỳ chỉnh Mod
+personal_presets=Thiết Lập Cá Nhân
+add_preset=Thêm thiết lập
+use_current_mods=Sử dụng các mod hiện tại
+tab_to_search=bấm tab để tìm...
+score_multiplier=Hệ số điểm
+ranked=Được xếp hạng
+ranked_explanation=Sẽ được nhận điểm xếp hạng cho các mod được kích hoạt.
+unranked=Không được xếp hạng
+unranked_explanation=Sẽ không được nhận điểm xếp hạng cho các mod được kích hoạt.
+customisation_panel_header=Tùy chỉnh
+customisation_panel_disabled_reason=Không có mod nào được chọn có thể tùy chỉnh.
+
+[osu.Game.Resources.Localisation.MouseSettings]
+mouse=Chuột
+not_applicable_full_screen=Không thích hợp trong chế độ Toàn màn hình
+high_precision_mouse=Chuột chính xác cao
+high_precision_mouse_tooltip=Cố gắng thoát khỏi bất kỳ gia tốc chuột nào của hệ điều hành. Trên Windows, nó tương đương với chế độ từng được gọi là "Đầu vào thô".\u0020
+confine_mouse_mode=Giới hạn con trỏ chuột trong cửa sổ trò chơi
+disable_mouse_wheel_volume_adjust=Tắt tính năng chỉnh âm lượng bằng con lăn chuột khi chơi
+disable_mouse_wheel_volume_adjust_tooltip=Vẫn có thể chỉnh âm lượng bằng con lăn chuột bằng cách giữ phím "Alt"
+disable_clicks=Vô hiệu hoá nhấp chuột trong khi chơi
+enable_high_precision_for_sensitivity_adjust=Bật tính năng chuột chính xác cao để chỉnh độ nhạy
+cursor_sensitivity=Độ nhạy chuột
+high_precision_platform_warning=Thiết lập này có thể gây ra một vài vấn đề trên thiết bị của bạn. Nếu gặp sự cố, bạn nên tạm thời tắt thiết lập này và chỉnh độ nhạy ở ngoài trò chơi.
+always_confine=Luôn luôn
+confine_during_gameplay=Trong khi chơi
+never_confine=Không bao giờ
+cursor_sensitivity_for_tablets_elsewhere=Đang tìm chỗ để thay đổi độ nhạy bút của bảng vẽ? Hãy tìm độ nhạy bút.
+
+[osu.Game.Resources.Localisation.MultiplayerMatchStrings]
+stop_countdown=Dừng đếm ngược
+countdown_settings=Cài đặt đếm ngược
+start_match_width_countdown=Bắt đầu trong {0}
+required_mods_button_tooltip=Chọn các mod mà tất cả người chơi nên dùng.
+free_mods_button_tooltip=Mỗi người chơi có thể chọn các mod mà họ thích từ một danh sách đã chọn.
+freestyle_button_tooltip=Mỗi người chơi có thể chọn độ khó, ruleset và các mod mà họ thích.
+searching_for_opponents=Đang tìm kiếm đối thủ...
+match_is_ready=Trận đấu của bạn đã sẵn sàng! Nhấn để tham gia.
+empty_slot=(trống)
+move_to_slot=Di chuyển
+give_host=Đưa chủ phòng
+kick=Đá khỏi phòng
+
+[osu.Game.Resources.Localisation.MultiplayerTeamResultsScreen]
+team_wins=Đội {0} giành chiến thắng!
+the_teams_are_tied=Các đội hoà nhau!
+
+[osu.Game.Resources.Localisation.NamedOverlayComponent]
+beatmap_listing_description=duyệt các beatmap mới
+changelog_description=theo dõi các cập nhật phát triển gần đây trong hệ sinh thái g0v0!
+dashboard_description=xem bạn bè của bạn và các thông tin khác
+rankings_description=xem xem ai là người giỏi nhất ngay bây giờ
+news_description=luôn nắm chắc những chuyện đang xảy ra của cộng đồng
+wiki_description=cơ sở tri thức
+
+[osu.Game.Resources.Localisation.Notifications]
+header_title=thông báo
+header_description=đang chờ bạn đấy
+running_tasks=Các tác vụ đang chạy
+clear_all=Xóa tất cả
+battery_low=Mức pin của bạn thấp! Sạc thiết bị để tránh gián đoạn khi chơi.
+game_volume_too_low=Âm lượng game của bạn quá thấp để nghe mọi thứ! Bấm vào đây để khôi phục lại.
+no_autoplay_mod=Ruleset hiện tại không có mod tự động!
+audio_playback_issue=g0v0! dường như không thể phát âm thanh một cách chính xác.\n\nHãy thử thay đổi thiết bị âm thanh của bạn.
+score_overlay_disabled=Giao diện chơi hiện tại đang tắt. Bạn có thể bật lại bằng cách bấm {0}.
+unsupported_or_dangerous_url_protocol=Đường dẫn {0} có giao thức không được hỗ trợ hoặc nguy hiểm và sẽ không được mở.
+subsequent_messages_logged=Một số bản ghi đã được lưu lại. Nhấn để xem tệp nhật log.
+tablet_support_disabled_due_to_error=Vô hiệu hoá hỗ trợ bảng vẽ do lỗi: "{0}"
+encountered_tablet_warning=Đã gặp phải cảnh báo bảng vẽ, bảng vẽ của bạn sẽ có thể không hoạt động chính xác. Bấm vào đây để hiển thị danh sách các bảng vẽ được hỗ trợ.
+unsupported_link_type=Kiểu đường dẫn này chưa được hỗ trợ!
+invited_you_to_the_multiplayer={0} đã mời bạn tham gia trận đấu nhiều người chơi "{1}"! Nhấn vào đây để tham gia.
+missing_beatmap_for_replay=Bạn không có beatmap cho replay này.
+downloading_beatmap_for_replay=Đang tải xuống beatmap bị thiếu cho replay này...
+mismatching_beatmap_for_replay=Bản sao beatmap cục bộ của bạn cho phát lại này có vẻ khác với mong đợi. Bạn có thể cần phải cập nhật hoặc tải lại nó.
+game_version_after_update=Bạn đang chạy phiên bản g0v0! {0}.\nBấm vào đây để xem có gì mới!
+update_ready_to_install=Bản cập nhật đã sẵn sàng để cài đặt. Bấm vào đây để khởi động lại!
+not_official_build=Đây không phải là một bản dựng trò chơi chính thức. Điểm số sẽ không được gửi đi và các hệ thống trực tuyến khác có thể sẽ không hoạt động như dự tính.
+downloading_update=Đang tải xuống bản cập nhật...
+multiplayer_room_ended=Phòng nhiều người chơi này đã kết thúc. Nhấn để hiển thị kết quả.
+mention=Nhắc đến
+mention_details={0} ở trong {1}
+friend_online=Trực tuyến: {0}
+friend_offline=Ngoại Tuyến: {0}
+api_connection_interrupted=Kết nối tới dịch vụ trực tuyến đã bị gián đoạn. g0v0! sẽ hoạt động với chức năng hạn chế.
+another_device_disconnect=Bạn đã đăng xuất trên thiết bị này vì đã có lượt đăng nhập tài khoản của bạn trên thiết bị khác.
+account_change_disconnect=Bạn đã đăng xuất vì một sự thay đổi về thông tin tài khoản. Vui lòng đăng nhập lại.
+downloading=Đang tải {0}
+collections_import_initialising=Đang thêm bộ sưu tập...
+reading_collections=Đang đọc bộ sưu tập...
+collections_import_progress=Đã nhập {0} bộ sưu tập
+collections_import_progress_total=Đã nhập {0} trên {1} bộ sưu tập
+error_automatically_reported=Lỗi này đã được tự động báo cáo tới đội phát triển.
+update_available=Đã phát hiện phiên bản g0v0! mới hơn ({0} → {1}).
+update_available_manual_install=Nhấn vào đây để tải phiên bản mới, có thể cài đặt đè lên bản hiện tại.
+update_available_package_managed=Hãy kiểm tra trình quản lý gói / nhà cung cấp của bạn để cập nhật g0v0!
+action_interrupted_by_dialog=Một thao tác đã bị gián đoạn do đang hiển thị hộp thoại.
+file_export_ongoing=Đang xuất {0}...
+file_export_finished=Đã xuất thành công {0}! Nhấp để xem.
+logs_export_ongoing=Đang xuất nhật ký...
+logs_export_finished=Đã xuất nhật ký! Nhấn để xem.
+elevated_privileges=Chạy g0v0! với quyền {0} không giúp cải thiện hiệu năng, có thể làm hỏng các tích hợp và gây rủi ro bảo mật. Vui lòng chạy game với quyền người dùng bình thường.
+macos_app_location=Trên macOS, việc cài đặt g0v0! vào thư mục khác với /Applications hoặc {0}/Applications có thể gây ra sự cố khi cập nhật trò chơi. Vui lòng di chuyển thư mục cài đặt trò chơi của bạn đến một trong những vị trí này.
+screenshot_saved=Đã lưu ảnh chụp màn hình! Nhấn để xem. {0}
+multiplayer_server_shutting_down_immediately=Máy chủ chơi nhiều người sẽ sớm hoạt động lại...
+multiplayer_server_shutting_down_remaining=Máy chủ chơi nhiều người sẽ khởi động lại sau {0}.
+collection_created=Đã tạo bộ sưu tập mới "{0}" với {1} beatmap.
+collection_beatmaps_added=Đã thêm {0} beatmap vào bộ sưu tập "{1}".
+
+[osu.Game.Resources.Localisation.NowPlaying]
+header_title=đang phát
+header_description=quản lý bản nhạc đang phát
+
+[osu.Game.Resources.Localisation.OnlinePlay]
+supporter_only_duration_notice=Danh sách phát dài hơn 2 tuần cần một thẻ supporter đang hoạt động.
+cant_invite_this_user_as=Không thể mời người dùng này vì bạn đã chặn họ hoặc họ đã chặn bạn.
+cant_invite_this_user_as1=Không thể mời người dùng này vì họ đã chọn không tham gia liên lạc với những người không phải là bạn bè.
+footer_button_playlist_add=Thêm vào danh sách phát
+footer_button_freemods=Mod tự do
+footer_button_freestyle=Tự do
+playlist_tray_description=Quản lý các mục ở màn hình trước
+multiplayer_beatmap_queue=Hàng đợi beatmap
+playlist_progress=Tiến độ
+playlist_leaderboard=Bảng xếp hạng
+difficulty=Độ khó
+chat=Trò chuyện
+close_playlist=Đóng danh sách phát
+
+[osu.Game.Resources.Localisation.OnlineSettings]
+online_section_header=Trực tuyến
+alerts_and_privacy_header=Thông báo và riêng tư
+notify_on_mentioned=Hiển thị thông báo khi có ai đó nhắc đến bạn
+notify_on_private_message=Hiển thị thông báo khi bạn nhận được tin nhắn riêng
+notify_on_friend_presence_change=Hiển thị thông báo bật lên khi bạn bè thay đổi trạng thái
+notify_on_friend_presence_change_tooltip=Thông báo sẽ được hiển thị khi bạn bè trực tuyến/ngoại tuyến.
+integrations_header=Tích hợp
+discord_rich_presence=Discord Rich Presence
+content_and_downloads=Nội dung bên ngoài và tải xuống
+external_link_warning=Cảnh báo khi mở đường dẫn ngoài
+prefer_no_video=Ưu tiên tải xuống không có video
+automatically_download_missing_beatmaps=Tự động tải xuống beatmap bị thiếu
+show_explicit_content=Hiển thị nội dung không lành mạnh trong kết quả tìm kiếm
+hide_identifiable_information=Ẩn thông tin xác thực
+discord_presence_full=Tất cả
+discord_presence_off=Tắt
+hide_country_flags=Ẩn lá cờ quốc gia
+
+[osu.Game.Resources.Localisation.Osu.Action]
+left_button=Phím bên trái
+right_button=Phím bên phải
+smoke=Khói
+
+[osu.Game.Resources.Localisation.Osu.OsuEditor]
+hit_circle_tool=Vòng tròn bấm
+slider_tool=Thanh trượt
+spinner_tool=Vòng xoay
+grid_from_points_tool=Lưới
+toggle_grid_snap=Bật/tắt căn theo lưới
+
+[osu.Game.Resources.Localisation.Osu.OsuEditorSetupStrings]
+stack_leniency=Độ giãn xếp chồng
+stack_leniency_description=Trong chế độ chơi, g0v0! sẽ tự động xếp chồng các nốt xuất hiện cùng một vị trí. Tăng giá trị này đồng nghĩa với việc các nốt cách xa nhau hơn về thời gian cũng sẽ được tự động xếp chồng.
+
+[osu.Game.Resources.Localisation.Osu.OsuRuleset]
+circle_size_description=Ảnh hưởng đến kích thước của vòng tròn bấm và thanh trượt.
+hit_circle_radius=Bán kính vòng tròn bấm
+approach_rate_description=Quyết định thời điểm các vật thể xuất hiện trước thời gian bấm.
+approach_time=Tốc độ tiếp cận
+accuracy_description=Ảnh hưởng đến độ chính xác thời gian bấm vòng tròn nhấn và tốc độ quay đối với vòng xoay.
+rpm_required_to_clear_spinners=Vòng/phút để vượt qua vòng xoay
+rpm_required_to_get_full_spinner_bonus=Vòng/phút để nhận tối đa điểm thưởng cho vòng xoay
+
+[osu.Game.Resources.Localisation.PenSettings]
+tablet_external=Bảng vẽ (Bên ngoài)
+pen_sensitivity=Độ nhạy bút
+
+[osu.Game.Resources.Localisation.PlaybackSettings]
+step_backward_frame=Lùi một khung hình
+step_forward_frame=Tiến một khung hình
+seek_backward_seconds=Tua lùi {0} giây
+seek_forward_seconds=Tua tiến {0} giây
+playback_speed=Tốc độ phát lại
+show_click_markers=Hiển thị dấu nhấp chuột/phím
+show_frame_markers=Hiển thị dấu nhấp chuột/phím chi tiết
+show_cursor_path=Hiện đường trỏ chuột
+hide_gameplay_cursor=Ẩn con trỏ chuột
+display_length=Hiển thị độ dài
+playback_title=Phát lại
+visual_settings_title=Cài đặt hình ảnh
+audio_settings_title=Cài đặt âm thanh
+input_settings_title=Cài đặt đầu vào
+analysis_settings_title=Cài đặt phân tích
+
+[osu.Game.Resources.Localisation.PlayerLoader]
+epilepsy_warning_title=Beatmap này chứa các cảnh có màu sắc nhấp nháy liên tục
+epilepsy_warning_content=Xin hãy thật cẩn trọng nếu bạn bị động kinh.
+loved_beatmap_disclaimer_title=Đây là beatmap loved
+loved_beatmap_disclaimer_content=Sẽ không nhận được điểm xếp hạng. Bảng xếp hạng sẽ có thể bị đặt lại.
+qualified_beatmap_disclaimer_title=Đây là beatmap đủ điều kiện
+qualified_beatmap_disclaimer_content=Sẽ không nhận được điểm xếp hạng. Bảng xếp hạng sẽ bị đặt lại khi beatmap này đã được xếp hạng.
+loading_paused=Đã tạm dừng tải...
+
+[osu.Game.Resources.Localisation.PopupDialog]
+update_locally_modified_text=Bạn có chắc chắn muốn cập nhật beatmap này không?
+update_locally_modified_description=Việc này sẽ loại bỏ mọi thay đổi cục bộ của bạn đối với beatmap này.
+
+[osu.Game.Resources.Localisation.RankingStatisticsStrings]
+average_hit_error_title=Lỗi bấm trung bình
+unstable_rate_title=Tỉ lệ bất ổn
+early=sớm {0:N2} ms
+late=muộn {0:N2} ms
+not_available=(không có số liệu)
+classic_scoring_always_used=Thống kê này luôn sử dụng chế độ tính điểm Classic.
+
+[osu.Game.Resources.Localisation.ReplayFailIndicator]
+replay_failed=Xem lại thất bại
+go_to_results=Đi đến kết quả
+
+[osu.Game.Resources.Localisation.ResultsScreen]
+no_pp_for_unranked_beatmaps=Điểm thành tích không được ban cho điểm này vì beatmap không được xếp hạng.
+no_pp_for_unranked_mods=Điểm thành tích không được ban cho điểm này vì mod không được xếp hạng.
+no_pp_for_failed_scores=Điểm pp sẽ không được trao cho những điểm thất bại.
+
+[osu.Game.Resources.Localisation.RoomStatusPill]
+ended=Đã kết thúc
+playing=Đang chơi
+open_private=Mở (Riêng tư)
+open=Mở
+
+[osu.Game.Resources.Localisation.RulesetSettings]
+rulesets=Quy luật
+snaking_in_sliders=Nốt trượt trườn vào
+snaking_out_sliders=Nốt trượt trườn ra
+cursor_trail=Vệt con trỏ
+cursor_ripples=Hiệu ứng gợn sóng con trỏ
+playfield_border_style=Kiểu đường biên của khu vực chơi
+no_borders=Không
+corner_borders=Góc
+full_borders=Toàn bộ
+scrolling_direction=Hướng cuộn
+scrolling_up=Lên
+scrolling_down=Xuống
+scroll_speed=Tốc độ cuộn
+Timing_based_colouring=Tô màu nốt dựa vào thời gian căn nhịp
+rate_adjusted_hit_animation=Điều chỉnh hoạt ảnh bấm theo tỉ lệ
+rate_adjusted_hit_animation_tooltip=Các hiệu ứng bấm nốt sẽ bay nhanh hơn hoặc chậm hơn khi tốc độ bài nhạc được điều chỉnh qua các mod.
+hit_animations=Hiệu ứng nhấn
+hit_animations_taiko_tooltip=Khi bật, các nốt gõ sẽ bay khỏi màn hình. Khi tắt, các nốt sẽ biến mất ngay lập tức.
+hit_animations_osu_tooltip=Khi bật, các vòng tròn nhấn sẽ phát một hiệu ứng sau khi nhấn. Khi tắt, các nốt sẽ biến mất gần như ngay lập tức.
+ruleset={0}ms (speed {1:N1})
+touch_control_scheme=Kiểu nút cho màn hình cảm ứng
+mobile_layout=Bố cục th.bị di động
+portrait=Xoay dọc
+landscape=Xoay ngang
+landscape_expanded_columns=Chế độ ngang (cột mở rộng)
+touch_overlay=Lớp phủ chạm
+
+[osu.Game.Resources.Localisation.ScreenImportFromStable]
+header=Nhập
+description=Nếu bạn có một phiên bản g0v0! được cài đặt trước đó, bạn có thể chọn nhập dữ liệu có sẵn. Chú ý là việc này sẽ tạo ra một bản sao và không ảnh hưởng đến cài đặt trước của bạn.
+import_button=Nhập dữ liệu từ phiên bản trước
+import_in_progress=Quá trình nhập dữ liệu của bạn sẽ tiếp tục trong nền. Kiểm tra tiến trình trong mục thông báo!
+calculating=đang tính toán...
+data_migration_no_extra_space=Quy trình chuyển dữ liệu sẽ sử dụng "hard links". Sẽ không có dung lượng ổ đĩa bổ sung nào được sử dụng và bạn có thể xóa thư mục dữ liệu bất kỳ lúc nào mà không ảnh hưởng đến bản cài đặt khác.
+learn_about_hard_links=Tìm hiểu thêm về cách "hard links" hoạt động thế nào
+lightweight_linking_not_supported=Hệ điều hành của bạn chưa hỗ trợ liên kết nhẹ giữa các tệp, do đó bản sao của tất cả các tệp sẽ được tạo trong quá trình nhập dữ liệu.
+second_copy_will_be_made_windows=Một bản sao thứ hai của tất cả các tệp sẽ được tạo ra trong quá trình nhập dữ liệu. Để tránh điều này, vui lòng đảm bảo thư mục dữ liệu của g0v0 nằm cùng ổ đĩa với bản cài đặt g0v0! trước đó của bạn (và định dạng ổ đĩa phải là NTFS).
+second_copy_will_be_made_other_platforms=Một bản sao thứ hai của tất cả các tệp sẽ được tạo trong quá trình nhập dữ liệu. Để tránh điều này, vui lòng đảm bảo thư mục dữ liệu g0v0 nằm trên cùng ổ đĩa với phiên bản g0v0! trước đó của bạn (và hệ thống tệp hỗ trợ hard links).
+
+[osu.Game.Resources.Localisation.Settings]
+header_title=cài đặt
+header_description=thay đổi cách g0v0! hoạt động
+copy_version=Sao chép phiên bản
+
+[osu.Game.Resources.Localisation.SkinComponents.BeatmapAttributeText]
+attribute=Thuộc tính
+template=Mẫu
+template_description=Hỗ trợ {{Label}} và {{Value}}, nhưng cũng bao gồm các thuộc tính tùy ý như {{StarRating}} (xem danh sách thuộc tính để biết các giá trị được hỗ trợ).
+max_pp=PP Tối Đa
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableComponentStrings]
+sprite_name=Tên hình ảnh
+font=Phông chữ
+text_element_text=Văn bản
+corner_radius=Bán kính góc
+corner_radius_description=Độ tròn của góc.
+show_label=Hiển thị nhãn
+colour=Màu sắc
+text_colour=Màu chữ
+text_weight=Độ đậm văn bản
+use_relative_size=Sử dụng kích thước tương đối
+collapse_during_gameplay=Ẩn đi trong khi chơi
+if_enabled_the_leaderboard_will=Nếu bật, bảng xếp hạng sẽ trở nên gọn gàng hơn trong quá trình chơi.
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableModDisplay]
+show_extended_information=Hiện thông tin mở rộng
+whether_to_show_extended_information=Việc hiển thị thông tin mở rộng cho từng mod hay không.
+display_direction=Hướng hiển thị
+expansion_mode=Chế độ mở rộng
+how_the_mod_display_expands=Cách hiển thị của mod mở rộng khi được tương tác.
+expand_on_hover=Mở rộng khi di chuột lên
+always_contracted=Luôn thu gọn
+always_expanded=Luôn mở rộng
+
+[osu.Game.Resources.Localisation.SkinEditor]
+skin_editor=Chỉnh sửa skin
+components=Thành phần
+scene_library=Thư viện cảnh
+song_select=Chọn bài hát
+gameplay=Gameplay
+settings=Cài đặt ({0})
+currently_editing=Đang chỉnh sửa
+revert_to_default_description=Tất cả phần tử bố cục cho các lớp trên màn hình hiện tại sẽ được đặt về mặc định.
+closest=Gần nhất
+anchor=Điểm neo
+origin=Gốc
+reset_position=Đặt lại vị trí
+reset_rotation=Đặt lại góc xoay
+reset_scale=Đặt lại tỷ lệ
+bring_to_front=Đặt lên trên đầu
+send_to_back=Đặt xuống dưới cùng
+current_working_layer=Lớp làm việc hiện tại
+navigate_to_skinnable_screen=Vui lòng chọn màn hình có hỗ trợ tùy biến từ thư viện cảnh
+return_to_game=Quay lại trò chơi
+skin_mounted_externally=Skin đang liên kết với thư mục bên ngoài
+
+[osu.Game.Resources.Localisation.SkinSettings]
+skin_section_header=Giao diện\n
+current_skin=Skin hiện tại
+skin_name=Tên skin
+skin_layout_editor=Chỉnh sửa bố cục skin\n
+gameplay_cursor_size=Kích cỡ con trỏ chuột
+auto_cursor_size=Tự động chỉnh kích cỡ con trỏ chuột dựa theo beatmap
+gameplay_cursor_during_touch=Hiện con trỏ trò chơi khi nhập bằng cách chạm
+beatmap_skins=Skin của beatmap
+beatmap_colours=Màu beatmap
+beatmap_hitsounds=Tiếng bấm của beatmap
+
+[osu.Game.Resources.Localisation.SoloSpectatorScreen]
+spectator_mode=Chế độ khán giả
+start_watching=Bắt đầu xem
+
+[osu.Game.Resources.Localisation.SongSelect]
+mods=Mod
+random=Ngẫu nhiên
+rewind=Tua lại
+options=Tùy chọn
+locally_modified=Nội bộ
+locally_modified_tooltip=Đã được chỉnh sửa nội bộ
+status_unknown=Không rõ
+total_plays=Tổng lượt chơi
+personal_plays=Lượt chơi cá nhân
+circle_size=Cỡ nốt tròn
+key_count=Số phím
+approach_rate=Tốc độ tiếp cận
+accuracy=Độ chính xác
+hit_result_window={0} Cửa sổ bấm
+hp_drain=Độ giảm máu
+hp_drain_description=Ảnh hưởng cường độ mất máu và lượng máu phạt khi bấm trượt.
+scroll_speed=Tốc độ cuộn
+submitted=Đã gửi
+ranked=Đã xếp hạng
+details=Chi tiết
+ranking=Xếp hạng
+use_these_mods=Sử dụng những mod này
+watch_replay=Xem lại
+for_all_difficulties=Cho tất cả độ khó
+for_selected_difficulty=Cho độ khó được chọn
+update_beatmap_tooltip=Cập nhật beatmap với thay đổi trực tuyến
+mark_as_played=Đánh dấu đã chơi
+remove_from_played=Xóa khỏi đã chơi
+clear_all_local_scores=Xoá tất cả kết quả chơi được lưu...
+restore_all_hidden=Khôi phục tất cả đã ẩn
+stars={0} sao
+sort=Lọc
+group=Nhóm
+none=Rỗng
+title=Tiêu đề
+artist=Nghệ sĩ
+author=Tác giả
+bpm=BPM
+date_submitted=Ngày nộp
+date_ranked=Ngày xếp hạng
+date_added=Ngày được thêm
+last_played=Lần cuối chơi
+difficulty=Độ khó
+length=Độ dài
+favourites=Yêu thích
+my_maps=Beatmap của tôi
+collections=Bộ sưu tập
+rank_achieved=Thứ hạng đạt được
+ranked_status=Trạng thái xếp hạng
+source=Nguồn
+no_matching_beatmaps=Không beatmap nào được tìm thấy
+no_matching_beatmaps_description=Không có beatmap nào phù hợp với bộ lọc của bạn!
+mostly_bpm=chủ yếu {0}
+matches_count={0:#,0} trận|{0:#,0} trận
+
+[osu.Game.Resources.Localisation.StorageErrorDialog]
+storage_error=lỗi dữ liệu lưu trữ của g0v0!
+location_is_not_accessible=Không thể truy cập được vị trí dữ liệu của g0v0! ("{0}"). Nếu nó nằm ở bộ nhớ ngoài, vui lòng kết nối lại thiết bị và thử lại.
+location_is_empty=Vị trí dữ liệu của g0v0! ("{0}") bị trống. Nếu bạn đã di chuyển các tệp, vui lòng tắt g0v0! và di chuyển chúng về chỗ cũ.
+try_again=Thử lại
+use_default_location=Sử dụng vị trí mặc định cho đến khi khởi động lại
+reset_to_default_location=Đặt lại về vị trí mặc định
+start_fresh=Cài lại phiên bản mới tại vị trí được chỉ định
+
+[osu.Game.Resources.Localisation.TabletSettings]
+tablet=Bảng vẽ
+no_tablet_detected=Không phát hiện thấy bảng vẽ nào!
+no_tablet_detected_description=Nếu bảng vẽ của bạn không được tìm thấy, vui lòng đọc [FAQ này]({0}) để tìm cách khắc phục.
+reset_to_full_area=Hoàn trả về toàn bộ diện tích
+conform_to_current_game_aspect_ratio=Quy về cùng tỉ lệ độ phân giải của trò chơi
+x_offset=Độ lệch X
+y_offset=Độ lệch Y
+rotation=Độ xoay
+aspect_ratio=Tỷ lệ khung hình
+lock_aspect_ratio=Khoá tỉ lệ khung hình
+tip_pressure_for_click=Lực nhấn đầu bút để nhấp chuột
+
+[osu.Game.Resources.Localisation.Taiko.Action]
+left_rim=Trái (ngoài vành)
+left_centre=Trái (chính giữa)
+right_centre=Phải (chính giữa)
+right_rim=Phải (ngoài vành)
+
+[osu.Game.Resources.Localisation.Taiko.TaikoEditor]
+hit_tool=Nốt gõ
+drum_roll_tool=Dồn trống
+swell_tool=Gõ liên hoàn
+
+[osu.Game.Resources.Localisation.Taiko.TaikoRuleset]
+accuracy_description=Ảnh hưởng đến độ chính xác thời gian gõ nốt và tốc độ gõ dồn yêu cầu đối với nốt gõ liên hoàn.
+hits_per_second_required_to_clear_swells=Số lần gõ mỗi giây yêu cầu để hoàn thành nốt gõ liên hoàn
+scroll_speed_description=Hệ số nhân áp dụng cho tốc độ cuộn cơ bản của khu vực chơi.
+
+[osu.Game.Resources.Localisation.Toast]
+no_key_bound=không có phím tắt
+music_playback=Trình Phát Nhạc
+pause_track=Tạm dừng nhạc
+play_track=Phát nhạc
+restart_track=Phát lại nhạc
+beatmap_saved=Đã lưu beatmap
+skin_saved=Đã lưu skin
+copied_to_clipboard=Đã sao chép vào bảng tạm
+speed_changed=Tốc độ đã được đổi thành {0:N2}x
+
+[osu.Game.Resources.Localisation.Toolbar]
+attempting_to_reconnect=Kết nối bị gián đoạn, thử kết nối lại...
+connecting=Đang kết nối...
+verification_required=Cần phải xác minh
+home_header_title=màn hình chính
+home_header_description=quay lại màn hình chính
+play_some_ruleset=làm chút {0}
+time_running=đang chạy
+
+[osu.Game.Resources.Localisation.TouchSettings]
+touch=Cảm ứng
+disable_taps_during_gameplay=Vô hiệu hoá thao tác chạm trong quá trình chơi
+
+[osu.Game.Resources.Localisation.UserInterface]
+user_interface_section_header=Giao Diện Người Dùng
+cursor_rotation=Xoay con trỏ chuột khi đang kéo
+menu_cursor_size=Kích cỡ con trỏ trong menu
+show_menu_tips=Hiển thị gợi ý ở menu
+parallax=Hiệu ứng chiều sâu nền
+hold_to_confirm_activation_time=Thời gian giữ để xác nhận
+main_menu_header=Menu chính
+interface_voices=Giọng nói giao diện
+osu_music_theme=Nhạc nền của g0v0!
+intro_sequence=Đoạn mở đầu
+intro_random=Ngẫu nhiên
+background_source=Nguồn hình nền
+seasonal_backgrounds=Hình nền theo mùa
+song_select_header=Chọn bài
+right_mouse_scroll=Kéo chuột phải để cuộn nhanh
+show_converts=Hiển thị chuyển đổi
+show_converted_beatmaps=Hiện các beatmap đã được chuyển đổi
+stars_minimum=Hiển thị các beatmap từ
+stars_maximum=lên tới
+random_selection_algorithm=Thuật toán chọn ngẫu nhiên
+mod_select_hotkey_style=Kiểu phím tắt lựa chọn mod
+mod_select_text_search_starts_active=Tự động đặt con trỏ vào thanh tìm kiếm Mod
+no_limit=không giới hạn
+beatmap_with_storyboard=Beatmap (với storyboard / video)
+always_seasonal_backgrounds=Luôn luôn
+never_seasonal_backgrounds=Không bao giờ
+sometimes_seasonal_backgrounds=Thỉnh thoảng
+mods_sequential_hotkeys=Tuần tự
+mods_classic_hotkeys=Cổ điển
+never_repeat_random=Không bao giờ lặp lại
+true_random=Ngẫu nhiên hoàn toàn
+selected_mods=Mod đã chọn
+hold_for_menu=giữ để mở menu
+press_for_menu=nhấn để mở menu
+device=Thiết bị
+show_hidden=Hiện mục ẩn
+currently_online=Hiện đang trực tuyến
+user_search=Tìm kiếm người dùng
+
+[osu.Game.Resources.Localisation.Web.Accounts]
+notifications.title=Thông báo
+privacy.friends_only=chặn tin nhắn từ những người không có trong danh sách bạn bè của bạn
+privacy.friends_only_info=tùy chọn chặn này cũng chặn lời mời chơi nhiều người và yêu cầu đấu xếp hạng trong lazer
+
+[osu.Game.Resources.Localisation.Web.Artist]
+tracklist.length=độ dài
+
+[osu.Game.Resources.Localisation.Web.Authorization]
+require_login=Vui lòng đăng nhập để tiếp tục.
+comment.store.disabled=Bình luận bị tắt
+
+[osu.Game.Resources.Localisation.Web.Bbcode]
+bold=In đậm
+help=Trợ giúp
+image=Hình Ảnh
+italic=Nghiêng
+link=Liên kết
+list=Danh Sách
+
+[osu.Game.Resources.Localisation.Web.BeatmapDiscussions]
+index.form.beatmapset_status._=Tình trạng Beatmap
+
+[osu.Game.Resources.Localisation.Web.Beatmappacks]
+show.created_by=bởi {0}
+
+[osu.Game.Resources.Localisation.Web.Beatmaps]
+hype.required_text=Hype: {0}/{1}
+nominations.required_text=Trạng thái đề cử: {0}/{1}
+listing.search.prompt=nhập từ khóa...
+listing.search.not-found-quote=... không, chả có gì cả.
+listing.search.filters.extra=Thêm
+listing.search.filters.general=Chung
+listing.search.filters.genre=Thể Loại
+listing.search.filters.language=Ngôn Ngữ
+listing.search.filters.mode=Chế Độ
+listing.search.filters.nsfw=Nội dung không lành mạnh
+listing.search.filters.played=Đã chơi
+listing.search.filters.rank=Thứ Hạng Đạt Được
+listing.search.filters.status=Danh mục
+listing.search.sorting.title=Tiêu đề
+listing.search.sorting.artist=Nghệ sĩ
+listing.search.sorting.difficulty=Độ khó
+listing.search.sorting.favourites=Số yêu thích
+listing.search.sorting.updated=Ngày cập nhật
+listing.search.sorting.ranked=Ngày xếp hạng
+listing.search.sorting.rating=Đánh giá
+listing.search.sorting.plays=Lượt chơi
+listing.search.sorting.relevance=Mức độ liên quan
+listing.search.sorting.nominations=Số đề cử
+general.converts=Bao gồm beatmap được chuyển đổi
+general.featured_artists=Nghệ sĩ nổi bật
+general.follows=Mapper đã đăng ký
+general.recommended=Độ khó đề nghị
+general.spotlights=Beatmap tiêu điểm
+mode.any=Bất Kì
+status.any=Bất kì
+status.favourites=Yêu thích
+status.graveyard=Đắp mộ
+status.leaderboard=Có bảng xếp hạng
+status.loved=Được yêu mến
+status.mine=Map của tôi
+status.pending=Đang chờ
+status.wip=Chưa xong
+status.qualified=Đủ điều kiện
+status.ranked=Đã được xếp hạng
+genre.any=Bất kì
+genre.unspecified=Chưa Xác Định
+genre.video-game=Video Game
+genre.anime=Anime
+genre.rock=Rock
+genre.pop=Pop
+genre.other=Khác
+genre.novelty=Mới Lạ
+genre.hip-hop=Hip Hop
+genre.electronic=Điện Tử
+genre.metal=Metal
+genre.classical=Cổ điển
+genre.folk=Dân ca
+genre.jazz=Jazz
+language.any=Bất kì
+language.english=Tiếng Anh
+language.chinese=Tiếng Trung
+language.french=Tiếng Pháp
+language.german=Tiếng Đức
+language.italian=Tiếng Ý
+language.japanese=Tiếng Nhật
+language.korean=Tiếng Hàn
+language.spanish=Tiếng Tây Ban Nha
+language.swedish=Tiếng Thụy Điển
+language.russian=Tiếng Nga
+language.polish=Tiếng Ba Lan
+language.instrumental=Nhạc Cụ
+language.other=Khác
+language.unspecified=Không xác định
+nsfw.exclude=Ẩn
+nsfw.include=Hiển thị
+played.any=Bất kì
+played.played=Đã chơi
+played.unplayed=Chưa Chơi
+extra.video=Có Video
+extra.storyboard=Có Storyboard
+rank.xh=Silver SS
+rank.sh=Silver S
+panel.playcount=Số lượt chơi: {0}
+panel.favourites=Yêu thích: {0}
+variant.mania.4k=4K
+variant.mania.7k=7K
+
+[osu.Game.Resources.Localisation.Web.Beatmapsets]
+availability.disabled=Hiện tại beatmap này không có sẵn để tải xuống.
+availability.parts-removed=Một phần của beatmap này đã bị xóa bỏ theo yêu cầu của người tạo lập hoặc bên người có quyền bên thứ ba.
+availability.more-info=Nhấp vào đây để biết thêm thông tin.
+download.limit_exceeded=Chậm lại, chơi nhiều hơn.
+featured_artist_badge.label=Nghệ sĩ nổi bật
+panel.download.all=tải xuống
+panel.download.video=tải xuống cùng video
+panel.download.no_video=tải xuống không video
+nsfw_badge.label=Không lành mạnh
+show.details.by_artist=bởi {0}
+show.details.favourite=yêu thích beatmapset này
+show.details.favourite_login=đăng nhập để yêu thích beatmap này
+show.details.mapped_by=được tạo bởi {0}
+show.details.unfavourite=bỏ yêu thích beatmapset này
+show.details.download._=Tải xuống
+show.details.download.no-video=không Video
+show.details.download.video=cùng Video
+show.info.description=Mô Tả
+show.info.genre=Thể loại
+show.info.language=Ngôn ngữ
+show.info.mapper_tags=Thẻ do người tạo thêm
+show.info.nominators=Người đề cử
+show.info.points-of-failure=Tỉ Lệ Thất Bại
+show.info.source=Nguồn
+show.info.storyboard=Beatmap này chứa storyboard
+show.info.success-rate=Tỉ Lệ Thành Công
+show.info.user_tags=Thẻ do người dùng thêm
+show.info.video=Beatmap này chứa video
+show.scoreboard.country=Hạng Quốc Gia
+show.scoreboard.friend=Hạng Bạn Bè
+show.scoreboard.global=Hạng Toàn Cầu
+show.scoreboard.team=Xếp hạng đội
+show.scoreboard.headers.accuracy=Độ chính xác
+show.scoreboard.headers.combo=Combo Tối Đa
+show.scoreboard.headers.mods=Mods
+show.scoreboard.headers.player=Người Chơi
+show.scoreboard.headers.rank=Xếp Hạng
+show.scoreboard.headers.score=Số điểm
+show.scoreboard.headers.score_total=Tổng điểm
+show.scoreboard.headers.time=Thời gian
+show.scoreboard.no_scores.country=Chưa có ai từ quốc gia của bạn lập điểm số tại beatmap này!
+show.scoreboard.no_scores.friend=Chưa có bạn bè nào của bạn lập điểm số tại beatmap này!
+show.scoreboard.no_scores.global=Chưa có điểm số. Hãy thử lập một vài điểm số xem?
+show.scoreboard.no_scores.team=Chưa có ai từ đội của bạn lập điểm số tại beatmap này!
+show.stats.cs=Cỡ nốt tròn
+show.stats.cs-mania=Số Phím
+show.stats.drain=Độ giảm máu
+show.stats.accuracy=Độ Chính Xác
+show.stats.ar=Tốc Độ Tiếp Cận
+show.stats.stars=Độ Khó
+show.stats.total_length=Độ dài (Độ dài có tương tác: {0})
+show.stats.bpm=BPM
+show.stats.count_circles=Số nốt tròn
+show.stats.count_sliders=Số nốt trượt
+show.stats.offset=Offset trực tuyến: {0}
+show.stats.user-rating=Đánh Giá
+show.stats.rating-spread=Phân Loại Đánh Giá
+show.stats.nominations=Đề cử
+show.stats.playcount=Đã chơi
+show.stats.favourites=Mục ưa thích
+show.stats.no_favourites=Hiện chưa có mục yêu thích
+show.status.ranked=Đã được xếp hạng
+show.status.approved=Được Chấp Nhận
+show.status.loved=Được yêu thích
+show.status.qualified=Đủ điều kiện
+show.status.wip=WIP
+show.status.pending=Đang Chờ
+show.status.graveyard=Đắp mộ
+spotlight_badge.label=Tiêu điểm
+
+[osu.Game.Resources.Localisation.Web.Chat]
+talking_in=đang trò chuyện ở {0}
+talking_with=đang trò chuyện với {0}
+title_compact=tin nhắn
+channels.list.title.announce=Thông báo
+channels.list.title.pm=Tin nhắn trực tiếp
+channels.list.title.public=Kênh
+channels.list.title.team=Đội
+input.placeholder=soạn tin nhắn...
+
+[osu.Game.Resources.Localisation.Web.Comments]
+deleted=đã xóa
+deleted_count={0} bình luận đã bị xóa|{0} bình luận đã bị xóa
+pinned=đã ghim
+empty=Chưa có bình luận nào.
+load_replies=hiển thị những trả lời
+replies_count={0} trả lời|{0} trả lời
+title=Bình luận
+guest_button.new=Đăng nhập để bình luận
+guest_button.reply=Đăng nhập để trả lời
+placeholder.new=Nhập bình luận mới tại đây
+placeholder.reply=Nhập phản hồi của bạn tại đây
+
+[osu.Game.Resources.Localisation.Web.Common]
+saved=Đã lưu
+array_and.words_connector=,\u0020
+array_and.two_words_connector=\u0020và\u0020
+array_and.last_word_connector=, và\u0020
+buttons.back_to_previous=Trở về vị trí trước
+buttons.back_to_top=Quay lại đầu trang
+buttons.cancel=Hủy
+buttons.clear=Xóa\n
+buttons.delete=Xóa
+buttons.edit=Chỉnh sửa
+buttons.post=Đăng
+buttons.reply=Trả lời
+buttons.see_more=xem thêm
+buttons.show_deleted=Hiển thị bình luận đã xóa
+buttons.show_more=hiển thị thêm
+count.hours={0} giờ|{0} giờ
+count.minutes={0} phút|{0} phút
+device.keyboard=Bàn Phím
+device.mouse=Chuột
+device.tablet=Tablet
+device.touch=Cảm Ứng
+input.search=tìm kiếm...
+pagination.previous=trước
+pagination.next=sau
+time.days_ago={0} ngày trước|{0} ngày trước
+time.now=bây giờ
+
+[osu.Game.Resources.Localisation.Web.Errors]
+unknown=Đã xảy ra lỗi không xác định.
+
+[osu.Game.Resources.Localisation.Web.Events]
+empty=Người dùng này chưa làm gì nổi bật gần đây!
+
+[osu.Game.Resources.Localisation.Web.Follows]
+mapping.followers=người theo dõi mapping
+
+[osu.Game.Resources.Localisation.Web.Forum]
+subforums=Diễn đàn phụ
+
+[osu.Game.Resources.Localisation.Web.Friends]
+title_compact=bạn bè
+buttons.add=thêm bạn
+buttons.disabled=bạn bè
+buttons.remove=xóa bạn
+
+[osu.Game.Resources.Localisation.Web.GroupHistory]
+view=Xem lịch sử nhóm
+
+[osu.Game.Resources.Localisation.Web.Home]
+search.placeholder=nhập để tìm kiếm
+user.beatmaps.new=Beatmap Được Xếp Hạng Mới
+user.beatmaps.popular=Beatmaps Phổ Biến
+
+[osu.Game.Resources.Localisation.Web.Layout]
+header.beatmapsets.show=thông tin
+header.changelog.index=danh sách
+header.help.index=mục lục
+header.users.modding=modding
+header.users.show=thông tin
+popup_login.login.forgot=Quên mật khẩu
+
+[osu.Game.Resources.Localisation.Web.LegacyApiKey]
+new=Khoá mới cho API cũ
+
+[osu.Game.Resources.Localisation.Web.LegacyIrcKey]
+new=Mật khẩu IRC mới
+
+[osu.Game.Resources.Localisation.Web.Matches]
+match.score.stats.combo=Combo
+match.team_types.head_to_head=Đối đầu
+match.team_types.team_versus=Đội VS
+
+[osu.Game.Resources.Localisation.Web.ModelValidation]
+invalid={0} đã chọn không hợp lệ.
+user.attributes.user_email=Địa chỉ email
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Fulfillments]
+supporter_tag.insufficient_paid=Khoản ủng hộ ít hơn điều kiện yêu cầu để nhận thẻ supporter ({0} > {1})
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Store.Product]
+insufficient_stock=Không còn hàng cho sản phẩm này!
+must_separate=Mục này phải được thanh toán tách biệt khỏi các mục khác
+not_available=Sản phẩm này không có sẵn.
+too_many=Bạn chỉ có thể đặt mua {0} sản phẩm này với mỗi đơn đặt hàng.
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Token]
+invalid_scope.all_scope_no_client_credentials=* Không thể sử dụng với Client Credentials
+invalid_scope.all_scope_no_mix=* Không hợp lệ khi dùng chung với các scope khác
+invalid_scope.client_missing_owner=Client thiếu chủ sở hữu.
+invalid_scope.client_unauthorized=Client không được cấp quyền.
+invalid_scope.delegate_bot_only=Delegation với Client Credentials chỉ khả dụng cho bot.
+invalid_scope.client_credentials_only=Scope này chỉ hợp lệ với token client_credentials.
+invalid_scope.delegate_invalid_combination=Không hỗ trợ Delegation cho cách kết hợp scope này.
+invalid_scope.delegate_required=cần có scope delegate.
+invalid_scope.empty=Token không có scope là không hợp lệ.
+invalid_scope.bot_only=Chỉ bot hoặc client do bạn sở hữu mới dùng được scope này.
+
+[osu.Game.Resources.Localisation.Web.News]
+index.title.info=trang nhất
+
+[osu.Game.Resources.Localisation.Web.Notifications]
+delete=Xóa {0}
+loading=Đang tải thông báo chưa đọc...
+item.channel.channel._=Tin nhắn mới
+
+[osu.Game.Resources.Localisation.Web.Oauth]
+cancel=Hủy
+
+[osu.Game.Resources.Localisation.Web.PageTitle]
+main.beatmapsets_controller.index=danh sách beatmap
+main.beatmapsets_controller.show=thông tin beatmap
+main.changelog_controller._=nhật ký thay đổi
+main.home_controller.index=tổng quan
+main.news_controller._=tin tức
+main.ranking_controller._=xếp hạng
+main.users_controller._=thông tin người chơi
+main.wiki_controller._=wiki
+
+[osu.Game.Resources.Localisation.Web.Paypal.Errors]
+instrument_declined=Paypal từ chối phương thức thanh toán này.
+invalid_resource_id=Không tìm thấy thông tin thanh toán nào.
+invalid_token=Đã có sự cố khi hoàn thành giao dịch của bạn.\u0020
+old_format=Liên kết thanh toán đã hết hạn, xin vui lòng thử lại sau.
+resource_not_found=Không tìm thấy thông tin thanh toán.
+unknown=Thanh toán đã bị từ chối, nhưng chúng tôi không chắc tại sao.
+
+[osu.Game.Resources.Localisation.Web.Rankings]
+filter.title=Hiển thị
+kudosu.total=Đã nhận
+kudosu.available=Đang có
+kudosu.used=Đã dùng
+matchmaking.plays=Lượt chơi
+matchmaking.rating=Đánh giá
+matchmaking.wins=Số lần thắng
+type.country=quốc gia
+type.kudosu=kudosu
+type.playlists=danh sách phát
+spotlight.end_date=Ngày kết thúc
+spotlight.map_count=Số lần chơi
+spotlight.participants=Người tham gia
+spotlight.start_date=Ngày bắt đầu
+stat.accuracy=Độ chính xác
+stat.active_users=Số người đang hoạt động
+stat.play_count=Số lần chơi
+stat.performance=Thành tích
+stat.total_score=Tổng số điểm
+stat.ranked_score=Điểm được xếp hạng
+stat.average_score=Điểm trung bình
+stat.average_performance=Thành tích trung bình
+
+[osu.Game.Resources.Localisation.Web.Report]
+comment.button=Báo cáo
+comment.title=Báo cáo bình luận của {0}?
+user.button=Báo cáo
+user.title=Báo cáo {0}?
+
+[osu.Game.Resources.Localisation.Web.Scores]
+show.player.by=Chơi bởi
+status.non_best=Chỉ điểm cá nhân tốt nhất thưởng pp
+status.no_pp=không được thưởng pp cho điểm cá nhân này
+status.processing=Điểm vẫn đang được tính toán và sẽ được hiển thị sớm
+
+[osu.Game.Resources.Localisation.Web.Sort]
+_=Sắp xếp theo
+all=Tất cả
+friends=Bạn bè
+last_visit=Hoạt động gần nhất
+new=Gần đây
+old=Cũ
+rank=Xếp hạng
+top=Hàng đầu
+username=Tên người chơi
+
+[osu.Game.Resources.Localisation.Web.UserVerification]
+box.info.check_spam=Hãy kiểm tra thư mục thư rác nếu bạn không thể tìm thấy email.
+box.info.recover_link=quy trình khôi phục email tại đây
+box.info.reissue_link=yêu cầu mã mới
+box.info.logout_link=đăng xuất
+box_totp.heading=Vui lòng nhập mã từ ứng dụng xác thực của bạn.
+
+[osu.Game.Resources.Localisation.Web.Users]
+blocks.button.block=Chặn
+blocks.button.unblock=Bỏ chặn
+card.send_message=Gửi tin nhắn
+login.button=Đăng nhập
+login.password=Mật khẩu
+login.username=Tên tài khoản
+report.button_text=Báo cáo
+report.comments=Bình luận
+report.placeholder=Vui lòng cung cấp bất kỳ thông tin nào bạn cho rằng có thể hữu ích.
+report.reason=Lý do
+report.thanks=Cảm ơn bạn đã báo cáo!
+report.actions.send=Gửi Báo Cáo
+report.options.cheating=Gian lận
+report.options.inappropriate_chat=Hành vi trò chuyện không phù hợp
+report.options.insults=Xúc phạm tôi / những người khác
+report.options.multiple_accounts=Sử dụng nhiều tài khoản
+report.options.nonsense=Phi lý
+report.options.other=Khác (nhập dưới đây)
+report.options.spam=Spam
+report.options.unwanted_content=Nội dung không phù hợp
+show.first_members=Tại đây từ thuở xa xưa
+show.lastvisit_online=Hiện đang trực tuyến
+show.previous_usernames=từng được biết đến là
+show.cover.to_0=Ẩn ảnh bìa
+show.cover.to_1=Hiện ảnh bìa
+show.daily_challenge.daily_streak_best=Chuỗi Hằng Ngày Cao Nhất
+show.daily_challenge.daily_streak_current=Chuỗi Hằng Ngày Hiện Tại
+show.daily_challenge.playcount=Tổng Số Lần Tham Gia
+show.daily_challenge.title=Thử thách\\nHằng ngày
+show.daily_challenge.top_10p_placements=10% vị trí hàng đầu
+show.daily_challenge.top_50p_placements=50% vị trí hàng đầu
+show.daily_challenge.weekly_streak_best=Chuỗi Hằng Tuần Cao Nhất
+show.daily_challenge.weekly_streak_current=Chuỗi Hằng Tuần Hiện Tại
+show.edit.default_playmode.is_default_tooltip=chế độ chơi mặc định
+show.extra.unranked=Không chơi gần đây
+show.extra.beatmaps.title=Beatmap
+show.extra.beatmaps.favourite.title=Beatmap Yêu Thích
+show.extra.beatmaps.graveyard.title=Graveyarded Beatmaps
+show.extra.beatmaps.guest.title=Beatmap Khách Mời
+show.extra.beatmaps.loved.title=Beatmap Loved
+show.extra.beatmaps.nominated.title=Beatmap Được Xếp Hạng Đã Đề Cử
+show.extra.beatmaps.pending.title=Beatmap Đang Chờ
+show.extra.beatmaps.ranked.title=Beatmap Được Xếp Hạng
+show.extra.historical.title=Lịch Sử
+show.extra.historical.monthly_playcounts.title=Lịch Sử Chơi
+show.extra.historical.monthly_playcounts.count_label=Lượt Chơi
+show.extra.historical.most_played.count=số lần chơi
+show.extra.historical.most_played.title=Beatmap được chơi nhiều nhất
+show.extra.historical.recent_plays.title=Lần Chơi Gần Đây (24h)
+show.extra.historical.replays_watched_counts.title=Lịch Sử Replay Được Xem
+show.extra.historical.replays_watched_counts.count_label=Replay Đã Xem
+show.extra.kudosu.title=Kudosu!
+show.extra.kudosu.total=Tông Số Kudosu Nhận Được
+show.extra.kudosu.entry.empty=Người dùng này chưa nhận kudosu nào!
+show.extra.me.title=tôi!
+show.extra.medals.title=Huy Chương
+show.extra.recent_activity.title=Gần Đây
+show.extra.top_ranks.not_ranked=Chỉ có beatmap được xếp hạng mới có pp
+show.extra.top_ranks.pp_weight=trọng số {0}
+show.extra.top_ranks.title=Xếp Hạng
+show.extra.top_ranks.best.title=Thành tích tốt nhất
+show.extra.top_ranks.first.title=Xếp Hạng Nhất
+show.extra.top_ranks.pinned.title=Điểm Được Ghim
+show.matchmaking.title=Chơi nhanh
+show.rank.country_simple=Hạng Quốc Gia
+show.rank.global_simple=Hạng Toàn Cầu
+show.rank.highest=Hạng cao nhất: {0} vào {1}
+show.score_processing.title=Thuật toán tính Độ Khó / PP {0}.
+show.score_processing.title_link=đang được triển khai
+show.score_processing.message=Điểm số gần đây có thể chưa được cập nhật ngay lập tức trên trang cá nhân của người dùng.
+show.season_stats.division_top_percentage=Top {0}
+show.season_stats.label=Tiêu điểm
+show.season_stats.total_score=Tổng điểm
+show.solo.title=Chơi Đơn
+show.stats.hit_accuracy=Độ chính xác
+show.stats.hits_per_play=Số lần bấm mỗi khi chơi
+show.stats.level=Level {0}
+show.stats.level_progress=tiến trình lên cấp tiếp theo
+show.stats.maximum_combo=Combo Cao Nhất
+show.stats.medals=Huy Chương
+show.stats.play_count=Số lần chơi
+show.stats.play_time=Tổng Thời Gian Chơi
+show.stats.ranked_score=Điểm Được Xếp Hạng
+show.stats.replays_watched_by_others=Replay Được Xem
+show.stats.total_hits=Tổng Lần Bấm
+show.stats.total_score=Tổng Điểm
+status.all=Tất cả
+status.online=Trực Tuyến
+status.offline=Ngoại Tuyến
+view_mode.brick=Xem kiểu gạch
+view_mode.card=Xem kiểu thẻ
+view_mode.list=Xem kiểu danh sách
+
+[osu.Game.Resources.Localisation.Web.Wiki]
+show.fallback_translation=Trang được yêu cầu hiện chưa được dịch sang ngôn ngữ đã chọn ({0}). Đang hiển thị phiên bản tiếng Anh.
+show.incomplete_or_outdated=Nội dung trên trang này chưa hoàn chỉnh hoặc đã cũ. Nếu bạn có thể giúp, vui lòng cân nhắc cập nhật bài viết này!
+show.needs_cleanup_or_rewrite=Trang này không đáp ứng được tiêu chuẩn của g0v0! wiki và cần được chỉnh sửa hoặc viết lại. Nếu bạn có thể giúp, vui lòng cân nhắc cập nhật bài viết này!
+show.stub=Bài viết này chưa hoàn chỉnh và đang đợi ai đó mở rộng nó.
+show.toc=Nội dung
+show.edit.link=Hiển thị trên GitHub
+show.translation.outdated=Trang này chứa bản dịch cũ của nội dung gốc. Hãy xem {0} để có thông tin chính xác nhất (và hãy xem xét việc cập nhật bản dịch nếu bạn có thể)!
+show.translation.default=Phiên bản tiếng Anh
+
+[osu.Game.Resources.Localisation.WindowsAssociationManager]
+osu_beatmap=Beatmap g0v0!
+osu_replay=g0v0! Replay
+osu_skin=g0v0! Skin
+osu_protocol=g0v0!
+osu_multiplayer=g0v0! Nhiều người chơi

@@ -1,0 +1,1896 @@
+# es. Keys must exist in en.lang; the English text lives in the code.
+
+[osu.Game.Resources.Localisation.AccountCreation]
+new_player_registration=Registro de un nuevo usuario
+lets_get_you_started=Vamos a empezar
+lets_create_an_account=¡Vamos a crear una cuenta!
+multi_account_warning_help=¡Ayuda, no puedo acceder a mi cuenta!
+multi_account_warning_accept=Entiendo. Esta cuenta no es para mí.
+username_description=Esta será tu presencia pública. Sin blasfemias, sin suplantación. ¡Evita exponer tus propios datos personales también!
+email_description_1=Se usará para las notificaciones, la verificación de la cuenta y en el caso de que olvides tu contraseña. Sin correos basura, nunca.
+email_description_2=\u0020¡Asegúrate de hacerlo bien!
+
+[osu.Game.Resources.Localisation.AudioSettings]
+audio_section_header=Sonido
+audio_devices_header=Dispositivos
+volume_header=Volumen
+output_device=Dispositivo de salida
+positional_hitsound_audio_level=Separación estéreo de los hitsounds
+master_volume=General
+master_volume_inactive=General (ventana inactiva)
+effect_volume=Efectos
+music_volume=Música
+offset_header=Ajuste de compensación
+audio_offset=Compensación de sonido
+suggested_offset_note=¡Juega algunos mapas para recibir una compensación sugerida!
+suggested_offset_correct=Según tus últimas {0} jugadas, ¡tu compensación es correcta!
+suggested_offset_value_received=Según las últimas {0} jugadas, la compensación sugerida es {1} ms.
+apply_suggested_offset=Aplicar la compensación sugerida
+offset_wizard=Asistente de compensación
+adjust_beatmap_offset_automatically=Ajustar compensación del mapa automáticamente
+adjust_beatmap_offset_automatically_tooltip=Si se activa, la compensación sugerida de la última jugada de un mapa se aplica automáticamente.
+legacy_audio_label=Usar modo de audio heredado
+legacy_audio_tooltip=Usa esta opción si tienes problemas con el audio. Ten en cuenta que la latencia del audio será mayor cuando esta opción esté activada.
+
+[osu.Game.Resources.Localisation.BeatmapCarouselFilterGrouping]
+never_played=Nunca
+other_symbols=Otro
+today=Hoy
+yesterday=Ayer
+last_week=La semana pasada
+last_month=El mes pasado
+months_ago=Hace {0} mes|Hace {0} meses
+over_months_ago=Hace más de {0} mes|Hace más de {0} meses
+unranked=No clasificado
+under_bpm=Menos de {0} BPM
+range_bpm={0} - {1} BPM
+over_bpm=Más de {0} BPM
+below_stars=Menos de {0} estrella|Menos de {0} estrellas
+stars={0} estrella|{0} estrellas
+over_stars=Más de {0} estrella|Más de {0} estrellas
+minutes_or_less={0} minuto o menos|{0} minutos o menos
+over_minutes=Más de {0} minuto|Más de {0} minutos
+unsourced=Sin fuente
+not_in_collection=No forma parte de ninguna colección
+my_maps=Mis mapas
+unplayed=No jugado
+favourites=Favoritos
+
+[osu.Game.Resources.Localisation.BeatmapLeaderboardWedge]
+scope=Clasificación
+local=Local
+global=Global
+country=Nacional
+friend=Amigos
+team=Equipo
+sort=Ordenar
+score=Puntuación
+accuracy=Precisión
+max_combo=Combo máximo
+misses=Fallos
+date=Fecha
+personal_best=Mejor puntuación personal
+personal_best_with_position=Mejor puntuación personal (#{0:N0} de {1:N0})
+
+[osu.Game.Resources.Localisation.BeatmapOffsetControl]
+beatmap_offset=Compensación del mapa
+previous_play=Jugada anterior:
+previous_play_too_short_to_use_for_calibration=La jugada anterior es demasiado corta para usarla para la calibración
+calibrate_using_last_play=Calibrar usando la última jugada
+hit_objects_appear_later=(los objetos aparecen más tarde)
+hit_objects_appear_earlier=(los objetos aparecen antes)
+beatmap_offset_was_adjusted_to=La compensación del mapa se ajustó a {0} ms.
+
+[osu.Game.Resources.Localisation.BeatmapOverlayStrings]
+understood=Entiendo
+
+[osu.Game.Resources.Localisation.BeatmapStatisticStrings]
+circles=Círculos
+sliders=Sliders
+spinners=Spinners
+hits=Golpes
+drumrolls=Redobles
+swells=Swells
+fruits=Frutas
+juice_streams=Corrientes de jugo
+banana_showers=Lluvia de plátanos
+notes=Notas
+hold_notes=Notas largas
+
+[osu.Game.Resources.Localisation.BeatmapSubmission]
+beatmap_submission_title=Envío de mapas
+beatmap_submission_description=¡Comparte tu mapa con el mundo!
+content_permissions=Permisos del contenido
+content_permissions_acknowledgement=Entiendo
+frequently_asked_questions=Preguntas frecuentes
+submission_settings=Configuración del envío
+confirm_submission=¡Enviar mapa!
+exporting=Exportando mapa para compatibilidad...
+preparing=Preparando para subir...
+uploading=Subiendo el contenido del mapa...
+finishing=Finalizando...
+content_permissions_disclaimer=Antes de continuar, te pedimos que compruebes si el contenido que estás subiendo ha sido autorizado para su subida. Ten en cuenta que eres responsable del contenido que subes a la plataforma y que, en caso de duda, debes pedir permiso a los creadores antes de subirlo.
+check_content_usage_guidelines=Consulta las pautas de uso de contenido para obtener más información
+beatmap_ranking_criteria=Criterios de clasificación de los mapas
+beatmap_ranking_criteria_description=¿No estás seguro de cumplir las pautas? ¡Consulta la lista y acelera el proceso de clasificación!
+submission_process=Proceso de envío
+submission_process_description=¿No estás seguro del proceso de envío? ¡Consulta el artículo de la wiki!
+mapping_help_forum=Foro de ayuda sobre la creación de mapas
+mapping_help_forum_description=¿Tienes algunas preguntas sobre el mapping y los envíos? ¡Pregúntalas en los foros!
+modding_queues_forum=Foro de las colas de modding
+modding_queues_forum_description=¿Tienes problemas para conseguir opiniones? ¡No dudes en pedirlas en las colas de mods!
+beatmap_submission_target_caption=¿Dónde te gustaría publicar tu mapa?
+beatmap_submission_target_wip=Trabajo en progreso / Ayuda (incompleto, no está listo para ser clasificado)
+beatmap_submission_target_pending=Pendiente (completo, está listo para ser clasificado)
+notify_for_discussion_replies=Recibir notificaciones de las respuestas de las discusiones
+load_in_browser_after_submission=Abrir el navegador después del envío
+legacy_export_disclaimer=Nota: Para que los usuarios de todas las versiones de g0v0! puedan disfrutar de tu mapa, se exportará en un formato compatible con versiones anteriores. Si bien hemos hecho todo lo posible para garantizar que este proceso mantenga el mapa jugable en su forma prevista, es posible que se pierdan algunos datos relacionados con funciones que las versiones anteriores de g0v0! no soportan.
+empty_beatmaps_cannot_be_submitted=No se pueden enviar mapas vacíos.
+update_beatmap=¡Actualizar mapa!
+upload_new_beatmap=¡Subir NUEVO mapa!
+
+[osu.Game.Resources.Localisation.BindingSettings]
+shortcut_and_gameplay_bindings=Atajos del teclado y teclas de juego
+configure=Configurar
+change_bindings_button=Cambia los atajos de teclado globales y teclas de juego
+
+[osu.Game.Resources.Localisation.BreakInfo]
+current_progress_title=Progreso actual
+show_info_grade=Grado
+
+[osu.Game.Resources.Localisation.ButtonSystem]
+solo=solo
+multi=multi
+playlists=listas de juego
+play=jugar
+edit=editar
+browse=explorar
+settings=configuración
+back=atrás
+exit=salir
+daily_challenge=desafío diario
+lounge=salas
+quick_play=partida rápida
+ranked_play=partidas clasificatorias
+mobile_disclaimer_header=¡Unas palabras importantes de nuestro equipo de desarrollo!
+mobile_disclaimer_body=Si bien hemos lanzado g0v0! en plataformas móviles para maximizar el número de personas que puedan disfrutar del juego, nuestra atención sigue centrada en la versión para PC.\n\nTu experiencia no será perfecta, e incluso puede parecer inferior a la de los juegos creados para móviles.\n\n¡Te pedimos que tengas paciencia con nosotros mientras seguimos mejorando el juego para ti!
+mobile_disclaimer_ok_button=Entendido
+
+[osu.Game.Resources.Localisation.Catch.Action]
+move_left=Mover a la izquierda
+move_right=Mover a la derecha
+dash=Activar dash
+
+[osu.Game.Resources.Localisation.Catch.CatchEditor]
+fruit_tool=Fruta
+juice_stream_tool=Corriente de jugo
+banana_shower_tool=Lluvia de plátanos
+
+[osu.Game.Resources.Localisation.Catch.CatchRuleset]
+circle_size_description=Influye en el tamaño de las frutas.
+fruit_radius=Radio de las frutas
+approach_rate_description=Influye en la rapidez con la que aparecen las primeras frutas en la pantalla.
+fade_in_time=Tiempo de aparición en pantalla
+
+[osu.Game.Resources.Localisation.Chat]
+header_title=chat
+header_description=unirse a la discusión en tiempo real
+mention_user=Mencionar
+in_game_input_placeholder=presiona {0} para chatear...
+report_confirmation=Los moderadores del chat han sido alertados. Gracias por tu ayuda.
+report_confirmation_pm=Los moderadores del chat han sido alertados. Has reportado un mensaje privado, por lo que no podrán ver el historial como medida para proteger tu privacidad. Asegúrate de incluir tantos detalles como puedas.\nPuedes enviar un segundo reporte con más detalles si es necesario, o ponerte en contacto con g0v0! si un usuario está siendo extremadamente ofensivo.\nTambién puedes bloquear a un usuario mediante el botón «Bloquear» de su perfil de usuario, o haciendo clic con el botón derecho del ratón sobre su nombre en el chat y seleccionar «Bloquear».
+
+[osu.Game.Resources.Localisation.Collections]
+manage_collections_title=Gestor de colecciones
+collection=Colección
+all_beatmaps=Todos los mapas
+manage_collections=Gestionar colecciones...
+create_new=Crear una nueva colección
+remove_selected_beatmap=Quitar el mapa seleccionado
+add_selected_beatmap=Añadir el mapa seleccionado
+
+[osu.Game.Resources.Localisation.Common]
+back=Atrás
+next=Siguiente
+finish=Finalizar
+enabled=Activado
+disabled=Desactivado
+default=Predeterminado
+rename=Renombrar
+export=Exportar
+width=Ancho
+height=Altura
+download=Descargar
+downloading=Descargando...
+importing=Importando...
+deselect_all=Deseleccionar todo
+select_all=Seleccionar todo
+beatmaps=Mapas
+scores=Puntuaciones
+skins=Skins
+collections=Colecciones
+mod_presets=Preajustes de mods
+name=Nombre
+description=Descripción
+menu_bar_file=Archivo
+menu_bar_edit=Editar
+menu_bar_view=Ver
+undo=Deshacer
+redo=Rehacer
+cut=Cortar
+copy=Copiar
+paste=Pegar
+clone=Duplicar
+exit=Salir
+caps_lock=Bloqueo de mayúsculas
+caps_lock_is_active=Bloq Mayús está activado
+revert_to_default=Volver a la opción por defecto
+general=General
+open_link=Abrir
+copy_link=Copiar enlace
+manage=Gestionar...
+details=Detalles...
+mapper=Mapper
+delete_with_confrmation=Eliminar...
+go_to_beatmap=Ir al mapa
+view_in_browser=Ver en el navegador
+create_copy=Crear copia
+items_count={0} elemento|{0} elementos
+beatmaps_count={0} mapa|{0} mapas
+
+[osu.Game.Resources.Localisation.ContextMenu]
+view_profile=Ver perfil
+view_beatmap=Ver mapa
+invite_player=Invitar jugador
+spectate_player=Observar
+duel_player=Retar a un duelo
+confirm_block_user=¿Estás seguro de que quieres bloquear a {0}?
+confirm_unblock_user=¿Estás seguro de que quieres desbloquear a {0}?
+
+[osu.Game.Resources.Localisation.DailyChallenge]
+todays_daily_challenge_has_concluded=El desafío diario de hoy ha finalizado. ¡Gracias por jugar!\n\nEl desafío de mañana está siendo preparado y aparecerá pronto.
+todays_daily_challenge_is_now=¡El desafío diario de hoy ya está disponible! Haz clic aquí para jugar.
+todays_challenge=Desafío de hoy
+difficulty_info=Dificultad: {0}
+section_time_remaining=Tiempo restante
+section_score_breakdown=Desglose de las puntuaciones
+section_total_passes=Número total de pasadas
+section_cumulative_score=Puntuación total acumulada
+section_events=Eventos
+you=Tú
+score_breakdown_bar_tooltip={0:N0} pasadas en el rango de {1:N0} - {2:N0}
+
+[osu.Game.Resources.Localisation.DailyChallengeStatsDisplay]
+unit_day={0}d
+unit_week={0}w
+
+[osu.Game.Resources.Localisation.DebugSettings]
+import_files=Importar archivos
+import_selected_file=Importar archivo seleccionado
+import_all_files_from_directory=Importar todos los archivos del directorio
+import_all_files_from_directory_tooltip=Importa todos los archivos de g0v0! del directorio seleccionado
+select_file=Selecciona un archivo
+run_latency_certifier=Ejecutar el certificador de latencia
+
+[osu.Game.Resources.Localisation.DefaultRankDisplay]
+play_samples_on_rank_change=Reproducir sonidos al cambiar de grado
+
+[osu.Game.Resources.Localisation.DeleteConfirmationContent]
+beatmaps=¿Estás seguro de que quieres borrar todos los mapas?
+beatmap_videos=¿Estás seguro de que quieres borrar todos los vídeos de los mapas? ¡Esto no se puede deshacer!
+offsets=¿Estás seguro de que quieres restablecer la compensación local de todos los mapas? ¡Esto no se puede deshacer!
+skins=¿Estás seguro de que quieres borrar todas las skins? ¡Esto no se puede deshacer!
+collections=¿Estás seguro de que quieres eliminar todas las colecciones? ¡Esto no se puede deshacer!
+scores=¿Estás seguro de que quieres borrar todas las puntuaciones? ¡Esto no se puede deshacer!
+mod_presets=¿Estás seguro de que quieres borrar todos los preajustes de mods?
+
+[osu.Game.Resources.Localisation.Dialog]
+header_text=Advertencia
+deletion_header_text=Estás seguro de que quieres borrar lo siguiente:
+confirm=Sí. Hazlo.
+cancel=¡No! Abortar misión
+stable_directory_location_header_text=No se ha podido localizar automáticamente una instalación de stable.
+stable_directory_location_body_text=No se ha podido localizar una instalación existente. Si sabes dónde se encuentra, puedes ayudar a localizarla.
+stable_directory_location_ok_button=¡Claro! ¡Sé dónde está!
+stable_directory_location_cancel_button=En realidad, no tengo instalado stable...
+beatmap_clear_scores_body_text=Todas las puntuaciones locales en {0}
+close_playlist_header_text=Estás seguro de que quieres cerrar la siguiente lista de juego:
+confirm_abort_match_header_text=¿Estás seguro de que quieres abortar la partida?
+confirm_exit_header_text=¿Estás seguro de que quieres salir de g0v0!?
+confirm_exit_body_text=Última oportunidad, no hay vuelta atrás
+confirm_exit_body_text_ongoing_operations=En este momento hay algunas operaciones en segundo plano que se interrumpirán si continúas:\n\n{0}
+confirm_exit_body_text_other_ongoing_operations=En este momento hay algunas operaciones en segundo plano que se interrumpirán si continúas:\n\n{0}\n\ny {1} operaciones más.
+confirm_exit_ok_button=¡Quiero salir!
+confirm_exit_cancel_button=Solo un poco más...
+confirm_discard_changes_header_text=¿Estás seguro de que quieres volver?
+confirm_discard_changes_body_text=Esto descartará cualquier cambio que no se haya guardado
+confirm_discard_changes_cancel_button=No, no era mi intención
+external_link_body_text=¿Estás seguro de que quieres abrir el siguiente enlace en un navegador web?\n\n{0}
+external_link_ok_button=Abrir en el navegador
+delete_comment_body_text=¿Estás seguro de que quieres eliminar tu comentario?
+confirm_exit_multiplayer_match_body_text=¿Estás seguro de que quieres salir de esta partida multijugador?
+
+[osu.Game.Resources.Localisation.DrawableRoomPlaylistItem]
+completed_tooltip=Has completado este mapa
+
+[osu.Game.Resources.Localisation.Editor]
+beatmap_editor=Editor de mapas
+waveform_opacity=Opacidad de la forma de onda
+show_storyboard=Mostrar storyboard
+show_hit_markers=Mostrar marcadores de golpe
+auto_seek_on_placement=Buscar automáticamente después de colocar objetos
+timing=Temporización
+set_preview_point_to_current=Establecer el punto de previsualización al tiempo actual
+snap_all_notes_to_current_snap_divisor=Ajustar todas las notas al divisor de ritmo actual
+adjust_existing_objects_on_timing_changes=Mover los objetos ya colocados al cambiar la temporización
+export_for_editing=Para editar (.olz)
+export_for_compatibility=Para compatibilidad (.osz)
+export_guest_difficulty=Dificultad de invitado (.osu)
+create_new_difficulty=Crear nueva dificultad
+change_difficulty=Cambiar dificultad
+delete_difficulty=Eliminar dificultad
+edit_externally=Editar externamente
+submit_beatmap=Enviar mapa
+setup_screen=configurar
+compose_screen=componer
+design_screen=diseño
+timing_screen=temporización
+verify_screen=verificar
+playback_speed=Velocidad de reproducción
+test_beatmap=¡Probar!
+rotation_unsnapped={0:0}°
+rotation_snapped={0:0}° (ajustado)
+limit_placement_to_current_time=Limitar el posicionamiento al tiempo actual
+contract_sidebars=Contraer las barras laterales cuando no se pase el ratón por encima
+must_be_in_editor_to_handle_links=Debes estar en modo edición para acceder a los enlaces del editor
+failed_to_parse_edtior_link=No se ha podido acceder al enlace del editor
+timeline=Línea de tiempo
+timeline_show_timing_changes=Mostrar cambios de temporización
+Finish editing and import changes=Terminar la edición e importar cambios
+timeline_show_breaks=Mostrar descansos
+timeline_show_ticks=Mostrar marcas
+bookmarks=Marcadores
+add_bookmark=Añadir marcador
+remove_closest_bookmark=Eliminar el marcador más cercano
+seek_to_previous_bookmark=Ir al marcador anterior
+seek_to_next_bookmark=Ir al siguiente marcador
+reset_bookmarks...=Restablecer marcadores...
+open_info_page=Abrir la página de información del mapa
+open_discussion_page=Abrir la página de discusión del mapa
+check_current_difficulty=Dificultad actual
+check_entire_beatmap_set=Todo el conjunto de mapas
+ruleset_not_support_saving=Lo sentimos, pero aún no es posible guardar un mapa en este modo juego.
+export_failed=¡Error al exportar!
+import_failed=¡Error al importar!
+open_folder=Abrir carpeta
+external_edit_cleaning_up=Limpiando...
+external_edit_exporting=Exportando para editar...
+beatmap_mounted_externally=El mapa está montado externamente
+external_edit_mounted_explanation=Cualquier cambio que se realice en la carpeta exportada se importará al juego, incluidos los archivos añadidos, modificados o eliminados.
+new_combo=Nuevo combo
+bank=Banco
+normal_bank=Banco normal
+addition_bank=Banco adicional
+sample_volume=Volumen
+sample=Muestra
+sample_set=Conjunto de muestras
+select_tool=Seleccionar
+synchronise=Sincronizar...
+seek_backwards=Retroceder
+seek_forwards=Avanzar
+seek_to_previous_timing_point=Ir al punto de temporización anterior
+seek_to_next_timing_point=Ir al siguiente punto de temporización
+seek_to_start=Ir al primer objeto/al inicio de la pista
+play_from_start=Reproducir desde el inicio de la pista
+toggle_pause=Reproducir/Pausar
+seek_to_end=Ir al último objeto/final de la pista
+toggle_new_combo=Activar o desactivar «nuevo combo»
+toggle_whistle_sound=Activar o desactivar el sonido de «whistle»
+toggle_finish_sound=Activar o desactivar el sonido de «finish»
+toggle_clap_sound=Activar o desactivar el sonido de «clap»
+toggle_normal_auto_bank=Establecer el banco de muestras normal en «auto»
+toggle_normal_normal_bank=Establecer el banco de muestras normal en «normal»
+toggle_normal_soft_bank=Establecer el banco de muestras normal en «soft»
+toggle_normal_drum_bank=Establecer el banco de muestras normal en «drum»
+toggle_addition_auto_bank=Establecer el banco de muestras de adición en «auto»
+toggle_addition_normal_bank=Establecer el banco de muestras de adición en «normal»
+toggle_addition_soft_bank=Establecer el banco de muestras de adición en «soft»
+toggle_addition_drum_bank=Establecer el banco de muestras de adición en «drum»
+toggle_distance_snap=Activar o desactivar el ajuste de distancia en la rejilla
+
+[osu.Game.Resources.Localisation.EditorDialogs]
+new_difficulty_dialog_header=¿Te gustaría crear una dificultad en blanco?
+create_new=¡Sí, empecemos desde cero!
+create_copy=No, crea una copia exacta de esta dificultad
+keep_editing=He cambiado de opinión, quiero seguir editando esta dificultad
+save_dialog_header=¿Querías guardar tus cambios?
+save=¡Guarda mi obra maestra!
+forget_all_changes=Olvida todos los cambios
+continue_editing=Ups, seguir editando
+editor_reload_dialog_header=El editor debe recargarse para aplicar este cambio. El mapa se guardará.
+discard_unsaved_changes_dialog_header=¿Descartar todos los cambios no guardados? Esto no se puede deshacer.
+save_required_dialog_header=El mapa se guardará para continuar con esta operación.
+sounds_good=Suena bien, ¡vamos!
+delete_difficulty_details=Dificultad «{0}» con {1} objetos
+sync_metadata_confirmation_body=Esto sobrescribe el nombre del artista, el título, la fuente y las etiquetas en todas las demás dificultades. Esta acción no se puede deshacer.
+all_bookmarks=Todos los marcadores
+snap_all_notes_confirmation_header=¿Ajustar todas las notas al divisor de ritmo actual?
+snap_all_notes_confirmation_body=Cada objeto afectado en esta dificultad se desplazará a la marca más cercana según tu divisor de ritmo actual. La duración de los sliders y sus trayectorias puede variar. Puedes deshacer este cambio desde el historial del editor.
+sync_timing_confirmation_header=¿Sincronizar los atributos de la temporización?
+sync_timing_confirmation_body=Selecciona los atributos de la temporización que quieres sincronizar desde esta dificultad con todas las demás. Esta acción no se puede deshacer.
+sync_timing_option_bookmarks=Marcadores
+sync_timing_option_preview_point=Punto de vista previa
+
+[osu.Game.Resources.Localisation.EditorSetup]
+beatmap_setup=Configuración del mapa
+beatmap_setup_description=cambia la configuración general de tu mapa
+colours_header=Colores
+accent_colours_in_beatmap_background=Colores destacados del fondo del mapa:
+hit_circle_slider_combos=Combos de los sliders/círculos
+design_header=Diseño
+enable_countdown=Activar cuenta atrás
+countdown_description=Si está activado, una cuenta atrás de «¿Estás listo? 3, 2, 1, ¡YA!» se insertará al principio del mapa, suponiendo que haya tiempo suficiente para hacerlo.
+countdown_speed=Velocidad de la cuenta atrás
+countdown_offset_description=Si la cuenta atrás suena fuera de tiempo, usa esto para hacer que aparezca uno o más pulsos antes.
+countdown_offset=Compensación de la cuenta atrás
+widescreen_support=Soporte para pantalla ancha
+widescreen_support_description=Permite a los storyboards utilizar el espacio de pantalla completa, en lugar de estar confinados a un área de 4:3.
+epilepsy_warning=Advertencia de epilepsia
+epilepsy_warning_description=Recomendado si el storyboard o el vídeo contienen escenas con colores rápidamente parpadeantes.
+letterbox_during_breaks=Letterbox durante los descansos
+letterbox_during_breaks_description=Añade barras negras a los bordes de la pantalla para crear una apariencia de película durante los descansos.
+samples_match_playback_rate=Los efectos de sonido corresponden a la velocidad de la música
+samples_match_playback_rate_description=Cuando está habilitado, todos los efectos de sonido se acelerarán o ralentizarán cuando se usen mods que cambien la velocidad de la música.
+circle_size_description=El tamaño de todos los objetos
+drain_rate_description=La tasa de drenaje de salud pasiva a lo largo del tiempo de juego
+approach_rate_description=La velocidad a la que se presentan los objetos al jugador
+overall_difficulty_description=La precisión de las ventanas de tiempo y la dificultad de los objetos especiales (spinners)
+tick_rate=Tasa de marcas
+tick_rate_description=Determina cuántas «marcas» se generan dentro de los objetos largos. Una tasa de marcas de 1 generará marcas en cada pulso, 2 serían dos veces por pulso, etc.
+base_velocity=Velocidad base
+base_velocity_description=La velocidad base del mapa, que afecta cosas como la velocidad del slider y la velocidad de desplazamiento en algunos modos de juego.
+metadata_header=Metadatos
+romanised_artist=Artista romanizado
+romanised_title=Título romanizado
+creator=Creador
+source=Fuente
+difficulty_name=Nombre de la dificultad
+resources_header=Recursos
+audio_track=Pista de audio
+video=Vídeo
+video_hint=El vídeo se usará en lugar del fondo estático, si lo hay. Las descargas del mapa se ofrecerán tanto con vídeo como sin él, por lo que si se añade un vídeo, también se debe proporcionar un fondo adecuado.
+custom_sample_sets=Conjuntos de muestras personalizadas
+click_to_select_track=Haz clic para seleccionar una pista
+click_to_select_video=Haz clic para seleccionar un vídeo
+click_to_select_background=Haz clic para seleccionar una imagen de fondo
+application_scope_selection_title=¿Aplicar este cambio a todas las dificultades?
+apply_to_all_difficulties=Aplicar a todas las dificultades
+apply_to_this_difficulty=Solo aplicar a esta dificultad
+sync_metadata_with_all_difficulties=Sincronizar los metadatos con todas las dificultades
+sync_metadata_with_all_difficulties_tooltip=Copia el nombre del artista, el título, la fuente y las etiquetas a todas las dificultades.
+ruleset=Modo de juego ({0})
+combo_colour_prefix=Combo
+artist=Artista
+title=Título
+difficulty_header=Dificultad
+drag_to_set_background=¡Arrastra una imagen aquí para establecer el fondo del mapa!
+drag_to_set_video=¡Arrastra el vídeo aquí para poner el vídeo del mapa!
+
+[osu.Game.Resources.Localisation.FirstRunSetupBeatmapScreen]
+header=Obtener mapas
+description=Los «mapas» (beatmaps) son lo que llamamos niveles jugables. g0v0! no viene con ningún mapa precargado. Este paso te ayudará a empezar tu colección de mapas.
+bundled_description=Para empezar, tenemos algunos mapas recomendados.
+bundled_button=Obtener mapas recomendados
+downloading_in_background=Los mapas se descargarán en segundo plano. ¡Puedes continuar con la configuración mientras esto se realiza!
+obtain_more_beatmaps=También puedes obtener más mapas desde el botón «explorar» del menú principal en cualquier momento.
+currently_loaded_beatmaps=¡Actualmente tienes {0} mapa(s) cargado(s)!
+
+[osu.Game.Resources.Localisation.FirstRunSetupOverlay]
+get_started=Comenzar
+click_to_resume_first_run_setup_at_any_point=Haz clic para reanudar la configuración de primera ejecución en cualquier momento
+first_run_setup_title=Configuración de primera ejecución
+first_run_setup_description=Configura g0v0! a tu medida
+welcome_title=Bienvenido
+welcome_description=¡Bienvenido a la guía de configuración de primera ejecución!\n\ng0v0! es un juego muy configurable, y sumergirse directamente en la configuración puede ser a veces abrumador. ¡Esta guía te ayudará a tomar las decisiones importantes para asegurar una gran primera experiencia!
+ui_scale_description=El tamaño de la interfaz de usuario de g0v0! puede ajustarse a tu gusto.
+behaviour=Comportamiento
+behaviour_description=Se han implementado algunos nuevos valores predeterminados para los comportamientos del juego, con el objetivo de mejorar la experiencia de juego y hacerla más accesible para todos.\n\nTe recomendamos que pruebes los nuevos valores predeterminados, pero si deseas que las cosas se sientan más como en las versiones clásicas de g0v0!, puedes aplicar fácilmente algunos valores predeterminados sensatos a continuación.
+new_defaults=Nuevos valores predeterminados
+classic_defaults=Valores predeterminados clásicos
+
+[osu.Game.Resources.Localisation.GameplayMenuOverlay]
+continue=Continuar
+retry=Reintentar
+quit=Salir
+failed_header=has fallado
+paused_header=pausado
+retry_count=Número de reintentos:\u0020
+song_progress=Progreso de la canción:\u0020
+
+[osu.Game.Resources.Localisation.GameplaySettings]
+gameplay_section_header=Juego
+beatmap_header=Mapa
+audio=Sonido
+h_u_d=HUD
+input=Entrada
+background=Fondo
+dim=Oscuridad del fondo
+blur=Desenfoque del fondo
+lighten_during_breaks=Iluminar el campo de juego durante los descansos
+hud_visibility_mode=Modo de visibilidad de la superposición del HUD
+show_health_display_when_cant_fail=Mostrar la barra de salud incluso cuando no se puede fallar
+show_replay_settings_overlay=Mostrar la superposición de los ajustes de la repetición
+fade_playfield_when_health_low=Colorear el campo de juego de rojo cuando la salud sea baja
+star_fountains=Fuente de estrellas
+key_overlay=Mostrar siempre la superposición de las teclas
+gameplay_leaderboard=Mostrar siempre la tabla de clasificación en la partida
+always_show_hold_for_menu_button=Mostrar siempre el botón de menú
+require_holding_key_to_pause_gameplay=Requerir mantener presionada la tecla para pausar el juego
+always_play_first_combo_break=Reproducir siempre el sonido al perder el combo por primera vez
+score_display_mode=Modo de visualización de la puntuación
+disable_win_key=Desactivar la tecla Windows durante el juego
+mods_header=Mods
+increase_first_object_visibility=Aumentar la visibilidad del primer objeto cuando se activan los mods de alteración visual
+hide_during_gameplay=Ocultar durante el juego
+always_show_hud=Siempre
+never_show_hud=Nunca
+standardised_score_display=Estandarizado
+classic_score_display=Clásico
+
+[osu.Game.Resources.Localisation.GeneralSettings]
+language_header=Idioma
+language_dropdown=Idioma
+prefer_original=Preferir metadatos en su idioma original
+prefer_24_hour_time_display=Preferir mostrar la hora en formato de 24 horas
+installation_header=Instalación
+quick_actions_header=Acciones rápidas
+update_header=Actualizaciones
+release_stream=Canal de lanzamiento
+check_update=Buscar actualizaciones
+checking_for_updates=Buscando actualizaciones
+open_osu_folder=Abrir la carpeta de g0v0!
+export_logs=Exportar registros
+change_folder_location=Cambiar ubicación de la carpeta...
+change_folder_location_tooltip=Mueve tus datos actuales a una nueva carpeta o indica a g0v0! dónde se encuentran los datos de la copia de seguridad en una ubicación ya existente.
+run_setup_wizard=Ejecutar el asistente de configuración
+report_issue=Reportar un problema
+report_issue_tooltip=Reportar un problema con el juego a los desarrolladores.
+change_release_stream_package_warning=Revisa tu administrador/proveedor de paquetes para acceder a otros canales de lanzamiento.\u0020
+change_release_stream_confirmation=¿Estás seguro de que quieres ejecutar una versión del juego potencialmente inestable?
+change_release_stream_confirmation_info=Si tienes problemas para iniciar el juego, puedes ejecutar el instalador del sitio oficial y continuar.
+release_stream_non_stable_upgrade_information=Ten en cuenta que si usas una versión inestable es posible que el juego se actualice a una versión estable si esta es más reciente.
+running_latest_release=Estás ejecutando la última versión ({0})
+
+[osu.Game.Resources.Localisation.GlobalActionKeyBinding]
+toggle_chat=Mostrar u ocultar superposición del chat
+toggle_social=Alternar superposición del panel social
+reset_input_settings=Restablecer configuración de entrada
+toggle_toolbar=Mostrar u ocultar barra de herramientas
+toggle_settings=Mostrar u ocultar configuración
+toggle_beatmap_listing=Mostrar u ocultar lista de mapas
+increase_volume=Subir volumen
+decrease_volume=Bajar volumen
+toggle_mute=Activar o desactivar sonido
+skip_cutscene=Saltar escena
+quick_retry=Reintento rápido (mantener presionado)
+take_screenshot=Tomar captura de pantalla
+take_and_upload_screenshot=Tomar y subir captura de pantalla
+toggle_gameplay_mouse_buttons=Activar o desactivar botones del ratón en el juego
+back=Atrás
+increase_scroll_speed=Aumentar la velocidad de desplazamiento
+decrease_scroll_speed=Disminuir la velocidad de desplazamiento
+select=Seleccionar
+quick_exit=Salida rápida (mantener presionado)
+music_next=Pista siguiente
+music_prev=Pista anterior
+music_play=Reproducir/Pausar
+toggle_now_playing=Mostrar u ocultar la superposición de reproduciendo ahora
+select_previous=Selección anterior
+select_next=Selección siguiente
+activate_previous_set=Ir al mapa anterior
+activate_next_set=Ir al siguiente mapa
+expand_previous_group=Expandir el grupo anterior de mapas
+expand_next_group=Expandir el siguiente grupo de mapas
+toggle_current_group=Activar o desactivar la expansión del grupo actual de mapas
+home=Inicio
+toggle_notifications=Mostrar u ocultar notificaciones
+toggle_profile=Mostrar u ocultar perfil
+pause_gameplay=Pausar o reanudar el juego
+editor_setup_mode=Modo de configuración
+editor_compose_mode=Modo de composición
+editor_design_mode=Modo de diseño
+editor_timing_mode=Modo de temporización
+editor_tap_for_bpm=Pulsa para BPM
+editor_clone_selection=Clonar selección
+editor_cycle_grid_spacing=Cambiar el espaciado de la rejilla
+editor_cycle_grid_type=Cambiar el tipo de la rejilla
+editor_test_gameplay=Probar mapa
+hold_for_hud=Mostrar HUD (mantener presionado)
+random_skin=Skin aleatoria
+previous_skin=Skin anterior
+next_skin=Skin siguiente
+toggle_pause_replay=Pausar/Reanudar repetición
+toggle_in_game_interface=Mostrar u ocultar interfaz del juego
+toggle_in_game_leaderboard=Alternar tabla de clasificación del juego
+toggle_mod_selection=Mostrar u ocultar selector de mods
+deselect_all_mods=Deseleccionar todos los mods
+select_next_random=Aleatorio
+select_previous_random=Rebobinar
+toggle_beatmap_options=Opciones del mapa
+editor_verify_mode=Modo de verificación
+editor_nudge_left=Desplazar selección hacia la izquierda
+editor_nudge_right=Desplazar selección hacia la derecha
+editor_flip_horizontally=Voltear la selección horizontalmente
+editor_flip_vertically=Voltear la selección verticalmente
+editor_increase_distance_spacing=Aumentar distancia de espaciado
+editor_decrease_distance_spacing=Disminuir distancia de espaciado
+editor_cycle_previous_beat_snap_divisor=Cambiar al anterior divisor de ritmo
+editor_cycle_next_snap_divisor=Cambiar al siguiente divisor de ritmo
+toggle_skin_editor=Mostrar u ocultar editor de skins
+toggle_fps_counter=Mostrar u ocultar contador de FPS
+previous_volume_meter=Control de volumen anterior
+next_volume_meter=Control de volumen siguiente
+seek_replay_forward=Avanzar repetición
+seek_replay_backward=Retroceder repetición
+step_replay_forward=Avanzar un fotograma en la repetición
+step_replay_backward=Retroceder un fotograma en la repetición
+fast_forward_replay=Avanzar rápido en la repetición
+toggle_chat_focus=Alternar enfoque del chat
+toggle_replay_settings=Alternar ajustes de repetición
+save_replay=Guardar repetición
+export_replay=Exportar repetición
+increase_offset=Aumentar compensación
+decrease_offset=Disminuir compensación
+editor_toggle_rotate_control=Alternar control de rotación
+editor_toggle_scale_control=Activar o desactivar el control de escala
+editor_test_play_toggle_autoplay=Activar o desactivar el juego automático
+editor_test_play_toggle_quick_pause=Activar o desactivar la pausa rápida
+editor_test_play_quick_exit_to_initial_time=Salida rápida al tiempo inicial
+editor_test_play_quick_exit_to_current_time=Salida rápida al tiempo actual
+increase_mod_speed=Aumentar la velocidad del mod
+decrease_mod_speed=Disminuir la velocidad del mod
+editor_seek_to_previous_hit_object=Ir al objeto anterior
+editor_seek_to_next_hit_object=Ir al siguiente objeto
+editor_seek_to_previous_sample_point=Ir al punto de muestra anterior
+editor_seek_to_next_sample_point=Ir al siguiente punto de muestra
+editor_add_bookmark=Añadir marcador
+editor_remove_closest_bookmark=Eliminar el marcador más cercano
+editor_seek_to_previous_bookmark=Ir al marcador anterior
+editor_seek_to_next_bookmark=Ir al siguiente marcador
+absolute_scroll_song_list=Desplazamiento absoluto en la lista de canciones
+editor_toggle_move_control=Activar o desactivar el control de movimiento
+editor_discard_unsaved_changes=Descartar cambios no guardados
+
+[osu.Game.Resources.Localisation.GraphicsSettings]
+graphics_section_header=Gráficos
+renderer_header=Renderizador
+renderer=Renderizador
+frame_limiter=Limitador de fotogramas
+threading_mode=Modo de subprocesamiento
+show_fps=Mostrar FPS
+layout_header=Diseño
+screen_mode=Modo de pantalla
+resolution=Resolución
+display=Pantalla
+ui_scaling=Tamaño de la IU
+screen_scaling=Escalado de pantalla
+horizontal_position=Posición horizontal
+vertical_position=Posición vertical
+horizontal_scale=Escala horizontal
+vertical_scale=Escala vertical
+not_fullscreen_note=¡Si se ejecuta sin el modo de pantalla completa, aumentará la latencia de entrada!
+detail_settings_header=Configuración de detalles
+storyboard_video=Storyboard/vídeo
+combo_colour_normalisation=Normalización del color del combo
+hit_lighting=Iluminación al golpear
+screenshots=Capturas de pantalla
+screenshot_format=Formato de captura de pantalla
+show_cursor_in_screenshots=Mostrar cursor del menú en capturas de pantalla
+video_header=Vídeo
+use_hardware_acceleration=Usar aceleración por hardware
+jpg_web_friendly=JPG (apto para la web)
+png_lossless=PNG (sin pérdida de calidad)
+change_renderer_configuration=Para cambiar el renderizador, el juego se cerrará. Por favor, vuelve a abrirlo.
+minimise_on_focus_loss=Minimizar g0v0! al cambiar a otra aplicación
+shrink_game_to_safe_area=Reducir el tamaño del juego para evitar la cámara frontal y los sensores
+
+[osu.Game.Resources.Localisation.HUD.AimErrorMeterStrings]
+hit_marker_size=Tamaño de los marcadores de golpe
+hit_marker_size_description=Controla el tamaño de los marcadores que aparecen tras cada golpe.
+hit_marker_style=Estilo de los marcadores de golpe
+hit_marker_style_description=El estilo visual de los marcadores de golpe.
+average_marker_size=Tamaño del marcador de posición promedio
+average_marker_size_description=Controla el tamaño del marcador que muestra la posición de golpe promedio.
+average_marker_style=Estilo del marcador de posición promedio
+average_marker_style_description=El estilo visual del marcador de posición promedio.
+position_style=Estilo de representación de posición
+position_style_description=Controla si las posiciones mostradas en el medidor son absolutas (como se ven en la pantalla) o normalizadas (relativas con respecto a la dirección del movimiento desde el objeto anterior).
+absolute=Absoluto
+normalised=Normalizado
+
+[osu.Game.Resources.Localisation.HUD.BarHitErrorMeter]
+judgement_line_thickness=Grosor de la línea de juicio
+judgement_line_thickness_description=El grosor de cada una de las líneas.
+colour_bar_visibility=Mostrar las barras de colores
+show_moving_average=Mostrar media de error
+show_moving_average_description=Si una flecha debe moverse debajo de la barra mostrando el error promedio.
+centre_marker_style=Estilo del marcador central
+centre_marker_style_description=Cómo señalar el centro de la pantalla
+centre_marker_styles_none=Ninguno
+centre_marker_styles_circle=Círculo
+centre_marker_styles_line=Línea
+label_style=Estilo de las etiquetas
+label_style_description=Cómo mostrar las extremidades de temprano/tardío
+label_styles_none=Ninguno
+label_styles_icons=Iconos
+label_styles_text=Texto
+
+[osu.Game.Resources.Localisation.HUD.ColourHitError]
+judgement_count=Número de juicios
+judgement_count_description=El número de juicios mostrados
+judgement_spacing=Espacio del juicio
+judgement_spacing_description=El espacio entre cada juicio mostrado
+judgement_shape=Forma del juicio
+judgement_shape_description=La forma de cada juicio mostrado
+shape_style_cricle=Círculo
+shape_style_square=Cuadrado
+
+[osu.Game.Resources.Localisation.HUD.GameplayAccuracyCounter]
+accuracy_display=Modo de visualización de la precisión
+accuracy_display_description=Qué modo de la precisión debe mostrarse.
+accuracy_display_mode_standard=Estándar
+accuracy_display_mode_max=Máxima alcanzable
+accuracy_display_mode_min=Mínima alcanzable
+
+[osu.Game.Resources.Localisation.HUD.JudgementCounterDisplay]
+judgement_display_mode=Modo de visualización
+flow_direction=Dirección del contador
+show_judgement_names=Mostrar el nombre de los juicios
+show_max_judgement=Mostrar juicio máximo
+judgement_display_mode_simple=Simple
+judgement_display_mode_misses_only=Solo fallos
+judgement_display_mode_normal=Normal
+judgement_display_mode_all=Todo
+
+[osu.Game.Resources.Localisation.HUD.SongProgress]
+show_graph=Mostrar gráfico de dificultad
+show_graph_description=Si se debe mostrar un gráfico que muestre la dificultad a lo largo del mapa
+show_time=Mostrar tiempo
+show_time_description=Si debe mostrarse el tiempo transcurrido y el tiempo restante
+
+[osu.Game.Resources.Localisation.HUD.SpectatorList]
+spectator_count=Espectadores ({0})
+
+[osu.Game.Resources.Localisation.InputSettings]
+input_section_header=Entrada
+device=Dispositivo: {0}
+global_key_binding_header=Global
+overlays_section=Superposiciones
+song_select_section=Selector de canciones
+replay_section=Repetición
+audio_section=Sonido
+editor_section=Editor
+editor_test_play_section=Editor: Modo de prueba
+reset_section_button=Restablecer todas las asociaciones de la sección
+key_binding_panel_header=configuración de teclas
+key_binding_panel_description=¡Personaliza tus teclas!
+key_binding_conflict_detected=La asociación que has seleccionado entra en conflicto con otra asociación existente.
+keep_existing_binding=Mantener existente
+apply_new_binding=Aplicar nuevo
+action_has_no_key_binding=(ninguno)
+press_akey_combination_to=Presiona una tecla para asignar una nueva función...
+clear_binding_button=Borrar asignación
+
+[osu.Game.Resources.Localisation.JoystickSettings]
+joystick_gamepad=Palanca de mando/Mando
+deadzone_threshold=Zona muerta
+
+[osu.Game.Resources.Localisation.LayoutSettings]
+checking_for_fullscreen_capabilities=Comprobando capacidades de pantalla completa...
+osu_is_running_exclusive_fullscreen=g0v0! se ejecuta en modo exclusivo de pantalla completa, ¡garantizando una baja latencia!
+unable_to_run_exclusive_fullscreen=No se puede ejecutar en modo exclusivo de pantalla completa. Es posible que experimentes cierta latencia de entrada.
+fullscreen_macos_note=El uso de pantalla completa en macOS hace que la interacción con la barra de menú y los espacios ya no funcionen, y puede provocar bloqueos si se presenta un cuadro de diálogo del sistema. Se recomienda usar sin bordes.
+scale_everything_excluding_overlays=Excluyendo superposiciones
+scale_everything=Todo
+scale_gameplay=Juego
+scaling_off=Desactivado
+
+[osu.Game.Resources.Localisation.Leaderboard]
+couldnt_fetch_scores=¡No se pudieron obtener las puntuaciones!
+please_select_a_beatmap=¡Por favor, selecciona un mapa!
+leaderboards_are_not_available_for_this_ruleset=¡Las tablas de clasificación no están disponibles para este modo de juego!
+leaderboards_are_not_available_for_this_beatmap=¡Las tablas de clasificación no están disponibles para este mapa!
+no_records_yet=¡Todavía no hay registros!
+please_sign_in_to_view_online_leaderboards=¡Inicia sesión para ver las tablas de clasificación en línea!
+no_team=No estás en un equipo. ¡Quizás deberías unirte a uno!
+
+[osu.Game.Resources.Localisation.LoginPanel]
+do_not_disturb=No molestar
+appear_offline=Aparecer desconectado
+signed_in=Sesión iniciada
+sign_out=Cerrar sesión
+account=Cuenta
+remember_username=Recordar nombre de usuario
+stay_signed_in=Mantener la sesión iniciada
+register=Crear cuenta
+code_sent=Se ha enviado un código de verificación a tu correo electrónico. Por favor, introduce el código.
+enter_code=Introducir código
+
+[osu.Game.Resources.Localisation.LoungeSubScreen]
+room_filter_privacy_setting=Ver salas
+room_filter_in_progress=Mostrar partidas en curso
+room_filter_in_progress_description=Puedes unirte a las salas multijugador aunque ya estén en curso, y puedes elegir entre ser espectador o esperar a la siguiente ronda.
+room_filter_full_rooms=Mostrar salas llenas
+room_filter_full_rooms_description=Es posible que en algunas salas el anfitrión haya establecido un límite máximo de jugadores.
+playlist_filter_category=Categoría
+room_filter_state=Estado
+
+[osu.Game.Resources.Localisation.MaintenanceSettings]
+maintenance_section_header=Mantenimiento
+select_directory=Seleccionar directorio
+migration_in_progress=Migración en curso
+migration_description=Esto puede tardar unos minutos dependiendo de la velocidad de tus discos.
+prohibited_interact_during_migration=¡Evita interactuar con el juego!
+select_new_location=Selecciona una nueva ubicación
+target_directory_already_installed_osu=El directorio de destino parece tener ya una instalación de g0v0!. ¿Usar estos datos en su lugar?
+delete_all_beatmaps=Eliminar TODOS los mapas
+delete_all_beatmap_videos=Eliminar TODOS los vídeos de los mapas
+reset_all_offsets=Restablecer la compensación de TODOS los mapas
+delete_all_scores=Eliminar TODAS las puntuaciones
+delete_all_skins=Eliminar TODAS las skins
+delete_all_collections=Eliminar TODAS las colecciones
+restore_all_hidden_difficulties=Restaurar todas las dificultades ocultas
+restore_all_recently_deleted_beatmaps=Restaurar todos los beatmaps eliminados recientemente
+delete_all_mod_presets=Eliminar TODOS los preajustes de mods
+restore_all_recently_deleted_mod_presets=Restaurar los preajustes de mods eliminados recientemente
+deleted_all_collections=¡Se eliminaron todas las colecciones!
+no_collections_found_to_delete=¡No se encontraron colecciones para eliminar!
+deleted_all_mod_presets=¡Se eliminaron todos los preajustes de mods!
+no_mod_presets_found_to_delete=¡No se encontraron preajustes de mods para eliminar!
+restored_all_deleted_mod_presets=¡Se restauraron todos los preajustes de mods eliminados!
+no_mod_presets_found_to_restore=¡No se encontraron preajustes de mods para restaurar!
+stable_directory_select_header=Selecciona la ubicación de instalación de stable
+all_offsets_reset=¡Se han restablecido todas las compensaciones!
+no_videos_found_to_delete=¡No hay vídeos para eliminar!
+
+[osu.Game.Resources.Localisation.Mania.Action]
+key=Tecla {0}
+
+[osu.Game.Resources.Localisation.Mania.ManiaEditor]
+note_tool=Nota
+hold_note_tool=Nota larga
+
+[osu.Game.Resources.Localisation.Mania.ManiaRuleset]
+key_count_description=Influye en el número de columnas de teclas del campo de juego.
+accuracy_description=Influye en los requisitos de temporización de las notas.
+variant_description=Por número de teclas
+
+[osu.Game.Resources.Localisation.MenuTip]
+toggle_toolbar_shortcut=¡Presiona {0} en cualquier parte del juego para mostrar u ocultar la barra de herramientas!
+game_settings_shortcut=¡Presiona {0} en cualquier parte del juego para acceder a los ajustes!
+dynamic_settings=Todos los ajustes son dinámicos y surten efecto en tiempo real. ¡Prueba a cambiar la skin mientras ves el juego automático!
+new_features_are_coming_online=Cada actualización incluye nuevas funciones. ¡Asegúrate de tener el juego actualizado!
+ui_scaling_settings=Si la interfaz de usuario te parece demasiado grande o pequeña, ¡prueba a ajustar la escala de la interfaz en los ajustes!
+screen_scaling_settings=Prueba a ajustar el modo «Escalado de pantalla» para cambiar la zona de juego o la interfaz de usuario, ¡incluso en pantalla completa!
+free_osu_direct=Lo que antes era «direct» está disponible para todos los usuarios igual que en el sitio web. ¡Puedes acceder a él desde cualquier lugar presionando {0}!
+replay_seeking=¡Puedes desplazarte por las repeticiones arrastrando la barra de progreso situada en la parte inferior de la pantalla o usando las teclas de flecha izquierda y derecha!
+try_new_mods=¡Prueba a desplazarte hacia la derecha en el selector de mods para encontrar un montón de nuevos mods divertidos!
+embedded_web_content=¡La mayor parte del contenido de la web (perfiles, clasificaciones, etc.) está disponible de forma nativa en el juego desde los iconos de la barra de herramientas!
+beatmap_right_click=¡Obtén más detalles, oculta o elimina un beatmap haciendo clic con el botón derecho en su panel en el selector de canciones!
+discover_playlists=Échale un vistazo al sistema de las «listas de juego», ¡el cual permite a los usuarios crear sus propias tablas de clasificación personalizadas y permanentes!
+toggle_advanced_fps_counter=¡Activa o desactiva las estadísticas avanzadas de fotogramas e hilos con Ctrl + F11!
+replay_pausing=¡Puedes pausar una repetición presionando la {0}!
+configurable_hotkeys=La mayoría de las teclas de acceso rápido del juego son configurables y pueden cambiarse a las que quieras. ¡Revisa tus teclas asignadas en la sección Entrada de los ajustes!
+skin_editor=El HUD del juego puede personalizarse usando el editor de skins. ¡Ábrelo en cualquier momento con {0}!
+mod_presets=¡Puedes crear preajustes de mods para facilitar la elección de tus combinaciones favoritas!
+mod_customisation_settings=Muchos mods tienen ajustes de personalización que cambian drásticamente su funcionamiento. ¡Haz clic en el botón Personalizar en el selector de mods para ver los ajustes!
+random_skin_shortcut=¡Presiona {0} para cambiar a una skin aleatoria! También puedes usar {1} y {2} para ir cambiando de skins.
+toggle_replay_settings_shortcut=Mientras ves una repetición, ¡presiona {0} para cambiar la configuración de la repetición!
+copy_mods_from_score=¡Puedes copiar fácilmente los mods de las puntuaciones de una tabla de clasificación haciendo clic con el botón derecho del ratón!
+autoplay_beatmap_shortcut=Si presionas Ctrl + Entrar al seleccionar una canción, ¡se iniciará el mapa en el modo de juego automático!
+multithreading_support=¡El soporte multihilo significa que incluso con «FPS» bajos, tus entradas y juicios serán precisos!
+temporary_delete_operations=Todas las acciones de borrado son temporales hasta que se cierre el juego. ¡Restaura el contenido borrado accidentalmente desde los ajustes de mantenimiento!
+global_statistics_shortcut=¡Échale un vistazo a los parámetros de rendimiento y activa el registro detallado con Ctrl + F2!
+peek_hud_when_hidden=¡Cuando tu HUD del juego esté oculto, puedes presionar y mantener presionado {0} para verlo temporalmente!
+drag_and_drop_image_in_skin_editor=¡Arrastra y suelta cualquier imagen en el editor de skins para cargarla rápidamente!
+right_mouse_absolute_scroll=¡Mantén presionado el botón derecho del ratón cerca del carrusel de beatmaps para desplazarte rápidamente a una posición absoluta!
+shift_click_in_beatmap_overlay=¡Presiona Mayús y haz clic en un mapa de la lista de beatmaps para descargarlo rápidamente o verlo en el selector de canciones!
+menu_tip_title=un consejo para ti:
+
+[osu.Game.Resources.Localisation.ModSelectOverlay]
+mod_select_title=Selección de mod
+mods={0} mods
+all_mods=todos los mods
+mod_select_description=Los mods proporcionan diferentes formas de disfrutar del juego. Algunos tienen un efecto en la puntuación que puede lograr durante una partida clasificada. Otros son solo para divertirse.
+mod_customisation=Personalización de mods
+personal_presets=Preajustes personales
+add_preset=Crear preselección
+use_current_mods=Usar mods actuales
+tab_to_search=tab para buscar...
+score_multiplier=Multiplicador de puntuación
+ranked=Clasificado
+ranked_explanation=Se pueden conceder puntos de rendimiento para los mods activos.
+unranked=No clasificado
+unranked_explanation=No se otorgarán puntos de rendimiento debido a los mods activos.
+customisation_panel_header=Personalizar
+customisation_panel_disabled_reason=No se ha seleccionado ningún mod para personalizar.
+
+[osu.Game.Resources.Localisation.MouseSettings]
+mouse=Ratón
+not_applicable_full_screen=No aplicable en modo de pantalla completa
+high_precision_mouse=Ratón de alta precisión
+high_precision_mouse_tooltip=Intenta saltarse cualquier aceleración del ratón del sistema operativo. En Windows, esto equivale a lo que antes se conocía como «entrada sin procesar».
+confine_mouse_mode=Limitar el cursor del ratón a la ventana
+disable_mouse_wheel_volume_adjust=Desactivar la rueda del ratón que ajusta el volumen durante el juego
+disable_mouse_wheel_volume_adjust_tooltip=El volumen aún puede ser ajustado con la rueda del ratón manteniendo pulsado «Alt»
+disable_clicks=Desactivar los clics durante el juego
+enable_high_precision_for_sensitivity_adjust=Activa el ratón de alta precisión para ajustar la sensibilidad
+cursor_sensitivity=Sensibilidad del cursor
+high_precision_platform_warning=Esta configuración tiene problemas conocidos en tu plataforma. Si encuentras problemas, se recomienda mantenerla desactivada por ahora y ajustar la sensibilidad externamente.
+always_confine=Siempre
+confine_during_gameplay=Durante el juego
+never_confine=Nunca
+cursor_sensitivity_for_tablets_elsewhere=¿Quieres cambiar la sensibilidad del lápiz de tu tableta? ¡Hazlo en la sección para la sensibilidad del lápiz!
+
+[osu.Game.Resources.Localisation.MultiplayerMatchStrings]
+stop_countdown=Detener la cuenta atrás
+countdown_settings=Configuración de la cuenta atrás
+start_match_width_countdown=Empezar partida en {0}
+required_mods_button_tooltip=Elige los mods con los que deben jugar todos los jugadores.
+free_mods_button_tooltip=Cada jugador puede elegir sus mods preferidos de una lista seleccionada.
+freestyle_button_tooltip=Cada jugador puede elegir su dificultad, modo de juego y mods preferidos.
+searching_for_opponents=Buscando oponentes...
+match_is_ready=¡Tu partida está lista! Haz clic para unirte.
+empty_slot=(espacio vacío)
+move_to_slot=Mover al espacio
+give_host=Convertir en anfitrión
+kick=Expulsar
+
+[osu.Game.Resources.Localisation.MultiplayerTeamResultsScreen]
+team_wins=¡El equipo {0} gana!
+the_teams_are_tied=¡Los equipos están empatados!
+
+[osu.Game.Resources.Localisation.NamedOverlayComponent]
+beatmap_listing_description=busca nuevos mapas
+changelog_description=sigue las actualizaciones de desarrollo recientes en el ecosistema de g0v0!
+dashboard_description=ve a tus amigos y observa a otros jugadores
+rankings_description=descubre quién es el mejor en este momento
+news_description=ponte al día sobre los eventos de la comunidad
+wiki_description=base de conocimientos
+
+[osu.Game.Resources.Localisation.Notifications]
+header_title=notificaciones
+header_description=esperándote
+running_tasks=Tareas en ejecución
+clear_all=Borrar todo
+battery_low=¡Tu nivel de batería es bajo! Carga tu dispositivo para evitar interrupciones durante el juego.
+game_volume_too_low=¡El volumen de tu juego es demasiado bajo para escuchar algo! Haz clic aquí para restaurarlo.
+no_autoplay_mod=¡El modo de juego actual no tiene un mod de juego automático disponible!
+audio_playback_issue=Parece que g0v0! no puede reproducir audio correctamente.\n\nPor favor, intenta cambiar el dispositivo de audio a una configuración que funcione.
+score_overlay_disabled=La superposición de puntuaciones está actualmente deshabilitada. Puedes alternar esto presionando {0}.
+unsupported_or_dangerous_url_protocol=La URL {0} tiene un protocolo no compatible o peligroso y no se abrirá.
+subsequent_messages_logged=Se han registrado los mensajes posteriores. Haz clic para ver los archivos de registro.
+tablet_support_disabled_due_to_error=Deshabilitando el soporte para tabletas debido al error: «{0}»
+encountered_tablet_warning=Advertencia de tableta encontrada, es posible que tu tableta no funcione correctamente. Haz clic aquí para ver una lista de todas las tabletas compatibles.
+unsupported_link_type=¡Este tipo de enlace aún no es compatible!
+invited_you_to_the_multiplayer=¡{0} te ha invitado a la partida multijugador «{1}»! Haz clic para unirte.
+missing_beatmap_for_replay=No tienes el mapa para esta repetición.
+downloading_beatmap_for_replay=Descargando el mapa faltante para esta repetición...
+mismatching_beatmap_for_replay=Tu copia local del mapa para esta repetición parece ser diferente de lo esperado. Es posible que tengas que actualizarlo o volver a descargarlo.
+game_version_after_update=Estás ejecutando g0v0! {0}.\n¡Haz clic para ver las novedades!
+update_ready_to_install=Actualización lista para instalar. ¡Haz clic para reiniciar!
+not_official_build=Esta no es una versión oficial del juego. Las puntuaciones no se enviarán y es posible que otros sistemas en línea no funcionen según lo previsto.
+downloading_update=Descargando actualización...
+multiplayer_room_ended=Esta sala multijugador se ha cerrado. Haz clic para ver los resultados de la sala.
+mention=Mención
+mention_details={0} en {1}
+friend_online=En línea: {0}
+friend_offline=Desconectado: {0}
+api_connection_interrupted=Se ha interrumpido la conexión a los servicios en línea. g0v0! seguirá operando con una funcionalidad limitada.
+another_device_disconnect=Se ha cerrado la sesión en este dispositivo debido a que has iniciado sesión en tu cuenta desde otro dispositivo.
+account_change_disconnect=Se ha cerrado la sesión debido a un cambio en tu cuenta. Vuelve a iniciar sesión.
+downloading=Descargando {0}
+collections_import_initialising=Importación de las colecciones en curso...
+reading_collections=Leyendo colecciones...
+collections_import_progress=Se han importado {0} colecciones
+collections_import_progress_total=Se han importado {0} de {1} colecciones
+error_automatically_reported=Este error se ha notificado automáticamente al equipo de desarrollo.
+update_available=Se ha encontrado una versión más reciente de g0v0! ({0} → {1}).
+update_available_manual_install=Haz clic aquí para descargar la nueva versión, la cual se puede instalar sobre la instalación que ya tienes.
+update_available_package_managed=Comprueba con tu gestor de paquetes/proveedor para actualizar g0v0!.
+action_interrupted_by_dialog=Una acción se interrumpió debido a la aparición de un cuadro de diálogo.
+file_export_ongoing=Exportando {0}...
+file_export_finished=¡Exportado {0}! Haz clic para ver.
+logs_export_ongoing=Exportando registros...
+logs_export_finished=¡Registros exportados! Haz clic para ver.
+elevated_privileges=Ejecutar g0v0! como {0} no mejora el rendimiento, puede romper las integraciones y supone un riesgo para la seguridad. Por favor, ejecuta el juego como usuario normal.
+macos_app_location=En macOS, instalar g0v0! en un directorio distinto de /Aplicaciones o {0}/Aplicaciones puede provocar problemas a la hora de actualizar el juego. Por favor, mueve la instalación del juego a una de estas ubicaciones.
+screenshot_saved=¡Captura de pantalla {0} guardada!
+uploading_screenshot=Subiendo captura de pantalla...
+screenshot_upload_success=¡Captura de pantalla subida! El enlace se ha copiado al portapapeles.
+screenshot_upload_failure=No se ha podido subir la captura de pantalla.
+screenshot_too_many_uploads=¡Estás intentando subir capturas de pantalla demasiado rápido!
+multiplayer_server_shutting_down_immediately=El servidor multijugador volverá en breve...
+multiplayer_server_shutting_down_remaining=El servidor multijugador se reiniciará en {0}.
+collection_created=Se creó la colección «{0}» con {1} mapas.
+collection_beatmaps_added=Se han añadido {0} mapas a la colección «{1}».
+
+[osu.Game.Resources.Localisation.NowPlaying]
+header_title=reproduciendo ahora
+header_description=gestiona la pista que se está reproduciendo actualmente
+
+[osu.Game.Resources.Localisation.OnlinePlay]
+supporter_only_duration_notice=Las duraciones de las listas de juego de más de 2 semanas requieren una etiqueta de supporter activa.
+cant_invite_this_user_as=No puedes invitar a este usuario, ya que lo has bloqueado o te ha bloqueado.
+cant_invite_this_user_as1=No puedes invitar a este usuario, ya que ha optado por no recibir comunicaciones de personas que no son sus amigos.
+footer_button_playlist_add=Añadir a la lista
+footer_button_freemods=Mods libres
+footer_button_freestyle=Modo libre
+playlist_tray_description=Gestiona los elementos en la pantalla anterior
+multiplayer_beatmap_queue=Cola de mapas
+playlist_progress=Progreso
+playlist_leaderboard=Tabla de clasificación
+difficulty=Dificultad
+chat=Chat
+close_playlist=Cerrar lista de juego
+
+[osu.Game.Resources.Localisation.OnlineSettings]
+online_section_header=En línea
+alerts_and_privacy_header=Alertas y privacidad
+notify_on_mentioned=Mostrar una notificación cuando alguien mencione tu nombre
+notify_on_private_message=Mostrar una notificación cuando recibas un mensaje privado
+notify_on_friend_presence_change=Mostrar ventanas emergentes de notificación cuando mis amigos cambien de estado
+notify_on_friend_presence_change_tooltip=Se mostrarán notificaciones cuando tus amigos se conecten o desconecten.
+integrations_header=Integraciones
+discord_rich_presence=Rich Presence de Discord
+content_and_downloads=Contenido externo y descargas
+external_link_warning=Advertir al abrir enlaces externos
+prefer_no_video=Preferir descargas sin vídeo
+automatically_download_missing_beatmaps=Descargar automáticamente mapas faltantes
+show_explicit_content=Mostrar contenido explícito en los resultados de búsqueda
+hide_identifiable_information=Ocultar información identificable
+discord_presence_full=Completa
+discord_presence_off=Desactivada
+hide_country_flags=Ocultar las banderas de los países
+
+[osu.Game.Resources.Localisation.Osu.Action]
+left_button=Botón izquierdo
+right_button=Botón derecho
+smoke=Humo
+
+[osu.Game.Resources.Localisation.Osu.OsuEditor]
+hit_circle_tool=Círculo
+slider_tool=Slider
+spinner_tool=Spinner
+grid_from_points_tool=Rejilla
+toggle_grid_snap=Activar o desactivar el anclaje de la rejilla
+
+[osu.Game.Resources.Localisation.Osu.OsuEditorSetupStrings]
+stack_leniency=Tolerancia de apilamiento
+stack_leniency_description=Cuando estás jugando, g0v0! agrupa automáticamente las notas que aparecen en la misma posición. Si aumentas este valor, será más probable que se agrupen notas con mayor distancia entre ellas.
+
+[osu.Game.Resources.Localisation.Osu.OsuRuleset]
+circle_size_description=Influye en el tamaño de los círculos y sliders.
+hit_circle_radius=Radio de los círculos
+approach_rate_description=Influye en la rapidez con la que aparecen los objetos en pantalla en relación con su tiempo de impacto.
+approach_time=Tiempo de aproximación
+accuracy_description=Influye en los requisitos de temporización de los círculos y en la velocidad de giro de los spinners.
+rpm_required_to_clear_spinners=RPM necesario para completar los spinners
+rpm_required_to_get_full_spinner_bonus=RPM necesario para conseguir la bonificación completa del spinner
+
+[osu.Game.Resources.Localisation.PenSettings]
+tablet_external=Tableta (externa)
+pen_sensitivity=Sensibilidad del lápiz
+
+[osu.Game.Resources.Localisation.PlaybackSettings]
+step_backward_frame=Retroceder un fotograma
+step_forward_frame=Avanzar un fotograma
+seek_backward_seconds=Retroceder {0} segundos
+seek_forward_seconds=Adelantar {0} segundos
+playback_speed=Velocidad de reproducción
+show_click_markers=Mostrar marcadores de los clics
+show_frame_markers=Mostrar marcadores de los fotogramas
+show_cursor_path=Mostrar la trayectoria del cursor
+hide_gameplay_cursor=Ocultar cursor del juego
+display_length=Longitud del indicador
+playback_title=Repetición
+visual_settings_title=Configuración visual
+audio_settings_title=Configuración de audio
+input_settings_title=Configuración de entrada
+analysis_settings_title=Opciones de análisis
+
+[osu.Game.Resources.Localisation.PlayerLoader]
+epilepsy_warning_title=Este mapa contiene escenas con colores que parpadean rápidamente
+epilepsy_warning_content=Ten cuidado si padeces de epilepsia.
+loved_beatmap_disclaimer_title=Este mapa está amado
+loved_beatmap_disclaimer_content=No se otorgarán puntos de rendimiento.\nEl creador del mapa puede restablecer las tablas de clasificación.
+qualified_beatmap_disclaimer_title=Este mapa está calificado
+qualified_beatmap_disclaimer_content=No se otorgarán puntos de rendimiento.\nLas tablas de clasificación se restablecerán cuando se clasifique el mapa.
+loading_paused=Carga en pausa...
+
+[osu.Game.Resources.Localisation.PopupDialog]
+update_locally_modified_text=¿Seguro que quieres actualizar este mapa?
+update_locally_modified_description=Esto descartará todos los cambios locales que tengas en ese mapa.
+
+[osu.Game.Resources.Localisation.RankingStatisticsStrings]
+average_hit_error_title=Error promedio de las pulsaciones
+unstable_rate_title=Tasa inestable
+early={0:N2} ms antes
+late={0:N2} ms tarde
+not_available=(no disponible)
+classic_scoring_always_used=Siempre se usa el modo de puntuación clásico para esta estadística.
+
+[osu.Game.Resources.Localisation.ReplayFailIndicator]
+replay_failed=Repetición fallida
+go_to_results=Ir a resultados
+
+[osu.Game.Resources.Localisation.ResultsScreen]
+no_pp_for_unranked_beatmaps=No se otorgan puntos de rendimiento por esta puntuación porque el mapa no está clasificado.
+no_pp_for_unranked_mods=No se otorgan puntos de rendimiento por esta puntuación por los mods no clasificables.
+no_pp_for_failed_scores=No se otorgan puntos de rendimiento por las puntuaciones fallidas.
+
+[osu.Game.Resources.Localisation.RoomStatusPill]
+ended=Cerrada
+playing=Jugando
+open_private=Abierta (sala privada)
+open=Abierta
+
+[osu.Game.Resources.Localisation.RulesetSettings]
+rulesets=Rulesets
+snaking_in_sliders=Serpenteado dentro de los sliders
+snaking_out_sliders=Serpenteado fuera de los sliders
+cursor_trail=Rastro del cursor
+cursor_ripples=Ondas de cursor
+playfield_border_style=Estilo del borde del campo de juego
+no_borders=Ninguno
+corner_borders=Esquinas
+full_borders=Completos
+scrolling_direction=Dirección de desplazamiento
+scrolling_up=Hacia arriba
+scrolling_down=Hacia abajo
+scroll_speed=Velocidad de desplazamiento
+Timing_based_colouring=Color de notas basado en el tiempo
+rate_adjusted_hit_animation=Animaciones de golpe ajustadas según la velocidad
+rate_adjusted_hit_animation_tooltip=Los golpes serán más rápidos o más lentos cuando se ajuste la velocidad de los mapas mediante mods.
+hit_animations=Animaciones de golpe
+hit_animations_taiko_tooltip=Si esta opción está activada, las notas saldrán volando de la pantalla. Si está desactivada, las notas desaparecerán inmediatamente.
+hit_animations_osu_tooltip=Si esta opción está activada, los círculos se animarán al recibir un impacto. Si está desactivada, desaparecerán casi al instante.
+ruleset={0} ms (velocidad {1})
+touch_control_scheme=Esquema de control táctil
+mobile_layout=Diseño para dispositivos móviles
+portrait=Vertical
+landscape=Horizontal
+landscape_expanded_columns=Horizontal (columnas expandidas)
+touch_overlay=Superposición táctil
+
+[osu.Game.Resources.Localisation.ScreenImportFromStable]
+header=Importar
+description=Si tienes una instalación de una versión anterior de g0v0!, puedes elegir migrar su contenido existente. Ten en cuenta que esto creará una copia, y no afectará a la instalación existente.
+import_button=Importar contenido de la versión anterior
+import_in_progress=La importación continuará en segundo plano. ¡Comprueba su progreso en la barra lateral de notificaciones!
+calculating=calculando...
+data_migration_no_extra_space=La migración de datos usará «enlaces duros». No se usará espacio adicional en el disco, y puedes eliminar cualquiera de las carpetas de datos en cualquier momento sin afectar la otra instalación.
+learn_about_hard_links=Obtén más información sobre cómo funcionan los «enlaces duros»
+lightweight_linking_not_supported=La vinculación ligera de archivos aún no es compatible con tu sistema operativo, por lo que se realizará una copia de todos los archivos durante la importación.
+second_copy_will_be_made_windows=Durante la importación se realizará una segunda copia de todos los archivos. Para evitar esto, asegúrate de que la carpeta de datos de g0v0 esté en la misma unidad que tu instalación anterior de g0v0! (y que el sistema de archivos sea NTFS).
+second_copy_will_be_made_other_platforms=Durante la importación se realizará una segunda copia de todos los archivos. Para evitar esto, asegúrate de que la carpeta de datos de g0v0 esté en la misma unidad que tu instalación anterior de g0v0! (y que el sistema de archivos admita enlaces duros).
+
+[osu.Game.Resources.Localisation.Settings]
+header_title=configuración
+header_description=cambia la forma en la que g0v0! se comporta
+copy_version=Copiar versión
+
+[osu.Game.Resources.Localisation.SkinComponents.BeatmapAttributeText]
+attribute=Atributo
+template=Plantilla
+template_description=Soporta {{Label}} y {{Value}}, pero también incluye atributos arbitrarios como {{StarRating}} (consulta la lista de atributos para conocer los valores admitidos).
+max_pp=PP máximo
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableComponentStrings]
+sprite_name=Nombre de la imagen
+font=Fuente
+text_element_text=Texto
+corner_radius=Radio de las esquinas
+corner_radius_description=Cuán redondeadas deben ser las esquinas.
+show_label=Mostrar etiqueta
+colour=Color
+text_colour=Color del texto
+text_weight=Grosor del texto
+use_relative_size=Usar tamaño relativo
+collapse_during_gameplay=Colapsar durante el juego
+if_enabled_the_leaderboard_will=Si se activa, la tabla de clasificación será más compacta durante el juego activo.
+opacity=Opacidad
+animation_sequence=Secuencia de animación
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableModDisplay]
+show_extended_information=Mostrar información extendida
+whether_to_show_extended_information=Mostrar o no la información extendida de cada mod.
+display_direction=Dirección en la que se mostrará el contenido
+expansion_mode=Modo de expansión
+how_the_mod_display_expands=Cómo se expanderá el visualizador de mods al interactuar con él.
+expand_on_hover=Expandir al pasar el cursor por encima
+always_contracted=Siempre contraído
+always_expanded=Siempre expandido
+
+[osu.Game.Resources.Localisation.SkinEditor]
+skin_editor=Editor de skins
+components=Componentes
+scene_library=Biblioteca de escenas
+song_select=Selector de canciones
+gameplay=Juego
+settings=Configuración ({0})
+currently_editing=Actualmente editando
+revert_to_default_description=Todos los elementos de diseño de las capas en la pantalla actual se restablecerán a los predeterminados.
+closest=Más cercano
+anchor=Ancla
+origin=Origen
+reset_position=Restablecer posición
+reset_rotation=Restablecer rotación
+reset_scale=Restablecer escala
+bring_to_front=Traer al frente
+send_to_back=Enviar al fondo
+current_working_layer=Capa de trabajo actual
+navigate_to_skinnable_screen=Accede a una pantalla personalizable usando la biblioteca de escenas
+return_to_game=Volver al juego
+skin_mounted_externally=La skin está montada externamente
+
+[osu.Game.Resources.Localisation.SkinSettings]
+skin_section_header=Skin
+current_skin=Skin actual
+skin_name=Nombre de la skin
+skin_layout_editor=Editor de diseño de skins
+gameplay_cursor_size=Tamaño del cursor de juego
+auto_cursor_size=Ajustar el tamaño del cursor del juego basado en el mapa actual
+gameplay_cursor_during_touch=Mostrar cursor del juego durante la entrada táctil
+beatmap_skins=Skins del mapa
+beatmap_colours=Colores del mapa
+beatmap_hitsounds=Hitsounds del mapa
+
+[osu.Game.Resources.Localisation.SoloSpectatorScreen]
+spectator_mode=Modo espectador
+start_watching=Empezar a ver
+
+[osu.Game.Resources.Localisation.SongSelect]
+mods=Mods
+random=Aleatorio
+rewind=Rebobinar
+options=Opciones
+locally_modified=Local
+locally_modified_tooltip=Ha sido modificado localmente
+status_unknown=Desconocido
+total_plays=Jugadas totales
+personal_plays=Jugadas personales
+circle_size=Tamaño de los círculos
+key_count=Número de teclas
+approach_rate=Velocidad de aproximación
+accuracy=Precisión
+hp_drain=Drenaje de HP
+scroll_speed=Velocidad de Desplazamiento
+submitted=Enviado
+ranked=Clasificado
+details=Detalles
+ranking=Clasificación
+use_these_mods=Usar estos mods
+watch_replay=Ver repetición
+for_all_difficulties=Para todas las dificultades
+for_selected_difficulty=Para la dificultad seleccionada
+update_beatmap_tooltip=Actualizar el mapa con los cambios en línea
+mark_as_played=Marcar como jugado
+remove_from_played=Eliminar de ya jugados
+clear_all_local_scores=Borrar todas las puntuaciones locales
+restore_all_hidden=Restaurar todos los ocultos
+stars={0} estrellas
+sort=Ordenar
+group=Agrupar
+none=Sin agrupar
+title=Por título
+artist=Por artista
+author=Por creador
+bpm=Por BPM
+date_submitted=Por fecha de envío
+date_ranked=Por fecha de clasificación
+date_added=Por fecha de adición
+last_played=Por recién jugados
+difficulty=Por dificultad
+length=Por duración
+favourites=Favoritos
+my_maps=Mis mapas
+collections=Colecciones
+rank_achieved=Por rango obtenido
+ranked_status=Por estado de aprobación
+source=Por fuente
+no_matching_beatmaps=Sin resultados
+no_matching_beatmaps_description=¡No hay mapas que coincidan con tus criterios de búsqueda!
+mostly_bpm=en su mayoría {0}
+
+[osu.Game.Resources.Localisation.StorageErrorDialog]
+storage_error=Error de almacenamiento
+location_is_not_accessible=No se puede acceder a la ubicación de datos de g0v0! especificada («{0}»). Si está en un almacenamiento externo, vuelve a conectar el dispositivo e inténtalo nuevamente.
+location_is_empty=La ubicación de datos de g0v0! especificada («{0}») está vacía. Si has movido los archivos, cierra g0v0! y vuelve a moverlos.
+try_again=Intentar de nuevo
+use_default_location=Usar la ubicación predeterminada hasta reiniciar
+reset_to_default_location=Restablecer a la ubicación predeterminada
+start_fresh=Empezar de nuevo en la ubicación especificada
+
+[osu.Game.Resources.Localisation.TabletSettings]
+tablet=Tableta
+no_tablet_detected=¡No se ha detectado ninguna tableta!
+no_tablet_detected_description=Si tu tableta no se detecta, lee [estas preguntas frecuentes]({0}) para los pasos de solución de problemas.
+reset_to_full_area=Restablecer a área completa
+conform_to_current_game_aspect_ratio=Ajustar a las proporciones actuales del juego
+x_offset=Desplazamiento X
+y_offset=Desplazamiento Y
+rotation=Rotación
+aspect_ratio=Relación de aspecto
+lock_aspect_ratio=Bloquear relación de aspecto
+tip_pressure_for_click=Presión del lápiz para un clic
+
+[osu.Game.Resources.Localisation.Taiko.Action]
+left_rim=Izquierda (borde)
+left_centre=Izquierda (centro)
+right_centre=Derecha (centro)
+right_rim=Derecha (borde)
+
+[osu.Game.Resources.Localisation.Taiko.TaikoRuleset]
+accuracy_description=Influye en los requisitos de la temporización para los golpes y en los requisitos de velocidad de los golpes para los swells.
+hits_per_second_required_to_clear_swells=Golpes por segundo necesarios para completar los swells
+scroll_speed_description=Multiplicador aplicado a la velocidad de desplazamiento predeterminada del campo de juego.
+
+[osu.Game.Resources.Localisation.Toast]
+no_key_bound=ninguna tecla asociada
+music_playback=Reproducción de música
+pause_track=Pausar pista
+play_track=Reproducir pista
+restart_track=Reiniciar pista
+beatmap_saved=Mapa guardado
+skin_saved=Skin guardada
+copied_to_clipboard=Copiado al portapapeles
+speed_changed=Velocidad cambiada a {0:N2}x
+
+[osu.Game.Resources.Localisation.Toolbar]
+attempting_to_reconnect=Conexión interrumpida, se intentará reconectar...
+connecting=Conectando...
+verification_required=Verificación requerida
+home_header_title=inicio
+home_header_description=volver al menú principal
+play_some_ruleset=juega un poco de {0}
+time_running=ejecutándose por
+
+[osu.Game.Resources.Localisation.TouchSettings]
+touch=Táctil
+disable_taps_during_gameplay=Desactivar los toques durante el juego
+
+[osu.Game.Resources.Localisation.UserInterface]
+user_interface_section_header=Interfaz de usuario
+cursor_rotation=Rotar el cursor al arrastrar
+menu_cursor_size=Tamaño del cursor del menú
+show_menu_tips=Consejos del menú
+parallax=Paralaje
+hold_to_confirm_activation_time=Tiempo de pulsación para confirmar
+main_menu_header=Menú principal
+interface_voices=Voces de interfaz
+osu_music_theme=Tema musical de g0v0!
+intro_sequence=Animación de apertura
+intro_random=Aleatorio
+background_source=Fuente del fondo
+seasonal_backgrounds=Fondos estacionales
+song_select_header=Selector de canciones
+right_mouse_scroll=Desplazamiento absoluto al arrastrar el botón derecho del ratón
+show_converts=Mostrar mapas convertidos
+show_converted_beatmaps=Mostrar mapas convertidos
+stars_minimum=Mostrar mapas de
+stars_maximum=hasta
+random_selection_algorithm=Algoritmo de selección aleatoria
+mod_select_hotkey_style=Estilo de teclas de acceso rápido en selección de mods
+mod_select_text_search_starts_active=Enfocar automáticamente el cuadro de búsqueda en la selección de mods
+no_limit=sin límite
+beatmap_with_storyboard=Mapa (con storyboard/vídeo)
+always_seasonal_backgrounds=Siempre
+never_seasonal_backgrounds=Nunca
+sometimes_seasonal_backgrounds=A veces
+mods_sequential_hotkeys=Secuencial
+mods_classic_hotkeys=Clásico
+never_repeat_random=No repetir nunca
+true_random=Aleatorio verdadero
+selected_mods=Mods seleccionados
+hold_for_menu=mantener para pausar
+press_for_menu=presionar para pausar
+device=Dispositivo
+show_hidden=Mostrar ocultos
+currently_online=Conectados actualmente
+user_search=Buscar usuario
+
+[osu.Game.Resources.Localisation.Web.Accounts]
+notifications.title=Notificaciones
+privacy.friends_only=bloquear los mensajes privados de personas que no están en tu lista de amigos
+privacy.friends_only_info=esto también aplica a las invitaciones multijugador de g0v0! y a las solicitudes de duelo en partidas clasificatorias
+
+[osu.Game.Resources.Localisation.Web.Artist]
+tracklist.length=duración
+
+[osu.Game.Resources.Localisation.Web.Authorization]
+require_login=Por favor, inicia sesión para continuar.
+comment.store.disabled=Los comentarios están desactivados
+
+[osu.Game.Resources.Localisation.Web.Bbcode]
+bold=Negrita
+help=Ayuda
+image=Imagen
+italic=Cursiva
+link=Enlace
+list=Lista
+
+[osu.Game.Resources.Localisation.Web.BeatmapDiscussions]
+index.form.beatmapset_status._=Estado del mapa
+
+[osu.Game.Resources.Localisation.Web.Beatmappacks]
+show.created_by=por {0}
+
+[osu.Game.Resources.Localisation.Web.Beatmaps]
+hype.required_text=Hype: {0}/{1}
+nominations.required_text=Nominaciones: {0}/{1}
+listing.search.prompt=escribe en palabras clave...
+listing.search.not-found-quote=... nop, nada encontrado.
+listing.search.filters.extra=Adicional
+listing.search.filters.general=General
+listing.search.filters.genre=Género
+listing.search.filters.language=Idioma
+listing.search.filters.mode=Modo
+listing.search.filters.nsfw=Contenido explícito
+listing.search.filters.played=Jugado
+listing.search.filters.rank=Rango obtenido
+listing.search.filters.status=Categorías
+listing.search.sorting.title=Título
+listing.search.sorting.artist=Artista
+listing.search.sorting.difficulty=Dificultad
+listing.search.sorting.favourites=Favoritos
+listing.search.sorting.updated=Actualizado
+listing.search.sorting.ranked=Tiempo clasificado
+listing.search.sorting.rating=Calificación
+listing.search.sorting.plays=Veces jugado
+listing.search.sorting.relevance=Relevancia
+listing.search.sorting.nominations=Nominaciones
+general.converts=Incluir mapas convertidos
+general.featured_artists=Artistas destacados
+general.follows=Mappers suscritos
+general.recommended=Dificultades recomendadas
+general.spotlights=Mapas destacados
+mode.any=Cualquiera
+status.any=Cualquiera
+status.favourites=Favoritos
+status.graveyard=Abandonados
+status.leaderboard=Tiene tabla de clasificación
+status.loved=Amados
+status.mine=Mis mapas
+status.pending=Pendientes
+status.wip=WIP
+status.qualified=Calificados
+status.ranked=Clasificados
+genre.any=Cualquiera
+genre.unspecified=No especificado
+genre.video-game=Videojuego
+genre.anime=Anime
+genre.rock=Rock
+genre.pop=Pop
+genre.other=Otro
+genre.novelty=Novedad
+genre.hip-hop=Hip Hop
+genre.electronic=Electrónica
+genre.metal=Metal
+genre.classical=Clásica
+genre.folk=Folk
+genre.jazz=Jazz
+language.any=Cualquiera
+language.english=Inglés
+language.chinese=Chino
+language.french=Francés
+language.german=Alemán
+language.italian=Italiano
+language.japanese=Japonés
+language.korean=Coreano
+language.spanish=Español
+language.swedish=Sueco
+language.russian=Ruso
+language.polish=Polaco
+language.instrumental=Instrumental
+language.other=Otro
+language.unspecified=No especificado
+nsfw.exclude=Esconder
+nsfw.include=Mostrar
+played.any=Cualquiera
+played.played=Ya jugado
+played.unplayed=No jugado
+extra.video=Tiene vídeo
+extra.storyboard=Tiene storyboard
+rank.xh=SS plateada
+rank.sh=S plateada
+panel.playcount=Veces jugado: {0}
+panel.favourites=Favoritos: {0}
+variant.mania.4k=4K
+variant.mania.7k=7K
+
+[osu.Game.Resources.Localisation.Web.Beatmapsets]
+availability.disabled=Este mapa no está actualmente disponible para su descarga.
+availability.parts-removed=Partes de este mapa han sido eliminadas a petición de su creador o un titular de derechos de autor.
+availability.more-info=Haz clic aquí para obtener más información.
+download.limit_exceeded=Más despacio, juega un poco.
+featured_artist_badge.label=Artista destacado
+panel.download.all=descargar
+panel.download.video=descargar con vídeo
+panel.download.no_video=descargar sin vídeo
+nsfw_badge.label=Explícito
+show.details.by_artist=de {0}
+show.details.favourite=marcar este mapa como favorito
+show.details.favourite_login=inicia sesión para marcar este mapa como favorito
+show.details.mapped_by=mapeado por {0}
+show.details.unfavourite=desmarcar este mapa como favorito
+show.details.download._=Descargar
+show.details.download.no-video=sin vídeo
+show.details.download.video=con vídeo
+show.info.description=Descripción
+show.info.genre=Género
+show.info.language=Idioma
+show.info.mapper_tags=Etiquetas del mapper
+show.info.nominators=Nominadores
+show.info.points-of-failure=Puntos de fracaso
+show.info.source=Fuente
+show.info.storyboard=Este mapa contiene storyboard
+show.info.success-rate=Tasa de éxito
+show.info.user_tags=Etiquetas de los usuarios
+show.info.video=Este mapa contiene vídeo
+show.scoreboard.country=Clasificación nacional
+show.scoreboard.friend=Clasificación entre amigos
+show.scoreboard.global=Clasificación global
+show.scoreboard.team=Clasificación por equipos
+show.scoreboard.headers.accuracy=Precisión
+show.scoreboard.headers.combo=Combo máximo
+show.scoreboard.headers.mods=Mods
+show.scoreboard.headers.player=Jugador
+show.scoreboard.headers.rank=Puesto
+show.scoreboard.headers.score=Puntuación
+show.scoreboard.headers.score_total=Puntuación total
+show.scoreboard.headers.time=Tiempo
+show.scoreboard.no_scores.country=¡Nadie de tu país ha marcado una puntuación en este mapa aún!
+show.scoreboard.no_scores.friend=¡Ninguno de tus amigos ha marcado una puntuación en este mapa aún!
+show.scoreboard.no_scores.global=Sin puntuaciones aún. ¿Tal vez deberías intentar marcar alguna?
+show.scoreboard.no_scores.team=¡Nadie de tu equipo ha establecido una puntuación en este mapa aún!
+show.stats.cs=Tamaño del círculo
+show.stats.cs-mania=Cantidad de teclas
+show.stats.drain=Drenaje de HP
+show.stats.accuracy=Precisión
+show.stats.ar=Tasa de aproximación
+show.stats.stars=Estrellas de dificultad
+show.stats.total_length=Duración (Duración del drenaje: {0})
+show.stats.bpm=BPM
+show.stats.count_circles=Número de círculos
+show.stats.count_sliders=Número de sliders
+show.stats.offset=Compensación en línea: {0}
+show.stats.user-rating=Valoración de los usuarios
+show.stats.rating-spread=Desglose de valoraciones
+show.stats.nominations=Nominaciones
+show.stats.playcount=Veces jugado
+show.stats.favourites=Favoritos
+show.stats.no_favourites=Aún no hay favoritos
+show.status.ranked=Clasificado
+show.status.approved=Aprobado
+show.status.loved=Amado
+show.status.qualified=Calificado
+show.status.wip=WIP
+show.status.pending=Pendiente
+show.status.graveyard=Abandonado
+spotlight_badge.label=Destacado
+
+[osu.Game.Resources.Localisation.Web.Chat]
+talking_in=hablando en {0}
+talking_with=hablando con {0}
+title_compact=chat
+channels.list.title.announce=Anuncios
+channels.list.title.pm=Mensajes directos
+channels.list.title.public=Canales
+channels.list.title.team=Equipo
+input.placeholder=escribe el mensaje...
+
+[osu.Game.Resources.Localisation.Web.Comments]
+deleted=eliminado
+deleted_count={0} comentario eliminado|{0} comentarios eliminados
+pinned=anclado
+empty=Aún no hay comentarios.
+load_replies=cargar respuestas
+replies_count=una respuesta|{0} respuestas
+title=Comentarios
+guest_button.new=Inicia sesión para comentar
+guest_button.reply=Inicia sesión para responder
+placeholder.new=Escribe un nuevo comentario aquí
+placeholder.reply=Escribe tu respuesta aquí
+
+[osu.Game.Resources.Localisation.Web.Common]
+saved=Guardado
+array_and.words_connector=,\u0020
+array_and.two_words_connector=\u0020y\u0020
+array_and.last_word_connector=, y\u0020
+buttons.back_to_previous=Volver a la última posición
+buttons.back_to_top=Volver al principio
+buttons.cancel=Cancelar
+buttons.clear=Borrar
+buttons.delete=Eliminar
+buttons.edit=Editar
+buttons.post=Publicar
+buttons.reply=Responder
+buttons.see_more=ver más
+buttons.show_deleted=Mostrar eliminados
+buttons.show_more=mostrar más
+count.hours={0} hora|{0} horas
+count.minutes={0} minuto|{0} minutos
+device.keyboard=teclado
+device.mouse=ratón
+device.tablet=tableta
+device.touch=pantalla táctil
+input.search=buscar...
+pagination.previous=anterior
+pagination.next=siguiente
+time.days_ago=hace {0} día|hace {0} días
+time.now=ahora
+
+[osu.Game.Resources.Localisation.Web.Errors]
+unknown=Se produjo un error desconocido.
+
+[osu.Game.Resources.Localisation.Web.Events]
+empty=¡Este usuario no ha hecho nada notable recientemente!
+
+[osu.Game.Resources.Localisation.Web.Follows]
+mapping.followers=suscriptores de mapeo
+
+[osu.Game.Resources.Localisation.Web.Forum]
+subforums=Subforos
+
+[osu.Game.Resources.Localisation.Web.Friends]
+title_compact=amigos
+buttons.add=añadir amigo
+buttons.disabled=seguidores
+buttons.remove=eliminar amigo
+
+[osu.Game.Resources.Localisation.Web.GroupHistory]
+view=Ver historial del grupo
+
+[osu.Game.Resources.Localisation.Web.Home]
+search.placeholder=escribe para buscar
+user.beatmaps.new=Nuevos mapas clasificados
+user.beatmaps.popular=Mapas populares
+
+[osu.Game.Resources.Localisation.Web.Layout]
+header.beatmapsets.show=información
+header.changelog.index=listado
+header.help.index=índice
+header.users.modding=modding
+header.users.show=información
+popup_login.login.forgot=He olvidado mis datos
+
+[osu.Game.Resources.Localisation.Web.LegacyApiKey]
+new=Nueva clave de la API heredada
+
+[osu.Game.Resources.Localisation.Web.LegacyIrcKey]
+new=Nueva contraseña del IRC heredada
+
+[osu.Game.Resources.Localisation.Web.Matches]
+match.score.stats.combo=Combo
+match.team_types.head_to_head=Cara a cara
+match.team_types.team_versus=Modo por equipos
+
+[osu.Game.Resources.Localisation.Web.ModelValidation]
+invalid={0} especificado no válido.
+user.attributes.user_email=Dirección de correo
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Fulfillments]
+supporter_tag.insufficient_paid=La donación es menor a la mínima requerida para el regalo de la etiqueta de supporter ({0} > {1})
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Store.Product]
+insufficient_stock=¡No queda suficiente de este artículo!
+must_separate=Este artículo se tiene que pagar por separado
+not_available=Este artículo no está disponible.
+too_many=Solo puedes ordenar {0} de este artículo por orden.
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Token]
+invalid_scope.all_scope_no_client_credentials=* no está permitido con credenciales de cliente
+invalid_scope.all_scope_no_mix=* no es válido con otros ámbitos
+invalid_scope.client_missing_owner=El cliente no tiene propietario.
+invalid_scope.client_unauthorized=El cliente no está autorizado.
+invalid_scope.delegate_bot_only=La delegación con credenciales de cliente solo está disponible para los bots del chat.
+invalid_scope.client_credentials_only=Este ámbito solo es válido para tokens de client_credentials.
+invalid_scope.delegate_invalid_combination=La delegación no es compatible con esta combinación de ámbitos.
+invalid_scope.delegate_required=se requiere un ámbito delegado.
+invalid_scope.empty=Los tokens sin ámbito no son válidos.
+invalid_scope.bot_only=Este ámbito solo está disponible para los bots del chat o tus propios clientes.
+
+[osu.Game.Resources.Localisation.Web.News]
+index.title.info=portada
+
+[osu.Game.Resources.Localisation.Web.Notifications]
+delete=Eliminar {0}
+loading=Cargando notificaciones no leídas...
+item.channel.channel._=Nuevo mensaje
+
+[osu.Game.Resources.Localisation.Web.Oauth]
+cancel=Cancelar
+
+[osu.Game.Resources.Localisation.Web.PageTitle]
+main.beatmapsets_controller.index=lista de mapas
+main.beatmapsets_controller.show=información del mapa
+main.changelog_controller._=registro de cambios
+main.home_controller.index=panel
+main.news_controller._=novedades
+main.ranking_controller._=clasificaciones
+main.users_controller._=información del jugador
+main.wiki_controller._=wiki
+
+[osu.Game.Resources.Localisation.Web.Paypal.Errors]
+instrument_declined=El método de pago seleccionado fue rechazado por PayPal.
+invalid_resource_id=No se encontró información de pago.
+invalid_token=Hubo un error al completar tu pago.
+old_format=El enlace de pago ha caducado, inténtalo de nuevo.
+resource_not_found=No se encontró información de pago.
+unknown=El pago fue rechazado, pero no sabemos por qué.
+
+[osu.Game.Resources.Localisation.Web.Rankings]
+filter.title=Mostrar
+kudosu.total=Obtenido
+kudosu.available=Disponible
+kudosu.used=Gastado
+matchmaking.plays=Jugadas
+matchmaking.rating=Clasificación
+matchmaking.wins=Victorias
+type.country=países
+type.kudosu=kudosu
+type.playlists=listas de juego
+spotlight.end_date=Fecha de finalización
+spotlight.map_count=Número de mapas
+spotlight.participants=Participantes
+spotlight.start_date=Fecha de inicio
+stat.accuracy=Precisión
+stat.active_users=Usuarios activos
+stat.play_count=Número de jugadas
+stat.performance=Rendimiento
+stat.total_score=Puntuación total
+stat.ranked_score=Puntuación clasificada
+stat.average_score=Puntuación promedio
+stat.average_performance=Rendimiento promedio
+
+[osu.Game.Resources.Localisation.Web.Report]
+comment.button=Reportar
+comment.title=¿Reportar el comentario de {0}?
+user.button=Reportar
+user.title=¿Reportar a {0}?
+
+[osu.Game.Resources.Localisation.Web.Scores]
+show.player.by=Jugado por
+status.non_best=Solo las mejores puntuaciones personales otorgan pp
+status.no_pp=no se concede pp para esta puntuación
+status.processing=Esta puntuación aún se está calculando y se mostrará pronto
+
+[osu.Game.Resources.Localisation.Web.Sort]
+_=Ordenar por
+all=Todos
+friends=Amigos
+last_visit=Activo recientemente
+new=Reciente
+old=Antiguo
+rank=Puesto
+top=Mejor
+username=Nombre de usuario
+
+[osu.Game.Resources.Localisation.Web.UserVerification]
+box.info.check_spam=Asegúrate de revisar tu carpeta de spam (correo no deseado) si no puedes encontrar el correo.
+box.info.recover_link=proceso de recuperación de correo electrónico aquí
+box.info.reissue_link=solicitar otro código
+box.info.logout_link=cerrar la sesión
+box_totp.heading=Introduce el código de tu aplicación de autenticación.
+
+[osu.Game.Resources.Localisation.Web.Users]
+blocks.button.block=Bloquear
+blocks.button.unblock=Desbloquear
+card.send_message=Enviar mensaje
+login.button=Iniciar sesión
+login.password=Contraseña
+login.username=Nombre de usuario
+report.button_text=Reportar
+report.comments=Comentarios
+report.placeholder=Por favor, proporciona cualquier información que creas que pueda ser útil.
+report.reason=Motivo
+report.thanks=¡Gracias por reportar!
+report.actions.send=Enviar reporte
+report.options.cheating=Juega sucio o hace trampa
+report.options.inappropriate_chat=Conducta inapropiada en el chat
+report.options.insults=Insultándome/insultando a otros
+report.options.multiple_accounts=Utiliza múltiples cuentas
+report.options.nonsense=Sin sentido
+report.options.other=Otros (indicar abajo)
+report.options.spam=Envía mensajes spam
+report.options.unwanted_content=Enlaza contenido inapropiado
+show.first_members=Aquí desde el comienzo
+show.lastvisit_online=Actualmente en línea
+show.previous_usernames=antes conocido como
+show.cover.to_0=Ocultar portada
+show.cover.to_1=Mostrar portada
+show.daily_challenge.daily_streak_best=Mejor racha diaria
+show.daily_challenge.daily_streak_current=Racha diaria actual
+show.daily_challenge.playcount=Participación total
+show.daily_challenge.title=Desafío\\ndiario
+show.daily_challenge.top_10p_placements=Puestos en el top 10 %
+show.daily_challenge.top_50p_placements=Puestos en el top 50 %
+show.daily_challenge.weekly_streak_best=Mejor racha semanal
+show.daily_challenge.weekly_streak_current=Racha semanal actual
+show.edit.default_playmode.is_default_tooltip=modo de juego predeterminado
+show.extra.unranked=No hay partidas recientes
+show.extra.beatmaps.title=Mapas
+show.extra.beatmaps.favourite.title=Mapas favoritos
+show.extra.beatmaps.graveyard.title=Mapas abandonados
+show.extra.beatmaps.guest.title=Mapas con participación de invitados
+show.extra.beatmaps.loved.title=Mapas amados
+show.extra.beatmaps.nominated.title=Mapas clasificados nominados
+show.extra.beatmaps.pending.title=Mapas pendientes
+show.extra.beatmaps.ranked.title=Mapas clasificados
+show.extra.historical.title=Histórico
+show.extra.historical.monthly_playcounts.title=Historial de juego
+show.extra.historical.monthly_playcounts.count_label=Veces jugado
+show.extra.historical.most_played.count=veces jugadas
+show.extra.historical.most_played.title=Mapas más jugados
+show.extra.historical.recent_plays.title=Jugadas recientes (24 h)
+show.extra.historical.replays_watched_counts.title=Historial de repeticiones vistas
+show.extra.historical.replays_watched_counts.count_label=Repeticiones vistas
+show.extra.kudosu.title=Kudosu!
+show.extra.kudosu.total=Total de Kudosu obtenido
+show.extra.kudosu.entry.empty=¡Este usuario no ha recibido ningún kudosu!
+show.extra.me.title=¡yo!
+show.extra.medals.title=Medallas
+show.extra.recent_activity.title=Reciente
+show.extra.top_ranks.not_ranked=Solo los mapas clasificados dan pp
+show.extra.top_ranks.pp_weight=valorado {0}
+show.extra.top_ranks.title=Rangos
+show.extra.top_ranks.best.title=Mejor rendimiento
+show.extra.top_ranks.first.title=Primeros lugares
+show.extra.top_ranks.pinned.title=Puntuaciones ancladas
+show.matchmaking.title=Partidas clasificatorias
+show.rank.country_simple=Clasificación nacional
+show.rank.global_simple=Clasificación global
+show.rank.highest=Clasificación más alta: {0} el {1}
+show.score_processing.title=Un nuevo algoritmo de calificación por estrellas / PP está {0}.
+show.score_processing.title_link=siendo implementado
+show.score_processing.message=Las puntuaciones recientes pueden no aparecer de inmediato en los perfiles de los usuarios.
+show.season_stats.division_top_percentage=Top {0}
+show.season_stats.label=Spotlights
+show.season_stats.total_score=Puntuación total
+show.solo.title=En solitario
+show.stats.hit_accuracy=Precisión
+show.stats.hits_per_play=Pulsaciones por jugada
+show.stats.level=Nivel {0}
+show.stats.level_progress=progreso al siguiente nivel
+show.stats.maximum_combo=Combo máximo
+show.stats.medals=Medallas
+show.stats.play_count=Número de jugadas
+show.stats.play_time=Tiempo de juego total
+show.stats.ranked_score=Puntuación clasificada
+show.stats.replays_watched_by_others=Repeticiones vistas por otros
+show.stats.total_hits=Golpes totales
+show.stats.total_score=Puntuación total
+status.all=Todos
+status.online=En línea
+status.offline=Sin conexión
+view_mode.brick=Vista de bloque
+view_mode.card=Vista de tarjeta
+view_mode.list=Vista de lista
+
+[osu.Game.Resources.Localisation.Web.Wiki]
+show.fallback_translation=La página solicitada aún no se ha traducido al idioma seleccionado ({0}). Mostrando la versión en inglés.
+show.incomplete_or_outdated=El contenido de esta página está incompleto u obsoleto. Si puedes ayudar, ¡considera actualizar el artículo!
+show.needs_cleanup_or_rewrite=Esta página no cumple con los estándares de la g0v0! wiki y necesita ser limpiada o reescrita. Si puedes ayudar, ¡considera actualizar el artículo!
+show.stub=Este artículo está incompleto y esperando que alguien lo amplíe.
+show.toc=Contenidos
+show.edit.link=Mostrar en GitHub
+show.translation.outdated=Esta página contiene una traducción obsoleta del contenido original. Por favor, ¡revisa la {0} para obtener información más precisa (y considera la posibilidad de actualizar la traducción si puedes ayudar)!
+show.translation.default=versión en inglés
+
+[osu.Game.Resources.Localisation.WindowsAssociationManager]
+osu_beatmap=Beatmap de g0v0!
+osu_replay=Repetición de g0v0!
+osu_skin=Skin de g0v0!
+osu_protocol=g0v0!
+osu_multiplayer=El modo multijugador de g0v0!

@@ -1,0 +1,1475 @@
+# el. Keys must exist in en.lang; the English text lives in the code.
+
+[osu.Game.Resources.Localisation.AccountCreation]
+new_player_registration=Εγγραφή νέου παίκτη
+lets_get_you_started=Ας ξεκινήσουμε
+lets_create_an_account=Ας δημιουργήσουμε ένα λογαριασμό!
+multi_account_warning_help=Βοήθεια, δεν έχω πρόσβαση στον λογαριασμό μου!
+multi_account_warning_accept=Κατάλαβα. Ο λογαριασμός δεν είναι για εμένα.
+username_description=Αυτό θα είναι η δημόσια παρουσία σας. Απαγορεύετε η χυδαιότητα και η μίμηση. Αποφύγετε, επίσης, την έκθεση των προσωπικών σας στοιχείων!
+email_description_1=Θα χρησιμοποιηθεί για ειδοποιήσεις, επαλήθευση λογαριασμού και σε περίπτωση που ξεχάσεις τον κωδικό σου. Δεν έχει spam, καθόλου.
+email_description_2=\u0020Σιγουρέψου ότι το έχεις σωστά!
+
+[osu.Game.Resources.Localisation.AudioSettings]
+audio_section_header=Ήχος
+audio_devices_header=Συσκευές
+volume_header=Ένταση
+output_device=Συσκευή εξόδου
+positional_hitsound_audio_level=Στερεοφωνικός διαχωρισμός Hitsound
+master_volume=Κύριος ήχος
+master_volume_inactive=Master (παράθυρο ανενεργό)
+effect_volume=Εφέ
+music_volume=Μουσική
+offset_header=Ρύθμιση μετατόπισης
+audio_offset=Ηχητική μετατόπιση
+suggested_offset_note=Παίξε μερικά beatmaps για να λάβεις μια προτεινόμενη μετατόπιση!
+suggested_offset_correct=Με βάση το/τα τελευταίο/τελευταία παιχνίδι/α {0}, η μετατόπιση σου έχει οριστεί σωστά!
+suggested_offset_value_received=Με βάση την/τις τελευταία/ες αναπαραγωγή/ές {0}, η προτεινόμενη μετατόπιση είναι {1} ms.
+apply_suggested_offset=Εφαρμογή προτεινόμενης μετατόπισης
+offset_wizard=Οδηγός μετατόπισης
+
+[osu.Game.Resources.Localisation.BeatmapLeaderboardWedge]
+scope=Εμβέλεια
+local=Τοπικά
+global=Παγκόσμια
+country=Χώρα
+friend=Φίλοι
+team=Ομάδες
+sort=Ταξινόμηση
+score=Σκορ
+accuracy=Ακρίβεια
+max_combo=Μέγιστο Combo
+misses=Αστοχίες
+date=Ημερομηνία
+
+[osu.Game.Resources.Localisation.BeatmapOffsetControl]
+beatmap_offset=Μετατόπιση beatmap
+previous_play=Προηγούμενο παιχνίδι:
+previous_play_too_short_to_use_for_calibration=Το προηγούμενο παιχνίδι ήταν πολύ σύντομο για να χρησιμοποιηθεί για βαθμονόμηση
+calibrate_using_last_play=Βαθμονόμησε χρησιμοποιώντας το προηγούμενο παιχνίδι
+hit_objects_appear_later=(τα αντικείμενα χτυπήματος εμφανίζονται αργότερα)
+hit_objects_appear_earlier=(τα αντικείμενα χτυπήματος εμφανίζονται νωρίτερα)
+
+[osu.Game.Resources.Localisation.BeatmapOverlayStrings]
+understood=Κατανοητό
+
+[osu.Game.Resources.Localisation.BeatmapStatisticStrings]
+circles=Κύκλοι
+sliders=Κυλίσεις
+spinners=Περιστροφές
+hits=Εμφανίσεις
+drumrolls=Βαρέλια
+swells=Χτυπήματα
+fruits=Φρούτα
+juice_streams=Ροές Χυμού
+banana_showers=Μπανάνα Ντους
+notes=Σημειώσεις
+hold_notes=Αναμονή Σημειώσεων
+
+[osu.Game.Resources.Localisation.BeatmapSubmission]
+beatmap_submission_title=Υποβολή Beatmap
+beatmap_submission_description=Μοιράσου το beatmap σου με τον κόσμο!
+content_permissions=Δικαιώματα περιεχομένου
+content_permissions_acknowledgement=Καταλαβαίνω
+frequently_asked_questions=Συχνές ερωτήσεις
+submission_settings=Ρυθμίσεις υποβολής
+confirm_submission=Υποβολή beatmap!
+exporting=Εξαγωγή beatmap για συμβατότητα...
+preparing=Προετοιμασία για μεταφόρτωση...
+uploading=Μεταφόρτωση περιεχομένου beatmap...
+finishing=Σχεδόν τελειώσαμε...
+content_permissions_disclaimer=Πριν συνεχίσεις, σε ζητάμε να κοιτάξεις αν το περιεχόμενο που ανεβάζεις έχει εκκαθαριστεί για μεταφόρτωση. Παρακαλώ κατάλαβε ότι εσύ είσαι υπεύθυνος για το περιεχόμενο που ανεβάζεις στην πλατφόρμα και αν αμφιβάλλεις, ζήτα άδεια από τους δημιουργούς πριν το ανεβάσεις!
+check_content_usage_guidelines=Έλεγξε τις οδηγίες χρήσης περιεχομένου για περισσότερες πληροφορίες
+beatmap_ranking_criteria=Κριτήρια κατάταξης Beatmap
+beatmap_ranking_criteria_description=Δεν είσαι σίγουρος για την κατανόηση οδηγιών (guidelines); Κοίτα τη λίστα και επιτάχυνε τη διαδικασία κατάταξης!
+submission_process=Διαδικασία υποβολής
+submission_process_description=Όχι αρκετά σίγουρος για τη διαδικασία καταχώρησης; Τσέκαρε το wiki!
+mapping_help_forum=Φόρουμ βοήθειας mapping
+mapping_help_forum_description=Έχεις ερωτήσεις για mapping ή υποβολή; Ρώτησε τες στα φόρουμς!
+modding_queues_forum=Φόρουμ για modding ουρές
+modding_queues_forum_description=Δυσκολεύεσαι να πάρεις ανατροφοδότηση (feedback); Γιατί δε ρωτάς σε μια ουρά mod!
+beatmap_submission_target_caption=Πού θα ήθελες να δημοσιεύσεις το beatmap σου;
+beatmap_submission_target_wip=Έργα σε εξέλιξη / Βοήθεια (ελλιπής, όχι έτοιμο για κατάταξη)
+beatmap_submission_target_pending=Εκκρεμεί (πλήρης, έτοιμο για κατάταξη)
+notify_for_discussion_replies=Να λαμβάνω ειδοποιήσεις για απαντήσεις συζήτησης
+load_in_browser_after_submission=Φόρτωση στο πρόγραμμα περιήγησης μετά την υποβολή
+legacy_export_disclaimer=Σημείωση: Για να είναι δυνατό για όλους τους χρήστες όλων των εκδόσεων g0v0! να απολαύσουν το beatmap σου, θα γίνει η εξαγωγή του σε μια προς τα πίσω (backwards-compatible) συμβατή μορφή. Ενώ έχουμε κάνει προσπάθειες για να σιγουρευτούμε ότι  αυτή η διαδικασία κρατάει το beatmap παικτό στη προβλεπόμενη μορφή του, κάποια δεδομένα που σχετίζονται με χαρακτηριστικά που προηγούμενες εκδόσεις g0v0! δεν υποστηρίζουν μπορεί να χαθούν.\u0020
+empty_beatmaps_cannot_be_submitted=Αδύνατη η υποβολή κενών beatmaps.
+update_beatmap=Ενημέρωση beatmap!
+upload_new_beatmap=Ανέβασμα ΝΕΟΥ beatmap!
+
+[osu.Game.Resources.Localisation.BindingSettings]
+shortcut_and_gameplay_bindings=Συντομεύσεις και πλήκτρα παιχνιδιού
+configure=Ρύθμιση
+change_bindings_button=αλλαγή των καθολικών συντομεύσεων και των πλήκτρων παιχνιδιού
+
+[osu.Game.Resources.Localisation.ButtonSystem]
+solo=μονό
+multi=κοινό
+playlists=λίστες αναπαραγωγής
+play=αναπαραγωγή
+edit=επεξεργασία
+browse=περιήγηση
+settings=ρυθμίσεις
+back=πίσω
+exit=έξοδος
+daily_challenge=ημερήσια πρόκληση
+mobile_disclaimer_header=Μερικά σημαντικά λόγια από την ομάδα των προγραμματιστών!\u0020
+mobile_disclaimer_body=Ενώ έχουμε κυκλοφορήσει το g0v0! σε κινητά για να μεγαλώσουμε τον αριθμό των παικτών μας που μπορούν να απολαμβάνουν το παιχνίδι, κύριος στόχος μας είναι η έκδοση PC.\n\nΗ εμπειρία σας δε θα είναι τέλεια, επίσης μπορεί να φανεί κατώτερο σε σχέση με άλλα παιχνίδια που είναι φτιαγμένα για κινητά.\n\nΠαρακαλούμε υπομονή όσο προσπαθούμε να βελτιώσουμε το παιχνίδι για εσάς!
+
+[osu.Game.Resources.Localisation.Chat]
+header_title=συνομιλία
+header_description=συμμετοχή στη συζήτηση σε πραγματικό χρόνο
+mention_user=Αναφορά\u0020
+in_game_input_placeholder=πάτα {0} για να συνομιλήσεις...
+
+[osu.Game.Resources.Localisation.Collections]
+manage_collections_title=Διαχείριση συλλογών
+collection=Συλλογή
+all_beatmaps=Όλα τα beatmaps
+manage_collections=Διαχείριση συλλογών...
+create_new=Δημιουργία νέας συλλογής
+remove_selected_beatmap=Αφαίρεση επιλεγμένου beatmap
+add_selected_beatmap=Προσθήκη επιλεγμένου beatmap
+
+[osu.Game.Resources.Localisation.Common]
+back=Πίσω
+next=Επόμενο
+finish=Τέλος
+enabled=Ενεργοποιημένο
+disabled=Απενεργοποιημένο
+default=Προεπιλογή
+rename=Μετονομασία
+export=Εξαγωγή
+width=Πλάτος
+height=Ύψος
+downloading=Λήψη...
+importing=Εισαγωγή...
+deselect_all=Αποεπιλογή Όλων
+select_all=Επιλογή Όλων
+beatmaps=Beatmaps
+scores=Βαθμολογίες
+skins=Skins
+collections=Συλλογές
+mod_presets=Mod presets
+name=Όνομα
+description=Περιγραφή
+menu_bar_file=Αρχείο
+menu_bar_edit=Επεξεργασία
+menu_bar_view=Προβολή
+undo=Αναίρεση
+redo=Επαναφορά
+cut=Αποκοπή
+copy=Αντιγραφή
+paste=Επικόλληση
+clone=Κλωνοποίηση
+exit=Έξοδος
+caps_lock_is_active=Το Caps lock είναι ενεργό
+revert_to_default=Επαναφορά στην προεπιλογή
+general=Γενικά
+copy_link=Αντιγραφή συνδέσμου
+manage=Διαχείριση...
+details=Λεπτομέρειες...
+
+[osu.Game.Resources.Localisation.ContextMenu]
+view_profile=Προβολή προφίλ
+view_beatmap=Προβολή beatmap
+invite_player=Πρόσκληση στο δωμάτιο
+spectate_player=Παρακολούθηση
+confirm_block_user=Είσαι σίγουρος ότι θέλεις να μπλοκάρεις το {0}
+confirm_unblock_user=Είσαι σίγουρος ότι θέλεις να ξεμπλοκάρεις το {0}
+
+[osu.Game.Resources.Localisation.DailyChallenge]
+todays_daily_challenge_has_concluded=Η ημερήσια πρόκληση ολοκληρώθηκε - ευχαριστούμε που έπαιξες!\n\nΗ αυριανή πρόκληση ετοιμάζεται και θα εμφανιστεί σύντομα.
+todays_daily_challenge_is_now=Η ημερήσια πρόκληση είναι τώρα διαθέσιμη! Κάνε κλικ εδώ για να παίξεις.
+
+[osu.Game.Resources.Localisation.DailyChallengeStatsDisplay]
+unit_day={0}ημ
+unit_week={0}εβδ
+
+[osu.Game.Resources.Localisation.DebugSettings]
+import_files=Εισαγωγή αρχείων
+run_latency_certifier=Εκτέλεση πιστοποιητή λανθάνουσας κατάστασης (latency certifier)
+
+[osu.Game.Resources.Localisation.DefaultRankDisplay]
+play_samples_on_rank_change=Παίξιμο δειγμάτων κατά την αλλαγή κατάταξης
+
+[osu.Game.Resources.Localisation.DeleteConfirmationContent]
+beatmaps=Είσαι σίγουρος ότι θέλεις να διαγράψεις όλα τα beatmaps;
+beatmap_videos=Είσαι σίγουρος ότι θέλεις να διαγράψετε όλα τα βίντεο των beatmaps; Αυτό δεν μπορεί να αναιρεθεί!
+offsets=Είσαι σίγουρος ότι θέλεις να επαναφέρεις όλες τις τοπικές μετατοπίσεις beatmap (offsets); Αυτό δεν μπορεί να αναιρεθεί!
+skins=Είσαι σίγουρος ότι θες να διαγράψεις όλα τα skins; Αυτό δεν μπορεί να αναιρεθεί!
+collections=Είσαι σίγουρος ότι θέλεις να διαγράψεις όλες τις συλλογές; Αυτό δεν μπορεί να αναιρεθεί!
+scores=Είσαι σίγουρος ότι θέλεις να διαγράψεις όλες τι βαθμολογίες; Αυτό δεν μπορεί να αναιρεθεί!
+mod_presets=Είσαι σίγουρος ότι θέλεις να διαγράψεις όλες τις ρυθμίσεις για τα mods σου;
+
+[osu.Game.Resources.Localisation.Dialog]
+header_text=Προσοχή
+deletion_header_text=Είσαι σίγουρος ότι θέλεις να διαγράψεις τα παρακάτω:
+confirm=\u0020Ναι. Καν' το.
+cancel=Όχι! Εγκατάλειψη αποστολής
+
+[osu.Game.Resources.Localisation.DrawableRoomPlaylistItem]
+completed_tooltip=Έχεις ολοκληρώσει το beatmap
+
+[osu.Game.Resources.Localisation.Editor]
+beatmap_editor=Επεξεργασία beatmap
+waveform_opacity=Διαφάνεια κυματομορφής
+show_hit_markers=Εμφάνιση δεικτών χτυπήματος
+auto_seek_on_placement=Αυτόματη αναζήτηση μετά την τοποθέτηση αντικειμένων
+timing=Χρονισμός
+set_preview_point_to_current=Όρισε το σημείο προεπισκόπησης στο τρέχον χρονικό σημείο
+adjust_existing_objects_on_timing_changes=Μετακίνηση ήδη τοποθετημένων αντικειμένων κατά την αλλαγή χρονισμού
+export_for_editing=Για επεξεργασία (.olz)
+export_for_compatibility=Για συμβατότητα (.osz)
+create_new_difficulty=Δημιουργία νέας δυσκολίας
+change_difficulty=Αλλαγή δυσκολίας
+delete_difficulty=Διαγραφή δυσκολίας
+edit_externally=Εξωτερική επεξεργασία
+submit_beatmap=Υποβολή beatmap
+setup_screen=ρύθμιση
+compose_screen=σύνθεση
+design_screen=σχεδίαση
+timing_screen=χρονισμός
+verify_screen=επιβεβαίωση
+playback_speed=Ταχύτητα αναπαραγωγής
+test_beatmap=Δοκιμή!
+rotation_unsnapped={0:0}°
+rotation_snapped={0:0}° (δεμένο)
+contract_sidebars=Δεν ξέρω πως να το μεταφράσω αυτό. (Contract sidebars when not hovered)
+must_be_in_editor_to_handle_links=Πρέπει να είσαι σε λειτουργία επεξεργασίας για να χειριστείς συνδέσμους επεξεργαστή (editor links)
+failed_to_parse_edtior_link=Αποτυχία ανάλυσης του συνδέσμου επεξεργαστή
+timeline=Χρονολόγιο
+timeline_show_timing_changes=Εμφάνιση αλλαγών χρόνου
+Finish editing and import changes=Ολοκλήρωση επεξεργασίας και εισαγωγή αλλαγών
+timeline_show_breaks=Εμφάνιση διαλυμάτων\u0020
+timeline_show_ticks=Εμφάνιση ticks
+bookmarks=Σελιδοδείκτες
+add_bookmark=Προσθήκη σελιδοδείκτη
+remove_closest_bookmark=Αφαίρεση πλησιέστερου σελιδοδείκτη
+seek_to_previous_bookmark=Αναζήτηση σε προηγούμενο σελιδοδείκτη
+seek_to_next_bookmark=Αναζήτηση στον επόμενο σελιδοδείκτη
+open_info_page=Άνοιγμα σελίδας πληροφοριών beatmap
+open_discussion_page=Άνοιγμα σελίδας συζήτησης beatmap
+check_current_difficulty=Παρούσα δυσκολία
+check_entire_beatmap_set=Ολόκληρο σύνολο beatmap
+
+[osu.Game.Resources.Localisation.EditorDialogs]
+new_difficulty_dialog_header=Θέλεις να δημιουργήσεις μια κενή δυσκολία;
+create_new=Ναι, ας ξεκινήσουμε απ' την αρχή!
+create_copy=Όχι, δημιούργησε ένα ακριβές αντίγραφο της δυσκολίας
+keep_editing=Άλλαξα γνώμη, θέλω να συνεχίσω να επεξεργάζομαι αυτή τη δυσκολία
+save_dialog_header=Θέλεις να αποθηκεύσεις τις αλλαγές σου;
+save=Αποθήκευσε το αριστούργημά μου!
+forget_all_changes=Ξέχνα όλες τις αλλαγές
+continue_editing=Ουπς, συνέχισε την επεξεργασία
+editor_reload_dialog_header=Ο επεξεργαστής θα πρέπει να ανανεωθεί για να εφαρμοστεί αυτή η αλλαγή. Θα αποθηκευτεί το beatmap.
+discard_unsaved_changes_dialog_header=Απόρριψη όλων των μη αποθηκευμένων αλλαγών; Αυτό δεν μπορεί να αναιρεθεί.
+
+[osu.Game.Resources.Localisation.EditorSetup]
+beatmap_setup=Ρύθμιση Beatmap
+beatmap_setup_description=άλλαξε τις γενικές ρυθμίσεις του beatmap σου
+colours_header=Χρώματα
+hit_circle_slider_combos=Κύκλος χτυπήματος / Slider Combos
+design_header=Σχεδίαση
+enable_countdown=Ενεργοποίηση αντίστροφης μέτρησης
+countdown_description=Εάν ενεργοποιηθεί, μια καταμέτρηση "Είστε έτοιμοι; 3, 2, 1, ΠΑΜΕ!¨ θα εισαχθεί στην αρχή του beatmap, με την προϋπόθεση ότι υπάρχει αρκετός χρόνος γι' αυτό.
+countdown_speed=Ταχύτητα αντίστροφης μέτρησης
+countdown_offset_description=Εάν η αντίστροφη μέτρηση ακούγεται εκτός χρόνου, χρησιμοποιήστε το για να εμφανιστεί ένα ή περισσότερα χτυπήματα νωρίς.
+countdown_offset=Μετατόπιση αντίστροφης μέτρησης
+widescreen_support=Υποστήριξη ευρείας οθόνης
+widescreen_support_description=Επιτρέπει στους πίνακες ιστοριών να χρησιμοποιούν το διάστημα πλήρους οθόνης, αντί να περιορίζονται σε μια περιοχή 4:3.
+epilepsy_warning=Προειδοποίηση για επιληψία
+epilepsy_warning_description=Συνίσταται αν το storyboard ή το βίντεο περιλαμβάνει σκηνές με χρώματα που αλλάζουν γρήγορα.
+letterbox_during_breaks=Letterbox κατά τα διαλείμματα
+letterbox_during_breaks_description=Προσθέτει οριζόντια letterboxing για να δώσει μια κινηματογραφική εμφάνιση κατά τη διάρκεια των διαλειμμάτων.
+samples_match_playback_rate=Δείγματα ταιριάζουν με ρυθμό αναπαραγωγής
+samples_match_playback_rate_description=Όταν ενεργοποιηθεί, όλα τα δείγματα επιταχύνουν ή επιβραδύνουν όταν είναι ενεργοποιημένα τα mods αλλαγής ρυθμού.
+circle_size_description=Το μέγεθος όλων των αντικειμένων χτυπήματος
+drain_rate_description=Ο ρυθμός παθητικής αποστράγγισης υγείας καθ 'όλη τη διάρκεια του παιχνιδιού
+approach_rate_description=Η ταχύτητα με την οποία παρουσιάζονται τα αντικείμενα στον παίκτη
+overall_difficulty_description=Η σκληρότητα των παραθύρων χτύπημα και δυσκολία των ειδικών αντικειμένων (δηλ. spinners)
+tick_rate=Ρυθμός Τικ
+tick_rate_description=Καθορίζει πόσα "ticks" δημιουργούνται μέσα σε αντικείμενα μεγάλου χάσματος. Ένα ποσοστό Τικ 1 θα δημιουργήσει Τικ σε κάθε ρυθμό, 2 θα είναι δύο φορές ανά παλμό, κλπ.
+base_velocity=Βασική Ταχύτητα
+base_velocity_description=Η ταχύτητα βάσης του beatmap, επηρεάζει πράγματα όπως η ταχύτητα του slider και η ταχύτητα κύλισης σε ορισμένα rulesets.
+metadata_header=Μεταδεδομένα
+romanised_artist=Καλλιτέχνης (σε λατινικούς χαρακτήρες)
+romanised_title=Τίτλος (σε λατινικούς χαρακτήρες)
+creator=Δημιουργός
+source=Πηγή
+difficulty_name=Όνομα Δυσκολίας
+resources_header=Πόροι
+audio_track=Κομμάτι Ήχου
+click_to_select_track=Κάνε κλικ για να επιλέξεις ένα κομμάτι
+click_to_select_background=Κάνε κλικ για να επιλέξεις μια εικόνα φόντου
+application_scope_selection_title=Εφαρμογή αυτής της αλλαγής σε όλες τις δυσκολίες;
+apply_to_all_difficulties=Εφαρμογή σε όλες τις δυσκολίες
+apply_to_this_difficulty=Εφαρμογή μόνο σε αυτήν τη δυσκολία
+ruleset=Ruleset ({0})
+combo_colour_prefix=Combo
+artist=Καλλιτέχνης
+title=Τίτλος
+difficulty_header=Δυσκολία
+drag_to_set_background=Σύρετε την εικόνα εδώ για να ορίσετε φόντο beatmap!
+
+[osu.Game.Resources.Localisation.FirstRunSetupBeatmapScreen]
+header=Αποκτώντας Beatmaps
+description=Τα "Beatmaps" είναι αυτό που αποκαλούμε επίπεδα. Το g0v0! δεν έρχεται φορτωμένο με δικά του beatmaps. Αυτό το βήμα θα σε βοηθήσει να ξεκινήσεις τη συλλογή σου με beatmaps.
+bundled_description=Για να ξεκινήσεις, έχουμε μερικά προτεινόμενα beatmaps.
+bundled_button=Κατέβασε τα προτεινόμενα beatmaps
+downloading_in_background=Τα beatmaps θα κατεβούν στο παρασκήνιο. Μπορείς να συνεχίσεις με τη ρύθμιση όσο συμβαίνει αυτό!
+obtain_more_beatmaps=Μπορείς να αποκτήσεις περισσότερα beatmaps από το κουμπί "περιήγηση" στο κύριο μενού οποιαδήποτε στιγμή.
+currently_loaded_beatmaps=Προς το παρόν έχεις {0} beatmap(s) που έχουν φορτωθεί!
+
+[osu.Game.Resources.Localisation.FirstRunSetupOverlay]
+get_started=Ας αρχίσουμε
+click_to_resume_first_run_setup_at_any_point=Κλικ για να επαναφέρεις την πρώτη εγκατάσταση σε οποιοδήποτε σημείο
+first_run_setup_title=Πρώτη ρύθμιση
+first_run_setup_description=Ρύθμισε το g0v0! στα μέτρα σου
+welcome_title=Καλωσόρισες
+welcome_description=Καλώς ήρθες στον οδηγό πρώτης ρύθμισης!\n\nΤο g0v0! είναι ένα πολύ διαμορφώσιμο παιχνίδι, πηγαίνωντας κατευθείαν στις ρυθμίσεις μπορεί μερικές φορές να είναι συντριπτικο. Αυτός ο οδηγός θα σε βοηθήσει να πάρεις τις σημαντικές επιλογές από τον τρόπο για να εξασφαλίσει μια μεγάλη πρώτη εμπειρία!
+ui_scale_description=Το μέγεθος του γραφικού περιβάλλοντος του g0v0! μπορεί να ρυθμιστεί στα μέτρα σου.
+behaviour=Συμπεριφορά
+behaviour_description=Έχουν εφαρμοστεί κάποιες νέες προεπιλογές για συμπεριφορές παιχνιδιών, με στόχο τη βελτίωση της εμπειρίας του παιχνιδιού και τη μεγαλύτερη πρόσβαση σε όλους.\n\nΣε συνιστούμε να δώσεις στις νέες προεπιλογές μια δοκιμή, αλλά αν θέλεις να έχεις τα πράγματα να μοιάζουν περισσότερο σαν κλασικές εκδόσεις του g0v0! μπορείς εύκολα να εφαρμόσεις κάποιες συνετές προεπιλογές παρακάτω.
+new_defaults=Νέες προεπιλογές
+classic_defaults=Κλασικές προεπιλογές
+
+[osu.Game.Resources.Localisation.GameplayMenuOverlay]
+continue=Συνέχεια
+retry=Επανάληψη
+quit=Έξοδος
+failed_header=απέτυχες
+paused_header=παύση
+retry_count=Επαναλήψεις:\u0020
+song_progress=Πρόοδος τραγουδιού:\u0020
+
+[osu.Game.Resources.Localisation.GameplaySettings]
+gameplay_section_header=Παιχνίδι
+beatmap_header=Beatmap
+audio=Ήχος
+h_u_d=HUD
+input=Εισαγωγή
+background=Φόντο
+dim=Σκοτείνιασμα φόντου
+blur=Θόλωμα φόντου
+lighten_during_breaks=Ελαχιστοποίηση του πεδίου αναπαραγωγής κατά τα διαλείμματα
+hud_visibility_mode=Λειτουργία ορατότητας επικάλυψης HUD
+show_health_display_when_cant_fail=Εμφάνιση της οθόνης υγείας ακόμα και όταν δεν μπορείτε να αποτύχετε
+show_replay_settings_overlay=Εμφάνιση επικάλυψης ρυθμίσεων επανάληψης
+fade_playfield_when_health_low=Ξεθώριασμα πεδίου αναπαραγωγής σε κόκκινο όταν η υγεία είναι χαμηλή
+star_fountains=Σιντριβάνια με αστέρια
+key_overlay=Να εμφανίζεται πάντα η επικάλυψη πλήκτρων
+gameplay_leaderboard=Να εμφανίζεται πάντα ο πίνακας βαθμολογιών
+always_show_hold_for_menu_button=Να εμφανίζεται πάντα το hold για το κουμπί του μενού
+require_holding_key_to_pause_gameplay=Να απαιτείται πατημένο το κουμπί για παύση παιχνιδιού
+always_play_first_combo_break=Πάντα αναπαραγωγή του πρώτου ήχου combo break
+score_display_mode=Λειτουργία εμφάνισης βαθμολογίας
+disable_win_key=Απενεργοποίηση του πλήκτρου Windows κατά τη διάρκεια του παιχνιδιού
+mods_header=Mods
+increase_first_object_visibility=Αύξηση της ορατότητας του πρώτου αντικειμένου όταν είναι ενεργοποιημένες οι λειτουργίες οπτικής βλάβης
+hide_during_gameplay=Απόκρυψη κατά τη διάρκεια του παιχνιδιού
+always_show_hud=Πάντα
+never_show_hud=Ποτέ
+standardised_score_display=Τυποποιημένη
+classic_score_display=Κλασική
+
+[osu.Game.Resources.Localisation.GeneralSettings]
+language_header=Γλώσσα
+language_dropdown=Γλώσσα
+prefer_original=Προτίμηση μεταδεδομένων στην πρωτότυπη γλώσσα
+prefer_24_hour_time_display=Προτίμηση 24-ωρης οθόνης ώρας
+update_header=Ενημερώσεις
+release_stream=Ροή ενημερώσεων
+check_update=Έλεγχος για ενημερώσεις
+checking_for_updates=Γίνεται έλεγχος για ενημερώσεις
+open_osu_folder=Άνοιγμα του φακέλου g0v0!
+export_logs=Εξαγωγή αρχείων καταγραφής
+change_folder_location=Αλλαγή τοποθεσίας φακέλου...
+run_setup_wizard=Εκτέλεση οδηγού εγκατάστασης
+change_release_stream_package_warning=Επικοινώνησε με τον διαχειριστή / πάροχο πακέτων σου για άλλες κυκλοφορίες (release streams)
+change_release_stream_confirmation=Είσαι σίγουρος πως θες να τρέξεις μια δυνητικά ασταθή έκδοση του παιχνιδιού;
+change_release_stream_confirmation_info=Αν αντιμετωπίσεις προβλήματα κατά την εκκίνηση του παιχνιδιού, συνήθως μπορείς να εκτελέσεις το πρόγραμμα εγκατάστασης από την επίσημη ιστοσελίδα για την ανάκτηση.
+running_latest_release=Τρέχεις την τελευταία έκδοση ({0})
+
+[osu.Game.Resources.Localisation.GlobalActionKeyBinding]
+toggle_chat=Εναλλαγή επικάλυψης συνομιλίας
+toggle_social=Εναλλαγή κοινωνικής επικάλυψης
+reset_input_settings=Επαναφορά ρυθμίσεων εισόδου
+toggle_toolbar=Εναλλαγή γραμμής εργαλείων
+toggle_settings=Εναλλαγή ρυθμίσεων
+toggle_beatmap_listing=Άνοιγμα του beatmap listing
+increase_volume=Αύξηση έντασης
+decrease_volume=Μείωση έντασης
+toggle_mute=Άνοιγμα σίγασης
+skip_cutscene=Παράλειψη σκηνής κοπής
+quick_retry=Γρήγορη επανάληψη (κρατήθηκε)
+take_screenshot=Λήψη στιγμιότυπου οθόνης
+toggle_gameplay_mouse_buttons=Εναλλαγή πλήκτρων ποντικιού παιχνιδιού
+back=Πίσω
+increase_scroll_speed=Αύξηση ταχύτητας κύλισης
+decrease_scroll_speed=Μείωση ταχύτητας κύλισης
+select=Επιλογή
+quick_exit=Γρήγορη έξοδος (κρατήθηκε)
+music_next=Επόμενο κομμάτι
+music_prev=Προηγούμενο κομμάτι
+music_play=Αναπαραγωγή / παύση
+toggle_now_playing=Εναλλαγή εμφάνισης τώρα
+select_previous=Προηγούμενη επιλογή
+select_next=Επόμενη επιλογή
+activate_previous_set=Ενεργοποίηση προηγούμενου συνόλου
+activate_next_set=Ενεργοποίηση επόμενου συνόλου
+expand_previous_group=Ανάπτυξη προηγούμενης ομάδας
+expand_next_group=Ανάπτυξη της επόμενης ομάδας
+toggle_current_group=Εναλλαγή επέκτασης της τρέχουσας ομάδας
+home=Αρχική
+toggle_notifications=Άνοιγμα ειδοποιήσεων
+toggle_profile=Άνοιγμα προφίλ
+pause_gameplay=Παύση / συνέχιση παιχνιδιού
+editor_setup_mode=Λειτουργία εγκατάστασης
+editor_compose_mode=Λειτουργία σύνθεσης
+editor_design_mode=Λειτουργία σχεδιασμού
+editor_timing_mode=Λειτουργία χρονισμού
+editor_tap_for_bpm=Πατήστε για BPM
+editor_clone_selection=Κλωνοποίηση επιλογής
+editor_cycle_grid_spacing=Κύκλος πλέγματος
+editor_cycle_grid_type=Τύπος καννάβου κύκλου
+editor_test_gameplay=Δοκιμή παιχνιδιού
+hold_for_hud=Κρατήστε για HUD
+random_skin=Τυχαίο skin
+toggle_pause_replay=Παύση / συνέχιση επανάληψης
+toggle_in_game_interface=Εναλλαγή διεπαφής εντός του παιχνιδιού
+toggle_in_game_leaderboard=Εναλλαγή πίνακα βαθμολογιών
+toggle_mod_selection=Άνοιγμα επιλογής mod
+deselect_all_mods=Αποεπιλογή όλων των mods
+select_next_random=Τυχαία
+select_previous_random=Rewind
+toggle_beatmap_options=Επιλογές Beatmap
+editor_verify_mode=Λειτουργία επαλήθευσης
+editor_nudge_left=Επιλογή ψευδής αριστερά
+editor_nudge_right=Φωτεινή επιλογή δεξιά
+editor_flip_horizontally=Αναστροφή επιλογής οριζόντια
+editor_flip_vertically=Αναστροφή επιλογής κατακόρυφα
+editor_increase_distance_spacing=Αύξηση απόστασης απόστασης
+editor_decrease_distance_spacing=Μείωση απόστασης spacing
+editor_cycle_previous_beat_snap_divisor=Κύκλος προηγούμενο χτύπημα divisor
+editor_cycle_next_snap_divisor=Κύκλος επόμενο χτύπημα divisor
+toggle_skin_editor=Άνοιγμα επεξεργαστή skin
+toggle_fps_counter=Άνοιγμα μετρητή FPS
+previous_volume_meter=Προηγούμενος μετρητής έντασης
+next_volume_meter=Μετρητής επόμενης έντασης
+seek_replay_forward=Αναζήτηση επανάληψης προς τα εμπρός
+seek_replay_backward=Αναζήτηση επανάληψης πίσω
+step_replay_forward=Αναζήτηση επανάληψης ενός πλαισίου προς τα εμπρός
+step_replay_backward=Βήμα επανάληψης προς τα πίσω ένα πλαίσιο
+toggle_chat_focus=Εναλλαγή εστίασης συνομιλίας
+toggle_replay_settings=Εναλλαγή ρυθμίσεων επανάληψης
+save_replay=Αποθήκευση επανάληψης
+export_replay=Εξαγωγή επανάληψης
+increase_offset=Αύξηση μετατόπισης
+decrease_offset=Μείωση μετατόπισης
+editor_toggle_rotate_control=Εναλλαγή ελέγχου περιστροφής
+editor_toggle_scale_control=Εναλλαγή ελέγχου κλίμακας
+editor_test_play_toggle_autoplay=Εναλλαγή αυτόματης αναπαραγωγής
+editor_test_play_toggle_quick_pause=Εναλλαγή γρήγορης παύσης
+editor_test_play_quick_exit_to_initial_time=Γρήγορη έξοδος στην αρχική ώρα
+editor_test_play_quick_exit_to_current_time=Γρήγορη έξοδος στην τρέχουσα ώρα
+increase_mod_speed=Αύξηση ταχύτητας mod
+decrease_mod_speed=Μείωση ταχύτητας mod
+editor_seek_to_previous_hit_object=Αναζήτηση στο προηγούμενο αντικείμενο χτυπήματος
+editor_seek_to_next_hit_object=Αναζήτηση στο επόμενο αντικείμενο χτυπήματος
+editor_seek_to_previous_sample_point=Αναζήτηση στο προηγούμενο σημείο δείγματος
+editor_seek_to_next_sample_point=Αναζήτηση στο επόμενο σημείο δείγματος
+editor_add_bookmark=Προσθήκη σελιδοδείκτη
+editor_remove_closest_bookmark=Αφαίρεση πλησιέστερου σελιδοδείκτη
+editor_seek_to_previous_bookmark=Αναζήτηση σε προηγούμενο σελιδοδείκτη
+editor_seek_to_next_bookmark=Αναζήτηση στον επόμενο σελιδοδείκτη
+absolute_scroll_song_list=Απόλυτη λίστα τραγουδιών κύλισης
+editor_toggle_move_control=Εναλλαγή ελέγχου κίνησης
+editor_discard_unsaved_changes=Απόρριψη μη αποθηκευμένων αλλαγών;
+
+[osu.Game.Resources.Localisation.GraphicsSettings]
+graphics_section_header=Γραφικά
+renderer_header=Renderer
+renderer=Renderer
+frame_limiter=Frame limiter
+threading_mode=Λειτουργία νημάτων
+show_fps=Δείξε FPS
+layout_header=Διάταξη
+screen_mode=Λειτουργία οθόνης
+resolution=Ανάλυση
+display=Οθόνη
+ui_scaling=Κλιμάκωση UI
+screen_scaling=Κλιμάκωση οθόνης
+horizontal_position=Οριζόντια θέση
+vertical_position=Κατακόρυφη θέση
+horizontal_scale=Οριζόντια κλίμακα
+vertical_scale=Κατακόρυφη κλίμακα
+not_fullscreen_note=Τρέξιμο χωρίς πλήρη οθόνη θα αυξήσει την καθυστέρηση εισόδου σας!
+detail_settings_header=Ρυθμίσεις Λεπτομερειών
+storyboard_video=Storyboard / βίντεο
+combo_colour_normalisation=Κανονικοποίηση χρωμάτων Combo
+hit_lighting=Φωτισμός χτυπήματος
+screenshots=Στιγμιότυπα οθόνης
+screenshot_format=Μορφή στιγμιότυπου οθόνης
+show_cursor_in_screenshots=Εμφάνιση δρομέα μενού σε στιγμιότυπα οθόνης
+video_header=Βίντεο
+use_hardware_acceleration=Χρήση επιτάχυνσης υλικού
+jpg_web_friendly=JPG (φιλικό προς το web)
+png_lossless=PNG (μη απωλεστικό)
+change_renderer_configuration=Για να αλλάξετε τη συσκευή αναπαραγωγής, το παιχνίδι θα κλείσει. Παρακαλώ ανοίξτε το ξανά.
+minimise_on_focus_loss=Ελαχιστοποίηση της g0v0! κατά τη μετάβαση σε άλλη εφαρμογή
+shrink_game_to_safe_area=Συρρίκνωση παιχνιδιού για αποφυγή από κάμερες και εγκοπές
+
+[osu.Game.Resources.Localisation.HUD.BarHitErrorMeter]
+judgement_line_thickness=Πάχος γραμμής βαθμολογίας
+judgement_line_thickness_description=Πόσο παχύ πρέπει να είναι οι μεμονωμένες γραμμές.
+colour_bar_visibility=Εμφάνιση χρωμάτων μπαρών
+show_moving_average=Εμφάνιση βέλους κινούμενου μέσου όρου
+show_moving_average_description=Αν ένα βέλος θα πρέπει να κινείται κάτω από την μπάρα δείχνοντας το μέσο σφάλμα.
+centre_marker_style=Στυλ κεντρικού δείκτη
+centre_marker_style_description=Πώς να υποδηλωθεί το κέντρο της οθόνης
+centre_marker_styles_none=Κανένα
+centre_marker_styles_circle=Κύκλος
+centre_marker_styles_line=Γραμμή
+label_style=Στυλ ετικέτας
+label_style_description=Πως να εμφανιστούν τα πρώιμα/όψιμα άκρα
+label_styles_none=Κανένα
+label_styles_icons=Εικονίδια
+label_styles_text=Κείμενο
+
+[osu.Game.Resources.Localisation.HUD.ColourHitError]
+judgement_count=Αριθμός βαθμολογίας
+judgement_count_description=Ο αριθμός των εμφανιζόμενων βαθμολογιών
+judgement_spacing=Περιθώριο βαθμολογίας
+judgement_spacing_description=Το περιθώριο μεταξύ της κάθε εμφανιζόμενης βαθμολογίας\u0020
+judgement_shape=Σχήμα βαθμολογίας
+judgement_shape_description=Το σχήμα κάθε εμφανιζόμενης βαθμολογίας
+shape_style_cricle=Κύκλος
+shape_style_square=Τετράγωνο
+
+[osu.Game.Resources.Localisation.HUD.GameplayAccuracyCounter]
+accuracy_display=Λειτουργία εμφάνισης ακρίβειας
+accuracy_display_description=Ποια λειτουργία ακρίβειας θα πρέπει να εμφανίζεται.
+accuracy_display_mode_standard=Κανονική
+accuracy_display_mode_max=Μέγιστο εφικτό
+accuracy_display_mode_min=Ελάχιστο εφικτό
+
+[osu.Game.Resources.Localisation.HUD.JudgementCounterDisplay]
+judgement_display_mode=Λειτουργία εμφάνισης
+flow_direction=Κατεύθυνσή μετρητή
+show_judgement_names=Εμφάνιση ονομάτων βαθμολογίας
+show_max_judgement=Εμφάνιση μέγιστης βαθμολογίας
+judgement_display_mode_simple=Απλό
+judgement_display_mode_normal=Κανονικό
+judgement_display_mode_all=Όλα
+
+[osu.Game.Resources.Localisation.HUD.SongProgress]
+show_graph=Εμφάνιση διαγράμματος δυσκολίας
+show_graph_description=Αν θα πρέπει να εμφανίζεται ένα διάγραμμα που απεικονίζει τη δυσκολία σε όλο το beatmap\u0020
+show_time=Εμφάνιση χρόνου
+show_time_description=Αν θα πρέπει να εμφανίζεται ο χρόνος που πέρασε και ο χρόνος που απομένει
+
+[osu.Game.Resources.Localisation.HUD.SpectatorList]
+spectator_count=Θεατές ({0})
+
+[osu.Game.Resources.Localisation.InputSettings]
+input_section_header=Εισαγωγή
+global_key_binding_header=Καθολικά
+overlays_section=Επικάλυψη
+song_select_section=Επιλογή Τραγουδιού
+replay_section=Επανάληψη
+audio_section=Ήχος
+editor_section=Επεξεργαστής
+editor_test_play_section=Επεξεργαστής: Δοκιμή αναπαραγωγής
+reset_section_button=Επαναφορά όλων των συνδέσεων στην ενότητα
+key_binding_panel_header=ρύθμιση πλήκτρων
+key_binding_panel_description=Ρύθμισε τα πλήκτρα σου!
+key_binding_conflict_detected=Η σύνδεση που επιλέξατε συγκρούεται με μια άλλη υπάρχουσα δέσμευση.
+keep_existing_binding=Διατήρηση υπάρχοντος
+apply_new_binding=Εφαρμογή νέου
+action_has_no_key_binding=(κανένα)
+
+[osu.Game.Resources.Localisation.JoystickSettings]
+joystick_gamepad=Joystick / Gamepad
+deadzone_threshold=Νεκρή ζώνη
+
+[osu.Game.Resources.Localisation.LayoutSettings]
+checking_for_fullscreen_capabilities=Έλεγχος για δυνατότητες πλήρους οθόνης...
+osu_is_running_exclusive_fullscreen=Το g0v0! τρέχει σε αποκλειστική πλήρη οθόνη, εξασφαλίζοντας χαμηλή καθυστέρηση!
+unable_to_run_exclusive_fullscreen=Δεν είναι δυνατό να τρέξει σε αποκλειστική πλήρη οθόνη. Ενδέχεται να υπάρχει κάποια καθυστέρηση εισόδου.
+fullscreen_macos_note=Χρησιμοποιώντας πλήρη οθόνη σε macOS κάνει να αλληλεπιδρά με τη γραμμή μενού και τα κενά δεν λειτουργούν πια, και μπορεί να οδηγήσει σε πάγωμα αν παρουσιαστεί ένας διάλογος συστήματος. Συνιστάται η χρήση χωρίς σύνορα.
+scale_everything_excluding_overlays=Εξαιρούνται οι επικαλύψεις
+scale_everything=Όλα
+scale_gameplay=Τρόπος παιχνιδιού
+scaling_off=Ανενεργό
+
+[osu.Game.Resources.Localisation.Leaderboard]
+couldnt_fetch_scores=Αδύνατη η ανάκτηση των βαθμολογιών!
+please_select_a_beatmap=Παρακαλώ επιλέξτε ένα beatmap!
+leaderboards_are_not_available_for_this_ruleset=Οι πίνακες κατάταξης δεν είναι διαθέσιμοι για αυτό το ruleset!
+leaderboards_are_not_available_for_this_beatmap=Οι πίνακες κατάταξης δεν είναι διαθέσιμοι για αυτό το beatmap!
+no_records_yet=Δεν υπάρχουν κατατάξεις ακόμα!
+please_sign_in_to_view_online_leaderboards=Παρακαλώ συνδεθείτε για να δείτε τους online πίνακες κατάταξης!
+no_team=Δεν είσαι σε ομάδα. Ίσως θα πρέπει να συμμετάσχεις σε μια!
+
+[osu.Game.Resources.Localisation.LoginPanel]
+do_not_disturb=Μην ενοχλείτε
+appear_offline=Εμφάνιση εκτός σύνδεσης
+signed_in=Έχει συνδεθεί
+sign_out=Αποσύνδεση
+account=Λογαριασμός
+remember_username=Θυμήσου το username
+stay_signed_in=Μείνετε συνδεδεμένοι
+register=Εγγραφή
+
+[osu.Game.Resources.Localisation.MaintenanceSettings]
+maintenance_section_header=Συντήρηση
+select_directory=Επιλογή καταλόγου
+migration_in_progress=Μετεγκατάσταση σε εξέλιξη
+migration_description=Αυτό μπορεί να διαρκέσει μερικά λεπτά ανάλογα με την ταχύτητα του δίσκου (ή των δίσκων) σας.
+prohibited_interact_during_migration=Παρακαλώ αποφύγετε την αλληλεπίδραση με το παιχνίδι!
+select_new_location=Παρακαλώ επιλέξτε μια νέα τοποθεσία
+target_directory_already_installed_osu=Ο κατάλογος προορισμού φαίνεται ήδη να έχει μια εγκατάσταση του g0v0!. Χρησιμοποιήστε αυτά τα δεδομένα;
+delete_all_beatmaps=Διαγραφή ΟΛΩΝ των beatmaps
+delete_all_beatmap_videos=Διαγραφή ΟΛΩΝ των βίντεο των beatmaps
+reset_all_offsets=Επαναφορά όλων των μετατοπίσεων beatmap
+delete_all_scores=Διαγραφή ΟΛΩΝ των βαθμολογιών
+delete_all_skins=Διαγραφή ΟΛΩΝ των skins
+delete_all_collections=Διαγραφή ΟΛΩΝ των συλλογών
+restore_all_hidden_difficulties=Επαναφορά όλων των κρυφών δυσκολιών
+restore_all_recently_deleted_beatmaps=Επαναφορά όλων των πρόσφατα διαγραμμένων beatmaps
+delete_all_mod_presets=Διαγραφή ΟΛΩΝ των προεπιλογών των mod
+restore_all_recently_deleted_mod_presets=Επαναφορά όλων των προσφάτως διαγραμμένων ρυθμίσεων των mod
+deleted_all_collections=Διαγράφηκαν όλες οι συλλογές!
+no_collections_found_to_delete=Δεν βρέθηκαν συλλογές για διαγραφή!
+deleted_all_mod_presets=Διαγράφηκαν όλες οι προεπιλογές mod!
+no_mod_presets_found_to_delete=Δεν βρέθηκαν προεπιλογές mod για διαγραφή!
+restored_all_deleted_mod_presets=Επαναφέρετε όλες τις διαγραμμένες ρυθμίσεις mod!
+no_mod_presets_found_to_restore=Δεν βρέθηκαν προεπιλογές mod για επαναφορά!
+stable_directory_select_header=Παρακαλώ επιλέξτε την τοποθεσία εγκατάστασης σας για το stable
+
+[osu.Game.Resources.Localisation.ModSelectOverlay]
+mod_select_title=Επιλογή Mod
+mods={0} mods
+mod_select_description=Τα Mods παρέχουν διαφορετικούς τρόπους για να απολαύσετε το παιχνίδι. Μερικά επιδρούν στο σκορ που μπορείτε να επιτύχετε σε ένα παιχνίδι κατάταξης. Άλλα είναι απλά για πλάκα.
+mod_customisation=Προσαρμογή Mod
+personal_presets=Προσωπικές Προεπιλογές
+add_preset=Προσθήκη προεπιλογής
+use_current_mods=Χρήση τρεχόντων mods
+tab_to_search=tab για αναζήτηση...
+score_multiplier=Πολλαπλασιαστής Βαθμολογίας
+ranked=Καταταγμένο
+ranked_explanation=Οι πόντοι επιδόσεων μπορούν να χορηγηθούν για τα ενεργά mods
+unranked=Μη καταταγμένο
+unranked_explanation=Οι πόντοι απόδοσης δεν θα χορηγηθούν λόγω ενεργών mods.
+customisation_panel_header=Προσαρμογή
+customisation_panel_disabled_reason=Δεν επιλέχθηκε mod που να μπορεί να προσαρμοστεί.
+
+[osu.Game.Resources.Localisation.MouseSettings]
+mouse=Ποντίκι
+not_applicable_full_screen=Δεν εφαρμόζεται στη λειτουργία πλήρης οθόνης
+high_precision_mouse=Ποντίκι υψηλής ακριβείας
+high_precision_mouse_tooltip=Προσπαθεί να παρακάμψει την επιτάχυνση του ποντικιού σε οποιοδήποτε λειτουργικό σύστημα. Στα Windows, αυτό είναι το αντίστοιχο σε αυτό που ήταν γνωστό ως "Raw Input".
+confine_mouse_mode=Περιόρισε τον κέρσορα του ποντικιού στο παράθυρο
+disable_mouse_wheel_volume_adjust=Απενεργοποίηση ρύθμισης έντασης με τη ροδέλα του ποντικιού κατά τη διάρκεια του παιχνιδιού
+disable_mouse_wheel_volume_adjust_tooltip=Η ένταση μπορεί ακόμα να ρυθμιστεί με τη ροδέλα του ποντικιού κρατώντας πατημένο το "Alt"
+disable_clicks=Απενεργοποίηση κλικ εν ώρα παιχνιδιού
+enable_high_precision_for_sensitivity_adjust=Ενεργοποίηση ποντικιού υψηλής ακριβείας για τη ρύθμιση της ευαισθησίας
+cursor_sensitivity=Ευαισθησία κέρσορα
+high_precision_platform_warning=Αυτή η ρύθμιση έχει γνωστά προβλήματα στην πλατφόρμα σας. Εάν αντιμετωπίζετε προβλήματα, προτείνεται να ρυθμίσετε την ευαισθησία εξωτερικά και να τη διατηρήσετε απενεργοποιημένη προς το παρόν.
+always_confine=Πάντα
+confine_during_gameplay=Κατά τη διάρκεια του παιχνιδιού
+never_confine=Ποτέ
+
+[osu.Game.Resources.Localisation.MultiplayerMatchStrings]
+stop_countdown=Διακοπή αντίστροφης μέτρησης
+countdown_settings=Ρυθμίσεις αντίστροφης μέτρησης
+start_match_width_countdown=Έναρξη παιχνιδιού σε {0}
+required_mods_button_tooltip=\u0020Επέλεξε τα mods με τα οποία πρέπει να παίξουν όλοι οι παίκτες.
+free_mods_button_tooltip=Κάθε παίκτης μπορεί να επιλέξει τα προτιμώμενα mods του από μια επιλεγμένη λίστα.
+freestyle_button_tooltip=Κάθε παίκτης μπορεί να επιλέξει την προτιμώμενη δυσκολία, κανόνες και mods.
+
+[osu.Game.Resources.Localisation.MultiplayerTeamResultsScreen]
+team_wins=Η ομάδα {0} κερδίζει!
+the_teams_are_tied=Οι ομάδες είναι ισόπαλες!
+
+[osu.Game.Resources.Localisation.NamedOverlayComponent]
+beatmap_listing_description=αναζήτησε νέα beatmaps
+changelog_description=παρακολούθησε τις πρόσφατες ενημερώσεις για την ανάπτυξη του οικοσυστήματος του g0v0!
+dashboard_description=δες τους φίλους σου και άλλες πληροφορίες
+rankings_description=δες ποιος είναι ο καλύτερος αυτήν τη στιγμή
+news_description=ενημερώσου για ο,τι συμβαίνει στην κοινότητα
+wiki_description=βάση γνώσεων
+
+[osu.Game.Resources.Localisation.Notifications]
+header_title=ειδοποιήσεις
+header_description=περιμένουν για 'σένα
+running_tasks=Τρέχουσες Εργασίες
+clear_all=Εκκαθάριση Όλων
+battery_low=Το επίπεδο της μπαταρίας σου είναι χαμηλό! Φόρτισε τη συσκευή σου για να αποτραπούν διακοπές κατά τη διάρκεια του παιχνιδιού.
+game_volume_too_low=Η ένταση του παιχνιδιού είναι πολύ χαμηλή για να ακούσεις οτιδήποτε! Κάνε κλικ εδώ για να την επαναφέρεις.
+no_autoplay_mod=Το τρέχον σύνολο κανόνων δεν έχει διαθέσιμη λειτουργία αυτόματης τοποθέτησης!
+audio_playback_issue=Το g0v0! φαίνεται ότι δε μπορεί να αναπαράγει ήχο σωστά.\\n\\nΠαρακαλώ προσπάθησε να αλλάξεις τη συσκευή ήχου σου σε μια λειτουργική ρύθμιση.
+score_overlay_disabled=Η επικάλυψη της βαθμολογίας είναι απενεργοποιημένη. Μπορείτε να το εναλλάξετε πατώντας {0}.
+unsupported_or_dangerous_url_protocol=Το URL {0} έχει ένα μη υποστηριζόμενο ή επικίνδυνο πρωτόκολλο και δεν θα ανοίξει.
+subsequent_messages_logged=Τα επόμενα μηνύματα έχουν καταγραφεί. Κάντε κλικ για να δείτε τα αρχεία καταγραφής.
+tablet_support_disabled_due_to_error=Απενεργοποίηση υποστήριξης γραφίδας λόγω σφάλματος: "{0}"
+encountered_tablet_warning=Ενδέχεται να μην λειτουργεί σωστά το tablet σας. Κάντε κλικ εδώ για μια λίστα με όλα τα υποστηριζόμενα δισκία.
+unsupported_link_type=Αυτός ο τύπος συνδέσμου δεν υποστηρίζεται ακόμα!
+invited_you_to_the_multiplayer={0} σε προσκάλεσε/σαν στον αγώνα πολλαπλών παιχτών ''{1}''! Κάνε κλικ για να συμμετάσχεις\u0020
+missing_beatmap_for_replay=Δεν έχεις το beatmap για αυτήν την επανάληψη.
+downloading_beatmap_for_replay=Λήψη χαμένου beatmap για αυτήν την επανάληψη...
+mismatching_beatmap_for_replay=Το τοπικό σου αντίγραφο του beatmap για αυτήν την επανάληψη φαίνεται να είναι διαφορετικό από το αναμενόμενο. Ίσως, να χρειαστεί να το κάνεις ενημέρωση ή να το ξανακατεβάσεις.
+game_version_after_update=Τώρα τρέχει το g0v0! {0}\nΚάνε κλικ για να δεις τα νέα!
+update_ready_to_install=Ενημέρωση έτοιμη για εγκατάσταση. Κάνε κλικ για επανεκκίνηση!
+not_official_build=Αυτή δεν είναι μια επίσημη κατασκευή του παιχνιδιού. Βαθμοί δεν θα υποβληθούν και άλλα online συστήματα μπορεί να μην λειτουργούν όπως προβλέπεται.
+downloading_update=Λήψη ενημέρωσης
+multiplayer_room_ended=Αυτό το δωμάτιο πολλαπλών παικτών τελείωσε. Κάνε κλικ για να δεις τα αποτελέσματα του δωματίου.
+mention=Αναφορά (όχι report)
+
+[osu.Game.Resources.Localisation.NowPlaying]
+header_title=τώρα παίζει
+header_description=διαχείριση του κομματιού που παίζει τώρα
+
+[osu.Game.Resources.Localisation.OnlinePlay]
+supporter_only_duration_notice=Οι διάρκειες της λίστας αναπαραγωγής για περισσότερο από 2 εβδομάδες απαιτούν ενεργό supporter tag.
+cant_invite_this_user_as=Δεν γίνεται η πρόσκληση αυτού του χρήστη καθώς ή τον έχεις αποκλείσει ή αυτός σας έχει αποκλείσει.
+cant_invite_this_user_as1=Δεν είναι δυνατή η πρόσκληση αυτού του χρήστη καθώς έχει απενεργοποιήσει την επικοινωνία με χρήστες που δεν είναι φίλοι.
+
+[osu.Game.Resources.Localisation.OnlineSettings]
+online_section_header=Συνδεδεμένος
+alerts_and_privacy_header=Ειδοποιήσεις και Ιδιωτικότητα
+notify_on_mentioned=Εμφάνιση ειδοποίησης όταν κάποιος αναφέρει το όνομά σου
+notify_on_private_message=Εμφάνιση ειδοποίησης όταν λαμβάνεις προσωπικό μήνυμα
+notify_on_friend_presence_change=Εμφάνιση αναδυόμενων ειδοποιήσεων όταν οι φίλοι αλλάζουν κατάσταση
+notify_on_friend_presence_change_tooltip=Οι ειδοποιήσεις θα εμφανίζονται όταν οι φίλοι είναι συνδεδεμένοι/εκτός σύνδεσης.
+integrations_header=Ενσωματώσεις
+discord_rich_presence=Discord Πλούσια Παρουσία
+external_link_warning=Ενημέρωσε για το άνοιγμα εξωτερικών συνδέσμων
+prefer_no_video=Προτίμησε λήψεις χωρίς βίντεο
+automatically_download_missing_beatmaps=Αυτόματη λήψη beatmaps που λείπουν
+show_explicit_content=Εμφάνιση explict περιεχομένου στα αποτελέσματα αναζήτησης
+hide_identifiable_information=Απόκρυψη αναγνωρίσιμων πληροφοριών
+discord_presence_full=Πλήρης
+discord_presence_off=Ανενεργό
+hide_country_flags=Απόκρυψη σημαιών χωρών
+
+[osu.Game.Resources.Localisation.PlaybackSettings]
+step_backward_frame=Ένα πλαίσιο πίσω
+step_forward_frame=\u0020Ένα πλαίσιο μπροστά
+seek_backward_seconds=Πίσω {0} δευτερόλεπτα
+seek_forward_seconds=Μπροστά {0} δευτερόλεπτα
+
+[osu.Game.Resources.Localisation.PlayerLoader]
+epilepsy_warning_title=Αυτό το beatmap περιέχει σκηνές με γρήγορα φωτεινά χρώματα
+epilepsy_warning_content=Παρακαλείσθε να προσέχεις εάν επηρεάζεσε από επιληψία.
+loved_beatmap_disclaimer_title=Αυτό το beatmap είναι αγαπημένο (loved)
+loved_beatmap_disclaimer_content=Δεν θα δοθούν πόντοι απόδοσης.\nΟι πίνακες κατάταξης ενδέχεται να επαναφερθούν.
+qualified_beatmap_disclaimer_title=Αυτό το beatmap είναι κατάλληλο
+qualified_beatmap_disclaimer_content=Δεν θα δοθούν πόντοι απόδοσης.\nΟι πίνακες κατάταξης θα επαναφερθούν όταν το beatmap είναι καταταγμένο.
+
+[osu.Game.Resources.Localisation.PopupDialog]
+update_locally_modified_text=Θέλεις σίγουρα να ενημερώσεις αυτό το beatmap;
+update_locally_modified_description=Αυτό θα απορρίψει όλες τις τοπικές αλλαγές που έχεις σε αυτό το beatmap.
+
+[osu.Game.Resources.Localisation.ReplayFailIndicator]
+replay_failed=Αποτυχία επανάληψης
+go_to_results=Μετάβαση στα αποτελέσματα
+
+[osu.Game.Resources.Localisation.ResultsScreen]
+no_pp_for_unranked_beatmaps=Οι πόντοι απόδοσης δεν χορηγούνται για αυτό το σκορ επειδή το beatmap δεν είναι καταταγμένο.
+no_pp_for_unranked_mods=Οι πόντοι απόδοσης δεν χορηγούνται για αυτό το σκορ λόγω μη καταταγμένων mod.
+no_pp_for_failed_scores=Οι πόντοι επιδόσεων δεν χορηγούνται για αποτυχημένες βαθμολογίες.
+
+[osu.Game.Resources.Localisation.RoomStatusPill]
+ended=Τελείωσε
+playing=Παίζεται\u0020
+open_private=Ανοιχτό (Ιδιωτικό)
+open=Ανοιχτό
+
+[osu.Game.Resources.Localisation.RulesetSettings]
+rulesets=Rulesets
+snaking_in_sliders=Snaking in sliders
+snaking_out_sliders=Snaking out sliders
+cursor_trail=Μονοπάτι δρομέα
+cursor_ripples=Κυματισμοί Δρομέα
+playfield_border_style=Στυλ περιθωρίου αναπαραγωγής
+no_borders=Κανένα
+corner_borders=Γωνίες
+full_borders=Πλήρες
+scrolling_direction=Κυλιόμενη κατεύθυνση
+scrolling_up=Πάνω
+scrolling_down=Κάτω
+scroll_speed=Ταχύτητα κύλισης
+Timing_based_colouring=Χρώμα σημειώσεων βάσει χρονισμού
+ruleset={0}ms (ταχύτητα {1})
+touch_control_scheme=Σχήμα ελέγχου αφής
+mobile_layout=Διάταξη για κινητά
+portrait=Πορτραίτο
+landscape=Τοπίο
+landscape_expanded_columns=Τοπίο (εκτεταμένες στήλες)
+touch_overlay=Touch overlay
+
+[osu.Game.Resources.Localisation.ScreenImportFromStable]
+header=Εισαγωγή
+description=Αν έχετε μια εγκατάσταση προηγούμενης έκδοσης του g0v0!, μπορείτε να μεταφέρετε το υπάρχον περιεχόμενό σας. Έχετε υπ' όψη ότι αυτό δε θα επηρεάσει τα αρχεία της υπάρχουσας εγκατάστασής σας με οποιοδήποτε τρόπο.
+import_button=Εισαγωγή περιεχομένου από προηγούμενη έκδοση
+import_in_progress=Η εισαγωγή σας θα συνεχιστεί στο παρασκήνιο. Μπορείτε να ελέγξετε την πρόοδό της στην πλαϊνή μπάρα ειδοποιήσεων!
+calculating=υπολογισμός...
+data_migration_no_extra_space=Η μετανάστευση δεδομένων θα χρησιμοποιεί "σκληρούς συνδέσμους". Δεν θα χρησιμοποιηθεί επιπλέον χώρος στο δίσκο και μπορείς να διαγράψεις είτε το φάκελο δεδομένων σε οποιοδήποτε σημείο χωρίς να επηρεαστεί η άλλη εγκατάσταση.
+learn_about_hard_links=Μάθε περισσότερα για το πώς λειτουργούν οι ''σκληροί σύνδεσμοι''
+lightweight_linking_not_supported=Η ελαφριά σύνδεση αρχείων δεν υποστηρίζεται ακόμα στο λειτουργικό σου σύστημα, οπότε ένα αντίγραφο όλων των αρχείων θα γίνει κατά την εισαγωγή.
+second_copy_will_be_made_windows=Ένα δεύτερο αντίγραφο όλων των αρχείων θα γίνει κατά τη διάρκεια της εισαγωγής. Για να αποφευχθεί αυτό, παρακαλώ βεβαιώσου ότι ο φάκελος δεδομένων g0v0 είναι στην ίδια μονάδα δίσκου με την προηγούμενη g0v0! εγκατάσταση (και το σύστημα αρχείων είναι NTFS).
+second_copy_will_be_made_other_platforms=Ένα δεύτερο αντίγραφο όλων των αρχείων θα γίνει κατά τη διάρκεια της εισαγωγής. Για να αποφευχθεί αυτό, παρακαλώ βεβαιώσου ότι ο φάκελος δεδομένων g0v0 είναι στην ίδια μονάδα δίσκου με την προηγούμενη g0v0! εγκατάσταση (και το σύστημα αρχείων υποστηρίζει σκληρούς συνδέσμους).
+
+[osu.Game.Resources.Localisation.Settings]
+header_title=ρυθμίσεις
+header_description=άλλαξε τον τρόπο με τον οποίο συμπεριφέρεται το g0v0!
+
+[osu.Game.Resources.Localisation.SkinComponents.BeatmapAttributeText]
+attribute=Χαρακτηρισμός
+template=Πρότυπο
+template_description=Υποστηρίζει {{Label}} και {{Value}}, αλλά επίσης περιλαμβάνει αυθαίρετα χαρακτηριστικά όπως το {{StarRating}} (δείτε τη λίστα χαρακτηριστικών για τις υποστηριζόμενες τιμές).
+max_pp=Μέγιστο PP
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableComponentStrings]
+sprite_name=Όνομα αντικειμένου
+font=Γραμματοσειρά
+text_element_text=Κείμενο
+corner_radius=Ακτίνα γωνίας
+corner_radius_description=Πόσο στρογγυλεμένες θα πρέπει να είναι οι γωνίες.
+show_label=Εμφάνιση ετικέτας
+colour=Χρώμα
+text_colour=Χρώμα κειμένου
+text_weight=Βάρος κειμένου
+use_relative_size=Χρήση σχετικού μεγέθους
+collapse_during_gameplay=Σύμπτυξη κατά τη διάρκεια του παιχνιδιού
+if_enabled_the_leaderboard_will=Αν ενεργοποιηθεί, ο πίνακας κατάταξης θα γίνει πιο συμπαγής κατά τη διάρκεια του ενεργού παιχνιδιού.
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableModDisplay]
+show_extended_information=Εμφάνιση εκτεταμένων πληροφοριών
+whether_to_show_extended_information=Αν θα εμφανίζονται εκτεταμένες πληροφορίες για κάθε mod.
+display_direction=Εμφάνιση κατεύθυνσης
+expansion_mode=Λειτουργία επέκτασης
+how_the_mod_display_expands=Πως η οθόνη του mod επεκτείνεται όταν αλληλεπιδράτε.
+expand_on_hover=Επέκταση στο αιώρημα
+always_contracted=Πάντα συμβόλαιο
+always_expanded=Πάντα επεκταμένη
+
+[osu.Game.Resources.Localisation.SkinEditor]
+skin_editor=Επεξεργαστής skin
+components=Στοιχεία
+scene_library=Βιβλιοθήκη σκηνών
+song_select=Επιλογή Τραγουδιού
+gameplay=Παιχνίδι
+settings=Ρυθμίσεις ({0})
+currently_editing=Επεξεργάσεσαι το\u0020
+revert_to_default_description=Όλα τα στοιχεία διάταξης για τις στρώσεις στη συγκεκριμένη οθόνη θα επανέλθουν στις προεπιλεγμένες ρυθμίσεις.
+closest=Κοντινότερο
+anchor=Άγκυρα
+origin=Προέλευση
+reset_position=Επαναφορά θέσης
+reset_rotation=Επαναφορά περιστροφής
+reset_scale=Επαναφορά κλίμακας
+bring_to_front=Μεταφορά μπροστά
+send_to_back=Αποστολή προς τα πίσω
+current_working_layer=Τρέχον στρώμα εργασίας
+
+[osu.Game.Resources.Localisation.SkinSettings]
+skin_section_header=Skin
+current_skin=Τρέχον skin
+skin_layout_editor=Επεξεργαστής διάταξης του skin
+gameplay_cursor_size=Μέγεθος κέρσορα παιχνιδιού
+auto_cursor_size=Ρύθμιση του μεγέθους του κέρσορα στο παιχνίδι βάσει του τρέχοντος beatmap
+gameplay_cursor_during_touch=Εμφάνιση δρομέα παιχνιδιού κατά την εισαγωγή αφής
+beatmap_skins=Beatmap skins
+beatmap_colours=Χρώματα beatmap
+beatmap_hitsounds=Beatmap hitsounds
+
+[osu.Game.Resources.Localisation.SongSelect]
+mods=Mods
+random=Τυχαίο
+rewind=Επαναφορά
+options=Επιλογές
+locally_modified=Τοπικά
+locally_modified_tooltip=Έχει τροποποιηθεί τοπικά
+status_unknown=Άγνωστο
+total_plays=Συνολικές Αναπαραγωγές
+personal_plays=Προσωπικές Αναπαραγωγές
+circle_size=Μέγεθος Κύκλου
+key_count=Αριθμός Πλήκτρων
+approach_rate=Ποσοστό Προσέγγισης
+accuracy=Ακρίβεια
+hp_drain=Αποστράγγιση HP
+scroll_speed=Ταχύτητα Κύλισης
+submitted=Υποβληθέν
+ranked=Καταταγμένο
+details=Λεπτομέρειες
+ranking=Κατάταξη
+use_these_mods=Χρήση αυτών των mods
+for_all_difficulties=Για όλες τις δυσκολίες
+for_selected_difficulty=Για επιλεγμένη δυσκολία
+update_beatmap_tooltip=Ενημέρωση beatmap με online αλλαγές
+mark_as_played=Σήμανση ως αναπαραγμένο
+clear_all_local_scores=Εκκαθάριση όλων των τοπικών βαθμολογιών
+restore_all_hidden=Επαναφορά όλων των κρυφών
+stars={0} αστέρια
+sort=Ταξινόμηση
+group=Ομάδα
+none=Κανένα
+title=Τίτλος
+artist=Καλλιτέχνης
+author=Δημιουργός
+bpm=BPM
+date_submitted=Ημερομηνία Υποβολής
+date_ranked=Ημερομηνία Κατάταξης
+date_added=Ημερομηνία Προσθήκης
+last_played=Τελευταία Αναπαραγωγή
+difficulty=Δυσκολία
+length=Διάρκεια
+favourites=Αγαπημένα
+my_maps=Τα maps μου
+collections=Συλλογές
+rank_achieved=Επιτεύχθηκε Κατάταξη
+ranked_status=Κατάσταση Κατάταξης
+source=Πηγή
+no_matching_beatmaps=Δεν υπάρχουν ταιριαστά beatmaps
+no_matching_beatmaps_description=Κανένα beatmap δεν ταιριάζει με τα κριτήρια φίλτρων σου!
+
+[osu.Game.Resources.Localisation.StorageErrorDialog]
+storage_error=σφάλμα g0v0! αποθηκευτικού χώρου
+location_is_not_accessible=Η καθορισμένη θέση g0v0! δεδομένων ("{0}") δεν είναι προσβάσιμη. Αν είναι σε εξωτερικό χώρο αποθήκευσης, παρακαλώ επανασύνδεσε τη συσκευή και προσπάθησε ξανά.
+location_is_empty=Η καθορισμένη θέση g0v0! δεδομένων ("{0}") είναι κενή. Αν έχεις μετακινήσει τα αρχεία, παρακαλώ κλείσε το g0v0! και μετακίνησε τα πίσω.
+try_again=Προσπαθήστε ξανά
+use_default_location=Χρήση προεπιλεγμένης τοποθεσίας μέχρι την επανεκκίνηση
+reset_to_default_location=Επαναφορά στην προεπιλεγμένη τοποθεσία
+start_fresh=Εκκίνηση φρέσκα σε καθορισμένη τοποθεσία
+
+[osu.Game.Resources.Localisation.TabletSettings]
+tablet=Γραφίδα
+no_tablet_detected=Δεν εντοπίστηκε γραφίδα!
+no_tablet_detected_description=Αν η γραφίδα σου δεν έχει εντοπιστεί, παρακαλώ διάβασε [αυτό το FAQ]({0}) για βήματα αντιμετώπισης προβλημάτων.
+reset_to_full_area=Επαναφορά σε πλήρη περιοχή
+conform_to_current_game_aspect_ratio=Συμμόρφωση με την αναλογία διαστάσεων του τρέχοντος παιχνιδιού
+x_offset=Μετατόπιση X
+y_offset=Μετατόπιση Y
+rotation=Περιστροφή
+aspect_ratio=Αναλογία Διαστάσεων
+lock_aspect_ratio=Κλείδωμα αναλογίας διαστάσεων
+tip_pressure_for_click=Πίεση Συμβουλής για κλικ
+
+[osu.Game.Resources.Localisation.Toast]
+no_key_bound=δεν έχει οριστεί κάποιο πλήκτρο
+music_playback=Αναπαραγωγή Μουσικής
+pause_track=Παύση κομματιού
+play_track=Αναπαραγωγή κομματιού
+restart_track=Επανεκκίνηση track
+beatmap_saved=Το beatmap αποθηκεύτηκε
+skin_saved=Το skin αποθηκεύτηκε
+copied_to_clipboard=Αντιγράφηκε στο πρόχειρο
+speed_changed=Η ταχύτητα άλλαξε σε {0:N2}x
+
+[osu.Game.Resources.Localisation.Toolbar]
+attempting_to_reconnect=Η σύνδεση διακόπηκε, θα προσπαθήσουμε την επανασύνδεση...
+connecting=Σύνδεση...
+verification_required=Απαιτείται επαλήθευση
+home_header_title=αρχική
+home_header_description=επιστροφή στο κύριο μενού
+play_some_ruleset=παίξε λίγο {0}
+
+[osu.Game.Resources.Localisation.TouchSettings]
+touch=Άγγιγμα
+disable_taps_during_gameplay=Απενεργοποίηση κλικ εν ώρα παιχνιδιού
+
+[osu.Game.Resources.Localisation.UserInterface]
+user_interface_section_header=Διεπαφή Χρήστη
+cursor_rotation=Περιστροφή κέρσορα κατά το σύρσιμο
+menu_cursor_size=Μέγεθος κέρσορα στο μενού
+show_menu_tips=Μενού τιπς
+parallax=Παράλλαξη
+hold_to_confirm_activation_time=Χρόνος ενεργοποίησης κρατήματος για επιβεβαίωση
+main_menu_header=Κύριο Μενού
+interface_voices=Φωνές διεπαφής
+osu_music_theme=Μουσικό θέμα του g0v0!
+intro_sequence=Ακολουθία εισαγωγής
+background_source=Πηγή φόντου
+seasonal_backgrounds=Εποχιακά φόντα
+song_select_header=Επιλογή Τραγουδιού
+right_mouse_scroll=Σύρσιμο με δεξί κλικ για απόλυτη κύλιση
+show_converts=Εμφάνιση μετατροπών
+show_converted_beatmaps=Εμφάνισε beatmaps που έχουν μετατραπεί
+stars_minimum=Εμφάνισε beatmaps από
+stars_maximum=μέχρι
+random_selection_algorithm=Αλγόριθμος τυχαίας επιλογής
+mod_select_hotkey_style=Επιλέξτε πλήκτρο συντόμευσης mod
+mod_select_text_search_starts_active=Αυτόματη εστίαση αναζήτησης πλαίσιο κειμένου στην επιλογή mod
+no_limit=χωρίς όριο
+beatmap_with_storyboard=Beatmap (με storyboard / βίντεο)
+always_seasonal_backgrounds=Πάντα
+never_seasonal_backgrounds=Ποτέ
+sometimes_seasonal_backgrounds=Μερικές φορές
+mods_sequential_hotkeys=Διαδοχικό
+mods_classic_hotkeys=Κλασικό
+never_repeat_random=Να μην επαναλαμβάνονται
+true_random=Πραγματικά Τυχαίος
+selected_mods=Επιλεγμένα Mods
+
+[osu.Game.Resources.Localisation.Web.Accounts]
+notifications.title=Ειδοποιήσεις
+privacy.friends_only=Αποκλεισμός των ιδιωτικών μηνυμάτων από άτομα που δεν βρίσκονται στη λίστα φίλων σας
+
+[osu.Game.Resources.Localisation.Web.Artist]
+tracklist.length=διάρκεια
+
+[osu.Game.Resources.Localisation.Web.Authorization]
+require_login=Παρακαλώ συνδεθείτε για να συνεχίσετε.
+comment.store.disabled=Τα σχόλια είναι απενεργοποιημένα
+
+[osu.Game.Resources.Localisation.Web.Bbcode]
+bold=Έντονo
+help=Βοήθεια
+image=Εικόνα
+italic=Πλάγιοι χαρακτήρες
+link=Σύνδεσμος
+list=Λίστα
+
+[osu.Game.Resources.Localisation.Web.BeatmapDiscussions]
+index.form.beatmapset_status._=Beatmap Status
+
+[osu.Game.Resources.Localisation.Web.Beatmappacks]
+show.created_by=από {0}
+
+[osu.Game.Resources.Localisation.Web.Beatmaps]
+hype.required_text=Hype: {0}/{1}
+nominations.required_text=Υποψηφιότητες {0}/{1}
+listing.search.prompt=πληκτρολογήστε λέξεις-κλειδιά...
+listing.search.not-found-quote=... όχι, τίποτα δεν βρέθηκε.
+listing.search.filters.extra=επιπλέον
+listing.search.filters.general=Γενικά
+listing.search.filters.genre=Είδος
+listing.search.filters.language=Γλώσσα
+listing.search.filters.mode=Mode
+listing.search.filters.nsfw=Explicit Content
+listing.search.filters.played=Που έχετε παίξει
+listing.search.filters.rank=Κατάκτηση Κατάταξης
+listing.search.filters.status=Κατηγορίες
+listing.search.sorting.title=Τίτλος
+listing.search.sorting.artist=Καλλιτέχνης
+listing.search.sorting.difficulty=Δυσκολία
+listing.search.sorting.favourites=Αγαπημένα
+listing.search.sorting.updated=Ενημερώθηκε
+listing.search.sorting.ranked=Ranked
+listing.search.sorting.rating=Βαθμολογία
+listing.search.sorting.plays=Προσπάθειες
+listing.search.sorting.relevance=Συνάφεια
+listing.search.sorting.nominations=Nominations
+general.converts=Συμπεριλάμβανε beatmaps που έχουν μετατραπεί
+general.featured_artists=Προτεινόμενοι Καλλιτέχνες
+general.follows=Εγγεγραμμένοι χάρτες
+general.recommended=Προτεινόμενη δυσκολία
+general.spotlights=Spotlighted beatmaps
+mode.any=Οποιοδήποτε
+status.any=Οποιοδήποτε
+status.favourites=Αγαπημένα
+status.graveyard=Νεκροταφείο
+status.leaderboard=Έχει Πίνακα Βαθμολογίας
+status.loved=Loved
+status.mine=Τα Maps Μου
+status.pending=Pending & WIP
+status.wip=WIP
+status.qualified=Qualified
+status.ranked=Ranked
+genre.any=Οποιοδήποτε
+genre.unspecified=Δεν έχει καθοριστεί
+genre.video-game=Βιντεοπαιχνίδι
+genre.anime=Anime
+genre.rock=Rock
+genre.pop=Pop
+genre.other=Άλλο
+genre.novelty=Σύγχρονο
+genre.hip-hop=Hip Hop
+genre.electronic=Ηλεκτρονική Μουσική
+genre.metal=Μέταλλο
+genre.classical=Κλασική
+genre.folk=Λαϊκή
+genre.jazz=Τζάζ
+language.any=Όλα
+language.english=Αγγλικά
+language.chinese=Κινέζικα
+language.french=Γαλλικά
+language.german=Γερμανικά
+language.italian=Ιταλικά
+language.japanese=Ιαπωνικά
+language.korean=Κορεάτικα
+language.spanish=Ισπανικά
+language.swedish=Σουηδικά
+language.russian=Ρωσικά
+language.polish=Πολωνικά
+language.instrumental=Ορχηστρικό
+language.other=Άλλο
+language.unspecified=Απροσδιόριστο
+nsfw.exclude=Απόκρυψη
+nsfw.include=Εμφάνιση
+played.any=Οποιοδήποτε
+played.played=Που έχετε παίξει
+played.unplayed=Που δεν έχετε παίξει
+extra.video=Έχει βίντεο
+extra.storyboard=Έχει Storyboard
+rank.xh=Ασημένιο SS
+rank.sh=Ασημένιο S
+panel.playcount=Φορές που παίχτηκε: {0}
+panel.favourites=Αγαπημένα: {0}
+variant.mania.4k=4K
+variant.mania.7k=7K
+
+[osu.Game.Resources.Localisation.Web.Beatmapsets]
+availability.disabled=Αυτό το beatmap δεν είναι διαθέσιμο για λήψη.
+availability.parts-removed=Τμήματα αυτού του beatmap έχουν αφαιρεθεί κατ' απαίτηση του δημιουργού ή κάποιου τρίτου, κατόχου πνευματικών δικαιωμάτων.
+availability.more-info=Κάντε κλικ εδώ για να δείτε περισσότερα.
+download.limit_exceeded=Πιο αργά, παίξε περισσότερο.
+featured_artist_badge.label=Προτεινόμενος Καλλιτέχνης
+panel.download.all=λήψη
+panel.download.video=λήψη με βίντεο
+panel.download.no_video=λήψη χωρίς βίντεο
+nsfw_badge.label=Άσεμνο περιεχόμενο
+show.details.by_artist=από {0}
+show.details.favourite=Προσθέστε αυτό το beatmapset στα αγαπημένα
+show.details.favourite_login=συνδέσου για να κάνεις αγαπημένο αυτό το beatmap
+show.details.mapped_by=δημιουργήθηκε από {0}
+show.details.unfavourite=Αφαιρέστε αυτό το beatmapset από τα αγαπημένα
+show.details.download._=Λήψη
+show.details.download.no-video=χωρίς Βίντεο
+show.details.download.video=με Βίντεο
+show.info.description=Περιγραφή
+show.info.genre=Είδος
+show.info.language=Γλώσσα
+show.info.mapper_tags=Ετικέτες Mapper
+show.info.nominators=Υποψηφιότητες
+show.info.points-of-failure=Σημεία Αποτυχίας
+show.info.source=Προέλευση
+show.info.storyboard=Αυτό το beatmap περιέχει storyboard
+show.info.success-rate=Ποσοστό Επιτυχίας
+show.info.user_tags=Ετικέτες Χρήστη
+show.info.video=Αυτό το beatmap περιέχει βίντεο
+show.scoreboard.country=Κατάταξη στη Χώρα
+show.scoreboard.friend=Κατάταξη στους Φίλους
+show.scoreboard.global=Παγκόσμια Κατάταξη
+show.scoreboard.team=Κατάταξη Ομάδας
+show.scoreboard.headers.accuracy=Ακρίβεια
+show.scoreboard.headers.combo=Μέγιστο Combo
+show.scoreboard.headers.mods=Mods
+show.scoreboard.headers.player=Παίκτης
+show.scoreboard.headers.rank=Κατάταξη
+show.scoreboard.headers.score=Σκορ
+show.scoreboard.headers.score_total=Συνολικό Σκορ
+show.scoreboard.headers.time=Χρόνος
+show.scoreboard.no_scores.country=Κανένας από τη χώρα σας δεν έχει κάποιο σκορ σε αυτό το map ακόμα!
+show.scoreboard.no_scores.friend=Κανένας από τους φίλους σας δεν έχει σκορ σε αυτό το map ακόμα!
+show.scoreboard.no_scores.global=Κανένα σκορ ακόμα. Μήπως να δοκιμάσετε εσείς να το πετύχετε;
+show.scoreboard.no_scores.team=Κανένας από την ομάδα σου δεν έχει ορίσει βαθμολογία σε αυτό το map ακόμα!
+show.stats.cs=Μέγεθος Κύκλου
+show.stats.cs-mania=Αριθμός Πλήκτρων
+show.stats.drain=HP Drain
+show.stats.accuracy=Ακρίβεια
+show.stats.ar=Approach Rate
+show.stats.stars=Δυσκολία σε Αστέρια
+show.stats.total_length=Διάρκεια
+show.stats.bpm=BPM
+show.stats.count_circles=Αριθμός Κύκλων
+show.stats.count_sliders=Αριθμός Sliders
+show.stats.offset=Διαδικτυακή μετατόπιση: {0}
+show.stats.user-rating=Βαθμολόγηση Χρηστών
+show.stats.rating-spread=Εύρος Βαθμολογίας
+show.stats.nominations=Υποψηφιότητες
+show.stats.playcount=Φορές που παίχτηκε
+show.status.ranked=Καταταγμένο
+show.status.approved=Εγκεκριμένο
+show.status.loved=Αγαπημένο
+show.status.qualified=Πιστοποιημένο
+show.status.wip=WIP
+show.status.pending=Σε εκκρεμότητα
+show.status.graveyard=Νεκροταφείο
+spotlight_badge.label=Προσκήνιο
+
+[osu.Game.Resources.Localisation.Web.Chat]
+talking_in=μιλάτε στο: {0}
+talking_with=μιλάτε με: {0}
+title_compact=συνομιλία
+channels.list.title.announce=Ανακοινώσεις
+channels.list.title.pm=Άμεσα μηνύματα
+channels.list.title.public=Κανάλια
+channels.list.title.team=Ομάδα
+input.placeholder=εισάγετε μήνυμα...
+
+[osu.Game.Resources.Localisation.Web.Comments]
+deleted=διαγράφηκε
+deleted_count={0} διαγραμμένο σχόλιο|{0} διαγραμμένα σχόλια
+pinned=καρφιτσωμένο
+empty=Κανένα σχόλιο ακόμη.
+load_replies=φόρτωση απαντήσεων
+replies_count={0} απαντούν οι απαντήσεις{0}
+title=Σχόλια
+guest_button.new=Συνδεθείτε για να σχολιάσετε
+guest_button.reply=Συνδεθείτε για να απαντήσετε
+placeholder.new=Πληκτρολόγηση σχολίου εδώ
+placeholder.reply=Πληκτρολόγηση απάντησης εδώ
+
+[osu.Game.Resources.Localisation.Web.Common]
+saved=Αποθηκεύτηκε
+array_and.words_connector=,\u0020
+array_and.two_words_connector=\u0020και\u0020
+array_and.last_word_connector=, και\u0020
+buttons.back_to_previous=Επιστροφή στην προηγούμενη κατάσταση
+buttons.back_to_top=Πίσω στην αρχή
+buttons.cancel=Ακύρωση
+buttons.clear=Εκκαθάριση
+buttons.delete=Διαγραφή
+buttons.edit=Επεξεργασία
+buttons.post=Δημοσίευση
+buttons.reply=Απάντηση
+buttons.see_more=δείτε περισσότερα
+buttons.show_deleted=Εμφάνιση διαγραμμένου
+buttons.show_more=εμφάνιση περισσότερων
+count.hours={0} ώρα|{0} ώρες
+count.minutes={0} λεπτό|{0} λεπτά
+device.keyboard=Πληκτρολόγιο
+device.mouse=Ποντίκι
+device.tablet=Γραφίδα
+device.touch=Οθόνη Αφής
+input.search=αναζήτηση...
+pagination.previous=προηγ.
+pagination.next=επόμ.
+time.days_ago={0} μέρα πριν|{0} μέρες πριν
+time.now=τώρα
+
+[osu.Game.Resources.Localisation.Web.Errors]
+unknown=Προέκυψε άγνωστο σφάλμα.
+
+[osu.Game.Resources.Localisation.Web.Events]
+empty=Αυτός ο χρήστης δεν έχει κάνει κάτι ιδιαίτερα αξιοσημείωτο πρόσφατα!
+
+[osu.Game.Resources.Localisation.Web.Follows]
+mapping.followers=συνδρομητές mapping
+
+[osu.Game.Resources.Localisation.Web.Forum]
+subforums=Υπο-φόρουμ
+
+[osu.Game.Resources.Localisation.Web.Friends]
+title_compact=φίλοι
+buttons.add=προσθήκη φίλου
+buttons.disabled=φίλοι
+buttons.remove=διαγραφή φίλου
+
+[osu.Game.Resources.Localisation.Web.Home]
+search.placeholder=πληκτρολογήστε για αναζήτηση
+user.beatmaps.new=Νέα Ranked Beatmaps
+user.beatmaps.popular=Δημοφιλή Beatmaps
+
+[osu.Game.Resources.Localisation.Web.Layout]
+header.beatmapsets.show=πληροφορίες
+header.changelog.index=καταχώρηση
+header.help.index=ευρετήριο
+header.users.modding=modding
+header.users.show=πληροφορίες
+popup_login.login.forgot=Έχω ξεχάσει τα στοιχεία μου
+
+[osu.Game.Resources.Localisation.Web.LegacyApiKey]
+new=Νέο Κλειδί Api παλαιού τύπου
+
+[osu.Game.Resources.Localisation.Web.LegacyIrcKey]
+new=Νέος Παλαιού Τύπου Κωδικός Πρόσβασης IRC
+
+[osu.Game.Resources.Localisation.Web.Matches]
+match.score.stats.combo=Combo
+match.team_types.head_to_head=Head-to-head
+match.team_types.team_versus=Ομάδα VS
+
+[osu.Game.Resources.Localisation.Web.ModelValidation]
+invalid=Άκυρο {0} καθορίστηκε.
+user.attributes.user_email=Διεύθυνση ηλεκτρονικού ταχυδρομείου
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Fulfillments]
+supporter_tag.insufficient_paid=Η δωρεά είναι μικρότερη από την απαιτούμενη για το δώρο supporter tag ({0} > {1})
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Store.Product]
+insufficient_stock=Δεν έχει απομείνει αρκετό απόθεμα από αυτό το προϊόν!
+must_separate=Αυτό το προϊόν πρέπει να αγοραστεί ξεχωριστά από τα υπόλοιπα προϊόντα
+not_available=Αυτό το προϊόν δεν είναι διαθέσιμο.
+too_many=Μπορείτε να παραγγείλετε μόνο {0} από αυτό το προϊόν ανά παραγγελία.
+
+[osu.Game.Resources.Localisation.Web.News]
+index.title.info=Αρχική σελίδα
+
+[osu.Game.Resources.Localisation.Web.Notifications]
+delete=Διαγραφή {0}
+loading=Φόρτωση μη αναγνωσμένων ειδοποιήσεων...
+item.channel.channel._=Νέο μήνυμα
+
+[osu.Game.Resources.Localisation.Web.Oauth]
+cancel=Ακύρωση
+
+[osu.Game.Resources.Localisation.Web.PageTitle]
+main.beatmapsets_controller.index=beatmap listing
+main.beatmapsets_controller.show=beatmap info
+main.changelog_controller._=αρχείο αλλαγών
+main.home_controller.index=ταμπλό
+main.news_controller._=ειδήσεις
+main.ranking_controller._=κατατάξεις
+main.users_controller._=πληροφορίες παίκτη
+main.wiki_controller._=wiki
+
+[osu.Game.Resources.Localisation.Web.Paypal.Errors]
+instrument_declined=Η επιλεγμένη μέθοδος πληρωμής απορρίφθηκε από την Paypal.
+invalid_resource_id=Δεν βρέθηκαν πληροφορίες πληρωμής.
+invalid_token=Υπήρξε πρόβλημα στην ολοκλήρωση της πληρωμής σας.
+old_format=Ο σύνδεσμος της πληρωμής έχει λήξει, παρακαλώ προσπαθήστε ξανά.
+resource_not_found=Δε βρέθηκαν πληροφορίες πληρωμής.
+unknown=Η πληρωμή απορρίφθηκε, αλλά δεν είμαστε σίγουροι γιατί.
+
+[osu.Game.Resources.Localisation.Web.Rankings]
+filter.title=Εμφάνιση
+kudosu.total=Κερδισμένα
+kudosu.available=Διαθέσιμο
+kudosu.used=Ξοδεύτηκαν
+type.country=Χώρας
+type.kudosu=kudosu
+spotlight.end_date=Ημερομηνία Λήξης
+spotlight.map_count=Αριθμός Προσπαθειών
+spotlight.participants=Συμμετέχοντες
+spotlight.start_date=Ημερομηνία έναρξης
+stat.accuracy=Ακρίβεια
+stat.active_users=Ενεργοί Χρήστες
+stat.play_count=Αριθμός Προσπαθειών
+stat.performance=Eπίδοση
+stat.total_score=Συνολικό Σκορ
+stat.ranked_score=Σκορ Κατάταξης
+stat.average_score=Μέσο Σκορ
+stat.average_performance=Μέση Επίδοση
+
+[osu.Game.Resources.Localisation.Web.Report]
+comment.button=Αναφορά
+comment.title=Αναφορά του σχολίου του {0};
+user.button=Αναφορά
+user.title=Αναφορά {0};
+
+[osu.Game.Resources.Localisation.Web.Scores]
+show.player.by=Παίχτηκε από
+status.non_best=Μόνο προσωπικές καλύτερες βαθμολογίες που απονέμονται pp
+status.no_pp=δεν δίνεται pp για αυτό το σκορ
+status.processing=Αυτό το σκορ εξακολουθεί να υπολογίζεται και θα εμφανιστεί σύντομα
+
+[osu.Game.Resources.Localisation.Web.Sort]
+_=Ταξινόμηση κατά
+all=Όλα
+friends=Φίλοι
+last_visit=Πρόσφατα ενεργή
+new=Πρόσφατα
+old=Παλαιότερα
+rank=Κατάταξη
+top=Κορυφαία
+username=Όνομα Χρήστη
+
+[osu.Game.Resources.Localisation.Web.UserVerification]
+box.info.check_spam=Σιγουρευτείτε ότι ελέγξατε τον φάκελο ανεπιθύμητης αλληλογραφίας (spam) αν δεν μπορείτε να βρείτε το email.
+box.info.recover_link=διαδικασία ανάκτησης email εδώ
+box.info.reissue_link=ζητήσετε άλλον κωδικό
+box.info.logout_link=αποσυνδεθείτε
+
+[osu.Game.Resources.Localisation.Web.Users]
+blocks.button.block=μπλοκάρισμα
+blocks.button.unblock=ξεμπλοκάρισμα
+card.send_message=αποστολή μηνύματος
+login.button=Είσοδος
+login.password=Κωδικός
+login.username=Όνομα χρήστη
+report.button_text=αναφορά
+report.comments=Πρόσθετα Σχόλια
+report.placeholder=Παρακαλώ δώστε οποιαδήποτε πληροφορία πιστεύετε ότι μπορεί να είναι χρήσιμη.
+report.reason=Λόγος
+report.thanks=Ευχαριστούμε για την αναφορά σας!
+report.actions.send=Αποστολή Αναφοράς
+report.options.cheating=Παράτυπος τρόπος παιχνιδιού / Κλέψιμο
+report.options.insults=Προσβάλει εμένα / άλλους
+report.options.multiple_accounts=Χρήση πολλαπλών λογαριασμών
+report.options.nonsense=Ανοησίες
+report.options.other=Άλλο (γράψτε παρακάτω)
+report.options.spam=Spamming
+report.options.unwanted_content=Δημοσίευση links με ακατάλληλο περιεχόμενο
+show.first_members=Εδώ από την αρχή
+show.lastvisit_online=Συνδεδεμένος τώρα
+show.previous_usernames=προηγουμένως γνωστός ως
+show.cover.to_0=Απόκρυψη εξωφύλλου
+show.cover.to_1=Εμφάνιση εξωφύλλου
+show.daily_challenge.daily_streak_best=Καλύτερο Καθημερινό Σερί
+show.daily_challenge.daily_streak_current=Τρέχουσα Καθημερινό Σερί
+show.edit.default_playmode.is_default_tooltip=προεπιλεγμένο game mode
+show.extra.unranked=Κανένα πρόσφατο σκορ
+show.extra.beatmaps.title=Beatmaps
+show.extra.beatmaps.favourite.title=Αγαπημένα Beatmaps
+show.extra.beatmaps.graveyard.title=Παρατημένα Beatmaps
+show.extra.beatmaps.guest.title=Συμμετοχή επισκεπτών στο Beatmap
+show.extra.beatmaps.loved.title=Loved Beatmaps
+show.extra.beatmaps.nominated.title=Υποψήφια Beatmaps Κατάταξης
+show.extra.beatmaps.pending.title=Εκκρεμή Beatmaps
+show.extra.beatmaps.ranked.title=Ranked & Approved Beatmaps
+show.extra.historical.title=Ιστορικό
+show.extra.historical.monthly_playcounts.title=Ιστορικό Δραστηριότητας
+show.extra.historical.monthly_playcounts.count_label=Προσπάθειες
+show.extra.historical.most_played.count=φορές που παίχτηκε
+show.extra.historical.most_played.title=Πιο πολυπαιγμένα beatmaps
+show.extra.historical.recent_plays.title=Πρόσφατα Σκορ (24ω)
+show.extra.historical.replays_watched_counts.title=Ιστορικό Παρακολούθησης Replay
+show.extra.historical.replays_watched_counts.count_label=Παρακολουθημένες Επαναλήψεις
+show.extra.kudosu.title=Kudosu!
+show.extra.kudosu.total=Σύνολο Εξασφαλισμένων Kudosu
+show.extra.kudosu.entry.empty=Αυτός ο χρήστης δεν έχει κερδίσει kudosu!
+show.extra.me.title=me!
+show.extra.medals.title=Μετάλλια
+show.extra.recent_activity.title=Πρόσφατα
+show.extra.top_ranks.not_ranked=Μόνο τα ranked beatmaps δίνουν pp.
+show.extra.top_ranks.pp_weight=σταθμισμένo {0}
+show.extra.top_ranks.title=Σκορ
+show.extra.top_ranks.best.title=Καλύτερες Eπιδόσεις
+show.extra.top_ranks.first.title=Πρώτες Θέσεις
+show.extra.top_ranks.pinned.title=Καρφιτσωμένοι Βαθμοί
+show.rank.country_simple=Εθνική Κατάταξη
+show.rank.global_simple=Παγκόσμια Κατάταξη
+show.rank.highest=Υψηλότερη κατάταξη: {0} στο {1}
+show.season_stats.division_top_percentage=Κορυφαίο {0}
+show.season_stats.total_score=Συνολικό σκορ
+show.stats.hit_accuracy=Ακρίβεια Ευστοχίας
+show.stats.hits_per_play=Χτυπήματα Ανά Αναπαραγωγή
+show.stats.level=Επίπεδο {0}
+show.stats.level_progress=Πρόοδος για επόμενο επίπεδο
+show.stats.maximum_combo=Μέγιστο Combo
+show.stats.medals=Μετάλλια
+show.stats.play_count=Αριθμός Προσπαθειών
+show.stats.play_time=Συνολικός Χρόνος Παιχνιδιού
+show.stats.ranked_score=Ranked Σκορ
+show.stats.replays_watched_by_others=Replays που Παρακολουθήθηκαν από Άλλους
+show.stats.total_hits=Συνολικά Hits
+show.stats.total_score=Συνολική Βαθμολογία
+status.all=Όλα
+status.online=Συνδεδεμένοι
+status.offline=Αποσυνδεδεμένοι
+view_mode.brick=Προβολή τούβλου
+view_mode.card=Προβολή καρτών
+view_mode.list=Προβολή λίστας
+
+[osu.Game.Resources.Localisation.Web.Wiki]
+show.fallback_translation=Η σελίδα δεν είναι ακόμα μεταφρασμένη στην επιλεγμένη γλώσσα ({0}). Αλλαγή στην Αγγλική έκδοση.
+show.incomplete_or_outdated=Το περιεχόμενο σε αυτήν τη σελίδα είναι ελλιπές ή παρωχημένο. Αν μπορείτε να βοηθήσετε, παρακαλούμε να ενημερώσετε το άρθρο!
+show.needs_cleanup_or_rewrite=Αυτή η σελίδα δεν καλύπτει τις προϋποθέσεις του g0v0! wiki και χρειάζεται να καθαριστεί ή να ξαναγραφεί. Αν μπορείτε να βοηθήσετε, παρακαλούμε να ενημερώσετε το άρθρο!
+show.stub=Το άρθρο είναι ελλιπές και αναμένουμε κάποιον να το επεκτείνει.
+show.toc=Περιεχόμενα
+show.edit.link=Εμφάνιση σε GitHub
+show.translation.outdated=Αυτή η σελίδα περιέχει μια παλαιότερη μετάφραση του αρχικού περιεχομένου. Παρακαλώ ελέγξτε το {0} για πιο ακριβής πληροφόρηση (και μπορείτε να ενημερώσετε τη μετάφραση, εάν θέλετε να βοηθήσετε)!
+show.translation.default=Αγγλική έκδοση
+
+[osu.Game.Resources.Localisation.WindowsAssociationManager]
+osu_beatmap=g0v0! Beatmap
+osu_replay=g0v0! Επανάληψη
+osu_skin=g0v0! Skin
+osu_protocol=g0v0!
+osu_multiplayer=g0v0! Πολλαπλών παικτών

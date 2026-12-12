@@ -1,0 +1,520 @@
+# sk. Keys must exist in en.lang; the English text lives in the code.
+
+[osu.Game.Resources.Localisation.AudioSettings]
+audio_section_header=Audio
+audio_devices_header=Zariadenia
+volume_header=Hlasitosť
+output_device=Výstupné zariadenie
+master_volume=Hlavný
+master_volume_inactive=Hlavný (neaktívne okno)
+effect_volume=Efekt
+music_volume=Hudba
+offset_header=Úprava odchýlky
+audio_offset=Zvuková odchýlka
+offset_wizard=Nastavenie odchýlky
+
+[osu.Game.Resources.Localisation.BeatmapOffsetControl]
+calibrate_using_last_play=Nakalibrovať pomocou predošlého pokusu
+
+[osu.Game.Resources.Localisation.BeatmapOverlayStrings]
+understood=Rozumiem
+
+[osu.Game.Resources.Localisation.BindingSettings]
+shortcut_and_gameplay_bindings=Skratka a herné klávesy
+configure=Nastaviť
+change_bindings_button=zmeniť globálne skratky a herné klávesy
+
+[osu.Game.Resources.Localisation.ButtonSystem]
+solo=sólo
+multi=multi
+playlists=playlisty
+play=hrať
+edit=upraviť
+browse=prehliadať
+settings=nastavenia
+back=späť
+exit=odísť
+
+[osu.Game.Resources.Localisation.Chat]
+header_title=chat
+header_description=pripoj sa do diskusie
+mention_user=Spomenúť
+
+[osu.Game.Resources.Localisation.Common]
+back=Späť
+next=Ďalej
+finish=Dokončiť
+enabled=Povolený
+disabled=Zakázaný
+default=Predvolený
+width=Šírka
+height=Výška
+downloading=Sťahuje sa...
+importing=Importuje sa...
+deselect_all=Zrušiť výber
+select_all=Vybrať všetko
+beatmaps=Beatmapy
+scores=Skóre
+skins=Skiny
+collections=Kolekcie
+mod_presets=Prednastavenia módov
+name=Meno
+description=Popis
+menu_bar_file=Súbor
+menu_bar_edit=Upraviť
+menu_bar_view=Zobraziť
+cut=Vystrihnúť
+copy=Kopírovať
+paste=Prilepiť
+clone=Klonovať
+exit=Odísť
+revert_to_default=Vrátiť späť na predvolené
+
+[osu.Game.Resources.Localisation.ContextMenu]
+view_profile=Zobraziť profil
+view_beatmap=Zobraziť beatmapu
+
+[osu.Game.Resources.Localisation.DebugSettings]
+import_files=Importovať súbory
+
+[osu.Game.Resources.Localisation.FirstRunSetupOverlay]
+get_started=Začať
+click_to_resume_first_run_setup_at_any_point=Kliknite pre pokračovanie nastavení
+first_run_setup_title=Začiatočné nastavenia
+first_run_setup_description=Nastavte g0v0! podľa vás
+welcome_title=Vitajte
+behaviour=Správanie
+
+[osu.Game.Resources.Localisation.HUD.BarHitErrorMeter]
+judgement_line_thickness=Hrúbka čiary hodnotenia
+judgement_line_thickness_description=Ako hrubé majú jednotlivé čiary byť.
+colour_bar_visibility=Zobraziť farebné čiary
+show_moving_average=Zobraziť šípku hýbajúceho priemeru
+show_moving_average_description=Či by sa mala šípka hýbať pod čiarou zobrazujúcou priemernú chybu.
+centre_marker_style=Štýl stredového ukazovateľa
+centre_marker_style_description=Ako vyjadriť stred displeja
+centre_marker_styles_none=Žiadny
+centre_marker_styles_circle=Guľa
+centre_marker_styles_line=Čiara
+label_style=Štýl štítku
+label_style_description=Ako zobraziť skoré/neskoré končatiny
+label_styles_none=Žiadny
+label_styles_icons=Ikony
+label_styles_text=Text
+
+[osu.Game.Resources.Localisation.Web.Accounts]
+notifications.title=Oznámenia
+privacy.friends_only=blokovať súkromné správy od osôb mimo vášho zoznamu priateľov
+
+[osu.Game.Resources.Localisation.Web.Artist]
+tracklist.length=dĺžka
+
+[osu.Game.Resources.Localisation.Web.Authorization]
+require_login=Prosím, prihláste sa pre pokračovanie.
+comment.store.disabled=Komentáre sú vypnuté
+
+[osu.Game.Resources.Localisation.Web.Bbcode]
+bold=Tučné
+help=Pomoc
+image=Obrázok
+italic=Kurzíva
+link=Odkaz
+list=Zoznam
+
+[osu.Game.Resources.Localisation.Web.BeatmapDiscussions]
+index.form.beatmapset_status._=Status beatmapy
+
+[osu.Game.Resources.Localisation.Web.Beatmaps]
+hype.required_text=Nadšenie: {0}/{1}
+nominations.required_text=Nominácie {0}/{1}
+listing.search.prompt=zadaj kľúčové slova...
+listing.search.not-found-quote=... nič sa nenašlo.
+listing.search.filters.extra=extra
+listing.search.filters.general=Všeobecné
+listing.search.filters.genre=Žáner
+listing.search.filters.language=Jazyk
+listing.search.filters.mode=Mód
+listing.search.filters.nsfw=Explicitný obsah
+listing.search.filters.played=Hrané
+listing.search.filters.rank=Dosiahnuté Hodnotenie
+listing.search.filters.status=Kategórie
+listing.search.sorting.title=Názov
+listing.search.sorting.artist=Skladateľ
+listing.search.sorting.difficulty=Obtiažnosť
+listing.search.sorting.favourites=Obľúbené
+listing.search.sorting.updated=Aktualizované
+listing.search.sorting.ranked=Ohodnotené
+listing.search.sorting.rating=Hodnotenie
+listing.search.sorting.plays=Počet zahraní
+listing.search.sorting.relevance=Relevantnosť
+listing.search.sorting.nominations=Nominácie
+general.converts=Zahrnúť konvertované beatmapy
+general.featured_artists=Významní skladatelia
+general.follows=Odoberaní maperi
+general.recommended=Odporúčaná obtiažnosť
+general.spotlights=Zvýraznené beatmapy
+mode.any=Akékoľvek
+status.any=Akékoľvek
+status.favourites=Obľúbené
+status.graveyard=Cintorín
+status.leaderboard=Má rebríček
+status.loved=Milované
+status.mine=Moje mapy
+status.pending=Nerozhodnutý & prebiehajúci
+status.wip=Ve vývoji\u0020
+status.qualified=Kvalifikované
+status.ranked=Hodnotené
+genre.any=Akékoľvek
+genre.unspecified=Nešpecifikované
+genre.video-game=Videohry
+genre.anime=Anime
+genre.rock=Rock
+genre.pop=Pop
+genre.other=Ostatné
+genre.novelty=Novinky
+genre.hip-hop=Hip Hop
+genre.electronic=Elektronické
+genre.metal=Metal\u0020
+genre.classical=Klasika\u0020
+genre.folk=Folk
+genre.jazz=Jazz
+language.any=Akýkoľvek
+language.english=Anglické
+language.chinese=Čínske
+language.french=Francúzske
+language.german=Nemecké
+language.italian=Talianské
+language.japanese=Japonské
+language.korean=Kórejské
+language.spanish=Španielske
+language.swedish=Švédske
+language.russian=Ruština\u0020
+language.polish=Poľština
+language.instrumental=Inštrumentálne
+language.other=Ostatné
+language.unspecified=Neupresnené
+nsfw.exclude=Skryť\u0020
+nsfw.include=Zobraziť\u0020
+played.any=Akékoľvek
+played.played=Hrané
+played.unplayed=Nehrané
+extra.video=S Videom
+extra.storyboard=So Storyboardmi
+rank.xh=Strieborné SS
+rank.sh=Strieborné S
+panel.playcount=Počet zahraní {0}
+panel.favourites=V obľúbených: {0}
+variant.mania.4k=4K
+variant.mania.7k=7K
+
+[osu.Game.Resources.Localisation.Web.Beatmapsets]
+availability.disabled=Táto beatmapa momentálne nie je k dispozícii na stiahnutie.
+availability.parts-removed=Časti tejto mapy boli vymazané na žiadosť tvorca alebo vlastníka tretej strany.
+availability.more-info=Klikni sem pre viac informácií.
+download.limit_exceeded=Spomal, hraj viac.
+featured_artist_badge.label=Významný skladateľ\u0020
+panel.download.all=stiahnuť
+panel.download.video=stiahnuť s videom
+panel.download.no_video=stiahnuť bez videa
+nsfw_badge.label=Explicitné
+show.details.by_artist=od {0}
+show.details.favourite=Pridať do mojich obľúbených
+show.details.favourite_login=Pre pridanie beatmapy do obľúbených sa prihláste
+show.details.mapped_by=beatmapu vytvoril {0}
+show.details.unfavourite=Odobrať z mojich obľúbených
+show.details.download._=Stiahnuť
+show.details.download.no-video=bez Videa
+show.details.download.video=s Videom
+show.info.description=Popis
+show.info.genre=Žáner
+show.info.language=Jazyk
+show.info.mapper_tags=Tagy od Tvorcu
+show.info.nominators=Nominátori
+show.info.points-of-failure=Body Neúspechu
+show.info.source=Zdroj
+show.info.storyboard=Táto beatmapa obsahuje storyboard
+show.info.success-rate=Úspešnosť
+show.info.user_tags=Tagy od Hráčov
+show.info.video=Táto beatmapa obsahuje video
+show.scoreboard.country=Rebríček Krajiny
+show.scoreboard.friend=Rebríček Priateľov
+show.scoreboard.global=Celosvetový Rebríček
+show.scoreboard.team=Tímový Rebríček
+show.scoreboard.headers.accuracy=Presnosť
+show.scoreboard.headers.combo=Maximálne Kombo
+show.scoreboard.headers.mods=Módy
+show.scoreboard.headers.player=Hráč
+show.scoreboard.headers.rank=Hodnotenie
+show.scoreboard.headers.score=Skóre
+show.scoreboard.headers.score_total=Celkové skóre
+show.scoreboard.headers.time=Čas
+show.scoreboard.no_scores.country=Zatiaľ nikto z tvojej krajiny nedosiahol žiadne skóre na tejto mape!
+show.scoreboard.no_scores.friend=Zatiaľ nikto z tvojich priateľov nedosiahol žiadne skóre na tejto mape!
+show.scoreboard.no_scores.global=Zatiaľ žiadne skóre. Možno by si sa o to mal pokúsiť?
+show.scoreboard.no_scores.team=Nikto z tvojho tímu zatiaľ nemá skóre na tejto mape!
+show.stats.cs=Veľkosť Koliečok
+show.stats.cs-mania=Počet Kláves
+show.stats.drain=Ubúdanie HP
+show.stats.accuracy=Presnosť
+show.stats.ar=Rýchlosť Zobrazovania Koliečok
+show.stats.stars=Počet Hviezd
+show.stats.total_length=Dĺžka
+show.stats.bpm=BPM
+show.stats.count_circles=Počet kruhov
+show.stats.count_sliders=Počet sliderov
+show.stats.offset=Online offset: {0}
+show.stats.user-rating=Používateľské hodnotenie
+show.stats.rating-spread=Graf hodnotenia
+show.stats.nominations=Nominácie
+show.stats.playcount=Počet zahraní
+show.stats.favourites=Obľúbenia
+show.stats.no_favourites=Zatiaľ žiadne obľúbenia
+show.status.ranked=Hodnotené
+show.status.approved=Schválené
+show.status.loved=Milované
+show.status.qualified=Kvalifikované
+show.status.wip=Nedorobené
+show.status.pending=Čakajúce
+show.status.graveyard=Cintorín
+spotlight_badge.label=Zvýraznenie
+
+[osu.Game.Resources.Localisation.Web.Chat]
+talking_in=píšete do {0}
+talking_with=píšete si s {0}
+title_compact=chat
+channels.list.title.announce=Oznamy
+channels.list.title.pm=Priame správy
+channels.list.title.public=Kanály
+channels.list.title.team=Tím
+input.placeholder=napíšte správu...
+
+[osu.Game.Resources.Localisation.Web.Comments]
+deleted=vymazaný
+deleted_count={0} vymazaný komentár|{0} vymazané komentáre
+pinned=pripnuté
+empty=Zatiaľ žiadne komentáre.
+title=Komentáre
+guest_button.new=Prihláste sa, aby ste mohli pridať komentár
+guest_button.reply=Prihláste sa, aby ste mohli odpovedať
+placeholder.new=Sem napíš nový komentár
+placeholder.reply=Sem napíš tvoju odpoveď
+
+[osu.Game.Resources.Localisation.Web.Common]
+saved=Uložené
+array_and.words_connector=,\u0020
+array_and.two_words_connector=\u0020a\u0020
+array_and.last_word_connector=, a\u0020
+buttons.back_to_previous=Návrat do predchádzajúceho stavu
+buttons.back_to_top=Naspäť hore
+buttons.cancel=Zrušiť
+buttons.clear=Vyčistiť
+buttons.delete=Odstrániť
+buttons.edit=Upraviť
+buttons.post=Príspevok
+buttons.reply=Odpovedať
+buttons.see_more=zobraziť viacej
+buttons.show_deleted=Zobraziť zmazané
+buttons.show_more=zobraziť viac
+count.hours={0} hodina|{0} hodín
+count.minutes={0} minúta|{0} minúty
+device.keyboard=Klávesnica
+device.mouse=Myš
+device.tablet=Tablet
+device.touch=Dotyková obrazovka
+input.search=hľadať...
+pagination.previous=predošlé
+pagination.next=ďalej
+time.days_ago=pred{0} dňom|pred{1} dňami
+time.now=teraz
+
+[osu.Game.Resources.Localisation.Web.Errors]
+unknown=Nastala neznáma chyba.
+
+[osu.Game.Resources.Localisation.Web.Events]
+empty=Tento užívateľ nespravil nič pozoruhodné v poslednej dobe!
+
+[osu.Game.Resources.Localisation.Web.Forum]
+subforums=Subfóra
+
+[osu.Game.Resources.Localisation.Web.Friends]
+title_compact=priatelia
+buttons.add=pridať priateľa
+buttons.disabled=Sledujúci
+buttons.remove=odstrániť priateľa
+
+[osu.Game.Resources.Localisation.Web.GroupHistory]
+view=Zobraziť históriu skupiny
+
+[osu.Game.Resources.Localisation.Web.Home]
+search.placeholder=zadajte pre vyhľadávanie
+user.beatmaps.new=Nové Hodnotené Beatmapy
+user.beatmaps.popular=Populárne Beatmapy
+
+[osu.Game.Resources.Localisation.Web.Layout]
+header.beatmapsets.show=info
+header.changelog.index=výpis
+header.help.index=index
+header.users.modding=modovanie
+header.users.show=informácie
+popup_login.login.forgot=Zabudol som svoje údaje
+
+[osu.Game.Resources.Localisation.Web.Matches]
+match.score.stats.combo=Combo
+
+[osu.Game.Resources.Localisation.Web.ModelValidation]
+user.attributes.user_email=E-mailová adrEsa
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Fulfillments]
+supporter_tag.insufficient_paid=Váš príspevok je menší ako požadovaný pre darovanie tagu supporter ({0} > {1})
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Store.Product]
+insufficient_stock=Nedostatok tovaru!
+must_separate=Táto položka musí byť zakúpená samostatne
+not_available=Tovar nie je dostupný.
+too_many=Môžete si objednať iba {0} kusov tohto tovaru na objednávku.
+
+[osu.Game.Resources.Localisation.Web.News]
+index.title.info=Titulná strana
+
+[osu.Game.Resources.Localisation.Web.Notifications]
+delete=Vymazať {0}
+loading=Načítavanie neprečítaných notifikácií...
+item.channel.channel._=Nová správa
+
+[osu.Game.Resources.Localisation.Web.Oauth]
+cancel=Zrušiť
+
+[osu.Game.Resources.Localisation.Web.PageTitle]
+main.home_controller.index=nástenka
+main.ranking_controller._=rebríčky
+main.wiki_controller._=wiki
+
+[osu.Game.Resources.Localisation.Web.Paypal.Errors]
+instrument_declined=Zvolený spôsob platby bol zamietnutý službou Paypal.
+invalid_resource_id=Platobné informácie neboli nájdené.
+invalid_token=Nastal problém so spracovaním Vašej platby.
+old_format=Platnosť odkazu na platbu vypršala, Skúste to znova, prosím.
+resource_not_found=Platobné informácie neboli nájdené.
+unknown=Platba bola zamietnutá, ale nie sme istí prečo.
+
+[osu.Game.Resources.Localisation.Web.Rankings]
+type.country=krajina
+spotlight.end_date=Dátum ukončenia
+spotlight.participants=Účastníci
+spotlight.start_date=Počiatočný Dátum
+stat.accuracy=Presnosť
+stat.active_users=Aktívni Užívatelia
+stat.play_count=Počet Zahraní
+stat.performance=Výkon
+stat.total_score=Celkové Skóre
+stat.ranked_score=Hodnotené Skóre
+stat.average_score=Priem. Skóre
+stat.average_performance=Priem. Výkon
+
+[osu.Game.Resources.Localisation.Web.Report]
+comment.button=Nahlásiť
+comment.title=Nahlásiť komentár používateľa {0}?
+user.button=Nahlásiť
+user.title=Nahlásiť používateľa {0}?
+
+[osu.Game.Resources.Localisation.Web.Scores]
+show.player.by=Hrané používateľom
+status.non_best=Len osobné rekordy oceňujú pp
+status.no_pp=Za toto skóre neoceňuje pp
+status.processing=Toto skóre sa stále počíta a čoskoro bude zobrazené
+
+[osu.Game.Resources.Localisation.Web.Sort]
+_=Zoradiť podľa
+all=Všetko
+friends=Priatelia
+last_visit=Nedávno aktívne
+new=Nedávne
+old=Staré
+rank=Poradie
+top=Najlepšie
+username=Meno Používateľa
+
+[osu.Game.Resources.Localisation.Web.UserVerification]
+box.info.check_spam=Pokiaľ nemôžeš nájsť e-mail skús sa pozrieť do zložky so spamom.
+box.info.recover_link=proces pre obnovu e-mailu tu
+box.info.reissue_link=vyžiadať ďalší kód
+box.info.logout_link=odhlásiť sa
+box_totp.heading=Prosím zadaj kód z tvojej autentifikačnej aplikácie.
+
+[osu.Game.Resources.Localisation.Web.Users]
+blocks.button.block=blokovať
+blocks.button.unblock=odblokovať
+card.send_message=poslať správu
+login.button=Prihlásiť sa
+login.password=Heslo
+login.username=Používateľské meno
+report.button_text=nahlásiť
+report.comments=Ďalšie komentáre
+report.placeholder=Prosím, uveďte akékoľvek informácie, ktoré si myslíte, že by mohli byť užitočné.
+report.reason=Dôvod
+report.thanks=Ďakujeme za nahlásenie!
+report.actions.send=Odoslať nahlásenie
+report.options.cheating=Nečestné hranie / Podvádzanie
+report.options.insults=Urážanie mňa / iných
+report.options.nonsense=Nezmysel
+report.options.other=Iné (uveď nižšie)
+report.options.spam=Spam
+report.options.unwanted_content=Posiela nevhodný obsah
+show.first_members=Od samého začiatku
+show.lastvisit_online=Práve teraz
+show.previous_usernames=v minulosti známy ako
+show.edit.default_playmode.is_default_tooltip=štandardný herný mód
+show.extra.unranked=Žiadne posledné údaje o hraní
+show.extra.beatmaps.title=Beatmapy
+show.extra.beatmaps.favourite.title=Obľúbené Beatmapy
+show.extra.beatmaps.graveyard.title=Pochované Beatmapy
+show.extra.beatmaps.loved.title=Obľúbené Beatmapy
+show.extra.beatmaps.pending.title=Čakajúce Beatmapy
+show.extra.beatmaps.ranked.title=Hodnotené & Schválené Beatmapy
+show.extra.historical.title=História
+show.extra.historical.monthly_playcounts.title=Herná História
+show.extra.historical.monthly_playcounts.count_label=Hier
+show.extra.historical.most_played.count=odohraný čas
+show.extra.historical.most_played.title=Najviac Hrané Beatmapy
+show.extra.historical.recent_plays.title=Nedávno Odohrané (24h)
+show.extra.historical.replays_watched_counts.title=História Pozretých Replayov
+show.extra.historical.replays_watched_counts.count_label=Počet zhliadnutích hier
+show.extra.kudosu.title=Kudosu!
+show.extra.kudosu.total=Celkovo Získané Kudosu
+show.extra.kudosu.entry.empty=Tento užívateľ zatiaľ neobdržal žiadne kudosu!
+show.extra.me.title=ja!
+show.extra.medals.title=Medaile
+show.extra.recent_activity.title=Nedávne
+show.extra.top_ranks.not_ranked=Iba hodnotené beatmapy ti dajú pp.
+show.extra.top_ranks.pp_weight=odvážené {0}
+show.extra.top_ranks.title=Umiestnenia
+show.extra.top_ranks.best.title=Najlepšie Výkony
+show.extra.top_ranks.first.title=Umiestnenie na prvom mieste
+show.rank.country_simple=Umiestnenie v krajine
+show.rank.global_simple=Celkové umiestnenie
+show.stats.hit_accuracy=Presnosť Zásahov
+show.stats.level=Úroveň {0}
+show.stats.level_progress=Percentá do ďalšieho levelu
+show.stats.maximum_combo=Maximálne Kombo
+show.stats.medals=Medaily
+show.stats.play_count=Počet Zahraní
+show.stats.play_time=Celkový počet hrania
+show.stats.ranked_score=Hodnotené Skóre
+show.stats.replays_watched_by_others=Replaye Pozreté od Ostatných
+show.stats.total_hits=Celkových Zásahov
+show.stats.total_score=Celkové Skóre
+status.all=Všetko
+status.online=Online
+status.offline=Offline
+view_mode.card=Karty
+view_mode.list=Zoznam
+
+[osu.Game.Resources.Localisation.Web.Wiki]
+show.fallback_translation=Vyžadovaná stránka ešte nebola preložená do vybraného jazyka ({0}). Zobrazuje Anglickú verziu.
+show.incomplete_or_outdated=Táto stránka je nedorobené alebo zastaraná. Ak chcete, môžete pomôcť s aktualizáciou článku!
+show.needs_cleanup_or_rewrite=Táto stránka nespĺňa štandardy g0v0! wiki a potrebuje byť vylepšená alebo prepísané. Ak chcete, môžete pomôcť s aktualizáciou článku!
+show.stub=Tento článok nie je hotový a čaká na rozšírenie.
+show.toc=Obsah
+show.edit.link=Zobraziť na GitHube
+show.translation.outdated=Tato stránka obsahuje zastaralý preklad pôvodného obsahu. Skontrolujte prosím {0} pre najpresnejšiu informáciu (a ak môžete, pokúste sa tento preklad aktualizovať sami)!
+show.translation.default=Anglická verzia

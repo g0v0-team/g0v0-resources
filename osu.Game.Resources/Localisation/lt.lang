@@ -1,0 +1,1558 @@
+# lt. Keys must exist in en.lang; the English text lives in the code.
+
+[osu.Game.Resources.Localisation.AccountCreation]
+new_player_registration=Naujo žaidėjo registracija
+lets_get_you_started=Pradėkime
+lets_create_an_account=Sukurti paskyra!
+multi_account_warning_help=Padėkite, negaliu patekti į savo psakyrą!
+multi_account_warning_accept=Supratau. Ši paskyra skirta ne man.
+username_description=Tai bus jūsų vieša tapatybė. Jokiu nešvankybių, jokio impersonavimo. Taip pat venkite savo ameninės informacijos atskleidimo!
+email_description_1=Bus naudojamas pranešimams, paskyros patvirtinimui ir atvejams kai pamiršti savo slaptažodį. Jokio šlamšto, apskritai.
+email_description_2=\u0020Užtikrink kad įvedei teisingai!
+
+[osu.Game.Resources.Localisation.AudioSettings]
+audio_section_header=Garsas
+audio_devices_header=Įrenginiai
+volume_header=Garsumas
+output_device=Išvesties įrenginys
+positional_hitsound_audio_level=Pataikymo skambesio erdvinio garso atskyrimas
+master_volume=Pagrindinis
+master_volume_inactive=Pagrindinis (langas neaktyvus)
+effect_volume=Efektai
+music_volume=Muzika
+offset_header=Poslinkio Reguliavimas
+audio_offset=Garso poslinkis
+offset_wizard=Poslinkio vediklis
+
+[osu.Game.Resources.Localisation.BeatmapLeaderboardWedge]
+scope=Aprėptis
+local=Vietinis
+global=Pasaulis
+country=Šalis
+friend=Draugai
+team=Komanda
+sort=Rūšiuoti
+score=Taškai
+accuracy=Tikslumas
+max_combo=Didžiausias Kombo
+misses=Nepataikymai
+date=Data
+
+[osu.Game.Resources.Localisation.BeatmapOffsetControl]
+beatmap_offset=Beatmap'o poslinkis
+previous_play=Praeitas sužaidimas:
+previous_play_too_short_to_use_for_calibration=Praeitas sužaidimas per trumpas kalibracijai
+calibrate_using_last_play=Kalibruoti naudojant praeitą sužaidimą
+hit_objects_appear_later=(paspaudimo objektai pasirodo vėliau)
+hit_objects_appear_earlier=(paspaudimo objektai pasirodo anksčiau)
+
+[osu.Game.Resources.Localisation.BeatmapOverlayStrings]
+understood=Supratau
+
+[osu.Game.Resources.Localisation.BeatmapStatisticStrings]
+circles=Apskritimai
+sliders=Slidukai
+spinners=Suktukai
+hits=Mušimai
+drumrolls=Tratėjimai
+swells=Krešentai
+fruits=Vaisiai
+juice_streams=Sulčių Srovės
+banana_showers=Bananų Lietūs
+notes=Natos
+hold_notes=Laikomos Natos
+
+[osu.Game.Resources.Localisation.BeatmapSubmission]
+beatmap_submission_title=Beatmap'o pateikimas
+beatmap_submission_description=Pasidalink savo beatmap'u su pasauliu!
+content_permissions=Turinio leidimai
+content_permissions_acknowledgement=Supratau
+frequently_asked_questions=Dažniausiai užduodami klausimai\u0020\u0020\u0020\u0020\u0020\u0020\u0020
+submission_settings=Pateikimo parametrai
+confirm_submission=Įkelti beatmap'ą!
+exporting=Eksportuojamas beatmap'as suderinamumui...
+preparing=Ruošiamasi įkėlimui...
+uploading=Įkeliamas beatmap'o turinys...
+finishing=Baigiama...
+content_permissions_disclaimer=Prieš tęsiant patikrinkit ar jūsų turinį leista įkelti. Prašome suprasti, kad jus esate atsakingas už turinį kuri įkeliate platformoje, ir jei abejojate pirmiausiai turėtumėte paprašyti kūrėjų leidimo!
+check_content_usage_guidelines=Peržiūrėk turinio naudojimo gaires dėl papildomos informacijos
+beatmap_ranking_criteria=Beatmap'o reitingavimo kriterijai
+beatmap_ranking_criteria_description=Neužtikrintas ar jūsų turinys atitinka gaires? Peržiūrėk sąrašą ir pagreitink reitingavimo procesą!
+submission_process=Pateikimo procesas
+submission_process_description=Neaiškus pateikimo procesas? Užeik į wiki!
+mapping_help_forum=Beatmap'ų kūrimo pagalbos forumas
+mapping_help_forum_description=Turi klausymų apie beatmap'ų kūrimą ir pateikimą? Užduok juos  forumuose!
+modding_queues_forum=Taisymų eilių forumas
+modding_queues_forum_description=Negauni jokių atsiliepimų? Pabandyk paklausti taisymų eilėje!
+beatmap_submission_target_caption=Kur tu norėtum įkelti savo beatmap'ą?
+beatmap_submission_target_wip=Vis dar kuriamas (neužbaigtas, neparuoštas reitingavimui)
+beatmap_submission_target_pending=Laukiantis (užbaigtas, paruoštas reitingavimui)
+notify_for_discussion_replies=Gauti diskusijos atsakymų pranešimus
+load_in_browser_after_submission=Atidaryti naršyklėje po įkėlimo
+legacy_export_disclaimer=Pastaba: Siekiant padaryti beatmap'ą prieinama visų g0v0! versijų vartotojams, beatmap'as bus eksportuojamas atgalinai suderinamu formatu. Nors mes pasistengėme, kad šis procesas išlaikytu beatmap'ą žaidžiama numatytoje formoje, dalis duomenų susijusiu su funkcijomis, kuriu nepalaiko ankstesnės g0v0! versijos, gali būti prarasta.
+empty_beatmaps_cannot_be_submitted=Tuščių beatmap'ų negalima pateikti.
+update_beatmap=Atnaujinti beatmap'ą!
+upload_new_beatmap=Įkelti naują beatmap'ą!
+
+[osu.Game.Resources.Localisation.BindingSettings]
+shortcut_and_gameplay_bindings=Sparčiųjų klavišų ir mygtukų pririšimai
+configure=Konfigūruoti
+change_bindings_button=pakeisti sparčiųjų klavišų ir mygtukų pririšimus
+
+[osu.Game.Resources.Localisation.BreakInfo]
+current_progress_title=Dabartinė pažanga
+show_info_grade=Įvertinimas
+
+[osu.Game.Resources.Localisation.ButtonSystem]
+solo=vienas
+multi=tinkle
+playlists=grojaraščiai
+play=žaisti
+edit=redaguoti
+browse=naršyti
+settings=nustatymai
+back=atgal
+exit=išeiti
+daily_challenge=kasdienis iššūkis
+mobile_disclaimer_header=Keletas svarbių žodžių iš kūrėjų komandos!
+mobile_disclaimer_body=Nors mes išleidome g0v0! ant mobilių platformų, kad kiek įmanoma daugiau žmonių galėtu mėgautis žaidimu, mūsų didžiausias dėmesys yra skiriamas PC versijai.\n\nJūsų patirtis nebus ideali ir net gali atrodyti prastesnė nei žaidimai kurti mobiliems pirmiau.\n\nPrašome kantrybės kol mes dirbame prie jūsų žaidimo patirties gerinimo!
+
+[osu.Game.Resources.Localisation.Catch.Action]
+move_left=Judėti į kairę
+move_right=Judėti į dešinę
+dash=Staigus judėjimas
+
+[osu.Game.Resources.Localisation.Catch.CatchEditor]
+fruit_tool=Vaisius
+juice_stream_tool=Sulčio srovė
+banana_shower_tool=Bananų lietus
+
+[osu.Game.Resources.Localisation.Catch.CatchRuleset]
+circle_size_description=Paveikia vaisių dydį.
+fruit_radius=Vaisiu plotas
+approach_rate_description=Paveikia kaip anksti vaisiai dingsta ekrane.
+fade_in_time=Pasirodymo laikas
+
+[osu.Game.Resources.Localisation.Chat]
+header_title=pokalbiai
+header_description=prisijunk prie tikralaikės diskusijos
+mention_user=Paminėjimas
+in_game_input_placeholder=spausk {0}, kad atsakyti...
+
+[osu.Game.Resources.Localisation.Collections]
+manage_collections_title=Tvarkyti Kolekcijas
+collection=Kolekcija
+all_beatmaps=Visi beatmap'ai
+manage_collections=Tvarkyti kolekcijas...
+create_new=Sukurti naują kolekciją
+remove_selected_beatmap=Pašalinti pasirinktą beatmap'ą
+add_selected_beatmap=Pridėti pasirinktą beatmap'ą
+
+[osu.Game.Resources.Localisation.Common]
+back=Atgal
+next=Kitas
+finish=Baigti
+enabled=Įjungtas
+disabled=Išjungtas
+default=Numatytasis
+rename=Pervadinti
+export=Eksportuoti
+width=Plotis
+height=Aukštis
+downloading=Atsiunčiama...
+importing=Importuojama...
+deselect_all=Atžymėti visus
+select_all=Pažymėti visus
+beatmaps=Beatmap'ai
+scores=Taškai
+skins=Išvaizdos
+collections=Rinkiniai
+mod_presets=Modų ruošiniai
+name=Pavadinimas
+description=Aprašymas
+menu_bar_file=Failas
+menu_bar_edit=Redaguoti
+menu_bar_view=Peržiūra
+undo=Anuliuoti
+redo=Grąžinti
+cut=Iškirpti
+copy=Kopijuoti
+paste=Įklijuoti
+clone=Klonuoti
+exit=Išeiti
+caps_lock_is_active=“Caps lock“ Įjungtas
+revert_to_default=Atstatyti numatytasias reikšmes
+general=Bendras
+copy_link=Kopijuoti nuorodą
+manage=Tvarkyti...
+details=Informacija...
+mapper=Kūrėjas
+delete_with_confrmation=Ištrinti...
+
+[osu.Game.Resources.Localisation.ContextMenu]
+view_profile=Rodyti porofilį
+view_beatmap=Rodyti beatmap'ą
+invite_player=Pakviesti į kambarį
+spectate_player=Stebėti
+confirm_block_user=Ar tikrai nori užblokuoti {0}?
+confirm_unblock_user=Ar tikrai nori atblokuoti {0}?
+
+[osu.Game.Resources.Localisation.DailyChallenge]
+todays_daily_challenge_has_concluded=Šiandienos kasdienis iššūkis baigėsi - ačiū kad žaidėte!\n\nRytojaus iššūkis ruošiamas ir netrukus atsiras.
+todays_daily_challenge_is_now=Šiandienos kasdienis iššūkis paruoštas! Spauskite čia, kad žaisti.
+
+[osu.Game.Resources.Localisation.DailyChallengeStatsDisplay]
+unit_day={0}d
+unit_week={0}s
+
+[osu.Game.Resources.Localisation.DebugSettings]
+import_files=Importuoti failus
+run_latency_certifier=Paleisti gaišties laiko certifikatorių
+
+[osu.Game.Resources.Localisation.DefaultRankDisplay]
+play_samples_on_rank_change=Garso pavyzdžiai pasikeičiant reitingui
+
+[osu.Game.Resources.Localisation.DeleteConfirmationContent]
+beatmaps=Ar tikrai norite ištrinti visus beatmap'us?
+beatmap_videos=Ar tikrai norite ištrinti visus beatmap'u vaizdo įrašus? Tai neatitaisoma!
+offsets=Ar tikrai norite ištrinti visus vietinius beatmap'u poslinkius? Tai neatitaisoma!
+skins=Ar tikrai norite ištrinti visas išvaizdas? Tai neatitaisoma!
+collections=Ar tikrai norite ištrinti visas kolekcijas? Tai neatitaisoma!
+scores=Ar tikrai norite ištrinti visus rezultatus? Tai neatitaisoma!
+mod_presets=Ar tikrai norite ištrinti visus modų ruošinius?
+
+[osu.Game.Resources.Localisation.Dialog]
+header_text=Atsargiai
+deletion_header_text=Ar jūs tikrai norite ištrinti:
+confirm=Jo. Nebereikalingas.
+cancel=Ne! Nutraukti misija
+
+[osu.Game.Resources.Localisation.DrawableRoomPlaylistItem]
+completed_tooltip=Jus įveikėte šį beatmap'ą
+
+[osu.Game.Resources.Localisation.Editor]
+beatmap_editor=Beatmap'ų redaktorius
+waveform_opacity=Bangos formos nepermatomumas
+show_hit_markers=Rodyti paspaudimo žymeklius
+auto_seek_on_placement=Automatiškai peršokti į padėto objekto vietą
+timing=Taktai
+set_preview_point_to_current=Nustatyti peržiūros tašką į dabartinį laiką
+adjust_existing_objects_on_timing_changes=Perkelti padėtus objektus radagavus taktus
+export_for_editing=Redagavimui (.olz)
+export_for_compatibility=Suderinimui (.osz)
+create_new_difficulty=Sukurti naują sunkumą
+change_difficulty=Keisti sunkumą
+delete_difficulty=Ištrinti sunkumą
+edit_externally=Redaguoti išoriškai
+submit_beatmap=Pateikti beatmap'ą
+setup_screen=sąranka
+compose_screen=komponuoti
+design_screen=dizainas
+timing_screen=taktai
+verify_screen=tikrinti
+playback_speed=Atkūrimo greitis
+test_beatmap=Testuoti!
+rotation_unsnapped={0:0}°
+rotation_snapped={0:0}° (fiksuota)
+contract_sidebars=Sutraukti šonines juostas pasitraukus
+must_be_in_editor_to_handle_links=Turi būti radagavimo rėžime, kad galėtum valdyti radaktoriaus nuorodas
+failed_to_parse_edtior_link=Nepavyko išnagrinėti redaktoriaus nuorodos
+timeline=Laiko juosta
+timeline_show_timing_changes=Rodyti taktų pakeitimus
+Finish editing and import changes=Užbaigti redagavimą ir importuoti pakeitimus
+timeline_show_breaks=Rodyti pertraukas
+timeline_show_ticks=Rodyti tiksėjimus
+bookmarks=Žymės
+add_bookmark=Pridėti žymę
+remove_closest_bookmark=Pašalinti artimiausią žymę
+seek_to_previous_bookmark=Grįžti į praeitą žymę
+seek_to_next_bookmark=Peršokti į kitą žymę
+open_info_page=Atidaryti beatmap'o informacijos puslapį
+open_discussion_page=Atidaryti beatmap'o diskusijos puslapį
+check_current_difficulty=Dabartinį sunkumą
+check_entire_beatmap_set=Visą beatmap'ų setą
+
+[osu.Game.Resources.Localisation.EditorDialogs]
+new_difficulty_dialog_header=Ar norėtumėte sukurti neužpildytą sunkumą?
+create_new=Taip, pradėkime nuo pradžių!
+create_copy=Ne, sukurti tikslią kopiją šio sunkumo
+keep_editing=Aš persigalvojau, noriu toliau redaguoti šį sunkumą
+save_dialog_header=Ar norėjote išsaugoti pakeitimus?
+save=Išsaugoti mano šedevrą!
+forget_all_changes=Pamiršti visus pakeitimus
+continue_editing=Ups, tęsti redagavimą
+editor_reload_dialog_header=Redaktorių reikia paleisti iš naujo, kad patvirtinti šį pakeitimą. Beatmap'as bus išsaugotas.
+discard_unsaved_changes_dialog_header=Atsisakyti neišsaugotų pakeitimų? Šio veiksmo negalima atitaisyti.
+
+[osu.Game.Resources.Localisation.EditorSetup]
+beatmap_setup=Beatmap'o Nuostatos
+beatmap_setup_description=pakeisti bendruosius beatmap'o nustatymus
+colours_header=Spalvos
+hit_circle_slider_combos=Apskritimų / Slidukų Kombo
+design_header=Dizainas
+enable_countdown=Įjungti skaičiavimą
+countdown_description=\u0020Įjungtus, „Ar pasiruošęs? 3, 2, 1, Varyk!“ skaičiuotė bus įterpta į beatmap'o pradžią, jei bus laiko šiam intarpui.
+countdown_speed=Skaičiuotės greitis
+countdown_offset_description=Jei skaičiuotė nepritinka ritmui, su šiuo nustatymu gali ją atitraukti vienu ar daugiau dužiu.
+countdown_offset=Skaičiouklės poslinkis
+widescreen_support=Plačiuju ekranu palaikymas
+widescreen_support_description=Leidžia foninėms animacijoms naudoti visa ekrano erdvę, vietoj to kad būtu suvaržyta 4:3 santykio erdvės.
+epilepsy_warning=Epilepsijos perspėjimas
+epilepsy_warning_description=Rekomenduojama, jei foninėje animacijoje ar vaizdo įraše yra bliksiojančios spalvos.
+letterbox_during_breaks=Cinematiniai titrai per pertraukas
+letterbox_during_breaks_description=Prideda horizontalius cinematinius titrus per pertraukas.
+samples_match_playback_rate=Pavyzdžiai prisitaiko prie atgrojimo greičio
+samples_match_playback_rate_description=Kai įjungta, visi pavyzdžiai pagreitės arba sulėtės priklausomai nuo pasirinkto greiti kečiančio modo.
+circle_size_description=Visų paspaudimo objektų dydis
+drain_rate_description=Gyvybių senkimo greitis per žaidimo laiką
+approach_rate_description=Objektu parodymo žaidėjui greitis
+overall_difficulty_description=Paspaudimo paklaidos griežtumas ir specialiu objektu sukumas (pvz. suktukai)
+tick_rate=Tiksėjimo dažnis
+tick_rate_description=Numato kiek "tiksėjimų" yra sugeneruota ilgame paspaudimo objekte. Tiksėjimo dažnis 1, sugeneruos tiksėjimus ant kiekvieno takto, 2 bus du kartus per taktą ir t. t.
+base_velocity=Įprastinis Greitis
+base_velocity_description=Beatmap'o įprastinis greitis įtakoja tokius dalykus kaip slidukų greitį ir kai kurių rėžimų slinkimo greitį.
+metadata_header=Metaduomenys
+romanised_artist=Romanizuotas Atlikėjas
+romanised_title=Romanizuotas Pavadinimas
+creator=Kūrėjas
+source=Šaltinis
+difficulty_name=Sunkumo Pavadinimas
+resources_header=Ištekliai
+audio_track=Audio Takelis
+click_to_select_track=Spausk, kad pasirinkti takelį
+click_to_select_background=Spausk, kad pasirinkti fono paveikslą
+application_scope_selection_title=Taikyti šį pakeitimą visiems sunkumams?
+apply_to_all_difficulties=Taikyti visiems sunkumams
+apply_to_this_difficulty=Taikyti tik šiam sunkumui
+ruleset=Rėžimų nustatymai ({0})
+combo_colour_prefix=Kombo
+artist=Atlikėjas
+title=Pavadinimas
+difficulty_header=Sunkumas
+drag_to_set_background=Įtempkite paveikslėlį čia, kad nustatytumtėte beatmap'o foną!
+
+[osu.Game.Resources.Localisation.FirstRunSetupBeatmapScreen]
+header=Atsiunčiami Beatmap'ai
+description=Beatmap'ais vadiname žaidimo lygius. g0v0! neturi išankstinai įkeltų beatmap'ų. Šis žinksnis tau padės pradėti savo beatmap'ų kolekciją.
+bundled_description=Pradžiai turim kelis rekomenduojamus beatmap'us.
+bundled_button=Atsiųsti rekomenduojamus beatmap'us
+downloading_in_background=Beatmap'ai bus atsunčiami fone. Tuo tarpu galite tęsti sąranką!
+obtain_more_beatmaps=Tu taip pat atsisiųsti daugiau beatmap'ų pagrindiniame menių paspaudes „naršyti“ mygtuką.
+currently_loaded_beatmaps=Tu turi {0} beatmap'ų!
+
+[osu.Game.Resources.Localisation.FirstRunSetupOverlay]
+get_started=Pradėti
+click_to_resume_first_run_setup_at_any_point=Paspausk, kad tęsti pirmo paleidimo sąranką
+first_run_setup_title=Pirmojo paleidimo sąranka
+first_run_setup_description=Nusistatyk g0v0! pagal savo poreikius
+welcome_title=Sveiki
+welcome_description=Sveiki atvykę į pirmojo paleidimo sąrankos gidą!\n\ng0v0! leidžia daug ką konfigūruoti, dėl to šokant į nustatymus gali būti sunku susigaudyti. Šis gidas jums susitvarkyti svarbius nustatymus ir užtikrinti gera pirmą patirtį!
+ui_scale_description=g0v0! naudotojo sąsajos dydis gali būti reguliuojmas pagal jūsų poreikį.
+behaviour=Veiksena
+behaviour_description=Implementuoti keli nauji numatytieji nustatymai žaidimo veiksenai su tikslu pagerinti patirtį žaidime ir padaryti labiau prieinama visiems.\n\nRekomenduojam išbandyti naujuosius numatytuosius nustatymus, bet jei norite, kad žaistusi labiau kaip klasikinė g0v0! versija, galite pritaikyti senuosius numatytuosius nustatymus.
+new_defaults=Naujieji numatytieji
+classic_defaults=Klasikiniai numatytieji
+
+[osu.Game.Resources.Localisation.GameplayMenuOverlay]
+continue=Tęsti
+retry=Bandyti dar kartą
+quit=Išeiti
+failed_header=susimovėte
+paused_header=sustabdyta
+retry_count=Bandymų skaičius:\u0020
+song_progress=Dainos progresas:\u0020
+
+[osu.Game.Resources.Localisation.GameplaySettings]
+gameplay_section_header=Žaidimas
+beatmap_header=Beatmap'as
+audio=Garsas
+h_u_d=HUD
+input=Įvestis
+background=Fonas
+dim=Fono tamsumas
+blur=Fono suliejimas
+lighten_during_breaks=Pašviesinti ekraną per pertraukas
+hud_visibility_mode=HUD perdangos matomumo režimas\u0020
+show_health_display_when_cant_fail=Rodyti gyvybes, net kai ir negali pralaimėti
+show_replay_settings_overlay=Rodyti įrašo nustatymų perdangą
+fade_playfield_when_health_low=Užraudonuoti ekraną, kai nedaug gyvybių
+star_fountains=Žvaigždžių fontanai
+key_overlay=Visada rodyti migtukų perdangą
+gameplay_leaderboard=Žaidžiant visada rodyti rezultatų lentą
+always_show_hold_for_menu_button=Visada rodyti išejimo į menių mygtuką
+require_holding_key_to_pause_gameplay=Reikėti laikyti mygtuką, kad sustabdyti žaidimą
+always_play_first_combo_break=Visada groti pirmą kombo trūkio garsą\u0020
+score_display_mode=Taškų pateikymo režimas
+disable_win_key=Išjungti Windows mygtuką žaidimo metu
+mods_header=Modai
+increase_first_object_visibility=Padidinti pirmo objekto matomumą, kai matomumą bloginantis modai įjungti\u0020
+hide_during_gameplay=Paslėpti žaidimo metu
+always_show_hud=Visada
+never_show_hud=Niekada
+standardised_score_display=Standartizuotas
+classic_score_display=Klasikinis
+
+[osu.Game.Resources.Localisation.GeneralSettings]
+language_header=Kalba
+language_dropdown=Kalba
+prefer_original=Rodyti metaduomenys originaliaja kalboja
+prefer_24_hour_time_display=Rodyti laiką 24 valandų formatu\u0020
+installation_header=Įdiegimas
+quick_actions_header=Greiti veiksmai
+update_header=Atnaujinimai
+release_stream=Atnaujinimų srautas
+check_update=Tikrinti, ar yra atnaujinimų
+checking_for_updates=Ieškoma atnaujinimų
+open_osu_folder=Atidaryti g0v0! aplankalą
+export_logs=Eksportuoti žurnalus
+change_folder_location=Keisti aplankalo vietą...
+run_setup_wizard=Paleisti sąrankos vedlį
+report_issue=Pranešti apie problemą
+report_issue_tooltip=Pranešti kūrėjams apie žaidimo problemą.
+change_release_stream_package_warning=Peržiurėkite savo paketų tvarkyklę / tiekėją dėl kitų leidimo srautų.
+change_release_stream_confirmation=Ar jus užtikrintas kad norite naudoti potencialiai nestabilią žaidimo versiją?
+change_release_stream_confirmation_info=Jei turite problemų paleidžiant žaidimą, galite paleisti diegiklę iš oficialaus tinklalapio kad sutvarkyti problemas.
+running_latest_release=Jūs naudojate naujausią versiją ({0})
+
+[osu.Game.Resources.Localisation.GlobalActionKeyBinding]
+toggle_chat=Pokalbių lango perdangą
+toggle_social=Socialinė perdanga
+reset_input_settings=Atsatyti numatytuosius nustatymus
+toggle_toolbar=Įjungti / Išjungti įrankių juostą
+toggle_settings=Įjungti / Išjungti nustatymus
+toggle_beatmap_listing=Įjungti / Išjungti beatmap'ų sarašą
+increase_volume=Padidinti garsą
+decrease_volume=Sumažinti garsą
+toggle_mute=Įjungti / Išjungti garsą
+skip_cutscene=Praleisti intarpinę sceną
+quick_retry=Greitas paleidimas iš naujo (laikyti)
+take_screenshot=Padaryti ekrano nuotrauka
+toggle_gameplay_mouse_buttons=Įjungti / Išjungti žaidžiant pelės mygtukus
+back=Atgal
+increase_scroll_speed=Padidinti slinkimo greitį
+decrease_scroll_speed=Sumažinti slinkimo greitį
+select=Pasirinkti
+quick_exit=Greitas išėjimas (laikyti)
+music_next=Sekanti daina
+music_prev=Praeita daina
+music_play=Groti / Pristabdyti
+toggle_now_playing=Grotuvo perdangą
+select_previous=Praeitas pasirinkimas
+select_next=Sekantis pasirinkimas
+activate_previous_set=Aktivuoti ankstesnį setą
+activate_next_set=Aktivuoti kitą setą
+expand_previous_group=Išplėsti ankstesnę grupę
+expand_next_group=Išplėsti sekančią grupę
+toggle_current_group=Perjungti dabartinės grupės išplėtimą
+home=Pradžios Ekranas
+toggle_notifications=Įjungti / Išjungti pranešimus
+toggle_profile=Įjungti / Išjungti profilį
+pause_gameplay=Pristabdyti žaidimą
+editor_setup_mode=Nuostatų langas
+editor_compose_mode=Kurimo langas
+editor_design_mode=Dizaino langas
+editor_timing_mode=Sinchronizavimo langas
+editor_tap_for_bpm=Spausk pagal BPM
+editor_clone_selection=Klonuoti pasirinkimą
+editor_cycle_grid_spacing=Keisti tinklelio dydį
+editor_cycle_grid_type=Keisti tinklelio tipą
+editor_test_gameplay=Testuoti žaidimą
+hold_for_hud=Laikyti, kad parodyti HUD
+random_skin=Atsitiktinė išvaizda
+toggle_pause_replay=Pristabdyti / tęsti įrašą
+toggle_in_game_interface=Įjungti / Išjungti žaidimo sąsają
+toggle_in_game_leaderboard=Perjungti žaidimo rezultatų lentą
+toggle_mod_selection=Modų langas
+deselect_all_mods=Atžymėti visus modus
+select_next_random=Atsitiktinis
+select_previous_random=Atsukti atgal
+toggle_beatmap_options=Beatmap'o nustatymai
+editor_verify_mode=Patvirtinimo režimas
+editor_nudge_left=Pastumti pasirinkimą kairėn
+editor_nudge_right=Pastumti pasirinkimą dešinėn
+editor_flip_horizontally=Apversti pasirinkimą horizontaliai
+editor_flip_vertically=Apversti pasirinkimą vertikaliai
+editor_increase_distance_spacing=Padidinti tarpus tarp objektų
+editor_decrease_distance_spacing=Sumažinti tarpus tarp objektų
+editor_cycle_previous_beat_snap_divisor=Grįžti į ankstesnį fiksavimo tašką
+editor_cycle_next_snap_divisor=Peršokti į kitą fiksavimo tašką
+toggle_skin_editor=Išvaizdos redagavimas
+toggle_fps_counter=FPS skaičiuoklė
+previous_volume_meter=Praeitas garso matuoklis
+next_volume_meter=Sekantis garso matuoklis
+seek_replay_forward=Prasukti įrašą
+seek_replay_backward=Atsukti įrašą
+step_replay_forward=Peršokti vieną įrašo kadrą į priekį
+step_replay_backward=Grįžti vieną įrašo kadrą atgal
+toggle_chat_focus=Pokalbių langas žaidime
+toggle_replay_settings=Perjungti įrašo peržiūros nustatymus
+save_replay=Išsaugoti įrašą
+export_replay=Eksportuoti įrašą
+increase_offset=Padidinti poslinkį
+decrease_offset=Pamažinti poslinkį
+editor_toggle_rotate_control=Perjungti sukimo kontroles
+editor_toggle_scale_control=Perjungti masto kontroles
+editor_test_play_toggle_autoplay=Perjungti automatinį žaidimą
+editor_test_play_toggle_quick_pause=Perjungti greitąją pauzę
+editor_test_play_quick_exit_to_initial_time=Greitasis išėjimas į pradinį laiką
+editor_test_play_quick_exit_to_current_time=Greitasis išėjimas į dabartinį laiką
+increase_mod_speed=Padidinti modifikacijos greitį
+decrease_mod_speed=Sumažinti modifikacijos greitį
+editor_seek_to_previous_hit_object=Grįžti į praeitą paspaudimo objektą
+editor_seek_to_next_hit_object=Peršokti į kitą paspaudimo objektą
+editor_seek_to_previous_sample_point=Grįžti į praeito pavyzdžio vietą
+editor_seek_to_next_sample_point=Peršokti į sekančia pavyzdžio vietą
+editor_add_bookmark=Pridėti žymę
+editor_remove_closest_bookmark=Pašalinti artimiausią žymę
+editor_seek_to_previous_bookmark=Grįžti į praeitą žymę
+editor_seek_to_next_bookmark=Peršokti į kitą žymę
+absolute_scroll_song_list=Absoliutus dainų sąrašo slinkimas
+editor_toggle_move_control=Perjungti judinimo kontroles
+editor_discard_unsaved_changes=Atsisakyti neišsaugotų pakeitimų
+
+[osu.Game.Resources.Localisation.GraphicsSettings]
+graphics_section_header=Grafika
+renderer_header=Vaizdo generatorius
+renderer=Vaizdo generatorius
+frame_limiter=Kadrų limitavimas
+threading_mode=Gijų režimas
+show_fps=Rodyti FPS
+layout_header=Išdėstymas
+screen_mode=Ekrano režimas
+resolution=Skiriamoji geba
+display=Rodymas
+ui_scaling=Vartotojo sąsajos mąstelis
+screen_scaling=Ekrano mąstelis
+horizontal_position=Horizontali padėtis
+vertical_position=Vertikali padėtis
+horizontal_scale=Horizontalus mąstelis
+vertical_scale=Vertikalus mąstelis
+not_fullscreen_note=Leidžiant žaidimą ne viso ekrano režimu, dydėja įvesties gaišties laikas!
+detail_settings_header=Detalių nustatymai
+storyboard_video=Foninės animacijos / vaizdo įrašai
+combo_colour_normalisation=Kombo spalvų normalizavimas
+hit_lighting=Paspaudimų apšvietimas
+screenshots=Ekrano nuotraukos
+screenshot_format=Ekrano nuotraukų formatas
+show_cursor_in_screenshots=Rodyti žymeklį ekrano kopijose
+video_header=Vaizdas
+use_hardware_acceleration=Naudoti aparatinės įrangos spartinimą
+jpg_web_friendly=JPG (patogus internetui)
+png_lossless=PNG (nepraranda kokybės)
+change_renderer_configuration=Kad pakeisti vaizdo generatorių, žaidimas užsidarys. Prašau, jį vėl atidaryti.
+minimise_on_focus_loss=Minimizuoti g0v0! kai perjungi programą
+shrink_game_to_safe_area=Sutraukti žaidimą, kad nekliudyti kameros ir griovelių
+
+[osu.Game.Resources.Localisation.HUD.AimErrorMeterStrings]
+hit_marker_size=Pataikymo žymeklio dydis
+hit_marker_size_description=Kontroliuoja po kiekvieno pataikymo paliekamų žymių dydį.
+hit_marker_style=Pataikymo žymeklio stilius
+hit_marker_style_description=Pataikymo žymeklių vizualus stilius.
+average_marker_size=Vidutinės pozicijos žymeklio dydis
+average_marker_size_description=Kontroliuoja po vidutinių pataikymų paliekamos žymės dydį.
+average_marker_style=Vidutinės pozicijos žymeklio stilius
+average_marker_style_description=Vidutinių pataikymų žymeklio vizualus stilius.
+position_style=Pozicijos rodymo stilius
+position_style_description=Kontroliuoja ar matuoklyje rodomos pozicijos yra absoliučios (kaip matoma ekrane) ar normalizuotos (priklausančios nuo judėjimo krypties iš praeito objekto).
+absolute=Absoliutus
+normalised=Normalizuotas
+
+[osu.Game.Resources.Localisation.HUD.BarHitErrorMeter]
+judgement_line_thickness=Tikslumo linijos storis
+judgement_line_thickness_description=Kokia stora kiekviena linija turėtų būti.
+colour_bar_visibility=Rodyti spalvotą liniją
+show_moving_average=Rodyti judanti paklaidos žymeklį
+show_moving_average_description=Ar rodyti po linija judančia strėlytę, kuri rodo vidutinę paklaidą.
+centre_marker_style=Centro žymėjimo stilius
+centre_marker_style_description=Kaip žymėti linijos centrą
+centre_marker_styles_none=Joks
+centre_marker_styles_circle=Apskritimas
+centre_marker_styles_line=Linija
+label_style=Žymėjimo stilius
+label_style_description=Ką rodyti ankstyvajame/vėlyvajame galuose
+label_styles_none=Joks
+label_styles_icons=Piktogramos
+label_styles_text=Tekstas
+
+[osu.Game.Resources.Localisation.HUD.ColourHitError]
+judgement_count=Nuokrypių skaičius
+judgement_count_description=Rodomų nuokrypių skaičius
+judgement_spacing=Nuokrypių tarpai
+judgement_spacing_description=Tarpai tarp kiekvieno nuokrypio
+judgement_shape=Nuokrypio forma
+judgement_shape_description=Kiekvieno nuokrypio forma
+shape_style_cricle=Apskritimas
+shape_style_square=Kvadratas
+
+[osu.Game.Resources.Localisation.HUD.GameplayAccuracyCounter]
+accuracy_display=Tikslumo rodymo rėžimas
+accuracy_display_description=Koki tikslumo skaičiavimo rėžimą rodyti.
+accuracy_display_mode_standard=Įprastas
+accuracy_display_mode_max=Maksimalus galimas
+accuracy_display_mode_min=Minimalus galimas
+
+[osu.Game.Resources.Localisation.HUD.JudgementCounterDisplay]
+judgement_display_mode=Rodymo režimas
+flow_direction=Skaitiklio kryptį
+show_judgement_names=Rodyti nuokrypių pavadinimus
+show_max_judgement=Rodyti maksimalų nuokrypį
+judgement_display_mode_simple=Paprastas
+judgement_display_mode_misses_only=Tik nepataikymai
+judgement_display_mode_normal=Normalus
+judgement_display_mode_all=Viskas
+
+[osu.Game.Resources.Localisation.HUD.SongProgress]
+show_graph=Rodyti sunkumo diagramą
+show_graph_description=Ar rodyti diagramą, kuri rodo sunkumą lygį  beatmap'o eigoje
+show_time=Rodyti laiką
+show_time_description=Ar turėtu būti rodomas praėjęs ir likęs laikas
+
+[osu.Game.Resources.Localisation.HUD.SpectatorList]
+spectator_count=Žiūrovų({0})
+
+[osu.Game.Resources.Localisation.InputSettings]
+input_section_header=Įvestis
+global_key_binding_header=Bendri
+overlays_section=Perdangos
+song_select_section=Dainų Pasirinkimas
+replay_section=Įrašo Peržiūra
+audio_section=Garsas
+editor_section=Redaktorius
+editor_test_play_section=Redaktorius: Testinis sužaidimas
+reset_section_button=Gražinti sekcijos numatytuosius pririšimus
+key_binding_panel_header=mygtukų konfigūracija
+key_binding_panel_description=Prisitaikyk sau mygtukus!
+key_binding_conflict_detected=Pasirinktas mygtukas jau yra pririštas kitur.
+keep_existing_binding=Palikti esamą
+apply_new_binding=Taikyti naują
+action_has_no_key_binding=(nėra)
+
+[osu.Game.Resources.Localisation.JoystickSettings]
+joystick_gamepad=Žaidimų pultas
+deadzone_threshold=Neveiksnioji zona
+
+[osu.Game.Resources.Localisation.LayoutSettings]
+checking_for_fullscreen_capabilities=Tikrina viso ekrano galimybes...
+osu_is_running_exclusive_fullscreen=g0v0! leidžiamas tik viso ekrano režimu, garantuodamas žemą gaišties laiką!
+unable_to_run_exclusive_fullscreen=Negali leisti tik viso ekrano režimu. Patirsite šiokias įvesties gaišties problemas.
+fullscreen_macos_note=Naudojant visa ekraną tarp macOS, menių ir erdvių juosta nustoja veikti ir gali užstrigti sistemos tekstui pasirodžius. Bekraštis režimas rekomenduojamas.
+scale_everything_excluding_overlays=Išskyrus perdangas
+scale_everything=Visur
+scale_gameplay=Žaidžiant
+scaling_off=Išjungta
+
+[osu.Game.Resources.Localisation.Leaderboard]
+couldnt_fetch_scores=Negalėjom gauti rezultatų!
+please_select_a_beatmap=Pasirinkite Beatmap'ą!
+leaderboards_are_not_available_for_this_ruleset=Rezultatų lenta neprieinama su šiam rėžimui!
+leaderboards_are_not_available_for_this_beatmap=Rezultatų lenta neprieinama su šiam beatmap'ui!
+no_records_yet=Nėra rezultatų!
+please_sign_in_to_view_online_leaderboards=Prisijunkite, kad matytumėte internetinę rezultatų lentą!
+no_team=Tu nesi jokioje komandoje. Galbūt prisijunk prie vienos!
+
+[osu.Game.Resources.Localisation.LoginPanel]
+do_not_disturb=Netrukdyti
+appear_offline=Rodyti kaip atsijungusi
+signed_in=Prisijungęs
+sign_out=Atsijungti
+account=Paskyra
+remember_username=Prisiminti vartotojo vardą
+stay_signed_in=Likti prisijungtas
+register=Registruotis
+
+[osu.Game.Resources.Localisation.MaintenanceSettings]
+maintenance_section_header=Priežiūra
+select_directory=Pasirinkti katalogą
+migration_in_progress=Vyksta perkėlimas
+migration_description=Tai gali užtrukti kelias minutes priklausomai nuo jūsų disko greičio.
+prohibited_interact_during_migration=Prašome vengti sąveikauti su žaidimu!
+select_new_location=Pasirinkite naują vietą
+target_directory_already_installed_osu=Pasirinktas katalogas jau turi g0v0! diegimo programą. Naudoti jau esamus duomenys?
+delete_all_beatmaps=Ištrinti visus beatmap'us
+delete_all_beatmap_videos=Ištrinti visus beatmap'ų vaizdo įrašus
+reset_all_offsets=Atstatyti VISŲ beatmap'ų poslinkius
+delete_all_scores=Ištrinti visus rezultatus
+delete_all_skins=Ištrinti visas išvaizdas
+delete_all_collections=Ištrinti visas kolekcijas
+restore_all_hidden_difficulties=Atstatyti visus paslėptus sunkumus
+restore_all_recently_deleted_beatmaps=Atstatyti visus neseniai ištrintus beatmap'us
+delete_all_mod_presets=Ištrinti visus modų ruošinius
+restore_all_recently_deleted_mod_presets=Atstatyti visus neseniai ištrintus modų ruošinius
+deleted_all_collections=Ištrintos visos kolekcijos!
+no_collections_found_to_delete=Nerasta jokių kolekcijų ištrinimui!
+deleted_all_mod_presets=Ištrinti visi modų ruošiniai!
+no_mod_presets_found_to_delete=Nerasta jokių modų ruošinių ištrinimui!
+restored_all_deleted_mod_presets=Atstatyti visus ištrintus modų ruošinius!
+no_mod_presets_found_to_restore=Nerasta jokių modų ruošinių atkūrimui!
+stable_directory_select_header=Pasirinkite stable diegimo vietą
+
+[osu.Game.Resources.Localisation.Mania.Action]
+key=Klaviša {0}
+
+[osu.Game.Resources.Localisation.Mania.ManiaEditor]
+note_tool=Nata
+hold_note_tool=Laikyti natą
+
+[osu.Game.Resources.Localisation.Mania.ManiaRuleset]
+key_count_description=Paveikia klavišų stulpelių kiekį žaimo zonoje.
+accuracy_description=Paveikia laiko pareikimo reikalavimų natoms.
+variant_description=Klavišos
+
+[osu.Game.Resources.Localisation.ModSelectOverlay]
+mod_select_title=Modifikacijų Pasirinkimas
+mods={0} modai
+mod_select_description=Modai suteikia galimybę mėgautis žaidimų kitaip. Kai kurie gali paveikti reitinguotų sužaidimų taškų kiekį. Kiti yra tiesiog pramogai.
+mod_customisation=Modo Pritaikymas
+personal_presets=Asmeniniai ruošiniai
+add_preset=Pridėti ruošinį
+use_current_mods=Naudoti esamas modifikacijas
+tab_to_search=tab kad ieškoti...
+score_multiplier=Taškų Daugiklis
+ranked=Reitinguotas
+ranked_explanation=Rezultatyvumo taškai gali būti suteikiami aktiviems modams.
+unranked=Nereitinguotas
+unranked_explanation=Rezultatyvumo taškai nebus suteikiami dėl aktivių modų.
+customisation_panel_header=Reguliuoti
+customisation_panel_disabled_reason=Pasirinktų modų negali būti reguliuojami.
+
+[osu.Game.Resources.Localisation.MouseSettings]
+mouse=Pelė
+not_applicable_full_screen=Negalioja viso ekrano režime
+high_precision_mouse=Aukšto tikslumo pelė
+high_precision_mouse_tooltip=Bandyti apeiti pelės greitinimą operacinėje sistėmoje. Ant windowsų, čia tas pats kas buvo „Gryna įvestis“.
+confine_mouse_mode=Išlaikyti žymeklį lange
+disable_mouse_wheel_volume_adjust=Žaidžiant išjungti garso reguliavimą pelės ratuku
+disable_mouse_wheel_volume_adjust_tooltip=Garsa visdar galima reguliuoti pelės ratuku, jei laikai „Alt“ mygtuką
+disable_clicks=Išjungti paspaudimus žaidimo metu
+enable_high_precision_for_sensitivity_adjust=Įjunk Aukšto tikslumo pelę, kad reguliuoti jautrumą
+cursor_sensitivity=Žymeklio jautrumas
+high_precision_platform_warning=Šis nustatymas jūsų platformoje turi žinomas problemas. Jei patiriate problemas, rekomenduojama išjungti šį nustatymą ir reguliuoti jautrumą išoriškai.
+always_confine=Visada
+confine_during_gameplay=Žaidžiant
+never_confine=Niekada
+
+[osu.Game.Resources.Localisation.MultiplayerMatchStrings]
+stop_countdown=Stabdyti skaičiuotę
+countdown_settings=Skaičiuotės nustatymai
+start_match_width_countdown=Pradėti mačą už {0}
+required_mods_button_tooltip=Pasirinkite modus su kuriais kiti žaidėjai turės žaisti.
+free_mods_button_tooltip=Kiti žaidėjai gali pasirinkti sau norimus modus.
+freestyle_button_tooltip=Kiti žaidėjai gali pasirinkti sau norimus sunkumus, rėžimus ir modus.
+
+[osu.Game.Resources.Localisation.MultiplayerTeamResultsScreen]
+team_wins=Komanda {0} Laimėjo!
+the_teams_are_tied=Lygiosios!
+
+[osu.Game.Resources.Localisation.NamedOverlayComponent]
+beatmap_listing_description=ieškoti naujų beatmap'ų
+changelog_description=sek pastaruosius kūrėjų atnaujinimus g0v0! ekosistemoje
+dashboard_description=draugai ir kita informacija
+rankings_description=sužinok kas geriausias šiuo metu
+news_description=žinok kas vyksta bendruomenėje
+wiki_description=žinių bazė
+
+[osu.Game.Resources.Localisation.Notifications]
+header_title=pranešimai
+header_description=laukia tavęs
+running_tasks=Veikiančios užduotys
+clear_all=Išvalyti viską
+battery_low=Jūsų akumoliatoriaus lygis yra žemas! Įkraukite savo įrenginį, kad išvengtumėte sutrikdymų žaidžiant.
+game_volume_too_low=Jūsų žaidimo garsumas yra peržemas, kad kažką girdėtumėte! Paspauskite čia, kad atstatytumėte tai.
+no_autoplay_mod=Šis rėžimas neturi auto žaidimo modo!
+audio_playback_issue=g0v0! negali tinkamai paleisti garso.\nPabadykite pakeisti garso įrenginio nustatymus.
+score_overlay_disabled=Rezultatų perdanga yra išjungta. Gali ją Įjungti / Išjungti spausdamas {0}.
+unsupported_or_dangerous_url_protocol=URL {0} naudoja nepalaikoma arba pavojinga protokolą ir nebus atidarytas.
+subsequent_messages_logged=Sekančios žinutės buvo dokumentuotos. Paspausk, kad peržiūrėti failus.
+tablet_support_disabled_due_to_error=Išjugiamas planšetės palaikymas dėl klaidos:  "{0}"
+encountered_tablet_warning=Grafinės planšetės perspėjimas, jūsų planšetė gali veikti netinkamai. Spauskite čia, kad peržiūrėti palaikomų planšečių sąrašą.
+unsupported_link_type=Šio tipo nuoroda dar nepalaikoma!
+invited_you_to_the_multiplayer={0} pakvietė jūs į kelių žaidėjų rungtynes "{1}"! Spustelėkite, kad prisijungtumėte.
+missing_beatmap_for_replay=Neturite beatmap'o šiam įrašui.
+downloading_beatmap_for_replay=Atsiunčiamas trūkstamas beatmap'as šiam įrašui...
+mismatching_beatmap_for_replay=Jūsų vietinė beatmap'o kopija šiam  įrašui kitokia nei tikėtasi. Jums gali reikėti atnaujinti arba atsisiųsti beatmap'ą iš naujo.
+game_version_after_update=Jus leidžiate g0v0! {0}.\nPaspauskite, kad peržiūrėti kas naujo!
+update_ready_to_install=Yra atnaujinimų! Spustelėkite, kad paleistumėte iš naujo!
+not_official_build=Tai nėra oficialus žaidimo leidimas.  Taškai nebus pateikiami ir kitos tinklo sistemos gali veikti netinkamai.
+downloading_update=Atsiunčiamas atnaujinimas...
+multiplayer_room_ended=Šis tinklo kambarys nebegalioja. Paspauskite, kad peržiūrėtumet kambario rezultatus.
+mention=Paminėjimas
+
+[osu.Game.Resources.Localisation.NowPlaying]
+header_title=dabar groja
+header_description=valdyti dabar grojančią dainą
+
+[osu.Game.Resources.Localisation.OnlinePlay]
+supporter_only_duration_notice=Grojaraščiai trunkantis daugiau nei 2 savaites reikalauja aktyvios rėmėjo žymos.
+cant_invite_this_user_as=Negalite pakviesti šio žaidėjo nes jūs jį užblokavote arba jis jūs užblokavo.
+cant_invite_this_user_as1=Negalite pakviesti šio žaidėjo nes jis pasitraukė iš ne draugų komunikacijos.
+
+[osu.Game.Resources.Localisation.OnlineSettings]
+online_section_header=Tinklas
+alerts_and_privacy_header=Perspėjimai ir Privatumas
+notify_on_mentioned=Rodyti pranešimą, kai kažkas pamini jūsų vardą
+notify_on_private_message=Rodyti pranešimą, kai gaunate privačią žinutę
+notify_on_friend_presence_change=Rodyti iššokančius pranešimus kai draugų būsena pasikeičia
+notify_on_friend_presence_change_tooltip=Rodo pranešimus kai draugai prisijungia/atsijungia.
+integrations_header=Integracijos
+discord_rich_presence=Dicord sąsaja
+external_link_warning=Perspėti prieš atidarant išorinias nuorodas
+prefer_no_video=Atsiusti be vaizdo įrašo
+automatically_download_missing_beatmaps=Automatiškai atsiųsti trūkstamus beatmap'us
+show_explicit_content=Rodyti Eksplicitinį turinį paieškos rezultatuose
+hide_identifiable_information=Slėpti indetifikuojamą informaciją
+discord_presence_full=Pilna
+discord_presence_off=Išjungta
+hide_country_flags=Slėpti šalių vėliavas
+
+[osu.Game.Resources.Localisation.Osu.Action]
+left_button=Kairysis mygtukas
+right_button=Dešinysis mygtukas
+smoke=Dūmai
+
+[osu.Game.Resources.Localisation.Osu.OsuEditorSetupStrings]
+stack_leniency=Krūvos atlaidumas
+stack_leniency_description=Žaidimo režime, g0v0! automatiškai sudės natas kurios yra tuoje pačioje vietoje. Didinant šią reikšmę bus labiau tikėtina, kad natos bus sujungtos ir toliau pagal laiką.
+
+[osu.Game.Resources.Localisation.Osu.OsuRuleset]
+circle_size_description=Paveikia apskritimų ir slankiklių dydį.
+hit_circle_radius=Apskritimų dydis
+approach_rate_description=Paveikia, kaip anksti atsiranda objektai ekrane, žiurint į jų mušio laiką.
+approach_time=Artėjimo laikas
+accuracy_description=Paveikia laiko pareikimo reikalavimus ir sukimo greitį suktukams.
+rpm_required_to_clear_spinners=Apsisukimai per minutę, reikiamos suktuko praeimui.
+rpm_required_to_get_full_spinner_bonus=Apsisukimai per minutę, reikiamos, kad gautum pilną suktuko bonusą.
+
+[osu.Game.Resources.Localisation.PlaybackSettings]
+step_backward_frame=Grįžti vieną kadrą atgal
+step_forward_frame=Peršokti vieną kadrą į priekį
+seek_backward_seconds=Grįžti {0} sekundžių atgal
+seek_forward_seconds=Peršokti {0} sekundžių į priekį
+
+[osu.Game.Resources.Localisation.PlayerLoader]
+epilepsy_warning_title=Šiame beatmap'e yra scenų su greitai mirksinčiomis spalvomis
+epilepsy_warning_content=Būkite atsargūs jei sergate epilepsija.
+loved_beatmap_disclaimer_title=Šis beatmap'as yra mylimas
+loved_beatmap_disclaimer_content=Rezultatyvumo taškai nebus suteikiami.\nRezultatų lenta gali būti išvalyta.
+qualified_beatmap_disclaimer_title=Šis beatmap'as yra kvalifikuotas
+qualified_beatmap_disclaimer_content=Rezultatyvumo taškai nebus suteikiami.\nRezultatų lenta bus išvalyta reitingavus beatmap'ą.
+
+[osu.Game.Resources.Localisation.PopupDialog]
+update_locally_modified_text=Ar tikrai norite atnaujinti šį beatmap'ą?
+update_locally_modified_description=Tai panaikins visus vietinius pakeitimus, kurie yra šiame beatmap'e.
+
+[osu.Game.Resources.Localisation.ReplayFailIndicator]
+replay_failed=Įrašas nepasileido
+go_to_results=Eiti į rezultatus
+
+[osu.Game.Resources.Localisation.ResultsScreen]
+no_pp_for_unranked_beatmaps=Rezultatyvumo taškai nebus suteikiami šiam rezultatui nes beatmap'as nėra reitinguotas.
+no_pp_for_unranked_mods=Rezultatyvumo taškai nebus suteikiami šiam rezultatui dėl nereitinguojamų modifikacijų.
+no_pp_for_failed_scores=Rezultatyvumo taškai nesuteikiami pralaimėjus.
+
+[osu.Game.Resources.Localisation.RoomStatusPill]
+ended=Pabaigė
+playing=Žaidžia
+open_private=Atviras (Privatus)
+open=Atviras
+
+[osu.Game.Resources.Localisation.RulesetSettings]
+rulesets=Rėžimai
+snaking_in_sliders=Įslenkantis slidukai
+snaking_out_sliders=Išslenkantis slidukai
+cursor_trail=Žymeklio uodegėlė
+cursor_ripples=Žymeklio bangelės
+playfield_border_style=Žaidimo lauko kraštų stilius
+no_borders=Joks
+corner_borders=Kampai
+full_borders=Pilnas
+scrolling_direction=Slinkimo kryptis
+scrolling_up=Aukštyn
+scrolling_down=Žemyn
+scroll_speed=Slinkimo greitis
+Timing_based_colouring=Laiko juosta paremtas natų spalvinimas
+ruleset={0}ms (greitis {1})
+touch_control_scheme=Liečiamoji kontrolių schema
+mobile_layout=Mobiliujų išdėstymas
+portrait=Stačiai
+landscape=Gulsčiai
+landscape_expanded_columns=Gulsčiai (išplėstos kolonos)
+touch_overlay=Liečiamoji perdanga
+
+[osu.Game.Resources.Localisation.ScreenImportFromStable]
+header=Importuoti
+description=Jei esate įsidiege ankstesnę g0v0! versija, galite persikelti esamą tūrinį. Tai tik sukurs kopiją ir nepaveiks jūsų esamo įdiegimo.
+import_button=Importuoti duomenis iš ankstesnės versijos
+import_in_progress=Importavimas tęsis fone. Progresą galite matyti pranešimų juostoje!
+calculating=apskaičiuojama...
+data_migration_no_extra_space=Duomenų migravimas naudos "kietasias nuorodas". Jokia papildoma disko vieta nebus naudojama ir galite ištrinti bet kurį duomenų aplankalą nepaveikdami kitos instaliacijos.
+learn_about_hard_links=Sužinoti daugiau apie kaip "kietosios nuorodos" veikia
+lightweight_linking_not_supported=Paprastieji failų susiejimai nėra palaikomi jusų operacinėje sistemoje, dėl to importuojant bus sukurta visų failų kopija.
+second_copy_will_be_made_windows=Importavimo metu bus sukurta antra visų failų kopija. Kad išvengti šito, užtikrinkite kad g0v0 duomenų aplanklas yra tame pačiame diske kaip ir jūsų ankstesnis g0v0! diegimas (ir failų sistema yra NTFS).
+second_copy_will_be_made_other_platforms=Importavimo metu bus sukurta antra visų failų kopija. Kad išvengti šito, užtikrinkite kad g0v0 duomenų aplanklas yra tame pačiame diske kaip ir jūsų ankstesnis g0v0! diegimas (ir failų sistema palaiko kietąsias nuorodas).
+
+[osu.Game.Resources.Localisation.Settings]
+header_title=nustatymai
+header_description=pakeisk kaip g0v0! veikia
+copy_version=Kopijuoti versija
+
+[osu.Game.Resources.Localisation.SkinComponents.BeatmapAttributeText]
+attribute=Atributas
+template=Šablonas
+template_description=Palaiko {{Label}} ir {{Value}}, bet taip gali naudoti tokius priskyrimus kaip {{StarRating}} (peržiūrėkite galimų priskyrimų sąrašą).
+max_pp=Maksimalus PP
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableComponentStrings]
+sprite_name=Paveikslėlio pavadinimas
+font=Šriftas
+text_element_text=Tekstas
+corner_radius=Kampo spindulys
+corner_radius_description=Kokie apvalus kampai turėtų būti.
+show_label=Rodyti etiketę
+colour=Spalva
+text_colour=Teksto spalva
+text_weight=Teksto storis
+use_relative_size=Naudoti reliatyvų dydį
+collapse_during_gameplay=Sutraukti žaidimo metu
+if_enabled_the_leaderboard_will=Jei Įjungta, rezultatų lenta bus labiau suglausta aktyvaus žaidimo laiku.
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableModDisplay]
+show_extended_information=Rodyti papildomą informaciją
+whether_to_show_extended_information=Ar rodyti papildomą informaciją kiekvienam modui.
+display_direction=Rodymo kryptis
+expansion_mode=Išplėtimo rėžimas
+how_the_mod_display_expands=Kaip modų langeliai išsiplečia kai sąveikauji su jais.
+expand_on_hover=Išsiplėsti atsistojus
+always_contracted=Visada sutrauktas
+always_expanded=Visada išplėstas
+
+[osu.Game.Resources.Localisation.SkinEditor]
+skin_editor=Išvaizdos redagavimas
+components=Komponentai
+scene_library=Scenos biblioteka
+song_select=Dainų Pasirinkimas
+gameplay=Žaidžiant
+settings=Nustatymai ({0})
+currently_editing=Šiuo metu redaguojama
+revert_to_default_description=Visi išdėstyti elementai šio ekrano sluoksnyje bus grąžinti į numatytuosius.
+closest=Arčiausia
+anchor=Pririštis
+origin=Pradžia
+reset_position=Atstatyti poziciją
+reset_rotation=Atstatyti pasukimą
+reset_scale=Atstatyti mastelį
+bring_to_front=Iškelti į priekį
+send_to_back=Nustumti į užnugarį
+current_working_layer=Redaguojamas sluoksnis
+
+[osu.Game.Resources.Localisation.SkinSettings]
+skin_section_header=Išvaizda
+current_skin=Dabartinė išvaizda
+skin_layout_editor=Išvaizdos išdėstymo redaktorius
+gameplay_cursor_size=Žaidimo žymeklio dydis
+auto_cursor_size=Koreguoti žaidimo žymeklio dydį pagal dabartinį beatmap'ą
+gameplay_cursor_during_touch=Rodyti žymeklį naudojant liečiamą įvestį
+beatmap_skins=Beatmap'o išvaizdos
+beatmap_colours=Beatmap'o spalvos
+beatmap_hitsounds=Beatmap'o pataikymo garsai
+
+[osu.Game.Resources.Localisation.SongSelect]
+mods=Modai
+random=Atsitiktinis
+rewind=Atsukti atgal
+options=Parinktys
+locally_modified=Vietinis
+locally_modified_tooltip=Vietinė modifikacija
+status_unknown=Nežinoma
+total_plays=Iš viso Sužaista
+personal_plays=Asmeniniai Sužaidimai
+circle_size=Apskritimų Dydis
+key_count=Klavišų Skaičius
+approach_rate=Artėjimo greitis
+accuracy=Tikslumas
+hp_drain=HP išsekimas
+scroll_speed=Slinkimo Greitis
+submitted=Pateiktas
+ranked=Reitinguotas
+details=Informacija
+ranking=Rezultatai
+use_these_mods=Naudoti šiuos modus
+for_all_difficulties=Visiems sunkumams
+for_selected_difficulty=Tik pasirinktam sunkumui
+update_beatmap_tooltip=Pritaikyti beatmap'ui tinklo pakeitimus
+mark_as_played=Pažymėti kaip žaista
+clear_all_local_scores=Išvalyti visus vietinius rezultatus
+restore_all_hidden=Grąžinti visus paslėptus
+stars={0} žvaigždės
+sort=Rūšiuoti
+group=Grupė
+none=Jokia
+title=Pavadinimas
+artist=Atlikėjas
+author=Autorius
+bpm=BPM
+date_submitted=Pateikimo Data
+date_ranked=Reitingavimo Data
+date_added=Pridėjimo Data
+last_played=Paskutinį Kartą Žaista
+difficulty=Sunkumas
+length=Trukmė
+favourites=Mėgstamiausi
+my_maps=Mano Beatmap'ai
+collections=Kolekcijos
+rank_achieved=Pasiektas Reitingas
+ranked_status=Įvertinimo Būsena
+source=Šaltinis
+no_matching_beatmaps=Nėra atitinkančių beatmap'ų
+no_matching_beatmaps_description=Nėra beatmap'ų atitinkančių filtravimo kriterijus!
+
+[osu.Game.Resources.Localisation.StorageErrorDialog]
+storage_error=g0v0! duomenų laikmenos klaida
+location_is_not_accessible=Nurodyta g0v0! duomenų vieta ("{0}") nepasiekiama. Jei duomenys yra išorinėje laikmenoje, prijunkite laikmeną ir bandykite vėl.
+location_is_empty=Nurodyta g0v0! duomenų vieta ("{0}") yra tuščia. Jei perkėlete failus, uždarykite g0v0! ir gražinkite juos atgal.
+try_again=Bandyti dar kartą
+use_default_location=Naudoti numatytają vietą iki paleidžiant iš naujo
+reset_to_default_location=Atstatyti į numatytają vietą
+start_fresh=Pradėti naujai nurodytoje vietoje
+
+[osu.Game.Resources.Localisation.TabletSettings]
+tablet=Grafinė planšetė
+no_tablet_detected=Nerasta jokių planšetinių įrenginių!
+no_tablet_detected_description=Jei jūsų grafinė planšetė neaptinkama, perskaitykite [šį DUK]({0}) dėl gedimų tvarkymo žingsnių.
+reset_to_full_area=Iš naujo nustatyti visą plotą
+conform_to_current_game_aspect_ratio=Atitinka dabartinį žaidimo kraštinių santykį
+x_offset=X poslinkis
+y_offset=Y poslinkis
+rotation=Pasukimas
+aspect_ratio=Kraštinių santykis
+lock_aspect_ratio=Užrakinti kraštinių santykį
+tip_pressure_for_click=Jautrumas Paspaudimui
+
+[osu.Game.Resources.Localisation.Toast]
+no_key_bound=mygtukas nepridėtas
+music_playback=Muzikos atkūrimas
+pause_track=Pristabdyti takelį
+play_track=Groti takelį
+restart_track=Iš naujo paleisti takelį
+beatmap_saved=Beatmap'as išsaugotas
+skin_saved=Išvaizda išsaugota
+copied_to_clipboard=Nukopijuota į iškarpinę
+speed_changed=Greitis Pakeistas į {0:N2}x
+
+[osu.Game.Resources.Localisation.Toolbar]
+attempting_to_reconnect=Ryšys nutrūko, bandoma vėl prisijungti...
+connecting=Jungiamasi...
+verification_required=Reikalingas patvirtinimas
+home_header_title=pagrindinis
+home_header_description=grižti į pagrindinį meniu
+play_some_ruleset=žaisti {0}
+time_running=paleistas
+
+[osu.Game.Resources.Localisation.TouchSettings]
+touch=Liečiamas ekranas
+disable_taps_during_gameplay=Išjungti bakstelėjimus žaidimo metu
+
+[osu.Game.Resources.Localisation.UserInterface]
+user_interface_section_header=Vartotojo sąsaja
+cursor_rotation=\nŽymeklio sukimasis velkant
+menu_cursor_size=Menių žymeklio dydis
+show_menu_tips=Meniu patarimai
+parallax=Paralaksas
+hold_to_confirm_activation_time=Palaikykite, kad patvirtintumėte aktyvinimo laiką
+main_menu_header=Pagrindinis meniu
+interface_voices=Valdiklio balsai
+osu_music_theme=g0v0! teminė muzika
+intro_sequence=Įvado seka
+background_source=Fono paveikslėlio šaltinis
+seasonal_backgrounds=Sezoniniai fonai
+song_select_header=Dainų Pasirinkimas
+right_mouse_scroll=Dešiniuoju pelės mygtuku vilkite, kad galėtumėte visiškai slinkti
+show_converts=Rodyti konvertuotus
+show_converted_beatmaps=Rodyti konvertuotus beatmap'us
+stars_minimum=Rodyti beatmap'us iš
+stars_maximum=iki
+random_selection_algorithm=Atsitiktinio pasirinkimo algoritmas
+mod_select_hotkey_style=Modų greitojo pasirinkimo mygtukų stilius
+mod_select_text_search_starts_active=Automatiškai sufokusuoti paieškos teksto lauką modų pasirinkime
+no_limit=neribota
+beatmap_with_storyboard=Beatmap'as (su fonine animacija / vaizdo įrašu)
+always_seasonal_backgrounds=Visada
+never_seasonal_backgrounds=Niekada
+sometimes_seasonal_backgrounds=Kartais
+mods_sequential_hotkeys=Nuoseklus
+mods_classic_hotkeys=Klasikinis
+never_repeat_random=Niekada nesikartoti
+true_random=Visiškas Atsitiktinumas
+selected_mods=Pasirinkti Modai
+
+[osu.Game.Resources.Localisation.Web.Accounts]
+notifications.title=Pranešimai
+privacy.friends_only=blokuoti privačias žinutes iš žmonių kurių nėra draugų sąraše
+
+[osu.Game.Resources.Localisation.Web.Artist]
+tracklist.length=trukmė
+
+[osu.Game.Resources.Localisation.Web.Authorization]
+require_login=Norint tęsti reikia prisijungti.
+comment.store.disabled=Komentarai išjungti
+
+[osu.Game.Resources.Localisation.Web.Bbcode]
+bold=Paryškinti
+help=Pagalba
+image=Paveikslėlis
+italic=Pasviręs
+link=Nuoroda
+list=Sąrašas
+
+[osu.Game.Resources.Localisation.Web.BeatmapDiscussions]
+index.form.beatmapset_status._=Beatmap'o Būsena
+
+[osu.Game.Resources.Localisation.Web.Beatmappacks]
+show.created_by=sukūrė {0}
+
+[osu.Game.Resources.Localisation.Web.Beatmaps]
+hype.required_text=Skatinimai: {0}/{1}
+nominations.required_text=Nominacijos: {0}/{1}
+listing.search.prompt=įveskite raktažodį...
+listing.search.not-found-quote=... ne, nieko nerasta.
+listing.search.filters.extra=Papildoma
+listing.search.filters.general=Bendra
+listing.search.filters.genre=Žanras
+listing.search.filters.language=Kalba
+listing.search.filters.mode=Režimas
+listing.search.filters.nsfw=Eksplicitinis Turinys
+listing.search.filters.played=Žaista
+listing.search.filters.rank=Pasiektas Reitingas
+listing.search.filters.status=Kategorijos
+listing.search.sorting.title=Pavadinimas
+listing.search.sorting.artist=Atlikėjas
+listing.search.sorting.difficulty=Sunkumas
+listing.search.sorting.favourites=Mėgstami
+listing.search.sorting.updated=Atnaujintas
+listing.search.sorting.ranked=Reitinguotas
+listing.search.sorting.rating=Įvertinimas
+listing.search.sorting.plays=Sužaidimai
+listing.search.sorting.relevance=Aktualumas
+listing.search.sorting.nominations=Nominacijos
+general.converts=Įtraukti konvertuotus beatmap'us
+general.featured_artists=Ryškieji Atlikėjai
+general.follows=Sekami kūrėjai
+general.recommended=Rekomenduojamas sunkumas
+general.spotlights=Pasižymėję beatmap'ai
+mode.any=Bet koks
+status.any=Bet kokie
+status.favourites=Mėgstami
+status.graveyard=Apleisti
+status.leaderboard=Turi Rezultatų lentą
+status.loved=Mylimi
+status.mine=Mano Beatmap'ai
+status.pending=Laukiantis
+status.wip=WIP
+status.qualified=Kvalifikuoti
+status.ranked=Reitinguoti
+genre.any=Bet koks
+genre.unspecified=Nenurodyta
+genre.video-game=Kompiuterinis žaidimas
+genre.anime=Anime
+genre.rock=Rokas
+genre.pop=Pop
+genre.other=Kiti
+genre.novelty=Neįprastas
+genre.hip-hop=Hiphopas
+genre.electronic=Elektronika
+genre.metal=Metalas
+genre.classical=Klasikinė
+genre.folk=Liaudies
+genre.jazz=Džiazas
+language.any=Bet kokia
+language.english=Anglų
+language.chinese=Kinų
+language.french=Prancūzų
+language.german=Vokiečių
+language.italian=Italų
+language.japanese=Japonų
+language.korean=Korėjiečių
+language.spanish=Ispanų
+language.swedish=Švedų
+language.russian=Rusų
+language.polish=Lenkų
+language.instrumental=Instrumentinė
+language.other=Kiti
+language.unspecified=Nenurodyta
+nsfw.exclude=Slėpti
+nsfw.include=Rodyti
+played.any=Bet kokie
+played.played=Žaista
+played.unplayed=Nežaisti
+extra.video=Turi Vaizdo įrašą
+extra.storyboard=Foninę Animaciją
+rank.xh=Sidabrinis SS
+rank.sh=Sidabrinis S
+panel.playcount=Sužaidimų skaičius {0}
+panel.favourites=Mėgstami {0}
+variant.mania.4k=4K
+variant.mania.7k=7К
+
+[osu.Game.Resources.Localisation.Web.Beatmapsets]
+availability.disabled=Atsiųsti beatmap'ą šiuo metu nėra galimybės.
+availability.parts-removed=Dalys šio beatmap'o buvo pašalintos, kūrėjo ar trečiosios šalies laikančios teises prašymu.
+availability.more-info=Žiūrėk čia dėl papildomos informacijos.
+download.limit_exceeded=Neskubėk, pažaisk daugiau.
+featured_artist_badge.label=Ryškusis Atlikėjas
+panel.download.all=atsisiųsti
+panel.download.video=atsisiųsti su vaizdo įrašu
+panel.download.no_video=atsisiųsti be vaizdo įrašo
+nsfw_badge.label=Eksplicitinis
+show.details.by_artist={0}
+show.details.favourite=pridėti beatmap'ą į mėgstamus
+show.details.favourite_login=prisijunk, kad mėgti šį beatmap'ą
+show.details.mapped_by=sukūrė {0}
+show.details.unfavourite=pašalinti beatmap'ą iš mėgstamų
+show.details.download._=Atsisiųsti
+show.details.download.no-video=be vaizdo įrašo
+show.details.download.video=su vaizdo įrašu
+show.info.description=Aprašymas
+show.info.genre=Žanras
+show.info.language=Kalba
+show.info.mapper_tags=Kūrėjo Žymės
+show.info.nominators=Nominatoriai
+show.info.points-of-failure=Pralaimėjimų Vietos
+show.info.source=Šaltinis
+show.info.storyboard=Šis beatmap'as turi foninę animaciją
+show.info.success-rate=Įveikimų Rodiklis
+show.info.user_tags=Vartotojų Žymės
+show.info.video=Šis beatmap'as turi vaizdo įrašą
+show.scoreboard.country=Šalies Rezultatai
+show.scoreboard.friend=Draugų Rezultatai
+show.scoreboard.global=Pasauliniai Rezultatai
+show.scoreboard.team=Komandos Rezultatai
+show.scoreboard.headers.accuracy=Tikslumas
+show.scoreboard.headers.combo=Didžiausias Kombo
+show.scoreboard.headers.mods=Modai
+show.scoreboard.headers.player=Žaidėjas
+show.scoreboard.headers.rank=Reitingas
+show.scoreboard.headers.score=Taškai
+show.scoreboard.headers.score_total=Visi taškai
+show.scoreboard.headers.time=Laikas
+show.scoreboard.no_scores.country=Niekas iš jūsų šalies dar neįstatė rezultato šiam bitmapui!
+show.scoreboard.no_scores.friend=Niekas iš jūsų draugų dar nenustatė rezultato šiam bitmapui!
+show.scoreboard.no_scores.global=Jokiu rezultatų. Galbūt norėtum pabandyti nustatyti koki?
+show.scoreboard.no_scores.team=Niekas iš jūsų komandos dar nenustatė rezultato šiam bitmapui!
+show.stats.cs=Apskritimų dydis
+show.stats.cs-mania=Klavišų kiekis
+show.stats.drain=HP išsekimas
+show.stats.accuracy=Tikslumas
+show.stats.ar=Artėjimo greitis
+show.stats.stars=Žvaigždžių Įvertinimas
+show.stats.total_length=Trukmė (Senkimo trukmė: {0})
+show.stats.bpm=BPM
+show.stats.count_circles=Apskritimų skaičius
+show.stats.count_sliders=Slidukų Skaičius
+show.stats.offset=Tinklo poslinkis: {0}
+show.stats.user-rating=Vartotojų Įvertinimas
+show.stats.rating-spread=Vertinimų Išsidėstymas
+show.stats.nominations=Nominacijos
+show.stats.playcount=Sužaidimų skaičius
+show.status.ranked=Reitinguotas
+show.status.approved=Patvirtintas
+show.status.loved=Mylimas
+show.status.qualified=Kvalifikuotas
+show.status.wip=WIP
+show.status.pending=Laukiantis
+show.status.graveyard=Apleistas
+spotlight_badge.label=Pasižymėjęs
+
+[osu.Game.Resources.Localisation.Web.Chat]
+talking_in=pokalbis {0}
+talking_with=pokalbis su {0}
+title_compact=pokalbiai
+channels.list.title.announce=Skelbimai
+channels.list.title.pm=Tiesioginės žinutės
+channels.list.title.public=Kanalai
+channels.list.title.team=Komanda
+input.placeholder=rašyk čia...
+
+[osu.Game.Resources.Localisation.Web.Comments]
+deleted=ištrinta
+deleted_count=:{0} ištrintas komentaras|{0} ištrinta komentarų
+pinned=prisegta
+empty=Dar komentarų nėra.
+load_replies=krauti atsakymus
+replies_count={0} atsakymas|{0} atsakymų
+title=Komentarai
+guest_button.new=Prisijunkite norint komentuoti
+guest_button.reply=Prisijunkite, kad atsakyti
+placeholder.new=Rašyk naują komentarą čia
+placeholder.reply=Rašyk savo atsakymą čia
+
+[osu.Game.Resources.Localisation.Web.Common]
+saved=Išsaugota
+array_and.words_connector=,\u0020
+array_and.two_words_connector=\u0020ir\u0020
+array_and.last_word_connector=, ir\u0020
+buttons.back_to_previous=Grįžti į ankstesnę poziciją
+buttons.back_to_top=Grįžti į viršų
+buttons.cancel=Atšaukti
+buttons.clear=Išvalyti
+buttons.delete=Ištrinti
+buttons.edit=Redaguoti
+buttons.post=Publikuoti
+buttons.reply=Atsakymai
+buttons.see_more=matyti daugiau
+buttons.show_deleted=Rodyti pašalintus
+buttons.show_more=rodyti daugiau
+count.hours={0} valanda|{0} valandos
+count.minutes={0} minutė|{0} minučių
+device.keyboard=Klaviatūra
+device.mouse=Pele
+device.tablet=Grafinė Planšetė
+device.touch=Liečiamu Ekranu
+input.search=ieškoti...
+pagination.previous=praeitas
+pagination.next=kitas
+time.days_ago=prieš {0} dieną|prieš {0} dienų
+time.now=dabar
+
+[osu.Game.Resources.Localisation.Web.Errors]
+unknown=Įvyko nežinoma klaida.
+
+[osu.Game.Resources.Localisation.Web.Events]
+empty=Pastaruoju metu vartotojas nenuveikė nieko svarbaus!
+
+[osu.Game.Resources.Localisation.Web.Follows]
+mapping.followers=mapinimo prenumeratos
+
+[osu.Game.Resources.Localisation.Web.Forum]
+subforums=Poforumiai
+
+[osu.Game.Resources.Localisation.Web.Friends]
+title_compact=draugai
+buttons.add=pridėti draugą
+buttons.disabled=sekėjai
+buttons.remove=pašalinti draugą
+
+[osu.Game.Resources.Localisation.Web.GroupHistory]
+view=Peržiūrėti grupės istoriją
+
+[osu.Game.Resources.Localisation.Web.Home]
+search.placeholder=rašykite, kad ieškoti
+user.beatmaps.new=Nauji Reitinguoti Beatmap'ai
+user.beatmaps.popular=Populiarūs Beatmap'ai
+
+[osu.Game.Resources.Localisation.Web.Layout]
+header.beatmapsets.show=info
+header.changelog.index=sąrašas
+header.help.index=indeksas
+header.users.modding=taisymai
+header.users.show=info
+popup_login.login.forgot=Pamiršau prisijungimo duomenys
+
+[osu.Game.Resources.Localisation.Web.LegacyApiKey]
+new=Naujas Senos API versijos Raktas
+
+[osu.Game.Resources.Localisation.Web.LegacyIrcKey]
+new=Naujas Senos IRC Versijos Slaptažodis
+
+[osu.Game.Resources.Localisation.Web.Matches]
+match.score.stats.combo=Kombo
+match.team_types.head_to_head=Kiekvienas už save
+match.team_types.team_versus=Komandos
+
+[osu.Game.Resources.Localisation.Web.ModelValidation]
+invalid=Negalimas {0} nurodytas.
+user.attributes.user_email=El. pašto adresas
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Fulfillments]
+supporter_tag.insufficient_paid=Paremimas yra mažiau nei reikia kad gauti supporter roles dovaną ({0} > {1})
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Store.Product]
+insufficient_stock=Šios prekės likutis nepakankamas!
+must_separate=Ši prekė turi būti atsiskaityta atskirai nuo kitų prekių
+not_available=Šios prekės nebėra.
+too_many=Šios prekės gali užsakyti tik {0} per užsakymą.
+
+[osu.Game.Resources.Localisation.Web.News]
+index.title.info=pagrindinis puslapis
+
+[osu.Game.Resources.Localisation.Web.Notifications]
+delete=Ištrinti {0}
+loading=Kraunami neperskaityti pranešimai...
+item.channel.channel._=Nauja žinutė
+
+[osu.Game.Resources.Localisation.Web.Oauth]
+cancel=Atšaukti
+
+[osu.Game.Resources.Localisation.Web.PageTitle]
+main.beatmapsets_controller.index=beatmap'ų sąrašas
+main.beatmapsets_controller.show=beatmap'o info
+main.changelog_controller._=pakeitimų sąrašas
+main.home_controller.index=ataskaitų sritis
+main.news_controller._=naujienos
+main.ranking_controller._=reitingai
+main.users_controller._=žaidėjo informacija
+main.wiki_controller._=wiki
+
+[osu.Game.Resources.Localisation.Web.Paypal.Errors]
+instrument_declined=Paypal atšaukė pasirinktą apmokėjimo būdą.
+invalid_resource_id=Apmokėjimo informacija nerasta.
+invalid_token=Klaida vykdant jūsų mokėjimą.
+old_format=Atstatymo nuoroda nebegalioja, prašome bandyti dar kartą.
+resource_not_found=Apmokėjimo informacija nerasta.
+unknown=Apmokėjimas buvo atšauktas, bet mes nežinome kodėl.
+
+[osu.Game.Resources.Localisation.Web.Rankings]
+filter.title=Rodyti
+kudosu.total=Gauta
+kudosu.available=Turi
+kudosu.used=Panaudota
+matchmaking.plays=Žaidimai
+matchmaking.rating=Reitingas
+matchmaking.wins=Laimėjimai
+type.country=šalys
+type.kudosu=kudosu
+type.playlists=grojaraščiai
+spotlight.end_date=Pabaigos data
+spotlight.map_count=Bitmapų skaičius
+spotlight.participants=Dalyviai
+spotlight.start_date=Pradžios data
+stat.accuracy=Tikslumas
+stat.active_users=Aktyvūs Vartotojai
+stat.play_count=Sužaidimų Skaičius
+stat.performance=Rezultatyvumas
+stat.total_score=Iš viso taškų
+stat.ranked_score=Reitinguoti taškai
+stat.average_score=Vid. Taškų
+stat.average_performance=Vid. Rez.
+
+[osu.Game.Resources.Localisation.Web.Report]
+comment.button=Pranešti
+comment.title=Pranešti {0} komentarą?
+user.button=Pranešti
+user.title=Pranešti {0}?
+
+[osu.Game.Resources.Localisation.Web.Scores]
+show.player.by=Žaidė
+status.non_best=Tik jūsų geriausi rezultatai duoda pp
+status.no_pp=pp nebus suteikiami šiam rezultatui
+status.processing=Šis reultatas dar apskaičiuojamas ir netrukus bus parodytas
+
+[osu.Game.Resources.Localisation.Web.Sort]
+_=Rūšiuoti pagal
+all=Visi
+friends=Draugai
+last_visit=Neseniai aktyvus
+new=Naujausi
+old=Seni
+rank=Reitingas
+top=Geriausi
+username=Vartotojo vardas
+
+[osu.Game.Resources.Localisation.Web.UserVerification]
+box.info.check_spam=Patikrinkite savo šlamšto aplanką jei nerandate el. laiško.
+box.info.recover_link=el. pašto atstatymo procesą
+box.info.reissue_link=prašyti kito kodo
+box.info.logout_link=atsijungti
+
+[osu.Game.Resources.Localisation.Web.Users]
+blocks.button.block=Užblokuoti
+blocks.button.unblock=Atblokuoti
+card.send_message=Siųsti žinutę
+login.button=Prisijungti
+login.password=Slaptažodis
+login.username=Vartotojo vardas
+report.button_text=Pranešti
+report.comments=Komentarai
+report.placeholder=Prašome pateikti bet kokia informacija, kuri manote, kad gali būti naudinga.
+report.reason=Priežastis
+report.thanks=Ačiū už jūsų pranešimą!
+report.actions.send=Siųsti pranešimą
+report.options.cheating=Sukčiavimas
+report.options.inappropriate_chat=Netinkamas elgesys pokalbiuose
+report.options.insults=Įžeidinėja manę / kitus
+report.options.multiple_accounts=Naudoja kelias paskyras
+report.options.nonsense=Nesąmonės
+report.options.other=Kita (nurodykite žemiau)
+report.options.spam=Siuntinėja šlamštą
+report.options.unwanted_content=Nuorodos į netinkamą turinį
+show.first_members=Čia nuo pat pradžių
+show.lastvisit_online=Prisijunges
+show.previous_usernames=buvo žinomas kaip
+show.cover.to_0=Slėpti viršelį
+show.cover.to_1=Rodyti viršelį
+show.daily_challenge.daily_streak_best=Didžiausia Kasdieninių Įveikimų Serija
+show.daily_challenge.daily_streak_current=Dabartinė Kasdieninių Įveikimų Serija
+show.daily_challenge.playcount=Iš Viso Dalyvauta
+show.daily_challenge.title=Kasdienis\\nIššūkis
+show.daily_challenge.top_10p_placements=Top 10% Pasiekimų
+show.daily_challenge.top_50p_placements=Top 50% Pasiekimų
+show.daily_challenge.weekly_streak_best=Didžiausia Savaitinių Įveikimų Serija
+show.daily_challenge.weekly_streak_current=Dabartinė Savaitinių Įveikimų Serija
+show.edit.default_playmode.is_default_tooltip=pagrindinis žaidimo rėžimas
+show.extra.unranked=Rezultatų nėra
+show.extra.beatmaps.title=Beatmap'ai
+show.extra.beatmaps.favourite.title=Mėgstami Beatmap'ai
+show.extra.beatmaps.graveyard.title=Apleisti Beatmap'ai
+show.extra.beatmaps.guest.title=Beatmap'ai sukurti kaip svečio
+show.extra.beatmaps.loved.title=Mylimi Beatmap'ai
+show.extra.beatmaps.nominated.title=Nominuoti Reitingavimui Beatmap'ai
+show.extra.beatmaps.pending.title=Laukiantis Beatmap'ai
+show.extra.beatmaps.ranked.title=Reitinguoti Beatmap'ai
+show.extra.historical.title=Istorija
+show.extra.historical.monthly_playcounts.title=Sužaidimų Istorija
+show.extra.historical.monthly_playcounts.count_label=Sužaidimai
+show.extra.historical.most_played.count=žaista kartų
+show.extra.historical.most_played.title=Daugiausiai žaisti Beatmap'ai
+show.extra.historical.recent_plays.title=Nesenai žaisti (24h)
+show.extra.historical.replays_watched_counts.title=Įrašų Peržiūros Istorija
+show.extra.historical.replays_watched_counts.count_label=Įrašai Žiūrėti
+show.extra.kudosu.title=Kudosu!
+show.extra.kudosu.total=Visi uždirbti Kudosu
+show.extra.kudosu.entry.empty=Naudotojas negavo nei kiek kudosu!
+show.extra.me.title=aš!
+show.extra.medals.title=Medaliai
+show.extra.recent_activity.title=Paskutinės
+show.extra.top_ranks.not_ranked=Tik reitinguoti beatmap'ai duoda pp
+show.extra.top_ranks.pp_weight=prilygintas {0}
+show.extra.top_ranks.title=Reitingai
+show.extra.top_ranks.best.title=Geriausi Rezultatai
+show.extra.top_ranks.first.title=Pirmos vietos
+show.extra.top_ranks.pinned.title=Prisegti Rezultatai
+show.rank.country_simple=Šalies Reitingas
+show.rank.global_simple=Pasaulinis Reitingas
+show.rank.highest=Aukščiausias reitingas: {0} kada: {1}
+show.season_stats.division_top_percentage=Top {0}
+show.season_stats.total_score=Visi taškai
+show.stats.hit_accuracy=Paspaudimų Tikslumas
+show.stats.hits_per_play=Pataikymai Per Sužaidimą
+show.stats.level=Lygis {0}
+show.stats.level_progress=Progresas į kitą lygį
+show.stats.maximum_combo=Didžiausias Kombo
+show.stats.medals=Medaliai
+show.stats.play_count=Sužaidimų Skaičius
+show.stats.play_time=Bendras žaidimo laikas\n
+show.stats.ranked_score=Reitinguoti taškai
+show.stats.replays_watched_by_others=Įrašų peržiūros iš kitų
+show.stats.total_hits=Visi Pataikymai
+show.stats.total_score=Visi taškai
+status.all=Visi
+status.online=Prisijungęs
+status.offline=Atsijungęs
+view_mode.brick=Rodyti plytelėmis
+view_mode.card=Rodymas kortelėmis
+view_mode.list=Rodymas sąrašu
+
+[osu.Game.Resources.Localisation.Web.Wiki]
+show.fallback_translation=Prašomas puslapis dar nėra išverstas į dabartinę pasirinktą kalbą ({0}). Rodoma Angliška versija.
+show.incomplete_or_outdated=Šio puslapio turinys yra neužbaigtas arba pasenęs. Jeigu jūs galite padėti, prašome atnaujinti straipsnį!
+show.needs_cleanup_or_rewrite=Šis puslapis neatitinka g0v0! wiki standartų ir turėtu būti sutvarkytas arba perrašytas. Jei galite padėti, prašom pasvarstyti apie straipsnio atnaujinimą!
+show.stub=Šis straipsnis nėra baigtas ir laukia kol kas nors papildys jį.
+show.toc=Turinys
+show.edit.link=Rodyti GitHub platformoje
+show.translation.outdated=Šiame puslapyje turinio vertimas pasenęs. Peržiūrėkite {0} dėl tiksliausios informacijos ( ir pasvarstyk dėl vertimo atnaujinimo, jei gali)!
+show.translation.default=Angliška versija
+
+[osu.Game.Resources.Localisation.WindowsAssociationManager]
+osu_beatmap=g0v0! Beatmap'ai
+osu_replay=g0v0! Įrašas
+osu_skin=g0v0! Išvaizda
+osu_protocol=g0v0!
+osu_multiplayer=g0v0! Tinklas

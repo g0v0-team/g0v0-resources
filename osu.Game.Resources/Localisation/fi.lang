@@ -1,0 +1,1831 @@
+# fi. Keys must exist in en.lang; the English text lives in the code.
+
+[osu.Game.Resources.Localisation.AccountCreation]
+new_player_registration=Uuden pelaajan rekisteröinti
+lets_get_you_started=Polkaistaan homma käyntiin
+lets_create_an_account=Luodaan tili!
+multi_account_warning_help=Apua, en voi käyttää tiliäni!
+multi_account_warning_accept=Ymmärrän. Tämä tili ei ole minulle.
+username_description=Tämä edustaa sinua julkisesti. Ei törkeyksiä, ei toisina henkilöinä esiintymistä. Vältä myös paljastamasta yksityisiä henkilötietojasi!
+email_description_1=Käytetään ilmoituksia varten, tilin todentamiseen ja siinä tapauksessa, että unohdat salasanasi. Ei roskapostia, koskaan.
+email_description_2=\u0020Varmista, että se on kirjoitettu oikein!
+
+[osu.Game.Resources.Localisation.AudioSettings]
+audio_section_header=Ääni
+audio_devices_header=Laitteet
+volume_header=Äänenvoimakkuus
+output_device=Äänentoistolaite
+positional_hitsound_audio_level=Osumaäänien stereoerotus
+master_volume=Päävoimakkuus
+master_volume_inactive=Päävoimakkuus (ikkuna ei aktiivinen)
+effect_volume=Efektit
+music_volume=Musiikki
+offset_header=Vastapainon säätö
+audio_offset=Äänen ajoitus
+suggested_offset_note=Pelaa muutama rytmikartta saadaksesi suositellun ajoituskorjauksen!
+suggested_offset_correct=Perustuen viimeiseen {0} pelaukseen, ajoituksesi on asetettu oikein!
+suggested_offset_value_received=Viimeiseen {0} pelikertaan perustuen, suositeltu ajoitus on {1} ms.
+apply_suggested_offset=Käytä suositeltua ajoitusta
+offset_wizard=Vastapainon opastettu määritys
+adjust_beatmap_offset_automatically=Säädä rytmikartan ajoitusta automaattisesti
+adjust_beatmap_offset_automatically_tooltip=Jos käytössä, viimeisimmän pelikerran perusteella ehdotettu ajoituskorjaus otetaan automaattisesti käyttöön rytmikartalla.
+legacy_audio_label=Käytä vanhaa äänitilaa
+legacy_audio_tooltip=Käytä tätä asetusta, jos sinulla on äänentoisto-ongelmia. Huomaa, että asetusta käytettäessä äänen viive on korkeampi.
+
+[osu.Game.Resources.Localisation.BeatmapCarouselFilterGrouping]
+never_played=Ei koskaan
+other_symbols=Muut
+today=Tänään
+yesterday=Eilen
+last_week=Viime viikolla
+last_month=Viime kuussa
+months_ago={0} kuukausi sitten|{0} kuukautta sitten
+over_months_ago=Yli {0} kuukausi sitten|Yli {0} kuukautta sitten
+unranked=Ei rankattu
+under_bpm=Alle {0} BPM
+range_bpm={0} - {1} BPM
+over_bpm=Yli {0} BPM
+below_stars=Alle {0} tähti|Alle {0} tähteä
+stars={0} tähti|{0} tähteä
+over_stars=Yli {0} tähti|Yli {0} tähteä
+minutes_or_less={0} minuutti tai vähemmän|{0} minuuttia tai vähemmän
+over_minutes=Yli {0} minuutti|Yli {0} minuuttia
+unsourced=Ei Lähdettä
+not_in_collection=Ei kokoelmissa
+my_maps=Minun karttani
+unplayed=Pelaamattomat
+favourites=Suosikit
+
+[osu.Game.Resources.Localisation.BeatmapLeaderboardWedge]
+scope=Laajuus
+local=Paikallinen
+global=Globaali
+country=Maakohtainen
+friend=Kaverit
+team=Tiimi
+sort=Lajittele
+score=Pisteet
+accuracy=Tarkkuus
+max_combo=Suurin Iskuputki
+misses=Harhaiskut
+date=Päivämäärä
+personal_best=Oma Ennätys
+personal_best_with_position=Oma Ennätys (#{0:N0} / {1:N0})
+
+[osu.Game.Resources.Localisation.BeatmapOffsetControl]
+beatmap_offset=Äänen vastapaino (tämä rytmikartta)
+previous_play=Edellinen yritys:
+previous_play_too_short_to_use_for_calibration=Edellinen yritys liian lyhyt käytettäväksi kalibrointiin
+calibrate_using_last_play=Kalibroi käyttäen viime yritystä
+hit_objects_appear_later=(iskukohteet ilmestyvät myöhemmin)
+hit_objects_appear_earlier=(iskukohteet ilmestyvät aikaisemmin)
+beatmap_offset_was_adjusted_to=Rytmikartan ajoitusta muutettiin: {0} ms.
+
+[osu.Game.Resources.Localisation.BeatmapOverlayStrings]
+understood=Ymmärrän
+
+[osu.Game.Resources.Localisation.BeatmapStatisticStrings]
+circles=Ympyrät
+sliders=Liukurit
+spinners=Pyörittimet
+hits=Osumat
+drumrolls=Rumpupärinät
+swells=Pyöritin
+fruits=Hedelmät
+juice_streams=Mehuvirtaukset
+banana_showers=Banaanisuihkut
+notes=Nuotit
+hold_notes=Pitonuotit
+
+[osu.Game.Resources.Localisation.BeatmapSubmission]
+beatmap_submission_title=Rytmikartan keskustelu
+beatmap_submission_description=Jaa rytmikarttasi koko maailmalle!
+content_permissions=Sisällön käyttöoikeudet
+content_permissions_acknowledgement=Ymmärrän
+frequently_asked_questions=Usein kysytyt kysymykset
+submission_settings=Lähetysasetukset
+confirm_submission=Lähetä rytmikartta!
+exporting=Viedään rytmikarttaa yhteensopivuutta varten...
+preparing=Valmistellaan lähetystä...
+uploading=Lähetetään rytmikartan sisältöä...
+finishing=Viimeistellään...
+content_permissions_disclaimer=Ennen kuin jatkat, pyydämme sinua varmistamaan, että lähettämälläsi sisällöllä on julkaisulupa. Huomioithan, että olet itse vastuussa alustalle lähettämästäsi sisällöstä. Jos olet epävarma, pyydä lupa tekijöiltä ennen lähettämistä!
+check_content_usage_guidelines=Tarkista sisällön käyttöohjeisiin saadaksesi lisätietoja
+beatmap_ranking_criteria=Rytmikartan rankkauskriteerit
+beatmap_ranking_criteria_description=Etkö ole varma, täyttääkö rytmikarttasi kriteerit? Tutustu listaan ja nopeuta hyväksyntäprosessia!
+submission_process=Lähettämisprosessi
+submission_process_description=Epävarma lähetysprosessista? Lue lisää wikistä!
+mapping_help_forum=Kartoituksen apufoorumi
+mapping_help_forum_description=Onko sinulla kysymyksiä rytmikarttojen tekemisestä tai lähettämisestä? Kysy niistä foorumeilla!
+modding_queues_forum=Modausjonojen foorumi
+modding_queues_forum_description=Vaikeuksia palautteen saamisessa? Kysy ihmeessä modausjonosta!
+beatmap_submission_target_caption=Mihin haluaisit lähettää rytmikarttasi?
+beatmap_submission_target_wip=Keskeneräiset / Apua kaivataan (puutteellinen, ei valmiina rankattavaksi)
+beatmap_submission_target_pending=Odottaa (valmis, valmis rankkaukseen)
+notify_for_discussion_replies=Vastaanota ilmoituksia keskusteluvastauksista
+load_in_browser_after_submission=Avaa selaimessa lähetyksen jälkeen
+legacy_export_disclaimer=Huomautus: Jotta kaikkien g0v0!-versioiden käyttäjät voisivat nauttia rytmikartastasi, se viedään taaksepäin yhteensopivassa muodossa. Olemme pyrkineet varmistamaan, että rytmikartta pysyy pelattavana alkuperäisessä muodossaan, mutta osa tiedoista saattaa kadota sellaisten ominaisuuksien kohdalla, joita vanhemmat versiot eivät tue.
+empty_beatmaps_cannot_be_submitted=Tyhjiä rytmikarttoja ei pysty lähettää.
+update_beatmap=Päivitä rytmikartta!
+upload_new_beatmap=Lähetä UUSI rytmikartta!
+
+[osu.Game.Resources.Localisation.BindingSettings]
+shortcut_and_gameplay_bindings=Peli- ja pikanäppäimet
+configure=Määritä
+change_bindings_button=muuta yleisiä pikanäppäimiä ja pelin näppäinsidoksia
+
+[osu.Game.Resources.Localisation.BreakInfo]
+current_progress_title=Nykyinen tilanne
+show_info_grade=Arvosana
+
+[osu.Game.Resources.Localisation.ButtonSystem]
+solo=yksinpeli
+multi=moninpeli
+playlists=soittolistat
+play=pelaa
+edit=muokkaa
+browse=selaa
+settings=asetukset
+back=takaisin
+exit=lopeta
+daily_challenge=päivittäinen haaste
+lounge=aula
+quick_play=pikapeli
+ranked_play=kilpailullinen
+mobile_disclaimer_header=Muutama tärkeä lause devaus tiimiltä!
+mobile_disclaimer_body=Vaikka olemme julkaisseet g0v0!:n mobiilialustoille, jotta mahdollisimman moni voisi nauttia pelistä, keskitymme yhä pääasiassa PC-versioon.\n\nKokemuksesi ei välttämättä ole täydellinen, ja se saattaa jopa tuntua kankealta verrattuna peleihin, jotka on suunniteltu ensisijaisesti puhelimille.\n\nPyydämme kärsivällisyyttä, kun jatkamme pelin kehittämistä paremmaksi!
+mobile_disclaimer_ok_button=Ymmärrän
+
+[osu.Game.Resources.Localisation.Catch.Action]
+move_left=Liiku vasemmalle
+move_right=Liiku oikealle
+dash=Aloita syöksy
+
+[osu.Game.Resources.Localisation.Catch.CatchEditor]
+fruit_tool=Hedelmä
+juice_stream_tool=Mehuliukuri
+banana_shower_tool=Banaanisuihku
+
+[osu.Game.Resources.Localisation.Catch.CatchRuleset]
+circle_size_description=Vaikuttaa hedelmien kokoon.
+fruit_radius=Hedelmän koko
+approach_rate_description=Vaikuttaa siihen, kuinka aikaisin hedelmä haalistuu näytöllä.
+fade_in_time=Haalistusmisaika
+
+[osu.Game.Resources.Localisation.Chat]
+header_title=viestit
+header_description=liity reaaliaikaiseen keskusteluun
+mention_user=Mainitse
+in_game_input_placeholder=paina {0} keskustellaksesi...
+report_confirmation=Keskustelunvalvojille on ilmoitettu. Kiitos avustasi.
+report_confirmation_pm=Keskustelunvalvojille on ilmoitettu. Raportoit yksityisviestin, joten he eivät pysty lukemaan keskusteluhistoriaasi yksityisyytesi suojaamiseksi. Varmista, että liität ilmoitukseen mukaan mahdollisimman paljon yksityiskohtia.\nVoit tarvittaessa lähettää toisen raportin, jossa on enemmän lisätietoja, tai voit ottaa yhteyttä osoitteeseen g0v0!, jos käyttäjä käyttäytyy erittäin loukkaavasti.\nVoit myös estää  käyttäjän hänen käyttäjäprofiilissaan olevasta estopainikkeesta tai klikkaamalla hänen nimeään keskustelussa hiiren oikealla painikkeella ja valitsemalla "Estä".
+
+[osu.Game.Resources.Localisation.Collections]
+manage_collections_title=Hallinnoi Kokoelmia
+collection=Kokoelma
+all_beatmaps=Kaikki rytmikartat
+manage_collections=Hallinnoi kokoelmia...
+create_new=Luo uusi kokoelma
+remove_selected_beatmap=Poista valittu rytmikartta
+add_selected_beatmap=Lisää valittu rytmikartta
+
+[osu.Game.Resources.Localisation.Common]
+back=Takaisin
+next=Seuraava
+finish=Valmis
+enabled=Käytössä
+disabled=Poistettu käytöstä
+default=Oletus
+rename=Nimeä uudelleen
+export=Vie
+width=Leveys
+height=Korkeus
+download=Lataa
+downloading=Ladataan...
+importing=Tuodaan...
+deselect_all=Peru kaikki valinnat
+select_all=Valitse kaikki
+beatmaps=Rytmikartat
+scores=Tulokset
+skins=Ulkoasut
+collections=Kokoelmat
+mod_presets=Muunnelmien esiasetukset
+name=Nimi
+description=Kuvaus
+menu_bar_file=Tiedosto
+menu_bar_edit=Muokkaa
+menu_bar_view=Näytä
+undo=Kumoa
+redo=Palauta
+cut=Leikkaa
+copy=Kopioi
+paste=Liitä
+clone=Luo kopio
+exit=Poistu
+caps_lock=Caps Lock
+caps_lock_is_active=Caps Lock on käytössä
+revert_to_default=Palauta oletukseen
+general=Yleinen
+open_link=Avaa
+copy_link=Kopioi linkki
+manage=Hallitse...
+details=Tiedot...
+mapper=Kartoittaja
+delete_with_confrmation=Poista...
+go_to_beatmap=Mene rytmikarttaan
+view_in_browser=Avaa selaimessa
+create_copy=Luo kopio
+items_count={0} kohde|{0} kohdetta
+beatmaps_count={0} rytmikartta|{0} rytmikarttaa
+
+[osu.Game.Resources.Localisation.ContextMenu]
+view_profile=Näytä profiili
+view_beatmap=Näytä rytmikartta
+invite_player=Kutsu huoneeseen
+spectate_player=Katsele
+duel_player=Kaksintaistele
+confirm_block_user=Haluatko varmasti estää käyttäjän {0}?
+confirm_unblock_user=Haluatko varmasti poistaa eston käyttäjältä {0}?
+
+[osu.Game.Resources.Localisation.DailyChallenge]
+todays_daily_challenge_has_concluded=Tämän päivän rytmikarttahaaste on päättynyt – kiitos pelaamisesta!\n\nHuomisen haastetta valmistellaan ja se ilmestyy pian.
+todays_daily_challenge_is_now=Tämän päivän rytmikarttahaaste on nyt julki! Klikkaa tästä pelataksesi.
+todays_challenge=Päivän haaste
+difficulty_info=Vaikeustaso: {0}
+section_time_remaining=Aikaa jäljellä
+section_score_breakdown=Osion pisteytyksen erittely
+section_total_passes=Läpipääsyt yhteensä
+section_cumulative_score=Kumulatiivinen kokonaispistemäärä
+section_events=Tapahtumat
+you=Sinä
+score_breakdown_bar_tooltip={0:N0} läpäisyä {1:N0} - {2:N0} välillä
+
+[osu.Game.Resources.Localisation.DailyChallengeStatsDisplay]
+unit_day={0}d
+unit_week={0}w
+
+[osu.Game.Resources.Localisation.DebugSettings]
+import_files=Tuo tiedostoja
+import_selected_file=Tuo valittu tiedosto
+import_all_files_from_directory=Tuo kaikki tiedostot hakemistosta
+import_all_files_from_directory_tooltip=Tuo kaikki g0v0!-tiedostot valitusta hakemistosta
+select_file=Valitse tiedosto
+run_latency_certifier=Suorita viiveen varmennin
+
+[osu.Game.Resources.Localisation.DefaultRankDisplay]
+play_samples_on_rank_change=Soita näytteitä sijoituksen vaihtuessa
+
+[osu.Game.Resources.Localisation.DeleteConfirmationContent]
+beatmaps=Haluatko varmasti poistaa kaikki rytmikartat?
+beatmap_videos=Haluatko varmasti poistaa kaikki rytmikarttojen videot? Poistoa ei voi peruuttaa!
+offsets=Haluatko varmasti nollata kaikkien paikallisten rytmikartatojen viiveet? Tätä ei voi peruuttaa!
+skins=Haluatko varmasti poistaa kaikki ulkoasut? Poistoa ei voi peruuttaa!
+collections=Haluatko varmasti poistaa kaikki kokoelmat? Poistoa ei voi peruuttaa!
+scores=Haluatko varmasti poistaa kaikki tulokset? Poistoa ei voi peruuttaa!
+mod_presets=Haluatko varmasti poistaa kaikki muunnelmien esiasetukset?
+
+[osu.Game.Resources.Localisation.Dialog]
+header_text=Varoitus
+deletion_header_text=Haluatko varmasti poistaa seuraavat:
+confirm=Kyllä. Anna palaa.
+cancel=Ei! Peruuta
+stable_directory_location_header_text=stable-asennusta ei löytynyt automaattisesti.
+stable_directory_location_body_text=Aiempaa asennusta ei löytynyt. Jos tiedät sen sijainnin, voit auttaa sen paikantamisessa.
+stable_directory_location_ok_button=Toki! Tiedän, missä se sijaitsee!
+stable_directory_location_cancel_button=Itse asiassa minulla ei ole stablea asennettuna.
+beatmap_clear_scores_body_text=Kaikki paikalliset tulokset {0}
+close_playlist_header_text=Oletko varma, että haluat sulkea seuraavan soittolistan:
+confirm_abort_match_header_text=Oletko varma, että haluat keskeyttää pelin?
+confirm_exit_header_text=Haluatko varmasti sulkea g0v0!:n?
+confirm_exit_body_text=Viimeinen tilaisuus kääntyä takaisin
+confirm_exit_body_text_ongoing_operations=Käynnissä on taustatoimintoja, jotka keskeytetään, jos jatkat:\n\n{0}
+confirm_exit_body_text_other_ongoing_operations=Käynnissä on taustatoimintoja, jotka keskeytetään, jos jatkat:\n\n{0})\n\nsekä {1} muuta.
+confirm_exit_ok_button=Päästä minut ulos!
+confirm_exit_cancel_button=Vielä hetki...
+confirm_discard_changes_header_text=Oletko varma, että haluat palata takaisin?
+confirm_discard_changes_body_text=Tämä hylkää kaikki tallentamattomat muutokset
+confirm_discard_changes_cancel_button=Ei ollut tarkoitus
+external_link_body_text=Haluatko varmasti avata kyseisen linkin selaimessa?\n\n{0}
+external_link_ok_button=Avaa selaimessa
+delete_comment_body_text=Haluatko varmasti poistaa kommenttisi?
+confirm_exit_multiplayer_match_body_text=Oletko varma, että haluat lähetä tästä moninpelistä?
+
+[osu.Game.Resources.Localisation.DrawableRoomPlaylistItem]
+completed_tooltip=Olet suorittanut tämän rytmikartan
+
+[osu.Game.Resources.Localisation.Editor]
+beatmap_editor=Rytmikartan muokkain
+waveform_opacity=Aaltomuodon läpinäkyvyys
+show_storyboard=Näytä storyboard
+show_hit_markers=Näytä osumamerkit
+auto_seek_on_placement=Siirrä näkymää automaattisesti kohteiden asettamisen jälkeen
+timing=Ajoitus
+set_preview_point_to_current=Aseta esikatselupiste nykyiseen aikaan
+snap_all_notes_to_current_snap_divisor=Napsauta kaikki nuotit tämänhetkiseen snap divisoriin
+adjust_existing_objects_on_timing_changes=Siirrä jo asetetut objektit ajastusta muuttaessasi
+export_for_editing=Muokkausta varten (.olz)
+export_for_compatibility=Yhteensopivuutta varten (.osz)
+export_guest_difficulty=Vieraileva vaikeustaso (.osu)
+create_new_difficulty=Luo uusi vaikeustaso
+change_difficulty=Vaihda vaikeustasoa
+delete_difficulty=Poista vaikeustaso
+edit_externally=Muokkaa ulkoisesti
+submit_beatmap=Lähetä rytmikartta
+setup_screen=määritys
+compose_screen=luo
+design_screen=tyyli
+timing_screen=ajoitus
+verify_screen=vahvista
+playback_speed=Toistonopeus
+test_beatmap=Kokeile!
+rotation_unsnapped={0:0}°
+rotation_snapped={0:0}° (naksautettu)
+limit_placement_to_current_time=Rajoita asettaminen nykyiseen aikaan
+contract_sidebars=Pienennä sivupalkit osoittimen ollessa muualla
+must_be_in_editor_to_handle_links=Sinun täytyy olla muokkaustilassa käsitelläksesi muokkaimen linkkejä
+failed_to_parse_edtior_link=Muokkaimen linkin jäsentäminen epäonnistui
+timeline=Aikajana
+timeline_show_timing_changes=Näytä ajoituksen muutokset
+Finish editing and import changes=Viimeistele muokkaus ja tuo muutokset
+timeline_show_breaks=Näytä tauot
+timeline_show_ticks=Näytä pykälät
+bookmarks=Kirjanmerkit
+add_bookmark=Lisää kirjanmerkki
+remove_closest_bookmark=Poista lähin kirjanmerkki
+seek_to_previous_bookmark=Siirry edelliseen kirjanmerkkiin
+seek_to_next_bookmark=Siirry seuraavaan kirjanmerkkiin
+reset_bookmarks...=Nollaa kirjanmerkit...\n
+open_info_page=Avaa rytmikartan infosivu
+open_discussion_page=Avaa rytmikartan keskustelusivu
+check_current_difficulty=Nykyinen vaikeustaso
+check_entire_beatmap_set=Koko rytmikartta -sarja
+ruleset_not_support_saving=Tämä sääntöjoukko ei tue vielä tallentamista, pahoittelut!
+export_failed=Vienti epäonnistui!
+import_failed=Tuonti epäonnistui!
+open_folder=Avaa kansio
+external_edit_cleaning_up=Siivotaan jälkiä...
+external_edit_exporting=Viedään muokkausta varten...
+beatmap_mounted_externally=Rytmikartta on asennettu ulkoisesti
+external_edit_mounted_explanation=Kaikki muutokset, mukaanlukien tiedostojen lisäykset, muutokset sekä poistot, tuodaan peliin.
+new_combo=Uusi kombo
+bank=Tyyli
+normal_bank=Normaali tyyli
+addition_bank=Lisätyyli
+sample_volume=Äänenvoimakkuus
+sample=Sample
+sample_set=Samplejoukko
+select_tool=Valitse
+synchronise=Synkronoi...
+seek_backwards=Siirry taaksepäin
+seek_forwards=Siirry eteenpäin
+seek_to_previous_timing_point=Siirry edelliseen ajoituspisteeseen
+seek_to_next_timing_point=Siirry seuraavaan ajoituspisteeseen
+seek_to_start=Siirry ensimmäiseen objektiin / kappaleen alkuun
+play_from_start=Soita kappaleen alusta
+toggle_pause=Aseta tauko
+seek_to_end=Siirry viimeiseen objektiin / kappaleen loppuun
+toggle_new_combo=Uusi kombo päälle/pois
+toggle_whistle_sound=Vihellysääni päälle/pois
+toggle_finish_sound=Lopetusääni päälle/pois
+toggle_clap_sound=Taputusääni päälle/pois
+toggle_normal_auto_bank=Aseta normaali äänipankki muotoon automaattinen
+toggle_normal_normal_bank=Aseta normaali äänipankki muotoon normaali
+toggle_normal_soft_bank=Aseta normaali äänipankki muotoon pehmeä
+toggle_normal_drum_bank=Aseta normaali äänipankki muotoon rumpu
+toggle_addition_auto_bank=Aseta lisääänipankki muotoon automaattinen
+toggle_addition_normal_bank=Aseta lisääänipankki muotoon normaali
+toggle_addition_soft_bank=Aseta lisääänipankki muotoon pehmeä
+toggle_addition_drum_bank=Aseta lisääänipankki muotoon rumpu
+toggle_distance_snap=Ota käyttöön/poista käytöstä etäisyyden kohdistusruudukko
+
+[osu.Game.Resources.Localisation.EditorDialogs]
+new_difficulty_dialog_header=Haluaisitko luoda tyhjän vaikeustason?
+create_new=Joo, aloitetaan tyhjästä!
+create_copy=Ei, luo kopio tästä vaikeustasosta
+keep_editing=Muutin mieleni, haluan jatkaa tämän vaikeustason muokkaamista
+save_dialog_header=Halusitko tallentaa muutoksesi?
+save=Tallenna mestariteokseni!
+forget_all_changes=Unohda kaikki muutokset
+continue_editing=Hups, jatka muokkaamista
+editor_reload_dialog_header=Editori täytyy ladata uudelleen, jotta muutos astuu voimaan. Rytmikartta tallennetaan.
+discard_unsaved_changes_dialog_header=Hylätäänkö kaikki tallentamattomat muutokset? Tätä ei voi perua.
+
+[osu.Game.Resources.Localisation.EditorSetup]
+beatmap_setup=Rytmikartan määritys
+beatmap_setup_description=muuta rytmikartan yleisiä asetuksia
+colours_header=Värit
+accent_colours_in_beatmap_background=Aksenttivärit rytmikartan taustan perusteella:
+hit_circle_slider_combos=Iskuympyröiden / Liukureiden putket
+design_header=Tyyli
+enable_countdown=Käytä lähtölaskentaa
+countdown_description=Jos tämä on käytössä, rytmikartan alkuun lisätään "Valmiina? 3, 2, 1, hep!" -lähtölaskenta, olettaen että aika riittää siihen.
+countdown_speed=Lähtölaskennan nopeus
+countdown_offset_description=Jos lähtölaskenta kuulostaa väärin ajoitetulta, käytä tätä siirtämään sitä yhden tai useamman iskun aikaisemmaksi.
+countdown_offset=Lähtölaskennan vastapaino
+widescreen_support=Laajakuvatuki
+widescreen_support_description=Mahdollistaa taustaesityksien käyttää näytön koko tilaa sen sijaan, että ne rajataan 4:3-kokoiselle alueelle.
+epilepsy_warning=Epilepsiavaroitus
+epilepsy_warning_description=Suositellaan, jos taustaesitys tai video sisältää kohtauksia, joissa on nopeasti vilkkuvia värejä.
+letterbox_during_breaks=Vaakasuuntaiset palkit taukojen aikana
+letterbox_during_breaks_description=Lisää vaakasuuntaiset palkit näytön ylä- ja alareunaan taukojen aikana, mikä tarjoaa elokuvallisen ulkonäon.
+samples_match_playback_rate=Ääninäytteet seuraavat toistonopeutta
+samples_match_playback_rate_description=Jos tämä on käytössä, kaikki ääninäytteet nopeutuvat tai hidastuvat, kun käytössä on nopeutta muuttavia muunnelmia.
+circle_size_description=Kaikkien iskukohteiden koko
+drain_rate_description=Kuinka nopeasti terveysmittari tyhjenee itsestään pelin aikana
+approach_rate_description=Nopeus, jolla kohteet esiintyvät pelaajalle
+overall_difficulty_description=Kuinka ankaria iskujen aikaikkunat ovat ja kuinka haastavia erityiset kohteet (ts. pyörittimet) ovat
+tick_rate=Pykälämäärä
+tick_rate_description=Määrittää kuinka monta pykälää tuotetaan pitkiin iskukohteisiin. Pykälämäärä 1 tuottaa tikin joka iskun kohdalle, 2 olisi kaksi tikkiä per isku, jne.
+base_velocity=Perusnopeus
+base_velocity_description=Rytmikartan perusnopeus, joka vaikuttaa mm. liu'uttimien nopeuteen ja vieritysnopeuteen joissain pelimuodoissa.
+metadata_header=Kuvailutiedot
+romanised_artist=Artisti romanisoituna
+romanised_title=Kappaleen nimi romanisoituna
+creator=Tekijä
+source=Lähde
+difficulty_name=Vaikeustason nimi
+resources_header=Resurssit
+audio_track=Äänikappale
+video=Video
+video_hint=Videota käytetään staattisen taustan sijasta, jos se löytyy. Rytmikarttalataukset tarjotaan sekä videolla että ilman, joten videon lisäämisen yhteydessä tulisi myös tarjota vastaava tausta.
+custom_sample_sets=Mukautetut samplejoukot
+click_to_select_track=Napsauta valitaksesi kappaleen
+click_to_select_video=Napsauta valitaksesi video
+click_to_select_background=Napsauta valitaksesi taustakuvan
+application_scope_selection_title=Aseta tämä muutos kaikkiin vaikeustasoihin?
+apply_to_all_difficulties=Aseta kaikkiin vaikeustasoihin
+apply_to_this_difficulty=Aseta vain tähän vaikeustasoon
+sync_metadata_with_all_difficulties=Synkronisoi metadata kaikkien vaikeustasojen kanssa
+sync_metadata_with_all_difficulties_tooltip=Kopioi artistin, otsikon ja tägit kaikkiin vaikeustasoihin.
+ruleset=Pelimuoto ({0})
+combo_colour_prefix=Iskuputki
+artist=Artisti
+title=Kappaleen nimi
+difficulty_header=Vaikeustaso
+drag_to_set_background=Aseta rytmikartalle taustakuva raahaamalla kuva tähän!
+drag_to_set_video=Raahaa video tähän asettaaksesi sen rytmikartan videoksi!
+
+[osu.Game.Resources.Localisation.FirstRunSetupBeatmapScreen]
+header=Rytmikarttojen hankkiminen
+description="Rytmikartat" ovat meidän nimityksemme pelattavien tasojen joukoille. g0v0!n mukana ei tule rytmikarttoja. Tämä vaihe auttaa sinua rytmikarttakokoelmasi aloittamisessa.
+bundled_description=Päästäksesi alkuun, meillä on muutamia suositeltuja rytmikarttoja.
+bundled_button=Hanki suositellut rytmikartat
+downloading_in_background=Rytmikartat ladataan taustalla. Voit jatkaa asetusten tekemistä tämän tapahtuessa!
+obtain_more_beatmaps=Voit myös hankkia lisää rytmikarttoja koska vain napsauttamalla päävalikon "selaa"-painiketta.
+currently_loaded_beatmaps=Olet ladannut {0} rytmikarttaa!
+
+[osu.Game.Resources.Localisation.FirstRunSetupOverlay]
+get_started=Aloitetaan
+click_to_resume_first_run_setup_at_any_point=Jatka ensiasennusta milloin vain napsauttamalla tätä
+first_run_setup_title=Ensiasennus
+first_run_setup_description=Määritä g0v0! itsellesi sopivaksi
+welcome_title=Tervetuloa
+welcome_description=Tervetuloa ensiasennusoppaaseen!\n\ng0v0! on hyvin omaan makuun mukautettava peli, ja suora sukellus asetuksiin voi joskus tuntua ylivoimaiselta. Tämä opas auttaa sinua tekemään tärkeimmät valinnat pois tieltä, jotta ensikokemuksesi olisi mahdollisimman hyvä!
+ui_scale_description=g0v0!n käyttöliittymän voi säätää mieleisen kokoiseksi.
+behaviour=Toimintatapa
+behaviour_description=Pelin oletustoimintatapaan on tehty eräitä muutoksia, joiden tarkoituksena on parantaa pelikokemusta ja tehdä pelaamisesta saavutettavampaa kaikille.\n\nSuosittelemme, että kokeilet uusia oletusasetuksia, mutta jos haluaisit saada asiat tuntumaan enemmän kuten klassisilta g0v0!n versioilta, voit helposti valita järkeviä oletusarvoja alta.
+new_defaults=Uudet oletusarvot\n
+classic_defaults=Klassiset oletusarvot
+
+[osu.Game.Resources.Localisation.GameplayMenuOverlay]
+continue=Jatka
+retry=Aloita alusta
+quit=Lopeta
+failed_header=epäonnistui
+paused_header=tauko
+retry_count=Uudelleenyrityksiä:\u0020
+song_progress=Edistyminen kappaleessa:\u0020
+
+[osu.Game.Resources.Localisation.GameplaySettings]
+gameplay_section_header=Pelissä
+beatmap_header=Rytmikartta
+audio=Ääni
+h_u_d=Heijastusnäyttö
+input=Syöte
+background=Tausta
+dim=Taustan himmennys
+blur=Taustan sumennus
+lighten_during_breaks=Kirkasta pelikenttää taukojen aikana
+hud_visibility_mode=Heijastusnäytön näkyvyys
+show_health_display_when_cant_fail=Näytä terveysmittari silloinkin, kun et voi epäonnistua
+show_replay_settings_overlay=Näytä uusinnan asetusten peitetaso
+fade_playfield_when_health_low=Täytä pelikenttä punaisella värillä, kun terveys on vähissä
+star_fountains=Tähtisuihkulähteet
+key_overlay=Näytä aina, mitkä näppäimet ovat painettuna
+gameplay_leaderboard=Näytä pistetaulukko aina pelin aikana
+always_show_hold_for_menu_button=Näytä aina valikkopainikkeiden pohjassapito
+require_holding_key_to_pause_gameplay=Vaadi näppäimen pohjassa pitämistä pelin pysäyttämiseksi
+always_play_first_combo_break=Toista aina ensimmäinen iskuputken katkeamisääni
+score_display_mode=Pisteiden näyttötila
+disable_win_key=Poista Windows-näppäin käytöstä pelin aikana
+mods_header=Muunnelmat
+increase_first_object_visibility=Lisää ensimmäisen kohteen näkyvyyttä, kun käytössä on näkyvyyttä haittaavia muunnelmia
+hide_during_gameplay=Piilota pelin aikana
+always_show_hud=Aina
+never_show_hud=Ei koskaan
+standardised_score_display=Standardoitu
+classic_score_display=Klassinen
+
+[osu.Game.Resources.Localisation.GeneralSettings]
+language_header=Kieli
+language_dropdown=Kieli
+prefer_original=Suosi kuvailutietoja alkuperäisellä kielellä
+prefer_24_hour_time_display=Suosi 24 tunnin kelloa
+installation_header=Asennus
+quick_actions_header=Pikatoiminnot
+update_header=Päivitykset
+release_stream=Julkaisukanava
+check_update=Tarkista päivitykset
+checking_for_updates=Tarkistetaan päivityksiä
+open_osu_folder=Avaa g0v0!-kansio
+export_logs=Vie lokitiedot
+change_folder_location=Vaihda kansion sijainti...
+change_folder_location_tooltip=Siirrä nykyinen data uuteen kansioon tai osoita g0v0! varmuuskopioituun olemassa olevaan datan lokaatioon.\u0020
+run_setup_wizard=Avaa ensiasennusopas
+report_issue=Ilmoita ongelmasta
+report_issue_tooltip=Ilmoita ongelma pelin kehittäjille.
+change_release_stream_package_warning=Tarkista pakettienhallinnasta / palveluntarjoajaltasi toisia julkaisuvirtoja.
+change_release_stream_confirmation=Oletko varma, että haluat käynnistää mahdollisesti epävakaan version pelistä?
+change_release_stream_confirmation_info=Jos ongelmia ilmenee pelin käynnistyksessä, pystyt yleensä ajamaan asentajan pelin viralliselta sivustolta.
+release_stream_non_stable_upgrade_information=Huomioi, että kun käytät epästabiilia versiota, peli saattaa silti päivittää stabiiliin versioon, mikäli se on uudempi.
+running_latest_release=Käytössäsi on uusin julkaisu ({0})
+
+[osu.Game.Resources.Localisation.GlobalActionKeyBinding]
+toggle_chat=Näytä / piilota viestien peitetaso
+toggle_social=Näytä / piilota yleiskatsauksen peitetaso
+reset_input_settings=Palauta syöteasetukset
+toggle_toolbar=Näytä / piilota työkalupalkki
+toggle_settings=Näytä / piilota asetukset
+toggle_beatmap_listing=Näytä / piilota rytmikarttojen listaus
+increase_volume=Nosta äänenvoimakkuutta
+decrease_volume=Laske äänenvoimakkuutta
+toggle_mute=Ääni päälle / pois
+skip_cutscene=Ohita välikohtaus
+quick_retry=Yritä uudelleen (pidä painettuna)
+take_screenshot=Ota kuvakaappaus
+take_and_upload_screenshot=Ota ja lataa kuvakaappaus
+toggle_gameplay_mouse_buttons=Ota käyttöön / poista käytöstä hiirinäppäimet pelissä
+back=Takaisin
+increase_scroll_speed=Nopeuta vieritystä
+decrease_scroll_speed=Hidasta vieritystä
+select=Valitse
+quick_exit=Poistu (pidä painettuna)
+music_next=Seuraava kappale
+music_prev=Edellinen kappale
+music_play=Toista / keskeytä
+toggle_now_playing=Näytä / piilota soivan kappaleen hallinta
+select_previous=Valitse edellinen
+select_next=Valitse seuraava
+activate_previous_set=Aktivoi edellinen setti
+activate_next_set=Aktivoi seuraava setti
+expand_previous_group=Laajenna edellinen ryhmä
+expand_next_group=Laajenna seuraava ryhmä
+toggle_current_group=Ota käyttöön nykyisen ryhmän laajennus
+home=Koti
+toggle_notifications=Näytä / piilota ilmoitukset
+toggle_profile=Näytä / piilota profiili
+pause_gameplay=Tauota / jatka pelaamista
+editor_setup_mode=Asetustila
+editor_compose_mode=Sävellystila
+editor_design_mode=Suunnittelutila
+editor_timing_mode=Ajoitustila
+editor_tap_for_bpm=Etsi BPM naputtamalla rytmiä
+editor_clone_selection=Luo kopio valinnasta
+editor_cycle_grid_spacing=Vaihda ruudukon välitystä
+editor_cycle_grid_type=Vaihda ruudutus tyyppiä
+editor_test_gameplay=Testaa pelattavuutta
+hold_for_hud=Näytä heijastusnäyttö pitämällä pohjassa
+random_skin=Satunnainen ulkoasu
+previous_skin=Edellinen ulkoasu
+next_skin=Seuraava ulkoasu
+toggle_pause_replay=Keskeytä / jatka uusintaa
+toggle_in_game_interface=Näytä / piilota pelin käyttöliittymä
+toggle_in_game_leaderboard=Näytä / piilota tulostaulu pelissä
+toggle_mod_selection=Näytä / piilota muunnelmavalikko
+deselect_all_mods=Peru kaikkien muunnelmien valinnat
+select_next_random=Satunnainen
+select_previous_random=Kelaa taaksepäin
+toggle_beatmap_options=Rytmikartan asetukset
+editor_verify_mode=Tarkistustila
+editor_nudge_left=Siirrä valinta vasemmalle
+editor_nudge_right=Siirrä valinta oikealle
+editor_flip_horizontally=Käännä valinta vaakasuunnassa
+editor_flip_vertically=Käännä valinta pystysuunnassa
+editor_increase_distance_spacing=Suurenna etäisyyttä
+editor_decrease_distance_spacing=Pienennä etäisyyttä
+editor_cycle_previous_beat_snap_divisor=Edellinen iskupohjaisen naksautuksen jakaja
+editor_cycle_next_snap_divisor=Seuraava iskupohjaisen naksautuksen jakaja
+toggle_skin_editor=Avaa ulkoasumuokkain
+toggle_fps_counter=Näytä / piilota FPS-laskuri
+previous_volume_meter=Edellinen äänenvoimakkuusmittari
+next_volume_meter=Seuraava äänenvoimakkuusmittari
+seek_replay_forward=Kelaa toistoa eteenpäin
+seek_replay_backward=Kelaa toistoa taaksepäin
+step_replay_forward=Liiku uusinnassa yksi ruutu eteenpäin
+step_replay_backward=Liiku uusinnassa yksi ruutu taaksepäin
+fast_forward_replay=Nopeuta uusintaa
+toggle_chat_focus=Tarkenna / epätarkenna chatti
+toggle_replay_settings=Näytä / piilota uusinnan asetukset
+save_replay=Tallenna uusinta
+export_replay=Vie uusinta
+increase_offset=Suurenna vastapainoa
+decrease_offset=Pienennä vastapainoa
+editor_toggle_rotate_control=Näytä / piilota pyörityksen säädin
+editor_toggle_scale_control=Näytä / piilota skaalauksen säädin
+editor_test_play_toggle_autoplay=Vaihda automaattisen toiston tilaa
+editor_test_play_toggle_quick_pause=Vaihda pika-tauon tilaa
+editor_test_play_quick_exit_to_initial_time=Nopea poistuminen alkuperäiseen aikaan
+editor_test_play_quick_exit_to_current_time=Poistu nopeasti nykyiseen aikaan
+increase_mod_speed=Lisää muunnelman nopeutta
+decrease_mod_speed=Vähennä muunnelman nopeutta
+editor_seek_to_previous_hit_object=Siirry edelliseen osumakohteeseen
+editor_seek_to_next_hit_object=Siirry seuraavaan osumakohteeseen
+editor_seek_to_previous_sample_point=Siirry edelliseen ääninäytteeseen
+editor_seek_to_next_sample_point=Siirry seuraavaan ääninäytteeseen
+editor_add_bookmark=Lisää kirjanmerkki
+editor_remove_closest_bookmark=Poista lähin kirjanmerkki
+editor_seek_to_previous_bookmark=Siirry aikaisempaan kirjanmerkkiin
+editor_seek_to_next_bookmark=Siirry seuraavaan kirjanmerkkiin
+absolute_scroll_song_list=Absoluuttinen vieritystila kappaleille
+editor_toggle_move_control=Ota käyttöön liikeohjaus
+editor_discard_unsaved_changes=Hylkää tallentamattomat muutokset
+
+[osu.Game.Resources.Localisation.GraphicsSettings]
+graphics_section_header=Grafiikka
+renderer_header=Renderöijä
+renderer=Renderöijä
+frame_limiter=FPS-rajoitin
+threading_mode=Säikeiden käyttö
+show_fps=Näytä FPS
+layout_header=Asetelma
+screen_mode=Näytön tila
+resolution=Resoluutio
+display=Näyttö
+ui_scaling=Käyttöliittymän skaalaus
+screen_scaling=Näytön skaalaus
+horizontal_position=Vaakasuuntainen sijainti
+vertical_position=Pystysuuntainen sijainti
+horizontal_scale=Vaakasuorainen skaalaus
+vertical_scale=Pystysuorainen skaalaus
+not_fullscreen_note=Syöteviive on korkeampi, jos koko näytön tila ei ole käytössä!
+detail_settings_header=Grafiikka-asetukset
+storyboard_video=Taustaesitys / video
+combo_colour_normalisation=Iskuputkien värien tasapainotus
+hit_lighting=Osumien valaistus
+screenshots=Kuvakaappaukset
+screenshot_format=Kuvakaappausten tiedostomuoto
+show_cursor_in_screenshots=Näytä valikon kohdistin kuvakaappauksissa
+video_header=Video
+use_hardware_acceleration=Käytä laitteistokiihdytystä
+jpg_web_friendly=JPG (web-ystävällinen)
+png_lossless=PNG (häviötön)
+change_renderer_configuration=Pelin täytyy sulkeutua, jotta renderöijä voidaan vaihtaa. Ole hyvä ja avaa se uudelleen.
+minimise_on_focus_loss=Pienennä g0v0! vaihdettaessa toiseen sovellukseen
+shrink_game_to_safe_area=Kutista peli välttääksesi kamerat ja lovet
+
+[osu.Game.Resources.Localisation.HUD.AimErrorMeterStrings]
+hit_marker_size=Osumamerkin koko
+hit_marker_size_description=Säätelee jokaisen osuman jälkeen näytettävien merkkien kokoa.
+hit_marker_style=Osumamerkin tyyli
+hit_marker_style_description=Osumamerkkien visuaalien tyyli.
+average_marker_size=Keskimääräisen sijaintimerkin koko
+average_marker_size_description=Säätelee keskimääräistä osumakohtaa osoittavan merkin kokoa.
+average_marker_style=Keskimääräisen sijaintimerkin tyyli
+average_marker_style_description=Keskimääräisen sijaintimerkin visuaalinen tyyli.
+position_style=Sijainnin esitystyyli
+position_style_description=Määrittää, ovatko mittarissa näkyvät osumakohdat absoluuttisia (kuten ne näkyvät näytöllä) vai normalisoituja (suhteessa edellisen kohteen liikesuuntaan).
+absolute=Absoluuttinen
+normalised=Normalisoitu
+
+[osu.Game.Resources.Localisation.HUD.BarHitErrorMeter]
+judgement_line_thickness=Arviointiviivojen paksuus
+judgement_line_thickness_description=Määrittää yksittäisten viivojen paksuuden.
+colour_bar_visibility=Näytä väripalkit
+show_moving_average=Näytä liikkuva keskiarvon nuoli
+show_moving_average_description=Näyttää palkin alapuolella liikkuvan nuolen, joka osoittaa keskimääräisen virheen.
+centre_marker_style=Keskipisteen tyyli
+centre_marker_style_description=Miten mittarin keskikohta ilmaistaan
+centre_marker_styles_none=Poissa käytöstä
+centre_marker_styles_circle=Ympyrä
+centre_marker_styles_line=Viiva
+label_style=Merkkien tyyli
+label_style_description=Miten liian aikaisten/myöhäisten arviointien reunat näytetään
+label_styles_none=Poissa käytöstä
+label_styles_icons=Kuvakkeet
+label_styles_text=Teksti
+
+[osu.Game.Resources.Localisation.HUD.ColourHitError]
+judgement_count=Arviointien määrä
+judgement_count_description=Näytettävien arviointien lukumäärä
+judgement_spacing=Arviointien väli
+judgement_spacing_description=Jokaisten näytettävien arviointien väleissä olevien rakojen suuruus
+judgement_shape=Arviointien muoto
+judgement_shape_description=Jokaisen näytettävän arvioinnin muoto
+shape_style_cricle=Ympyrä
+shape_style_square=Neliö
+
+[osu.Game.Resources.Localisation.HUD.GameplayAccuracyCounter]
+accuracy_display=Tarkkuuden näyttötila
+accuracy_display_description=Mitä menetelmää käytetään tarkkuuden näyttämiseen.
+accuracy_display_mode_standard=Tavallinen
+accuracy_display_mode_max=Maksimi saavutettavissa
+accuracy_display_mode_min=Minimi saavutettavissa
+
+[osu.Game.Resources.Localisation.HUD.JudgementCounterDisplay]
+judgement_display_mode=Näyttötila
+flow_direction=Laskurin suunta
+show_judgement_names=Näytä arviointien nimet
+show_max_judgement=Näytä maksimiarviointi
+judgement_display_mode_simple=Yksinkertainen
+judgement_display_mode_misses_only=Vain hudit
+judgement_display_mode_normal=Tavallinen
+judgement_display_mode_all=Kaikki
+
+[osu.Game.Resources.Localisation.HUD.SongProgress]
+show_graph=Näytä vaikeuden kuvaaja
+show_graph_description=Näytetäänkö kuvaaja, joka kuvaa rytmikartan vaikeustasoa eri aikoina
+show_time=Näytä aika
+show_time_description=Näytetäänkö kulunut ja jäljellä oleva aika
+
+[osu.Game.Resources.Localisation.HUD.SpectatorList]
+spectator_count=Katsojia ({0})
+
+[osu.Game.Resources.Localisation.InputSettings]
+input_section_header=Syöte
+device=Laite: {0}
+global_key_binding_header=Yleiset
+overlays_section=Peitetasot
+song_select_section=Kappalevalikko
+replay_section=Uusinta
+audio_section=Ääni
+editor_section=Muokkain
+editor_test_play_section=Muokkain: Testaa
+reset_section_button=Palauta kaikki osion sidokset
+key_binding_panel_header=näppäinten määritys
+key_binding_panel_description=Muokkaa näppäintoimintoja!
+key_binding_conflict_detected=Valitsemasi näppäinsidos on ristiriidassa toisen sidoksen kanssa.
+keep_existing_binding=Pidä vanha
+apply_new_binding=Käytä uutta
+action_has_no_key_binding=(ei määritetty)
+press_akey_combination_to=Paina näppäinyhdistelmää asettaaksesi uuden näppäintoiminnon...
+clear_binding_button=Tyhjennä näppäin
+
+[osu.Game.Resources.Localisation.JoystickSettings]
+joystick_gamepad=Ohjaussauva / Peliohjain
+deadzone_threshold=Kuolinalue
+
+[osu.Game.Resources.Localisation.LayoutSettings]
+checking_for_fullscreen_capabilities=Tarkistetaan koko näytön tilan ominaisuuksia...
+osu_is_running_exclusive_fullscreen=g0v0! käyttää eksklusiivista koko näytön tilaa, mikä takaa alhaisen viiveen!
+unable_to_run_exclusive_fullscreen=Eksklusiivista koko näytön tilaa ei pystytä käyttämään. Syötteessä saattaa tuntua hieman viivettä.
+fullscreen_macos_note=Koko näytön tilan käyttäminen macOS:ssä estää valikkorivin ja työpöydän tilojen käytön, ja voi johtaa jäätyilyyn, jos järjestelmään kuuluva valintaikkuna tulee näytölle. On suositeltavaa, että valitset näytön tilaksi "reunaton".
+scale_everything_excluding_overlays=Kaikki paitsi peitetasot
+scale_everything=Kaikki
+scale_gameplay=Pelialue
+scaling_off=Poissa käytöstä
+
+[osu.Game.Resources.Localisation.Leaderboard]
+couldnt_fetch_scores=Tuloksia ei voitu noutaa!
+please_select_a_beatmap=Valitse rytmikartta!
+leaderboards_are_not_available_for_this_ruleset=Tulostaulut eivät ole saatavilla tälle pelimuodolle!
+leaderboards_are_not_available_for_this_beatmap=Tulostaulut eivät ole saatavilla tälle rytmikartalle!
+no_records_yet=Ei vielä ennätyksiä!
+please_sign_in_to_view_online_leaderboards=Kirjaudu sisään nähdäksesi verkon tulostaulut!
+no_team=Et ole tiimissä. Ehkä sinun pitäisi liittyä sellaiseen!
+
+[osu.Game.Resources.Localisation.LoginPanel]
+do_not_disturb=Älä häiritse
+appear_offline=Näy poissaolevana
+signed_in=Kirjautuneena sisään
+sign_out=Kirjaudu ulos
+account=Tili
+remember_username=Muista käyttäjänimi
+stay_signed_in=Pysy kirjautuneena sisään
+register=Rekisteröidy
+code_sent=Sähköpostiisi on lähetetty vahvistuskoodi. Syötä koodi.
+enter_code=Syötä koodi
+
+[osu.Game.Resources.Localisation.LoungeSubScreen]
+room_filter_privacy_setting=Yksityisyys asetukset
+room_filter_in_progress=Näytä käynnissä olevat huoneet
+room_filter_in_progress_description=Voit liittyä moninpelihuoneisiin vaikka ne olisivat käynnissä, ja voit joko katsoa tai odottaa seuraavaa erää.
+room_filter_full_rooms=Näytä täydet huoneet
+room_filter_full_rooms_description=Joissakin huoneissa saattaa olla asetettuna yläraja pelaajamäärälle isännän toimesta.
+playlist_filter_category=Kategoria
+room_filter_state=Tila
+
+[osu.Game.Resources.Localisation.MaintenanceSettings]
+maintenance_section_header=Huolto
+select_directory=Valitse tiedostohakemisto
+migration_in_progress=Siirto käynnissä
+migration_description=Tämä voi kestää muutaman minuutin riippuen sinun levyn/levyjesi nopeudesta.
+prohibited_interact_during_migration=Vältäthän peliin koskemista tämän aikana!
+select_new_location=Ole hyvä, ja valitse uusi sijainti
+target_directory_already_installed_osu=Valitussa tiedostohakemistossa näyttää jo olevan g0v0!-asennus. Käytetäänkö niitä tietoja sen sijaan?
+delete_all_beatmaps=Poista KAIKKI rytmikartat
+delete_all_beatmap_videos=Poista KAIKKI rytmikarttojen videot
+reset_all_offsets=Nollata KAIKKI rytmikartta viiveet
+delete_all_scores=Poista KAIKKI saavutetut tulokset
+delete_all_skins=Poista KAIKKI ulkoasut
+delete_all_collections=Poista KAIKKI kokoelmat
+restore_all_hidden_difficulties=Palauta kaikki piilotetut vaikeustasot
+restore_all_recently_deleted_beatmaps=Palauta kaikki äskettäin poistetut rytmikartat
+delete_all_mod_presets=Poista KAIKKI muunnelmien esiasetukset
+restore_all_recently_deleted_mod_presets=Palauta kaikki äskettäin poistetut muunnelmien esiasetukset
+deleted_all_collections=Poistettiin kaikki kokoelmat!
+no_collections_found_to_delete=Kokoelmia ei löytynyt poistettavaksi!
+deleted_all_mod_presets=Poistettiin kaikki muunnelmien esiasetukset!
+no_mod_presets_found_to_delete=Muunnelmien esiasetuksia ei löytynyt poistettavaksi!
+restored_all_deleted_mod_presets=Palautettiin kaikki äskettäin poistetut muunnelmien esiasetukset!
+no_mod_presets_found_to_restore=Muunnelmien esiasetuksia ei löytynyt palautettavaksi!
+stable_directory_select_header=Valitse stable -asennuksen sijainti
+all_offsets_reset=Kaikki siirtymät on palautettu!
+no_videos_found_to_delete=Ei löytynyt poistettavia videoita!
+
+[osu.Game.Resources.Localisation.Mania.Action]
+key=Avain {0}
+
+[osu.Game.Resources.Localisation.Mania.ManiaEditor]
+note_tool=Nuotti
+hold_note_tool=Pitonuotti
+
+[osu.Game.Resources.Localisation.Mania.ManiaRuleset]
+key_count_description=Vaikuttaa avainten lukumäärään pelikentällä.
+accuracy_description=Vaikuttaa ajoitusten vaatimuksiin nuoteille.
+variant_description=Avaimet
+
+[osu.Game.Resources.Localisation.MenuTip]
+toggle_toolbar_shortcut=Paina {0} missä tahansa pelin sisässä avataksesi työkalupalkin!
+game_settings_shortcut=Paina {0} avataksesi asetukset pelin sisällä!
+dynamic_settings=Kaikki asetukset ovat dynaamisia ja tulevat voimaan reaaliajassa. Kokeile muuttaa ulkoasua katsoessasi automaattista pelaajaa!
+new_features_are_coming_online=Uusia ominaisuuksia tulee jokaisessa päivityksessä. Varmista, että pysyt ajan tasalla!
+ui_scaling_settings=Jos käyttöliittymä tuntuu liian suurelta tai pieneltä, kokeile säätää käyttöliittymän skaalausta asetuksissa!
+screen_scaling_settings=Kokeile muuttaa "Screen Scaling" -tilaa muuttaaksesi pelattavuutta tai käyttöliittymän aluetta, jopa koko näytön tilassa!
+free_osu_direct=Mikä ennen oli "direct" on kaikkien käyttäjien saatavilla, aivan kuten verkkosivuilla. Voit käyttää sitä missä tahansa käyttäen {0}!
+replay_seeking=Uusintojen kelaaminen onnistuu vetämällä ruudun alareunassa olevaa edistymispalkkia tai käyttämällä nuolinäppäimiä vasemmalle ja oikealle!
+try_new_mods=Kokeile oikealle vierittämistä muunnelmien valinnassa löytääksesi useita uusia hauskoja muunnelmia!
+embedded_web_content=Suurin osa verkkosisällöstä (profiilit, sijoitukset, jne.) on saatavilla suoraan pelin sisältä työkalupalkin kuvakkeista!
+beatmap_right_click=Saa lisää tietoja, piilota tai poista rytmikartta napauttamalla sen kuvaketta hiiren oikealla painikkeella kappalevalinnassa!
+discover_playlists=Tutustu soittolistajärjestelmään, jonka avulla käyttäjät voivat luoda omia mukautettuja ja pysyviä tulosluetteloita!
+toggle_advanced_fps_counter=Ota käyttöön edistykselliset ruutu / säie -statistiikat Ctrl+F11 näppäinyhdistelmän avulla!
+replay_pausing=Voit pysäyttää uusinnan painamalla {0}!
+configurable_hotkeys=Lähes kaikki pelin pikanäppäimet ovat vapaasti muutettavissa haluamiksesi. Löydät näppäinmääritykset syöttöasetusten paneelista!
+skin_editor=Voit mukauttaa pelinaikaista HUD-näkymää ulkoasun asettelueditorilla. Avaa se milloin tahansa näppäimellä {0}!
+mod_presets=Voit luoda muunnelmista esiasetuksia, joiden avulla teet suosikkimuunnelmayhdistelmien vaihtamisesta helpompaa!
+mod_customisation_settings=Monissa muunnelmissa on mukautusasetukset, jotka muuttavat radikaalisesti niiden toimivuutta. Napsauta mukauta -painiketta muunnelma valikossa nähdäksesi asetukset!
+random_skin_shortcut=Paina {0} vaihtaaksesi satunnaiseen ulkoasuun! Voit myös käyttää {1} ja {2} selataksesi ulkoasuja.
+toggle_replay_settings_shortcut=Katsoessasi uusintaa, paina Ctrl+H vaihtaaksesi uusinnan asetuksia!
+copy_mods_from_score=Pystyt helposti kopioimaan muunnelmat tulostaulukon tuloksista hiiren oikealla painikkeella!
+autoplay_beatmap_shortcut=Ctrl+Enter kappaleen valinnassa aloittaa rytmikartan automaattisen toiston tilassa!
+multithreading_support=Monisäkeistuki tarkoittaa sitä, että jopa alhaisella ruudunpäivitysnopeudella syöttösi ja arviointisi ovat tarkkoja!
+temporary_delete_operations=Kaikki poistotoiminnot ovat väliaikaisia poistumiseen asti. Palauta vahingossa poistetut sisällöt huoltoasetuksista!
+global_statistics_shortcut=Kurkista konepellin alle suorituskykylaskureihin ja ota yksityiskohtainen suorituskykyloki käyttöön näppäinyhdistelmällä Ctrl-F2!
+peek_hud_when_hidden=Kun pelisi HUD on piiloitettu, voit painaa ja pitää pohjassa Ctrl nähdäksesi sen tilapäisesti!
+drag_and_drop_image_in_skin_editor=Vedä ja pudota mikä tahansa kuva ulkoasu muokkaimeen ladataksesi sen nopeasti!
+right_mouse_absolute_scroll=Pidä pohjassa hiiren oikeaa painiketta rytmikarttakarusellin lähellä vierittääksesi nopeasti suoraan tiettyyn kohtaan!
+shift_click_in_beatmap_overlay=Shift-klikkaamalla rytmikarttapaneelia listanäkymässä voit ladata sen nopeasti tai tarkastella sitä kappalevalinnassa!
+menu_tip_title=vinkki sinulle:
+
+[osu.Game.Resources.Localisation.ModSelectOverlay]
+mod_select_title=Muunnelmavalikko
+mods={0} muunnelmaa
+all_mods=kaikki muunnelmat
+mod_select_description=Muunnelmat tarjoavat erilaisia tapoja nauttia pelistä. Joillakin on vaikutus kilpailullisen pelin pisteytykseen. Toiset ovat vain hauskanpitoa varten.
+mod_customisation=Muunnelmien mukautus
+personal_presets=Henkilökohtaiset esiasetukset
+add_preset=Lisää esiasetus
+use_current_mods=Käytä nykyisiä muunnelmia
+tab_to_search=paina tab hakeaksesi...
+score_multiplier=Pistekerroin
+ranked=Rankattu
+ranked_explanation=Suorituskykypisteitä voidaan myöntää aktiivisille muunnelmille.
+unranked=Ei rankattu
+unranked_explanation=Suorituskykypisteitä ei myönnetä aktiivisten muunnelmien vuoksi.
+customisation_panel_header=Kustomoi
+customisation_panel_disabled_reason=Ei valittua modia, jota voidaan muokata.
+
+[osu.Game.Resources.Localisation.MouseSettings]
+mouse=Hiiri
+not_applicable_full_screen=Ei sovelleta koko näytön tilassa
+high_precision_mouse=Korkeatarkkuushiiri
+high_precision_mouse_tooltip=Yrittää ohittaa käyttöjärjestelmän soveltamia hiiren kiihtyvyysasetuksia. Windowsissa tämä on sama kuin "Raakasyöte", joka oli sen aiempi termi.
+confine_mouse_mode=Rajoita hiiren kohdistin ikkunan sisäpuolelle
+disable_mouse_wheel_volume_adjust=Älä käytä hiiren rullaa äänenvoimakkuuden säätämiseen pelin aikana
+disable_mouse_wheel_volume_adjust_tooltip=Äänenvoimakkuutta voi kuitenkin säätää hiiren rullalla pitämällä "Alt"-näppäintä painettuna
+disable_clicks=Poista klikkaukset käytöstä pelin aikana
+enable_high_precision_for_sensitivity_adjust=Ota korkeatarkkuushiiri käyttöön säätääksesi herkkyyttä
+cursor_sensitivity=Kohdistimen herkkyys
+high_precision_platform_warning=Tässä asetuksessa on tunnettuja ongelmia tällä käyttöjärjestelmällä. Jos vastaan tulee ongelmia, on suositeltavaa säätää herkkyyttä pelin ulkopuolella ja pitää tämä poissa käytöstä toistaiseksi.
+always_confine=Aina
+confine_during_gameplay=Pelin aikana
+never_confine=Ei koskaan
+cursor_sensitivity_for_tablets_elsewhere=Yritätkö muuttaa piirtoalustan herkkyyttä? Etsi sen sijaan kynän herkkyyttä.
+
+[osu.Game.Resources.Localisation.MultiplayerMatchStrings]
+stop_countdown=Pysäytä lähtölaskenta
+countdown_settings=Lähtölaskennan asetukset
+start_match_width_countdown=Aloita ottelu {0} päästä
+required_mods_button_tooltip=Valitse muunnelmat, joilla kaikkien pelaajien tulisi pelata.
+free_mods_button_tooltip=Jokainen pelaaja voi valita haluamansa muunnelmat listalta.
+freestyle_button_tooltip=Jokainen pelaaja voi valita haluamansa vaikeustason, säännöt ja muunnelmat.
+searching_for_opponents=Etsitään vastustajia...
+match_is_ready=Ottelusi on valmis! Liity napauttamalla.
+empty_slot=(tyhjä)
+move_to_slot=Siirrä paikalle
+give_host=Anna isännöintioikeudet
+kick=Poista
+
+[osu.Game.Resources.Localisation.MultiplayerTeamResultsScreen]
+team_wins={0} joukkue voittaa!
+the_teams_are_tied=Tasapeli!
+
+[osu.Game.Resources.Localisation.NamedOverlayComponent]
+beatmap_listing_description=selaa uusia rytmikarttoja
+changelog_description=seuraa uusia päivityksiä kehittäjiltä g0v0!-ekosysteemissä
+dashboard_description=näytä kaverisi ja katsele muita pelaajia
+rankings_description=selvitä, kuka on paras juuri nyt
+news_description=pääse ajan tasalle yhteisötapahtumien kanssa
+wiki_description=tietopohja
+
+[osu.Game.Resources.Localisation.Notifications]
+header_title=ilmoitukset
+header_description=odottelevat sinua
+running_tasks=Aktiiviset tehtävät
+clear_all=Tyhjennä kaikki
+battery_low=Akun varaus on alhainen! Lataa laitteesi estääksesi pelinaikaiset keskeytykset.
+game_volume_too_low=Pelisi äänenvoimakkuus on liian pienellä kuullaksesi mitään! Palauta se napsauttamalla tästä.
+no_autoplay_mod=Automaattinen toisto ei ole saatavilla nykyiselle pelimuodolle!
+audio_playback_issue=g0v0! ei vaikuta pystyvän toistamaan ääntä oikein.\n\nOle hyvä ja yritä vaihtaa äänilaite toimivaksi asetukseksi.
+score_overlay_disabled=Pisteiden peitetaso on tällä hetkellä poissa käytöstä. Voit ottaa sen käyttöön painamalla {0}.
+unsupported_or_dangerous_url_protocol=URL-osoite {0} käyttää protokollaa, jota ei tueta tai on vaarallinen, joten sitä ei avata.
+subsequent_messages_logged=Myöhemmät viestit on tallennettu. Näytä lokitiedostot napsauttamalla.
+tablet_support_disabled_due_to_error=Piirtopöydän tuki otetaan pois käytöstä virheen vuoksi: "{0}"
+encountered_tablet_warning=Kohdattiin piirtopöytään liittyvä varoitus, piirtopöytäsi ei välttämättä toimi oikein. Napsauta tätä nähdäksesi luettelon kaikista tuetuista piirtopöydistä.
+unsupported_link_type=Tämä linkkityyppi ei ole vielä tuettu!
+invited_you_to_the_multiplayer={0} kutsui sinut moninpeliotteluun "{1}"! Liity napsauttamalla.
+missing_beatmap_for_replay=Sinulla ei ole tämän uusinnan rytmikarttaa.
+downloading_beatmap_for_replay=Ladataan puuttuva rytmikartta tälle uusinnalle...
+mismatching_beatmap_for_replay=Paikallinen kopiosi rytmikartasta tätä uusintaa varten näyttää olevan erilainen kuin odotettiin. Voit joutua lataamaan uudelleen tai päivittämään sen.
+game_version_after_update=Käytössäsi on nyt g0v0! {0}.\nNapsauta nähdäksesi, mitä uutta on tarjolla!
+update_ready_to_install=Päivitys on valmis asennettavaksi. Napsauta käynnistääksesi uudelleen!
+not_official_build=Tämä ei ole pelin virallinen versio. Pisteitä ei lähetetä ja muut verkon järjestelmät eivät välttämättä toimi tarkoitetulla tavalla.
+downloading_update=Ladataan päivitystä...
+multiplayer_room_ended=Tämä moninpelihuone on päättynyt. Klikkaa näyttääksesi huoneen tulokset.
+mention=Mainitse
+
+[osu.Game.Resources.Localisation.NowPlaying]
+header_title=nyt soi
+header_description=hallitse soivaa kappaletta
+
+[osu.Game.Resources.Localisation.OnlinePlay]
+supporter_only_duration_notice=Yli kaksi viikkoa kestävän soittolistan tekeminen vaatii aktiivisen tukijamerkin.
+cant_invite_this_user_as=Tälle käyttäjälle ei voi lähettää kutsua, koska sinä olet estänyt hänet tai hän sinut.
+cant_invite_this_user_as1=Tälle käyttäjälle ei voi lähettää kutsua, koska hän on estänyt viestinnän muilta kuin omilta kavereiltaan.
+footer_button_playlist_add=Lisää soittolistaan
+footer_button_freemods=Vapaamodit
+footer_button_freestyle=Vapaatyyli
+playlist_tray_description=Hallinnoi kohteita edellisellä näytöllä
+multiplayer_beatmap_queue=Rytmikarttajono
+playlist_progress=Eteneminen
+playlist_leaderboard=Tulostaulukko
+difficulty=Vaikeustaso
+chat=Keskustelu
+close_playlist=Sulje soittolista
+
+[osu.Game.Resources.Localisation.OnlineSettings]
+online_section_header=Verkossa
+alerts_and_privacy_header=Hälytykset ja Yksityisyys
+notify_on_mentioned=Näytä ilmoitus, kun joku mainitsee nimesi
+notify_on_private_message=Näytä ilmoitus, kun saat yksityisen viestin
+notify_on_friend_presence_change=Näytä ponnahdusikkuna kaverisi vaihtaessa tilaa
+notify_on_friend_presence_change_tooltip=Ilmoitukset näytetään kun kaverisi siirtyvät offline/online -tilaan.
+integrations_header=Integraatiot
+discord_rich_presence=Discord Rich Presence
+content_and_downloads=Ulkoinen sisältö ja lataukset
+external_link_warning=Varoita ulkoisten linkkien avaamisesta
+prefer_no_video=Suosi latauksia ilman videota
+automatically_download_missing_beatmaps=Lataa puuttuvat rytmikartat automaattisesti
+show_explicit_content=Näytä sopimaton sisältö hakutuloksissa
+hide_identifiable_information=Piilota tunnistettavat tiedot
+discord_presence_full=Kaikki
+discord_presence_off=Pois
+hide_country_flags=Piilota maiden liput
+
+[osu.Game.Resources.Localisation.Osu.Action]
+left_button=Vasen painike
+right_button=Oikea painike
+smoke=Savu
+
+[osu.Game.Resources.Localisation.Osu.OsuEditor]
+hit_circle_tool=Osuma ympyrä
+slider_tool=Liukuri
+spinner_tool=Pyöritin
+grid_from_points_tool=Ruudukko
+toggle_grid_snap=Ota käyttöön/poista käytöstä kohdistusruudukko
+
+[osu.Game.Resources.Localisation.Osu.OsuEditorSetupStrings]
+stack_leniency=Päällekkäisyyden Sallivuus
+stack_leniency_description=Pelitilassa g0v0! pinoaa automaattisesti ympyrät, jotka ilmestyvät samaan kohtaan. Tämän arvon kasvattaminen tarkoittaa, että peli pinoaa helpommin myös sellaiset ympyrät, joiden ajallinen etäisyys on suurempi.
+
+[osu.Game.Resources.Localisation.Osu.OsuRuleset]
+circle_size_description=Vaikuttaa ympyröiden ja liukureiden kokoon.
+hit_circle_radius=Ympyrän koko
+approach_rate_description=Vaikuttaa siihen, kuinka aikaisin ympyrät ilmestyvät näytölle suhteessa niiden osuma-aikaan.
+approach_time=Lähestymisnopeus
+accuracy_description=Vaikuttaa osumaympyröiden ajoitusvaatimuksiin sekä siihen, kuinka nopeasti pyörittimiä on pyöritettävä.
+rpm_required_to_clear_spinners=Pyöritysnopeus pyörittimen läpäisyyn
+rpm_required_to_get_full_spinner_bonus=Pyöritysnopeus täyteen pyöritinbonukseen
+
+[osu.Game.Resources.Localisation.PenSettings]
+tablet_external=Piirtoalusta (Ulkoinen)
+pen_sensitivity=Kynän herkkyys
+
+[osu.Game.Resources.Localisation.PlaybackSettings]
+step_backward_frame=Yksi ruutu taaksepäin
+step_forward_frame=Yksi ruutu eteenpäin
+seek_backward_seconds=Hyppää {0} sekuntia taaksepäin
+seek_forward_seconds=Hyppää {0} sekuntia eteenpäin
+
+[osu.Game.Resources.Localisation.PlayerLoader]
+epilepsy_warning_title=Tämä rytmikartta sisältää kohtauksia, joissa on nopeasti vilkkuvia värejä
+epilepsy_warning_content=Ole varovainen, jos kärsit epilepsiasta.
+loved_beatmap_disclaimer_title=Tämä rytmikartta on rakastettu
+loved_beatmap_disclaimer_content=Suorituskykypisteitä ei myönnetä.\nRytmikartan tekijä voi nollata tulostaulut.
+qualified_beatmap_disclaimer_title=Tämä rytmikartta on kelpuutettu
+qualified_beatmap_disclaimer_content=Suorituskykypisteitä ei myönnetä.\nTulostaulut nollataan, kun rytmikartasta tulee rankattu.
+loading_paused=Lataus pysäytetty...
+
+[osu.Game.Resources.Localisation.PopupDialog]
+update_locally_modified_text=Oletko varma, että haluat päivittää tämän rytmikartan?
+update_locally_modified_description=Tämä hylkää kaikki paikalliset muutokset, joita sinulla on rytmikartassa.
+
+[osu.Game.Resources.Localisation.RankingStatisticsStrings]
+average_hit_error_title=Keskimääräinen osumavirhe
+unstable_rate_title=Ajoituksen vaihtelu
+early={0:N2} ms aikaisin
+late={0:N2} ms myöhässä
+not_available=(ei saatavilla)
+classic_scoring_always_used=Klassista pisteytystilaa käytetään aina tätä tilastoa varten.
+
+[osu.Game.Resources.Localisation.ReplayFailIndicator]
+replay_failed=Toisto epäonnistui
+go_to_results=Siirry tuloksiin
+
+[osu.Game.Resources.Localisation.ResultsScreen]
+no_pp_for_unranked_beatmaps=Suorituskykypisteitä ei myönnetä tälle tulokselle, koska rytmikartta ei ole rankattu.
+no_pp_for_unranked_mods=Suorituskykypisteitä ei myönnetä tälle tulokselle ei-rankattujen muunnelmien takia.
+no_pp_for_failed_scores=Suorituskykypisteitä ei myönnetä hylätyistä tuloksista.
+
+[osu.Game.Resources.Localisation.RoomStatusPill]
+ended=Päättynyt
+playing=Meneillään
+open_private=Avoin (Yksityinen)
+open=Avoin
+
+[osu.Game.Resources.Localisation.RulesetSettings]
+rulesets=Pelimuodot
+snaking_in_sliders=Liu'uttimet ilmestyvät kiemurrellen
+snaking_out_sliders=Liu'uttimet katoavat kiemurrellen
+cursor_trail=Kohdistimen pyrstö
+cursor_ripples=Kohdistimen väreilyt
+playfield_border_style=Pelikentän reunan tyyli
+no_borders=Ei reunoja
+corner_borders=Kulmat
+full_borders=Kokonainen
+scrolling_direction=Vierityksen suunta
+scrolling_up=Ylös
+scrolling_down=Alas
+scroll_speed=Vierityksen nopeus
+Timing_based_colouring=Ajoituspohjainen nuottien värjäys
+rate_adjusted_hit_animation=Nopeussäädetyt osuma-animaatiot
+rate_adjusted_hit_animation_tooltip=Osumat lentävät nopeammin tai hitaammin, kun rytmikartan nopeutta säädetään modeilla.
+hit_animations=Osuma-animaatiot
+hit_animations_taiko_tooltip=Kun käytössä, osumat lentävät pitkin näyttöä. Kun ei käytössä, osumat katoavat välittömästi.
+hit_animations_osu_tooltip=Kun käytössä, ympyrät näytttävät animaation kun niihen osutaan. Kun ei käytössä, ne katoavat lähes välittömästi.
+ruleset={0}ms (nopeus {1})
+touch_control_scheme=Kosketussyötteen ohjaustyyli
+mobile_layout=Mobiiliulkoasu
+portrait=Pystykuva
+landscape=Vaakakuva
+landscape_expanded_columns=Vaakakuva (laajennetut sarakkeet)
+touch_overlay=Kosketuskerrostus
+
+[osu.Game.Resources.Localisation.ScreenImportFromStable]
+header=Tuo sisältöä
+description=Jos sinulla on aiemman g0v0!-version asennus, voit halutessasi siirtää olemassa olevan sisältösi. Huomaa, ettei tämä vaikuta aiemman asennuksen tiedostoihin millään tavalla.
+import_button=Tuo sisältöä aiemmasta versiosta
+import_in_progress=Sisällön tuonti jatkuu taustalla. Seuraa sen edistymistä ilmoitusten sivupalkista!
+calculating=lasketaan...
+data_migration_no_extra_space=Tiedonsiirto käyttää "kovia linkkejä". Ylimääräistä levytilaa ei käytetä ja voit poistaa jommankumman datakansion missä tahansa vaiheessa vaikuttamatta toiseen asennukseen.
+learn_about_hard_links=Lue lisää siitä, miten "kovat linkit" toimivat
+lightweight_linking_not_supported=Kevyitä linkityksiä ei vielä tueta käyttöjärjestelmässäsi, joten kaikista tiedostoista luodaan kopio tuonnin aikana.
+second_copy_will_be_made_windows=Toinen kopio kaikista tiedostoista luodaan tuonnin aikana. Välttääksesi tämän, varmista, että g0v0in datakansio on samalla levyllä kuin aiempi g0v0! -asennuksesi (ja, että tiedostojärjestelmä on NTFS-muotoa).
+second_copy_will_be_made_other_platforms=Toinen kopio kaikista tiedostoista luodaan tuonnin aikana. Välttääksesi tämän, varmista, että g0v0in datakansio on samalla levyllä kuin aiempi g0v0! -asennuksesi (ja, että tiedostojärjestelmä tukee kovia linkkejä).
+
+[osu.Game.Resources.Localisation.Settings]
+header_title=asetukset
+header_description=muuta g0v0!n toimintatapaa
+copy_version=Kopioi versio
+
+[osu.Game.Resources.Localisation.SkinComponents.BeatmapAttributeText]
+attribute=Attribuutti
+template=Mallipohja
+template_description=Tukee muuttujia {{Label}} ja {{Value}}, sekä mielivaltaisia attribuutteja, esim. {{StarRating}} (katso attribuuttilistasta, mitkä muuttujat ovat tuettuja).
+max_pp=Maksimi PP
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableComponentStrings]
+sprite_name=Spriten nimi
+font=Kirjasintyyppi
+text_element_text=Teksti
+corner_radius=Kulmien säde
+corner_radius_description=Kuinka pyöristettyjä kulmien tulisi olla.
+show_label=Näytä merkki
+colour=Väri
+text_colour=Tekstin väri
+text_weight=Tekstin painoitus
+use_relative_size=Käytä suhteellista kokoa
+collapse_during_gameplay=Tiivistä pelattaessa
+if_enabled_the_leaderboard_will=Jos käytössä, tulostaulu on pelin aikana tiiviimpi.
+opacity=Läpinäkyvyys
+animation_sequence=Animaation järjestys
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableModDisplay]
+show_extended_information=Näytä lisätiedot
+whether_to_show_extended_information=Näytetäänkö lisätiedot kullekkin muunnelmalle.
+display_direction=Näytä suunta
+expansion_mode=Laajennustila
+how_the_mod_display_expands=Kuinka muunnelma -näyttö laajenee sitä käytettäessä.
+expand_on_hover=Laajenna osoittaessa hiirellä
+always_contracted=Aina laajennettu
+always_expanded=Aina laajennettu
+
+[osu.Game.Resources.Localisation.SkinEditor]
+skin_editor=Ulkoasun muokkaustyökalu
+components=Komponentit
+scene_library=Näkymäkirjasto
+song_select=Kappalevalikko
+gameplay=Peli
+settings=Asetukset ({0})
+currently_editing=Tällä hetkellä muokataan:
+revert_to_default_description=Kaikki tämän näkymän kohteet ja niiden asettelu palautetaan oletuksiksi.
+closest=Lähin
+anchor=Ankkuri
+origin=Alkuperä
+reset_position=Nollaa paikka
+reset_rotation=Nollaa kierto
+reset_scale=Nollaa skaala
+bring_to_front=Tuo eteen
+send_to_back=Vie taakse
+current_working_layer=Tämänhetkinen työkerros
+navigate_to_skinnable_screen=Siirry muokattavissa olevaan näkymään käyttäen näkymäkirjastoa
+return_to_game=Palaa peliin
+skin_mounted_externally=Ulkoasu on asennettu ulkoisesti
+
+[osu.Game.Resources.Localisation.SkinSettings]
+skin_section_header=Ulkoasu
+current_skin=Nykyinen ulkoasu
+skin_name=Ulkoasun nimi
+skin_layout_editor=Ulkoasun muokkain
+gameplay_cursor_size=Kohdistimen koko pelissä
+auto_cursor_size=Säädä kohdistimen kokoa pelissä rytmikartan perusteella
+gameplay_cursor_during_touch=Näytä kohdistin pelissä kosketussyötettä käytettäessä
+beatmap_skins=Rytmikartan ulkoasut
+beatmap_colours=Rytmikartan värit
+beatmap_hitsounds=Rytmikartan iskuäänet
+
+[osu.Game.Resources.Localisation.SoloSpectatorScreen]
+spectator_mode=Katsojatila
+start_watching=Aloita Katsominen
+
+[osu.Game.Resources.Localisation.SongSelect]
+mods=Muunnelmat
+random=Satunnainen
+rewind=Kelaa taaksepäin
+options=Valinnat
+locally_modified=Paikallinen
+locally_modified_tooltip=On muokattu paikallisesti
+status_unknown=Tuntematon
+total_plays=Kokonaispelaukset
+personal_plays=Henkilökohtaiset Pelaukset
+circle_size=Ympyräkoko
+key_count=Avainten Määrä
+approach_rate=Lähestymisnopeus
+accuracy=Tarkkuus
+hit_result_window={0} osumaikkuna
+hp_drain=HP Kuluminen
+hp_drain_description=Vaikuttaa elämäpalkin tyhjenemisnopeuteen ja siihen, kuinka paljon ohilyönnit kuluttavat elämäpalkkia.
+scroll_speed=Vieritysnopeus
+submitted=Lähetetty
+ranked=Rankattu
+details=Tiedot
+ranking=Sijoitukset
+use_these_mods=Käytä näitä muunnelmia
+watch_replay=Katso uusinta
+for_all_difficulties=Kaikille vaikeustasoille
+for_selected_difficulty=Valitulle vaikeustasolle
+update_beatmap_tooltip=Päivitä rytmikartta online -muutoksilla
+mark_as_played=Merkitse pelatuksi
+remove_from_played=Poista pelatuista
+clear_all_local_scores=Tyhjennä kaikki paikalliset tulokset
+restore_all_hidden=Palauta kaikki piilotetut
+stars={0} tähteä
+sort=Järjestä
+group=Ryhmä
+none=Tyhjä
+title=Nimi
+artist=Artisti
+author=Tekijä
+bpm=BPM
+date_submitted=Lähetyspäivä
+date_ranked=Rankkauspäivä
+date_added=Lisäyspäivä
+last_played=Viimeksi Pelattu
+difficulty=Vaikeustaso
+length=Pituus
+favourites=Suosikit
+my_maps=Omat Kartat
+collections=Kokoelmat
+rank_achieved=Saavutettu Arvosana
+ranked_status=Rankkaustila
+source=Lähde
+no_matching_beatmaps=Ei vastaavia rytmikarttoja
+no_matching_beatmaps_description=Rytmikarttoja ei löytynyt antamillasi suodatuskriteereillä!
+mostly_bpm=enimmäkseen {0}
+matches_count={0:#,0} tulos {0:#,0} tulosta
+
+[osu.Game.Resources.Localisation.StorageErrorDialog]
+storage_error=g0v0!-tallennusvirhe
+location_is_not_accessible=Määritetty g0v0!-datasijainti ("{0}") ei ole saatavilla. Jos se on ulkoisella tallennuslaitteella, ole hyvä ja yhdistä laite uudelleen ja yritä uudestaan.
+location_is_empty=Määritetty g0v0!-datasijainti ("{0}") on tyhjä. Jos olet siirtänyt tiedostot, ole hyvä ja sulje g0v0! ja siirrä ne takaisin.
+try_again=Yritä uudelleen
+use_default_location=Käytä oletussijaintia uudelleenkäynnistykseen asti
+reset_to_default_location=Nollaa käyttämään oletussijaintia
+start_fresh=Aloita alusta määritellyssä sijainnissa
+
+[osu.Game.Resources.Localisation.TabletSettings]
+tablet=Piirtopöytä
+no_tablet_detected=Piirtopöytää ei havaittu!
+no_tablet_detected_description=Jos piirtopöytääsi ei havaittu, lue [usein kysytyt kysymykset]({0}) vianmääritysohjeita varten.
+reset_to_full_area=Käytä koko piirtopöydän aluetta
+conform_to_current_game_aspect_ratio=Säädä peli-ikkunan kuvasuhteen mukaan
+x_offset=X-sijainti
+y_offset=Y-sijainti
+rotation=Kulma
+aspect_ratio=Kuvasuhde
+lock_aspect_ratio=Lukitse kuvasuhde
+tip_pressure_for_click=Kärjen paine napautusta varten
+
+[osu.Game.Resources.Localisation.Taiko.Action]
+left_rim=Vasen (reuna)
+left_centre=Vasen (keskus)
+right_centre=Oikea (keskus)
+right_rim=Oikea (reuna)
+
+[osu.Game.Resources.Localisation.Taiko.TaikoEditor]
+hit_tool=Osuma
+drum_roll_tool=Rumpujen pärinä
+swell_tool=Pyöritin
+
+[osu.Game.Resources.Localisation.Toast]
+no_key_bound=näppäintä ei asetettu
+music_playback=Musiikin toisto
+pause_track=Keskeytä kappale
+play_track=Soita kappale
+restart_track=Aloita kappale alusta
+beatmap_saved=Rytmikartta tallennettu
+skin_saved=Ulkoasu tallennettu
+copied_to_clipboard=Kopioitu leikepöydälle
+speed_changed=Nopeudeksi asetettu {0:N2}x
+
+[osu.Game.Resources.Localisation.Toolbar]
+attempting_to_reconnect=Yhteys keskeytyi, yritetään yhdistää uudelleen...
+connecting=Yhdistetään...
+verification_required=Vahvistus vaaditaan
+home_header_title=koti
+home_header_description=palaa päävalikkoon
+play_some_ruleset=laitetaan {0} tulille
+time_running=käynnissä
+
+[osu.Game.Resources.Localisation.TouchSettings]
+touch=Kosketus
+disable_taps_during_gameplay=Poista kosketukset käytöstä pelin aikana
+
+[osu.Game.Resources.Localisation.UserInterface]
+user_interface_section_header=Käyttöliittymä
+cursor_rotation=Kierrä kohdistinta vetäessä
+menu_cursor_size=Kohdistimen koko valikoissa
+show_menu_tips=Valikon vinkit
+parallax=Parallaksi
+hold_to_confirm_activation_time=Pohjassa pidettävien painikkeiden aktivointiaika
+main_menu_header=Päävalikko
+interface_voices=Käyttöliittymän äänet
+osu_music_theme=g0v0!-musiikin teema
+intro_sequence=Alkuanimaatio
+intro_random=Satunnainen
+background_source=Taustan lähde
+seasonal_backgrounds=Kausittaiset taustat
+song_select_header=Kappalevalikko
+right_mouse_scroll=Käytä hiiren oikeaa näppäintä absoluuttiseen vieritykseen
+show_converts=Näytä konversiot
+show_converted_beatmaps=Näytä automaattisesti muunnetut rytmikartat
+stars_minimum=Näytä rytmikartat, joissa on vähintään
+stars_maximum=ja enintään
+random_selection_algorithm=Satunnaisen valinnan menetelmä
+mod_select_hotkey_style=Muunnelmavalikon pikanäppäinten tyyli
+mod_select_text_search_starts_active=Tarkenna haun tekstilaatikko automaattisesti muunnelmavalikossa
+no_limit=rajoittamaton
+beatmap_with_storyboard=Rytmikartta (taustaesityksellä / videolla)
+always_seasonal_backgrounds=Aina
+never_seasonal_backgrounds=Ei koskaan
+sometimes_seasonal_backgrounds=Joskus
+mods_sequential_hotkeys=Peräkkäinen
+mods_classic_hotkeys=Klassinen
+never_repeat_random=Älä toista samoja
+true_random=Aidosti satunnainen
+selected_mods=Valitut Muunnelmat
+hold_for_menu=avaa valikko pitämällä pohjassa
+press_for_menu=avaa valikko painamalla
+device=Laite
+show_hidden=Näytä piilotetut
+currently_online=Paikalla
+user_search=Käyttäjähaku
+
+[osu.Game.Resources.Localisation.Web.Accounts]
+notifications.title=Ilmoitukset
+privacy.friends_only=estä yksityisviestit henkilöiltä jotka eivät ole kaverilistallasi
+privacy.friends_only_info=tämä osio koskee myös lazerin moninpelikutsuja ja kilpailullisten pelien kaksintaistelupyyntöjä
+
+[osu.Game.Resources.Localisation.Web.Artist]
+tracklist.length=pituus
+
+[osu.Game.Resources.Localisation.Web.Authorization]
+require_login=Kirjaudu sisään jatkaaksesi.
+comment.store.disabled=Kommentit ovat poistettu käytöstä
+
+[osu.Game.Resources.Localisation.Web.Bbcode]
+bold=Lihavoitu
+help=Ohje
+image=Kuva
+italic=Kursivoitu
+link=Linkki
+list=Luettelo
+
+[osu.Game.Resources.Localisation.Web.BeatmapDiscussions]
+index.form.beatmapset_status._=Beatmapin tila
+
+[osu.Game.Resources.Localisation.Web.Beatmappacks]
+show.created_by=tehnyt {0}
+
+[osu.Game.Resources.Localisation.Web.Beatmaps]
+hype.required_text=Hurraukset: {0}/{1}
+nominations.required_text=Ehdollepanot: {0}/{1}
+listing.search.prompt=kirjoita hakusanoja...
+listing.search.not-found-quote=... mitään ei löytynyt.
+listing.search.filters.extra=Ekstra
+listing.search.filters.general=Yleinen
+listing.search.filters.genre=Tyylilaji
+listing.search.filters.language=Kieli
+listing.search.filters.mode=Pelimuoto
+listing.search.filters.nsfw=Sopimaton sisältö
+listing.search.filters.played=Pelattu
+listing.search.filters.rank=Saavutettu arvosana
+listing.search.filters.status=Luokat
+listing.search.sorting.title=Nimi
+listing.search.sorting.artist=Artisti
+listing.search.sorting.difficulty=Vaikeustaso
+listing.search.sorting.favourites=Suosikit
+listing.search.sorting.updated=Päivitetty
+listing.search.sorting.ranked=Rankattu
+listing.search.sorting.rating=Luokitus
+listing.search.sorting.plays=Pelikerrat
+listing.search.sorting.relevance=Osuvuus
+listing.search.sorting.nominations=Ehdollepanot
+general.converts=Sisällytä automaattisesti muunnetut rytmikartat
+general.featured_artists=Esitellyt artistit
+general.follows=Tilatut kartoittajat
+general.recommended=Suositeltu vaikeustaso
+general.spotlights=Rytmikartat kohdevaloissa
+mode.any=Kaikki
+status.any=Kaikki
+status.favourites=Suosikit
+status.graveyard=Hautausmaa
+status.leaderboard=Tulostaulukollinen
+status.loved=Rakastettu
+status.mine=Omat kartat
+status.pending=Vireillä
+status.wip=Työn alla
+status.qualified=Kelpuutettu
+status.ranked=Rankattu
+genre.any=Kaikki
+genre.unspecified=Määrittelemätön
+genre.video-game=Videopeli
+genre.anime=Anime
+genre.rock=Rock
+genre.pop=Pop
+genre.other=Muu
+genre.novelty=Epätavallinen
+genre.hip-hop=Hip Hop
+genre.electronic=Elektroninen
+genre.metal=Metalli
+genre.classical=Klassinen
+genre.folk=Kansanmusiikki
+genre.jazz=Jatsi
+language.any=Kaikki
+language.english=englanti
+language.chinese=kiina
+language.french=ranska
+language.german=saksa
+language.italian=italia
+language.japanese=japani
+language.korean=korea
+language.spanish=espanja
+language.swedish=ruotsi
+language.russian=venäjä
+language.polish=puola
+language.instrumental=Instrumentaalinen
+language.other=Muu
+language.unspecified=Määrittelemätön
+nsfw.exclude=Piilota
+nsfw.include=Näytä
+played.any=Kaikki
+played.played=Pelattu
+played.unplayed=Pelaamaton
+extra.video=Videollinen
+extra.storyboard=Sisältää visuaalisen taustaesityksen
+rank.xh=Hopea-SS
+rank.sh=Hopea-S
+panel.playcount={0} Pelikertaa
+panel.favourites={0} Suosikkia
+variant.mania.4k=4K
+variant.mania.7k=7K
+
+[osu.Game.Resources.Localisation.Web.Beatmapsets]
+availability.disabled=Tätä rytmikarttaa ei voi juuri nyt ladata.
+availability.parts-removed=Joitain osia tästä beatmapista on poistettu joko sen tekijän tai kolmannen osapuolen oikeuksien omaavan pyynnöstä.
+availability.more-info=Klikkaa nähdäksesi lisätietoja.
+download.limit_exceeded=Hidasta vähän, pelaa enemmän.
+featured_artist_badge.label=Esitelty artisti
+panel.download.all=lataa
+panel.download.video=lataa videon kanssa
+panel.download.no_video=lataa ilman videota
+nsfw_badge.label=Sopimaton
+show.details.by_artist={0}
+show.details.favourite=lisää tämä rytmikartta suosikkeihin
+show.details.favourite_login=kirjaudu sisään, niin voit lisätä tämän rytmikartan suosikkeihin
+show.details.mapped_by=kartoittanut: {0}
+show.details.unfavourite=poista tämä rytmikartta suosikeista
+show.details.download._=Lataa
+show.details.download.no-video=ilman videota
+show.details.download.video=videon kanssa
+show.info.description=Kuvaus
+show.info.genre=Genre
+show.info.language=Kieli
+show.info.mapper_tags=Kartoittajatunnisteet
+show.info.nominators=Ehdollepanijat
+show.info.points-of-failure=Epäonnistumiskohdat
+show.info.source=Lähde
+show.info.storyboard=Tämä rytmikartta sisältää taustaesityksen
+show.info.success-rate=Läpäisyprosentti
+show.info.user_tags=Käyttäjätunnisteet
+show.info.video=Tämä rytmikartta sisältää videon
+show.scoreboard.country=Maakohtaiset sijoitukset
+show.scoreboard.friend=Kavereiden sijoitukset
+show.scoreboard.global=Maailmanlaajuiset sijoitukset
+show.scoreboard.team=Tiimin Sijoitukset
+show.scoreboard.headers.accuracy=Tarkkuus
+show.scoreboard.headers.combo=Suurin iskuputki
+show.scoreboard.headers.mods=Muunnelmat
+show.scoreboard.headers.player=Pelaaja
+show.scoreboard.headers.rank=Sijoitus
+show.scoreboard.headers.score=Pisteet
+show.scoreboard.headers.score_total=Kokonaispisteet
+show.scoreboard.headers.time=Aika
+show.scoreboard.no_scores.country=Kartasta ei vielä löydy maansisäisiä tuloksia!
+show.scoreboard.no_scores.friend=Kukaan kavereistasi ei vielä ole saanut tulosta tässä kartassa!
+show.scoreboard.no_scores.global=Tuloksia ei ole. Voisit hankkia niitä.
+show.scoreboard.no_scores.team=Tiimistäsi kukaan ei ole vielä asettanut tulosta tähän karttaan!
+show.stats.cs=Ympyräkoko
+show.stats.cs-mania=Näppäinten määrä
+show.stats.drain=Terveyden kuluvuus
+show.stats.accuracy=Tarkkuus
+show.stats.ar=Lähestymisnopeus
+show.stats.stars=Tähtiluokitus
+show.stats.total_length=Pituus
+show.stats.bpm=BPM
+show.stats.count_circles=Ympyröiden määrä
+show.stats.count_sliders=Slidereiden määrä
+show.stats.offset=Vastapaino verkossa: {0}
+show.stats.user-rating=Käyttäjien arvio
+show.stats.rating-spread=Arvioiden jakauma
+show.stats.nominations=Ehdollepanot
+show.stats.playcount=Pelikertojen määrä
+show.stats.favourites=Suosikit
+show.stats.no_favourites=Ei vielä suosikkeja
+show.status.ranked=Rankattu
+show.status.approved=Hyväksytty
+show.status.loved=Rakastettu
+show.status.qualified=Kelpuutettu
+show.status.wip=Työn alla
+show.status.pending=Vireillä
+show.status.graveyard=Hautausmaa
+spotlight_badge.label=Kohdevalo
+
+[osu.Game.Resources.Localisation.Web.Chat]
+talking_in=keskustellaan kanavalla {0}
+talking_with=keskustelu {0}{1} kanssa
+title_compact=viestit
+channels.list.title.announce=Tiedotukset
+channels.list.title.pm=Yksityisviestit
+channels.list.title.public=Kanavat
+channels.list.title.team=Tiimi
+input.placeholder=kirjoita viesti...
+
+[osu.Game.Resources.Localisation.Web.Comments]
+deleted=poistettu
+deleted_count={0} poistettu kommentti|{0} poistettua kommenttia
+pinned=kiinnitetty
+empty=Ei vielä kommentteja.
+load_replies=lataa vastauksia
+replies_count={0} vastaus|{0} vastausta
+title=Kommentit
+guest_button.new=Kirjaudu sisään kommentoidaksesi
+guest_button.reply=Kirjaudu sisään vastataksesi
+placeholder.new=Kirjoita kommenttisi tähän
+placeholder.reply=Kirjoita vastauksesi tähän
+
+[osu.Game.Resources.Localisation.Web.Common]
+saved=Tallennettu
+array_and.words_connector=,\u0020
+array_and.two_words_connector=\u0020ja\u0020
+array_and.last_word_connector=, ja\u0020
+buttons.back_to_previous=Takaisin
+buttons.back_to_top=Takaisin ylös
+buttons.cancel=Peruuta
+buttons.clear=Tyhjennä
+buttons.delete=Poista
+buttons.edit=Muokkaa
+buttons.post=Lähetä
+buttons.reply=Vastaa
+buttons.see_more=katso lisää
+buttons.show_deleted=Näytä poistetut
+buttons.show_more=näytä lisää
+count.hours={0} tunti|{0} tuntia
+count.minutes={0} minuutti|{0} minuuttia
+device.keyboard=Näppäimistö
+device.mouse=Hiiri
+device.tablet=Piirtopöytä
+device.touch=Kosketusnäyttö
+input.search=hae...
+pagination.previous=edellinen
+pagination.next=seuraava
+time.days_ago=eilen |{0} päivää sitten
+time.now=nyt
+
+[osu.Game.Resources.Localisation.Web.Errors]
+unknown=Tuntematon virhe.
+
+[osu.Game.Resources.Localisation.Web.Events]
+empty=Tämä käyttäjä ei ole tehnyt mitään merkittävää hiljattain!
+
+[osu.Game.Resources.Localisation.Web.Follows]
+mapping.followers=kartoittajatilaajat
+
+[osu.Game.Resources.Localisation.Web.Forum]
+subforums=Alafoorumit
+
+[osu.Game.Resources.Localisation.Web.Friends]
+title_compact=kaverit
+buttons.add=lisää kaveri
+buttons.disabled=kaverit
+buttons.remove=poista kaveri
+
+[osu.Game.Resources.Localisation.Web.Home]
+search.placeholder=kirjoita hakeaksesi
+user.beatmaps.new=Uudet rankatut rytmikartat
+user.beatmaps.popular=Suositut Beatmapit
+
+[osu.Game.Resources.Localisation.Web.Layout]
+header.beatmapsets.show=tiedot
+header.changelog.index=listaus
+header.help.index=indeksi
+header.users.modding=modaus
+header.users.show=tiedot
+popup_login.login.forgot=Olen unohtanut kirjatutumistietoni
+
+[osu.Game.Resources.Localisation.Web.LegacyApiKey]
+new=Uusi perinnerajapinnan avain
+
+[osu.Game.Resources.Localisation.Web.LegacyIrcKey]
+new=Uusi IRC{0} perinnesalasana
+
+[osu.Game.Resources.Localisation.Web.Matches]
+match.score.stats.combo=Iskuputki
+match.team_types.head_to_head=Kaikki vastakkain
+match.team_types.team_versus=Tiimi VS
+
+[osu.Game.Resources.Localisation.Web.ModelValidation]
+invalid=Virheellinen {0} määritelty.
+user.attributes.user_email=Sähköpostiosoite
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Fulfillments]
+supporter_tag.insufficient_paid=Lahjoitus on pienempi kuin g0v0!tukijatagin saamiseen tarvittava määrä ({0} > {1})
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Store.Product]
+insufficient_stock=Tätä tuotetta ei ole tarpeeksi jäljellä!
+must_separate=Tämä tuote on ostettava erillään muista tuotteista
+not_available=Tämä tuote ei ole saatavilla.
+too_many=Voit tilata vain {0} kappaletta tätä tuotetta tilausta kohden.
+
+[osu.Game.Resources.Localisation.Web.News]
+index.title.info=Etusivu
+
+[osu.Game.Resources.Localisation.Web.Notifications]
+delete=Poista {0}
+loading=Ladataan lukemattomia ilmoituksia...
+item.channel.channel._=Uusi viesti
+
+[osu.Game.Resources.Localisation.Web.Oauth]
+cancel=Peruuta
+
+[osu.Game.Resources.Localisation.Web.PageTitle]
+main.beatmapsets_controller.index=rytmikarttojen listaus
+main.beatmapsets_controller.show=rytmikartan tiedot
+main.changelog_controller._=muutosloki
+main.home_controller.index=yleiskatsaus
+main.news_controller._=uutiset
+main.ranking_controller._=tilastot
+main.users_controller._=pelaajan tiedot
+main.wiki_controller._=wiki
+
+[osu.Game.Resources.Localisation.Web.Paypal.Errors]
+instrument_declined=Paypal hylkäsi valitun maksutavan.
+invalid_resource_id=Maksutietoja ei löytynyt.
+invalid_token=Maksun suorittamisessa tapahtui virhe.
+old_format=Maksulinkki on vanhentunut, yritä uudelleen.
+resource_not_found=Maksutietoja ei löytynyt.
+unknown=Maksu hylättiin, mutta emme ole varmoja miksi.
+
+[osu.Game.Resources.Localisation.Web.Rankings]
+filter.title=Näytä
+kudosu.total=Ansaittu
+kudosu.available=Saatavilla
+kudosu.used=Käytetty
+matchmaking.plays=Pelikerrat
+matchmaking.rating=Luokitus
+matchmaking.wins=Voitot
+type.country=maat
+type.kudosu=kudosu
+type.playlists=soittolistat
+spotlight.end_date=Päättymispäivä
+spotlight.map_count=Karttojen määrä
+spotlight.participants=Osallistujat
+spotlight.start_date=Aloituspäivä
+stat.accuracy=Tarkkuus
+stat.active_users=Aktiiviset käyttäjät
+stat.play_count=Pelikerrat
+stat.performance=Suorituskyky
+stat.total_score=Kokonaispisteet
+stat.ranked_score=Rankatut pisteet
+stat.average_score=Keskim. pisteet
+stat.average_performance=Keskim. suorituskyky
+
+[osu.Game.Resources.Localisation.Web.Report]
+comment.button=Ilmianna
+comment.title=Ilmiannetaanko käyttäjän {0} kommentti?
+user.button=Ilmianna
+user.title=Ilmiannetaanko {0}?
+
+[osu.Game.Resources.Localisation.Web.Scores]
+show.player.by=Pelaaja
+status.non_best=Vain parhaat henkilökohtaiset tulokset myöntävät pp{0}ä
+status.no_pp=pp{0}ä ei myönnetä tälle suoritukselle
+status.processing=Pisteitä lasketaan ja ne näytetään pian
+
+[osu.Game.Resources.Localisation.Web.Sort]
+_=Lajitteluperuste
+all=Kaikki
+friends=Kaverit
+last_visit=Viime aikoina aktiivinen
+new=Viimeisin
+old=Vanha
+rank=Sijoitus
+top=Paras
+username=Käyttäjänimi
+
+[osu.Game.Resources.Localisation.Web.UserVerification]
+box.info.check_spam=Tarkista roskapostikansio jos et löydä lähetettyä sähköpostia.
+box.info.recover_link=sähköpostiosoitteen palauttaminen tästä
+box.info.reissue_link=pyytää toisen koodin
+box.info.logout_link=kirjautua ulos
+box_totp.heading=Anna koodi todennussovelluksesta.
+
+[osu.Game.Resources.Localisation.Web.Users]
+blocks.button.block=Estä
+blocks.button.unblock=poista esto
+card.send_message=Lähetä viesti
+login.button=Kirjaudu
+login.password=Salasana
+login.username=Käyttäjänimi
+report.button_text=raportoi
+report.comments=Lisä-kommentit
+report.placeholder=Anna kaikki tieto joka voisi olla kätevää.
+report.reason=Syy
+report.thanks=Kiitos raportistasi!
+report.actions.send=Lähetä raportti
+report.options.cheating=Huijaaminen
+report.options.inappropriate_chat=Sopimaton chat-käyttäytyminen
+report.options.insults=Loukkaa minua / muita
+report.options.multiple_accounts=Käyttää useita tilejä
+report.options.nonsense=Hölynpölyä
+report.options.other=Muu (kirjoita alle)
+report.options.spam=Spämmii
+report.options.unwanted_content=Sopimattoman sisällön jakaminen
+show.first_members=Täällä alusta alkaen
+show.lastvisit_online=Tällä hetkellä paikalla
+show.previous_usernames=tunnettiin aiemmin nimellä
+show.cover.to_0=Piilota kansikuva
+show.cover.to_1=Näytä kansikuva
+show.daily_challenge.daily_streak_best=Paras Päivittäinen Putki
+show.daily_challenge.daily_streak_current=Nykyinen Päivittäinen Putki
+show.daily_challenge.playcount=Osallistumiset Yhteensä
+show.daily_challenge.title=Päivittäinen\\nHaaste
+show.daily_challenge.top_10p_placements=Top 10% -Sijoitukset
+show.daily_challenge.top_50p_placements=Top 50% -Sijoitukset
+show.daily_challenge.weekly_streak_best=Paras Viikoittainen Putki
+show.daily_challenge.weekly_streak_current=Nykyinen Viikoittainen Putki
+show.edit.default_playmode.is_default_tooltip=oletuspelimuoto
+show.extra.unranked=Ei viimeaikaisia pelauksia
+show.extra.beatmaps.title=Rytmikartat
+show.extra.beatmaps.favourite.title=Suosikit
+show.extra.beatmaps.graveyard.title=Haudatut rytmikartat
+show.extra.beatmaps.guest.title=Vierasyhteisön rytmikartat
+show.extra.beatmaps.loved.title=Rakastetut rytmikartat
+show.extra.beatmaps.nominated.title=Ehdollepannut rankatut rytmikartat
+show.extra.beatmaps.pending.title=Vireillä olevat rytmikartat
+show.extra.beatmaps.ranked.title=Rankatut rytmikartat
+show.extra.historical.title=Historialliset
+show.extra.historical.monthly_playcounts.title=Pelaushistoria
+show.extra.historical.monthly_playcounts.count_label=Pelikerrat
+show.extra.historical.most_played.count=pelikertoja:\u0020
+show.extra.historical.most_played.title=Pelatuimmat rytmikartat
+show.extra.historical.recent_plays.title=Viimeaikaiset pelaukset (24t)
+show.extra.historical.replays_watched_counts.title=Uusintojen katsomishistoria
+show.extra.historical.replays_watched_counts.count_label=Uusintoja katsottu
+show.extra.kudosu.title=Kudosu!
+show.extra.kudosu.total=Ansaittu Kudosu
+show.extra.kudosu.entry.empty=Tämä käyttäjä ei ole saanut yhtään kudosua!
+show.extra.me.title=minä!
+show.extra.medals.title=Mitalit
+show.extra.recent_activity.title=Viimeisimmät
+show.extra.top_ranks.not_ranked=Vain rankatut rytmikartat myöntävät pp{0}ä
+show.extra.top_ranks.pp_weight=painotettu {0}
+show.extra.top_ranks.title=Suoritukset
+show.extra.top_ranks.best.title=Paras suorituskyky
+show.extra.top_ranks.first.title=Kärkisijat
+show.extra.top_ranks.pinned.title=Kiinnitetyt tulokset
+show.matchmaking.title=Kilpailullinen
+show.rank.country_simple=Maakohtainen sijoitus
+show.rank.global_simple=Maailmanlaajuinen sijoitus
+show.rank.highest=Korkein sija {0} oli {1}
+show.score_processing.title=Uutta tähtiluokitus / PP algoritmia {0}.
+show.score_processing.title_link=otetaan käyttöön
+show.score_processing.message=Viimeisimmät tulokset eivät välttämättä näy heti käyttäjäprofiileissa.
+show.season_stats.division_top_percentage=Top {0}
+show.season_stats.label=Kohdevaloissa
+show.season_stats.total_score=Yhteispisteet
+show.solo.title=Yksinpeli
+show.stats.hit_accuracy=Iskutarkkuus
+show.stats.hits_per_play=Osumia pelausta kohden
+show.stats.level=Taso {0}
+show.stats.level_progress=edistyminen seuraavalle tasolle
+show.stats.maximum_combo=Suurin iskuputki
+show.stats.medals=Mitalit
+show.stats.play_count=Pelikertoja
+show.stats.play_time=Peliaikaa yhteensä
+show.stats.ranked_score=Tilastoidut pisteet
+show.stats.replays_watched_by_others=Muiden katsomat uusinnat
+show.stats.total_hits=Osumia yhteensä
+show.stats.total_score=Pisteitä yhteensä
+status.all=Kaikki
+status.online=Paikalla
+status.offline=Ei paikalla
+view_mode.brick=Tiilinäkymä
+view_mode.card=Korttinäkymä
+view_mode.list=Luettelonäkymä
+
+[osu.Game.Resources.Localisation.Web.Wiki]
+show.fallback_translation=Pyydettyä sivua ei ole vielä käännetty valitulle kielelle ({0}). Näytetään englanninkielinen versio.
+show.incomplete_or_outdated=Tämän sivun sisältö on puutteellinen tai vanhentunut. Jos pystyt auttamaan, harkitse artikkelin päivitystä!
+show.needs_cleanup_or_rewrite=Tämä sivu ei vastaa laadultaan g0v0!-wikin vaatimuksia ja on selkeytettävä tai uudelleenkirjoitettava. Jos sinulla on mahdollisuus auttaa, harkitse artikkelin päivittämistä!
+show.stub=Tämä artikkeli on puutteellinen ja odottaa, että joku laajentaa sitä.
+show.toc=Sisältö
+show.edit.link=Näytä GitHubissa
+show.translation.outdated=Tämä sivu sisältää vanhentuneen käännöksen alkuperäisestä sisällöstä. Tarkista {0} tarkimman tiedon saamiseksi (ja harkitse käännöksen päivittämistä, jos voit auttaa)!
+show.translation.default=englanninkielinen versio
+
+[osu.Game.Resources.Localisation.WindowsAssociationManager]
+osu_beatmap=g0v0!-rytmikartta
+osu_replay=g0v0!-uusinta
+osu_skin=g0v0!-ulkoasu
+osu_protocol=g0v0!
+osu_multiplayer=g0v0!-moninpeli

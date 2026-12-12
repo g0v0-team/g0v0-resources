@@ -1,0 +1,897 @@
+# fa-IR. Keys must exist in en.lang; the English text lives in the code.
+
+[osu.Game.Resources.Localisation.AccountCreation]
+new_player_registration=ثبت نام بازیکن جدید
+lets_get_you_started=بیاید شروع کنیم
+lets_create_an_account=بیاید یک حساب جدید بسازیم!
+multi_account_warning_help=کمک! نمی توانم به حسابم دسترسی پیدا کنم!
+multi_account_warning_accept=متوجه هستم. این حساب مال من نیست.
+username_description=این حضور عمومی شماست. از بدگویی و ناسزا و جعل هویت بپرهیزید و اطلاعات شخصی را فاش نکنید!
+email_description_1=برای اعلانات، تایید هویت حساب و در صورت فراموشی رمز حساب برای کمک به بازیابی استفاده میشود. هیچ هرزنامه ای ارسال نخواهد شد. هیچوقت.
+email_description_2=مطمئن باشید که درست است!
+
+[osu.Game.Resources.Localisation.AudioSettings]
+audio_section_header=صدا
+audio_devices_header=دستگاه ها
+volume_header=درجه صدا
+output_device=دستگاه خروجی
+positional_hitsound_audio_level=جداسازی استریو Hitsound
+master_volume=استاد
+master_volume_inactive=استاد (پنجره غیر فعال)
+effect_volume=اثر
+music_volume=موسیقی
+offset_header=تنظیم افست
+audio_offset=افست صوتی
+offset_wizard=افست جادوگر
+
+[osu.Game.Resources.Localisation.BeatmapOffsetControl]
+beatmap_offset=آفست بیت مپ
+previous_play=بازی قبلی:
+previous_play_too_short_to_use_for_calibration=بازی قبلی خیلی کوتاه بود تا در کالیبره کردن استفاده شود
+calibrate_using_last_play=کالیبره کردن توسط آخرین بازی
+hit_objects_appear_later=(اشیا دیرتر آشکار می شوند)
+hit_objects_appear_earlier=(اشیا زودتر آشکار می شوند)
+
+[osu.Game.Resources.Localisation.BeatmapOverlayStrings]
+understood=متوجه ام
+
+[osu.Game.Resources.Localisation.BindingSettings]
+shortcut_and_gameplay_bindings=میانبر و اتصالات گیم پلی
+configure=پیکربندی کنید
+change_bindings_button=کلیدهای میانبر جهانی و اتصالات گیم پلی را تغییر دهید
+
+[osu.Game.Resources.Localisation.ButtonSystem]
+solo=تکی
+multi=چندتایی
+playlists=لیست های پخش
+play=بازی
+edit=ویرایش
+browse=مرور کردن
+settings=تنظیمات
+back=برگشت
+exit=خروج
+
+[osu.Game.Resources.Localisation.Chat]
+header_title=چت
+header_description=به گفت و گوی زنده بپیوندید
+mention_user=اشاره
+
+[osu.Game.Resources.Localisation.Common]
+back=بازگشت
+next=بعدی
+finish=پایان
+enabled=فعال
+disabled=غیرفعال
+default=پیش فرض
+export=صادر
+width=عرض
+height=ارتفاع
+downloading=درحال دانلود...
+importing=وارد کردن...
+deselect_all=برداشتن انتخاب همه
+select_all=انتخاب همه
+beatmaps=بیت مپ ها
+scores=امتیاز ها
+skins=پوسته ها
+collections=مجموعه ها
+mod_presets=ماد های از پیش تایین شده
+name=نام
+description=توضیحات
+menu_bar_file=فایل
+menu_bar_edit=ویرایش
+menu_bar_view=نمایش
+undo=بازگرد
+redo=انجام مجدد
+cut=برش
+copy=کپی
+paste=جای‌گذاری
+clone=شبیه سازی
+exit=خروج
+caps_lock_is_active=کپس لاک شما روشن است
+revert_to_default=بازگشت به پیشفرض
+general=عمومی
+
+[osu.Game.Resources.Localisation.ContextMenu]
+view_profile=نمایش پروفایل
+view_beatmap=مشاهده beatmap
+invite_player=دعوت به بازی
+spectate_player=تماشا کردن
+
+[osu.Game.Resources.Localisation.DebugSettings]
+import_files=وارد کردن فایل ها
+
+[osu.Game.Resources.Localisation.Editor]
+beatmap_editor=ادیتور بیت مپ
+waveform_opacity=کدورت شکل موج
+show_hit_markers=نمایش نشانگر های ضربه
+auto_seek_on_placement=پیمایش خودکار پس از قرار دادن آبجکت
+timing=زمان بندی
+set_preview_point_to_current=نقطه پیشنمایش را همینجا قرار بده
+export_for_editing=برای ادیتین (.olz)
+export_for_compatibility=برای سازگاری (.osz)
+create_new_difficulty=ساخت درجه سختی جدید
+change_difficulty=تغییر درجه سختی
+delete_difficulty=حذف درجه سختی
+setup_screen=راه اندازی
+compose_screen=تولید
+design_screen=طراحی
+timing_screen=زمان بندی
+verify_screen=تایید
+playback_speed=سرعت پخش
+test_beatmap=تست!
+rotation_unsnapped={0:0} درجه
+rotation_snapped={0:0} درجه (چسبیده)
+must_be_in_editor_to_handle_links=باید توی حالت ادیتور باشید تا لینک ها را تنظیم بکنید
+failed_to_parse_edtior_link=لینک ادیتور با موفقیت تجزیه نشد
+
+[osu.Game.Resources.Localisation.EditorDialogs]
+new_difficulty_dialog_header=تمایل دارید یک سختی خالی را چاپ کنید؟
+create_new=بله! بیا از نو شروع کنیم!
+create_copy=نه، یک کپی دقیق از همین درجه سختی ساخته شود
+keep_editing=من نظرم عوض شد. میخواهم به ویرایش همین درجه سختی ادامه دهم
+save_dialog_header=آیا میخواستید که تغییرات خود را ذخیره کنید؟
+save=شاهکار من را ذخیره کن!
+forget_all_changes=تمام تغییرات را از یاد ببر
+continue_editing=اشتباه شد! ادامه به ویرایش\u0020
+
+[osu.Game.Resources.Localisation.EditorSetup]
+beatmap_setup=تنظیمات بیت مپ
+beatmap_setup_description=تنظیمات اصلی بیت مپ خود را تغییر دهید
+colours_header=رنگ ها\u0020
+hit_circle_slider_combos=روی ترکیب دایره/اسلایدر کلیک کنید
+design_header=طرح
+enable_countdown=شمارش معکوس را فعال کنید
+countdown_description=اگر فعال باشد، یک شمارش معکوس "آماده اید؟ 3، 2، 1، برو!" در ابتدای بیت مپ با فرض اینکه زمان کافی برای انجام این کار وجود دارد، درج خواهد شد.
+countdown_speed=سرعت شمارش معکوس
+countdown_offset_description=اگر صدای شمارش معکوس هماهنگ نیست، می توانید از این گزینه استفاده کنید تا بیک یا چند بیت زودتر ظاهر شود.
+countdown_offset=تاخیر در شمارش معکوس
+widescreen_support=پشتیبانی از صفحه عریض
+widescreen_support_description=به استوری‌بردها اجازه می‌دهد از فضای تمام صفحه استفاده کنند، به‌جای محدود شدن به ناحیه 4:3.
+epilepsy_warning=هشدار در مورد تشنج حساس به نور
+epilepsy_warning_description=اگر استوری برد یا فیلم شما دارای صحنه هایی با رنگ های سریع چشمک زن باشد، توصیه می شود.
+letterbox_during_breaks=صندوق پست در زمان استراحت
+letterbox_during_breaks_description=جعبه نامه افقی را اضافه می کند تا در زمان استراحت ظاهری سینمایی ایجاد کند.
+samples_match_playback_rate=نمونه ها با سرعت پخش مطابقت دارند
+samples_match_playback_rate_description=فعال کردن این ویژگی باعث افزایش یا کاهش تمام نمونه‌ها در زمانی که حالت تغییر نرخ فعال است، می‌شود.
+circle_size_description=اندازه تمام اشیاء ضربه پذیر
+drain_rate_description=میزان از دست دادن سلامت تاثیر پذیر در طول زمان قابل بازی
+approach_rate_description=سرعت ظاهر شدن اشیا به بازیکن
+overall_difficulty_description=سختی پنجره های ضربه پذیر و پیچیدگی اشیاء خاص (مانند اسپینرها)
+tick_rate=نرخ تیک
+tick_rate_description=مشخص میکند که چه تعداد «تیک» در هیت آبجکت های طولانی تولید شود. تیک ریت 1 روی هر بیت تیک می سازد. تیک ریت 2 دوبار در هر بیت تیک می سازد و ...
+base_velocity=سرعت پایه
+base_velocity_description=سرعت پایه بیتمپ. تاثیر گذار روی سرعت اسلایدر ها و سرعت پیمایش در بعضی از رولست ها.
+metadata_header=ابرداده
+romanised_artist=هنرمندی که با حروف رومی نوشته شده است
+romanised_title=نام رومی
+creator=سازنده
+difficulty_name=نام درجه سختی
+resources_header=منابع
+audio_track=تراک صوتی
+click_to_select_track=برای انتخاب آهنگ کلیک کنید
+click_to_select_background=برای انتخاب تصویر پس زمینه کلیک کنید
+ruleset=مجموعه قوانین ({0})
+combo_colour_prefix=ترکیبی
+artist=هنرمند
+title=عنوان
+difficulty_header=درجه سختی
+drag_to_set_background=عکس را به اینجا بکشید تا بعنوان پس زمینه ی بیتمپ استفاده شود!
+
+[osu.Game.Resources.Localisation.FirstRunSetupBeatmapScreen]
+header=دریافت بیت مپ ها
+description="بیت مپ" ها نامی است که ما به مرحله های بازی می دهیم. g0v0! با هیچ بیت مپ از قبل بارگزاری عرضه نمی شود. این مرحله به شما کمک می کند تا مجموعه بیت مپ های خود را شروع کنید.
+bundled_description=برای این که شما را آماده کنیم، یک سری از بیت مپ های پیشنهادی برایتان داریم.
+bundled_button=دریافت بیتمپ های پیشنهادی
+obtain_more_beatmaps=شما همچنین می توانید بیت مپ های بیشتری را از دکمه "browse" در منوی اصلی دریافت کنید.
+currently_loaded_beatmaps=شما هم اکنون {0} بیت مپ (های) لود شده دارید!
+
+[osu.Game.Resources.Localisation.FirstRunSetupOverlay]
+get_started=شروع کردن
+click_to_resume_first_run_setup_at_any_point=برای ادامه راه اندازی اولیه در هر نقطه ای کلیک کنید
+first_run_setup_title=راه اندازی اولیه
+first_run_setup_description=g0v0! را به میل خود راه اندازی کنید
+welcome_title=خوش آمدید
+welcome_description=به راه اندازی اولیه ی g0v0! خوش آمدید!\n\ng0v0! یک بازی بسیار قابل پیکربندی است و گاهی اوقات رفتن مستقیم به سمت تنظیمات، می تواند گمراه کننده باشد. این راهنما به شما در گرفتن تصمیمات مهم کمک می کند تا مطمئن شوید بهترین تجربه اولیه را خواهید داشت!
+ui_scale_description=اندازه ی رابط کاربری g0v0! می تواند به میل شما تنظیم شود.
+behaviour=عملکرد
+behaviour_description=بعضی از پیشفرض های عملکرد بازی، با دید بهبود تجربه بازی و عوض و قابل دسترسی تر ساختن بازی برای همه، نو شده اند.\n\nما به شما پیشنهاد می کنیم تا پیشفرض های جدید را امتحان کنید، اما اگر میخواهید که تجربه نسخه های کلاسیک g0v0! را داشته باشید، می توانید به راحتی بعضی از پیشفرض های معقول را در پایین اعمال کنید.
+new_defaults=پیشفرض جدید
+classic_defaults=پیشفرض کلاسیک
+
+[osu.Game.Resources.Localisation.GameplayMenuOverlay]
+continue=ادامه دادن
+retry=تلاش دوباره
+quit=خروج
+failed_header=شکست
+paused_header=مکث
+retry_count=تعداد تلاش ها:
+song_progress=پیشرفت آهنگ:
+
+[osu.Game.Resources.Localisation.GameplaySettings]
+gameplay_section_header=گیم پلی
+beatmap_header=بیت مپ
+audio=صدا
+h_u_d=HUD
+input=ورودی
+background=پس زمینه
+dim=تیره کردن پس زمینه
+blur=تاری پس زمینه
+lighten_during_breaks=روشنایی محل بازی در طول وقفه ها
+hud_visibility_mode=حالت دید پوشش HUD
+show_health_display_when_cant_fail=نمایش سلامت صفحه نمایش حتی زمانی که شما نمی توانید شکست بخورید
+show_replay_settings_overlay=نشان دادن تنظیمات ریپلی
+fade_playfield_when_health_low=هنگامی که سلامتی کم است، میدان بازی را به رنگ قرمز می اندازد
+key_overlay=همیشه پوشش کلیدی را نشان می دهد
+gameplay_leaderboard=نشان دادن همیشگی تابلوی امتیازات
+always_play_first_combo_break=همیشه صدای شکستن دسته کوچک موسیقی را بازی کنید
+score_display_mode=حالت نمایش نمره
+disable_win_key=دکمه ویندوز را در طول گیم پلی غیرفعال کنید
+mods_header=مود
+increase_first_object_visibility=افزایش دید از شی اول هنگامی که حالت های اختلال بصری فعال می شوند
+hide_during_gameplay=پنهان کردن در حین بازی
+always_show_hud=همیشه
+never_show_hud=هرگز
+standardised_score_display=استاندارد شده
+classic_score_display=کلاسیک
+
+[osu.Game.Resources.Localisation.GeneralSettings]
+language_header=زبان
+language_dropdown=زبان
+prefer_original=ابرداده را در زبان اصلی ترجیح دهید
+prefer_24_hour_time_display=ترجیح دادن نمایش 24 ساعتی
+update_header=به روز رسانی
+release_stream=جریان آزاد
+check_update=بررسی برای بروزرسانی
+open_osu_folder=باز کردن فولتر g0v0!
+export_logs=صادر لاگ ها
+change_folder_location=تغییر مکان پوشه...
+run_setup_wizard=اجرای راهنمای نصب
+running_latest_release=شما در حال اجرای آخرین نگارش هستید ({0})
+
+[osu.Game.Resources.Localisation.GlobalActionKeyBinding]
+toggle_chat=پوشش چت را تغییر دهید
+toggle_social=پوشش اجتماعی را تغییر دهید
+reset_input_settings=تنظیم مجدد تنظیمات ورودی
+toggle_toolbar=تغییر وضعیت نوار ابزار
+toggle_settings=تنظیمات را تغییر دهید
+toggle_beatmap_listing=فهرست بیت مپ را تغییر دهید
+increase_volume=افزایش میزان صدا
+decrease_volume=کاهش میزان صدا
+toggle_mute=تغییر وضعیت بیصدا
+skip_cutscene=پرش کاتسین
+quick_retry=دوباره امتحان کنید (نگه دارید)
+take_screenshot=عکس بگیرید
+toggle_gameplay_mouse_buttons=دکمه های ماوس گیم پلی را تغییر دهید
+back=برگشت
+increase_scroll_speed=افزایش سرعت پیمایش
+decrease_scroll_speed=کاهش سرعت پیمایش
+select=انتخاب
+quick_exit=خروج سریع (نگه داشتن)
+music_next=آهنگ بعدی
+music_prev=آهنگ قبلی
+music_play=بازی / مکث
+toggle_now_playing=تغییر در حال حاضر بازی
+select_previous=انتخاب قبلی
+select_next=انتخاب بعدی
+home=خانه
+toggle_notifications=اطلاعیه ها را تغییر دهید
+toggle_profile=تعویض حالت پروفایل
+pause_gameplay=مکث گیم پلی
+editor_setup_mode=حالت راه اندازی
+editor_compose_mode=حالت نوشتن
+editor_design_mode=حالت طراحی
+editor_timing_mode=حالت زمانبندی
+editor_tap_for_bpm=برای BPM کلیک کنید
+editor_clone_selection=شبیه سازی انتخاب شده
+editor_test_gameplay=گیم پلی تست
+hold_for_hud=نگه داشتن HUD
+random_skin=پوست تصادفی
+toggle_pause_replay=مکث / ادامه بازپخش
+toggle_in_game_interface=رابط کاربری را تغییر دهید
+toggle_mod_selection=انتخاب مود را تغییر دهید
+deselect_all_mods=لغو انتخاب همه ی ماد ها
+select_next_random=تصادفی
+select_previous_random=عقب
+toggle_beatmap_options=گزینه های بیت مپ
+editor_verify_mode=حالت تایید
+editor_nudge_left=انتخاب تکان دادن چپ
+editor_nudge_right=انتخاب تکان دادن راست
+editor_flip_horizontally=انتخاب تلنگر به صورت افقی
+editor_flip_vertically=انتخاب تلنگر به صورت عمودی
+editor_increase_distance_spacing=افزایش distance spacing
+editor_decrease_distance_spacing=کاهش distance spacing
+toggle_skin_editor=تغییر ویرایشگر پوست
+toggle_fps_counter=تعویض حالت شمارشگر FPS
+previous_volume_meter=حجم صدای قبلی
+next_volume_meter=حجم صدای بعدی
+seek_replay_forward=به دنبال پخش به جلو بروید
+seek_replay_backward=به دنبال پخش به عقب
+toggle_chat_focus=فوکوس چت را تغییر دهید
+save_replay=ذخیره بازی
+export_replay=خروجی گرفتن از بازی
+
+[osu.Game.Resources.Localisation.GraphicsSettings]
+graphics_section_header=گرافیک
+renderer_header=رندرساز
+renderer=خروجی تصویر
+frame_limiter=محدود کننده فریم
+threading_mode=حالت رشته
+show_fps=نمایش FPS
+layout_header=طرح-چیدمان
+screen_mode=حالت صفحه نمایش
+resolution=وضوح تصویر
+display=نمایش
+ui_scaling=مقیاس پذیر
+screen_scaling=مقیاس پذیری صفحه نمایش
+horizontal_position=موقعیت افقی
+vertical_position=موقعیت عمودی
+horizontal_scale=اندازه افقی
+vertical_scale=اندازه عمودی
+not_fullscreen_note=در حال اجرا بدون حالت تمام صفحه، تاخیر ورودی شما را افزایش می دهد!
+detail_settings_header=تنظیمات جزئیات
+storyboard_video=داستان / ویدئو
+combo_colour_normalisation=عادی سازی رنگ کمبو ها
+hit_lighting=ضربه زدن به نور
+screenshots=عکس از صفحه
+screenshot_format=فرمت عکس
+show_cursor_in_screenshots=نشانگر منو در تصاویر
+video_header=فیلم
+use_hardware_acceleration=استفاده از شتاب سخت افزاری
+jpg_web_friendly=JPG (سازگار با وب)
+png_lossless=PNG (بدون افت کیفیت)
+change_renderer_configuration=برای تغییر خروجی دهنده تصویر، بازی بسته میشود. لطفا آن را دوباره باز نمایید.
+
+[osu.Game.Resources.Localisation.HUD.BarHitErrorMeter]
+judgement_line_thickness=ضخامت خط قضاوت
+judgement_line_thickness_description=خطوط منفرد چقدر باید ضخیم باشند.
+colour_bar_visibility=نمایش نوارهای رنگی
+show_moving_average=نمایش فلش میانگین متحرک
+show_moving_average_description=اینکه آیا فلشی باید زیر نواری که میانگین خطا را نشان می دهد حرکت کند یا خیر.
+centre_marker_style=سبک نشانگر مرکزی
+centre_marker_style_description=نحوه نشان دادن مرکز نمایشگر
+centre_marker_styles_none=هیچی
+centre_marker_styles_circle=دایره
+centre_marker_styles_line=خط
+label_style=سبک برچسب
+label_style_description=چگونه نشان دادن اندام های زودرس یا دیررس
+label_styles_none=هیچی
+label_styles_icons=آیکون ها
+label_styles_text=متن
+
+[osu.Game.Resources.Localisation.HUD.ColourHitError]
+judgement_count=شمارش قضاوت
+judgement_count_description=تعداد قضاوت های نمایش داده شده
+judgement_spacing=فاصله قضاوت
+judgement_spacing_description=فاصله بین هر قضاوت نمایش داده شده
+judgement_shape=فاصله قضاوت
+judgement_shape_description=فاصله بین هر قضاوت نمایش داده شده
+shape_style_cricle=دایره
+shape_style_square=مربع
+
+[osu.Game.Resources.Localisation.HUD.GameplayAccuracyCounter]
+accuracy_display=حالت نمایش نمره
+accuracy_display_description=کدام حالت دقت باید نمایش داده شود.
+accuracy_display_mode_standard=استاندارد
+accuracy_display_mode_max=حداکثر قابل دستیابی
+accuracy_display_mode_min=حداکثر قابل دستیابی
+
+[osu.Game.Resources.Localisation.HUD.JudgementCounterDisplay]
+judgement_display_mode=حالت نمایش
+flow_direction=جهت مخالف
+show_judgement_names=نمایش اسامی قضاوت
+show_max_judgement=حداکثر قضاوت را نشان دهید
+judgement_display_mode_simple=ساده
+judgement_display_mode_normal=عادی
+judgement_display_mode_all=همه
+
+[osu.Game.Resources.Localisation.HUD.SongProgress]
+show_graph=نشاندادن نمودار دشواری
+show_graph_description=یک نمودار نشان دهنده دشواری در سراسر بیت مپ باید نشان داده شود
+show_time=
+show_time_description=
+
+[osu.Game.Resources.Localisation.InputSettings]
+input_section_header=ورودی
+global_key_binding_header=جهانی
+overlays_section=لایه ها
+song_select_section=آهنگ را انتخاب کنید
+replay_section=بازپخش
+audio_section=صدا
+editor_section=ادیتور
+reset_section_button=بازنشانی تمام اتصالات در بخش
+key_binding_panel_header=پیکربندی کلید
+key_binding_panel_description=کلیدهای خود را سفارشی کنید!
+key_binding_conflict_detected=بایدینگی که شما انتخاب کردید با یک بایدینگ دیگری مساوی است.
+keep_existing_binding=موجود را نگه دارید
+apply_new_binding=درخواست دادن چیز جدیدی
+action_has_no_key_binding=(هیچی)
+
+[osu.Game.Resources.Localisation.JoystickSettings]
+joystick_gamepad=جوی استیک / گیم پد
+deadzone_threshold=Deadzone
+
+[osu.Game.Resources.Localisation.LayoutSettings]
+checking_for_fullscreen_capabilities=در حال بررسی توانایی های تمام صفحه...
+osu_is_running_exclusive_fullscreen=g0v0! در حال اجرا روی حالت تمام صفحه دربست است که کمترین تاخیر را تصمین می کند!\u0020
+unable_to_run_exclusive_fullscreen=نتوانستیم در حالت تمام صفحه ی دربست اجرا کنیم. شما ممکن است مقداری تاخیر ورودی را تجربه کنید.
+fullscreen_macos_note=اجرای تمام صفحه روی macOS باعث می شود تا تعامل با منو بار و فضا ها کار نکند، و ممکن است در صورت نمایش یک دیالوگ سیستمی، به فریز شدن ها منجر شود. اجرای "بدون مرز" (Borderless) پیشنهاد می شود.
+scale_everything_excluding_overlays=مستثنی کردن پوشش ها
+scale_everything=همه چیز
+scale_gameplay=گیم پلی
+scaling_off=خاموش
+
+[osu.Game.Resources.Localisation.Leaderboard]
+couldnt_fetch_scores=دریافت امتیازات شکست خورد!
+please_select_a_beatmap=لطفا یک بیت مپ را انتخاب کنید!
+leaderboards_are_not_available_for_this_ruleset=تابلو های امتیازات برای این رول ست در دسترس نیست!
+leaderboards_are_not_available_for_this_beatmap=تابلو های امتیازات برای این بیت مپ در دسترس نیست!
+no_records_yet=هنوز سابقه ای وجود ندارد!
+please_sign_in_to_view_online_leaderboards=لطفا برای دیدن تابلو های امتیازات، وارد شوید!
+
+[osu.Game.Resources.Localisation.LoginPanel]
+do_not_disturb=مزاحم نشوید
+appear_offline=نمایش بصورت آفلاین
+signed_in=وارد شده
+sign_out=خارج از آکانت
+account=حساب کاربری
+remember_username=نام کاربری را به خاطر بسپار
+stay_signed_in=وارد شده باقی بمانید
+register=ثبت نام
+
+[osu.Game.Resources.Localisation.MaintenanceSettings]
+maintenance_section_header=نگهداری
+select_directory=انتخاب دایرکتوری
+migration_in_progress=در حال انجام مهاجرت
+migration_description=این عملیات ممکن است چند دقیقه ای - بسته به سرعت حافظه(های) شما - طول بکشد.
+prohibited_interact_during_migration=لطفا از تعامل با بازی خودداری کنید!
+select_new_location=لطفاً یک مکان جدید انتخاب کنید
+target_directory_already_installed_osu=پوشه مقصد ظاهرا یک نصب g0v0! را در بر دارد. آیا از آن داده ها استفاده شود؟
+delete_all_beatmaps=حذف همه بیت مپ ها
+delete_all_beatmap_videos=حذف ویدیوی همه ی بیت مپ ها
+delete_all_scores=تمام نمرات را حذف کنید
+delete_all_skins=حذف تمام پوسته ها
+delete_all_collections=حذف همه مجموعه ها
+restore_all_hidden_difficulties=بازگرداندن تمام حالت های سختی پنهان
+restore_all_recently_deleted_beatmaps=بازگرداندن همه بیت مپ های به تازگی حذف شده است
+delete_all_mod_presets=پاک کردن همه ی پریست های ماد ها
+restore_all_recently_deleted_mod_presets=بازگرداندن تمام پریست های ماد های پاک شده ی اخیر
+deleted_all_collections=همه ی مجموعه ها پاک شدند!
+deleted_all_mod_presets=همه ی پریست های ماد ها پاک شدند!
+restored_all_deleted_mod_presets=ماد پریست های پاک شده بازگردانی شدند!
+stable_directory_select_header=لطفا مکان نصب stable (نسخه کلاسیک) خود را انتخاب کنید
+
+[osu.Game.Resources.Localisation.ModSelectOverlay]
+mod_select_title=انتخاب مود
+mod_select_description=Mod ها راه های مختلفی را برای لذت بردن از بازی ارائه می دهند. بعضی از آنها بر روی امتیازی که هنگام بازی کردن ranked به دست می آورید، تاثیر می گذارند. بعضی دیگر فقط برای سرگرمی هستند.
+mod_customisation=شخصی سازی Mod ها
+personal_presets=پریست های شخصی
+add_preset=اضافه کردن پریست
+use_current_mods=استفاده از ماد های فعلی
+tab_to_search=برای جست و جو tab بزنید...
+score_multiplier=برابر نمره
+
+[osu.Game.Resources.Localisation.MouseSettings]
+mouse=ماوس
+not_applicable_full_screen=در حالت تمام صفحه قابل اجرا نیست
+high_precision_mouse=ماوس دقت بالا
+high_precision_mouse_tooltip=تلاش برای دور زدن هر شتاب ماوس سیستم عملکردی. در ویندوز، این معادل آنچه که به عنوان "ورودی خام" شناخته می شود، معادل است.
+confine_mouse_mode=محدوده ماوس را به پنجره محدود کنید
+disable_mouse_wheel_volume_adjust=حجم تنظیم چرخ ماوس را در طول گیم پلی غیرفعال کنید
+disable_mouse_wheel_volume_adjust_tooltip=میزان صدا هنوز هم می تواند با استفاده از چرخ ماوس با نگه داشتن "Alt" تنظیم شود
+disable_clicks=کلیک موس را خاموش کنید وقتی در حال بازی هستیت
+enable_high_precision_for_sensitivity_adjust=ماوس دقت بالا را فعال کنید تا حساسیت را تنظیم کنید
+cursor_sensitivity=حساسیت مکان نما
+high_precision_platform_warning=این تنظیم مسائل مربوط به پلت فرم شما را شناخته است. اگر مشکلی دارید، توصیه می شود که حساسیت را به صورت خارجی تنظیم کنید و این را در حال حاضر غیرفعال کنید.
+always_confine=همیشه
+confine_during_gameplay=موقع گیم پلی
+never_confine=هرگز
+
+[osu.Game.Resources.Localisation.MultiplayerMatchStrings]
+stop_countdown=توقف شمارنده
+countdown_settings=تنظیمات شمارنده
+start_match_width_countdown=شروع مچ در {0}
+
+[osu.Game.Resources.Localisation.MultiplayerTeamResultsScreen]
+team_wins=تیم {0} برنده!
+the_teams_are_tied=تیم ها مساوی شدند!
+
+[osu.Game.Resources.Localisation.NamedOverlayComponent]
+beatmap_listing_description=مرور برای بیت مپ های جدید
+changelog_description=پیگیری به روز رسانی Dev اخیر در g0v0! زیست بوم
+dashboard_description=دوستان و سایر اطلاعات خود را مشاهده کنید
+rankings_description=پیدا کردن بهترین بازین در حال حاظر
+news_description=به روز رسانی در مورد رویدادهای جامعه
+wiki_description=دانش محور
+
+[osu.Game.Resources.Localisation.Notifications]
+header_title=اعلان ها
+header_description=منتظرت هستیم
+running_tasks=وظایف در حال اجرا
+clear_all=پاکسازی همه
+battery_low=شارژ باتری شما کم است. دستگاه خود را شارژ کنید تا از وقفه میان بازی جلوگیری کنید.
+game_volume_too_low=سطح صدای بازی شما برای این که چیزی بشنوید خیلی کم است! اینجا کلیک کنید تا آن را بازگردانید.
+no_autoplay_mod=رول‌ست فعلی ماد اجرای خودکار ندارد!
+audio_playback_issue=g0v0! ظاهرا قادر به پخش صحیح صدا نیست. لطفا خروجی صدای دستگاه خود را به تنظیماتی که کار کند تغییر دهید.
+score_overlay_disabled=پوشش امتیاز غیرفعال است. شما میتوانید آن را با فشردن {0} فعال کنید.
+unsupported_or_dangerous_url_protocol=یو ار ال (0) یک لینک خطرناک یا پشتیبانی نشده است و نمی خواهد باز شود.
+subsequent_messages_logged=پیام های بعدی ثبت شده است. اینجا کلید کنید تا لاگ ها لا پیشبینی کنید.
+tablet_support_disabled_due_to_error=تابلت را غیر فعال شده است جون از ارور (0)
+encountered_tablet_warning=یک ارور با تابلیت خود آمده است. تابلیت شما شایدن درست کار نکند. اینجا  را کلیک کنید تا به همه ی تابلت هایی که کار نمی کند با g0v0.
+unsupported_link_type=این طور لینک ها سپور نمی شود!
+invited_you_to_the_multiplayer='(0)' شما را دعوت کرده به یک مپ مولتیپلیر '(1)'! اینجا را کلیک کنید تا بیاید به بازی!
+missing_beatmap_for_replay=شما این بیت مپ را ندارید برای این ریپلی
+downloading_beatmap_for_replay=در حال دانلود کردن بیت مپ گم شده برای این ریپلی...
+mismatching_beatmap_for_replay=بیت مپ شما از بیت مپی که در ریپلی است متفاوت است. شایدن شما باید مپ را بروزسانی کنید یا مپ را باز دانلود کنید.
+
+[osu.Game.Resources.Localisation.NowPlaying]
+header_title=هم اکنون در حال پخش
+header_description=مدیریت آهنگ کنونی در حال پخش
+
+[osu.Game.Resources.Localisation.OnlinePlay]
+supporter_only_duration_notice=پلیلیست هایی که بیشتر از 2 دقیقه به نیاز supporter دارد.
+cant_invite_this_user_as=این یوزر را نمی توانید دعوت کنید چون او را بلاک کردید.
+cant_invite_this_user_as1=این یوزر را نمی توانید دعوت کنید چون او ارتباطات غیر دوستی را خاموش کرده است.\u0020
+
+[osu.Game.Resources.Localisation.OnlineSettings]
+online_section_header=آنلاین
+alerts_and_privacy_header=هشدارها و حریم خصوصی
+notify_on_mentioned=هنگامی که کسی نام شما را ذکر می کند، یک اعلان را نشان می دهد
+notify_on_private_message=هنگامی که یک پیام خصوصی دریافت می کنید، یک اعلان را نشان می دهد
+integrations_header=یکپارچگی
+discord_rich_presence=حضور غنی از اختلافات
+external_link_warning=هشدار موقع باز کردن لینک های خارجی
+prefer_no_video=ترجیح دانلود بدون ویدیو
+automatically_download_missing_beatmaps=بطور خودکاری بیت مپ های گم شده را دانلود کنید
+show_explicit_content=نشان دادن محتوای صریح در نتایج جست و جو
+hide_identifiable_information=پنهان کردن اطلاعات قابل شناسایی
+discord_presence_full=کامل
+discord_presence_off=خاموش
+
+[osu.Game.Resources.Localisation.PopupDialog]
+update_locally_modified_text=آيا مطمئن هستيد که می خواهيد اين بیتمپ را به روزرسانی کنيد؟
+update_locally_modified_description=این کار تمام تغییرات محلی روی آن بیتمپ را از بین می برد.
+
+[osu.Game.Resources.Localisation.RulesetSettings]
+rulesets=Ruleset ها
+snaking_in_sliders=اسلایدر های ماری وارد شونده
+snaking_out_sliders=اسلایدر های ماری خارج شونده
+cursor_trail=رد نشانگر
+cursor_ripples=موج های نشانگر
+playfield_border_style=حاشیه های محوطه بازی
+no_borders=هیچ کدام
+corner_borders=گوشه ها
+full_borders=کامل
+scrolling_direction=جهت اسکرول
+scrolling_up=بالا
+scrolling_down=پایین
+scroll_speed=سرعت اسکرول
+Timing_based_colouring=رنگ بندی نوت ها بر اساس زمان
+ruleset={0}میلی ثانیه (سرعت {1})
+
+[osu.Game.Resources.Localisation.ScreenImportFromStable]
+header=وارد کردن
+description=اگر یک نصب از نسخه های قبلی g0v0! دارید، می توانید انتخاب کنید که محتوای قبلی خود را منتقل کنید. توجه داشته باشید که این کار فایل های نصب فعلی شما را به هیچ وجه تغییر نمی دهد.
+import_button=وارد کردن محتوا از نسخه های قبلی
+import_in_progress=عملیات وارد کردن شما در پس زمینه ادامه خواهد یافت. از بخش اعلانات پیشروی آن را چک کنید!
+calculating=در حال محاسبه...
+
+[osu.Game.Resources.Localisation.Settings]
+header_title=تنظیمات
+header_description=طوری که g0v0! کار می کند را تغییر دهید
+
+[osu.Game.Resources.Localisation.SkinComponents.BeatmapAttributeText]
+attribute=ویژگی
+template=قالب
+template_description=از {{Label}} و {{Value}} پشتیبانی می‌کند، اما ویژگی‌های دلخواه مانند {{StarRating}} را نیز شامل می‌شود (برای مقادیر پشتیبانی‌شده به لیست ویژگی‌ها مراجعه کنید).
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableComponentStrings]
+sprite_name=نام اسپارایت
+font=فونت
+text_element_text=متن
+corner_radius=شعاع گوشه
+corner_radius_description=چقدر باید گوشه ها گرد باشه.
+show_label=نمایش برچسب
+
+[osu.Game.Resources.Localisation.SkinEditor]
+skin_editor=ویرایشگر پوسته
+components=اجزا
+scene_library=کتابخانه صحنه ها
+song_select=انتخاب آهنگ
+gameplay=گیم پلی
+settings=تنظیمات ({0})
+currently_editing=هم اکنون در حال ویرایش
+revert_to_default_description=همه عناصر چیدمان برای لایه‌ها در صفحه فعلی به حالت پیش‌فرض بازنشانی می‌شوند.
+
+[osu.Game.Resources.Localisation.SkinSettings]
+skin_section_header=پوسته
+current_skin=پوسته فعلی
+skin_layout_editor=ویرایشگر چیدمان پوسته
+gameplay_cursor_size=اندازه نشانگر در بازی
+auto_cursor_size=تنظیم اندازه نشانگر بر اساس بیتمپ فعلی
+gameplay_cursor_during_touch=نشان دادن نشانگر موقع استفاده از ورودی لمسی
+beatmap_skins=پوسته ی بیت مپ
+beatmap_colours=رنگ های بیت مپ
+beatmap_hitsounds=صدا های ضربه بیت مپ
+
+[osu.Game.Resources.Localisation.SongSelect]
+locally_modified=محلی
+locally_modified_tooltip=بصورت محلی تغییر داشته است
+for_all_difficulties=برای همه ی بیت مپ ها
+for_selected_difficulty=برای بیت مپ انتخاب شده
+mark_as_played=علامه بزید که بازی کردم
+clear_all_local_scores=همه ی نمره ها را پاک کنید
+
+[osu.Game.Resources.Localisation.TabletSettings]
+tablet=تبلت
+no_tablet_detected=هیچ تبلتی یافت نشد!
+no_tablet_detected_description=اگر تبلت شما شناسایی نشده است لطفا این بخش ({0}) سوالات متداول را برای عیب‌یابی بخوانید.
+reset_to_full_area=بازنشانی به ناحیه کامل تبلت
+conform_to_current_game_aspect_ratio=سازگاری با ابعاد تصویر فعلی بازی
+x_offset=X-آفست
+y_offset=Y-آفست
+rotation=چرخش
+aspect_ratio=نسبت ابعاد
+lock_aspect_ratio=قفل کردن نسبت ابعاد تصویر
+
+[osu.Game.Resources.Localisation.Toast]
+no_key_bound=بدون کلید وابسته
+music_playback=بازپخش آهنگ
+pause_track=مکث قطعه
+play_track=پخش قطعه
+restart_track=بازپخش قطعه
+beatmap_saved=بیت مپ ذخیره شد
+skin_saved=پوسته ذخیره شد
+
+[osu.Game.Resources.Localisation.Toolbar]
+attempting_to_reconnect=ارتباط قطع شد. برای ارتباط مجدد تلاش خواهیم کرد...
+connecting=در حال اتصال...
+home_header_title=خانه
+home_header_description=بازگشت به منوی اصلی
+play_some_ruleset=بازی کردن کمی {0}
+
+[osu.Game.Resources.Localisation.TouchSettings]
+touch=لمس\u0020
+disable_taps_during_gameplay=ضربه ها را غیرفعال کنید
+
+[osu.Game.Resources.Localisation.UserInterface]
+user_interface_section_header=رابط کاربری
+cursor_rotation=چرخش نشانگر موقع گرفتن و کشیدن
+menu_cursor_size=اندازه ی نشانگر منو
+parallax=افکت اختلاف منظر
+hold_to_confirm_activation_time=زمان نگه داشتن تا تایید
+main_menu_header=منوی اصلی
+interface_voices=صدا های رابط
+osu_music_theme=تم موسیقی g0v0!
+intro_sequence=صحنه مقدمه
+background_source=منبع پس زمینه
+seasonal_backgrounds=پس زمینه های فصلی
+song_select_header=انتخاب آهنگ
+right_mouse_scroll=درگ با کلیک راست موس برای scroll مطلق
+show_converted_beatmaps=نمایش بیت مپ های تبدیل شده
+stars_minimum=نمایش بیت مپ ها از
+stars_maximum=تا
+random_selection_algorithm=الگورتیم انتخاب رندوم
+mod_select_hotkey_style=استایل کلید میانبر انتخاب ماد
+no_limit=نامحدود
+beatmap_with_storyboard=بیت مپ (همراه استوری بورد / ویدیو)
+always_seasonal_backgrounds=همیشه
+never_seasonal_backgrounds=هرگز
+sometimes_seasonal_backgrounds=گاهی اوقات
+mods_sequential_hotkeys=پشت سر هم
+mods_classic_hotkeys=کلاسیک
+never_repeat_random=بدون تکرار
+true_random=رندوم واقعی
+
+[osu.Game.Resources.Localisation.Web.Accounts]
+notifications.title=علامت
+privacy.friends_only=مسدود کردن پیام های خصوصی از کسانی که در لیست دوستان شما نیستند
+
+[osu.Game.Resources.Localisation.Web.Artist]
+tracklist.length=طول
+
+[osu.Game.Resources.Localisation.Web.Authorization]
+require_login=لطفا برای ادامه وارد شوید.
+comment.store.disabled=نظرات غیرفعال است
+
+[osu.Game.Resources.Localisation.Web.Bbcode]
+bold=ضخیم
+help=راهنمایی
+image=تصویر
+italic=حروف کج
+link=پیوند
+list=فهرست
+
+[osu.Game.Resources.Localisation.Web.BeatmapDiscussions]
+index.form.beatmapset_status._=وضعیت بیت مپ
+
+[osu.Game.Resources.Localisation.Web.Beatmaps]
+nominations.required_text=تأییدها: {0}/{1}
+listing.search.prompt=جستجو...
+listing.search.not-found-quote=... نچ. هیچی پیدا نکردم.
+listing.search.filters.extra=دیگر
+listing.search.filters.general=کلیات
+listing.search.filters.genre=ژانر
+listing.search.filters.language=زبان
+listing.search.filters.mode=مود
+listing.search.filters.nsfw=محتوای نامناسب
+listing.search.filters.played=قبلاً بازی کردم
+listing.search.filters.rank=رنک کسب‌شده
+listing.search.filters.status=دسته‌بندی‌ها
+listing.search.sorting.title=عنوان
+listing.search.sorting.artist=آرتیست
+listing.search.sorting.difficulty=دیفیکالتی
+listing.search.sorting.favourites=علاقه‌مندی‌ها
+listing.search.sorting.updated=آپدیت‌شده
+listing.search.sorting.ranked=رنکد شده
+listing.search.sorting.rating=ارزیابی
+listing.search.sorting.plays=تعداد پلی
+listing.search.sorting.relevance=مرتبط بودن
+listing.search.sorting.nominations=تأییدها
+general.converts=بیت‌مپ‌های تبدیل‌شده
+general.featured_artists=آرتیست‌های ویژه
+general.follows=مپ‌سازهای دنبال‌شده
+general.recommended=دیفیکالتی پیشنهادی
+general.spotlights=بیت‌مپ‌های Spotlight
+status.wip=در حال کار
+rank.sh=Silver S
+panel.playcount=تعداد پلی: {0}
+panel.favourites=پسندیدن‌ها: {0}
+variant.mania.4k=4K
+variant.mania.7k=7K
+
+[osu.Game.Resources.Localisation.Web.Chat]
+talking_in=در حال گفت و گو در کانال {0}
+talking_with=در حال گفت و گو با {0}
+title_compact=چت
+input.placeholder=پیامی بنویسید...
+
+[osu.Game.Resources.Localisation.Web.Comments]
+deleted=حذف شده
+deleted_count={0} نظر|{0} نظرات
+pinned=سنجاق شده
+empty=هیچ دیدگاهی وجود ندارد.
+load_replies=نمایش پاسخ ها
+replies_count={0} پاسخ|{0} پاسخ ها
+title=نظرات
+guest_button.new=برای نظر دادن وارد شوید
+guest_button.reply=برای پاسخ دادن وارد شوید
+
+[osu.Game.Resources.Localisation.Web.Errors]
+unknown=خطای نامشخصی رخ داد.
+
+[osu.Game.Resources.Localisation.Web.Friends]
+title_compact=دوستان
+buttons.add=افزودن دوست
+buttons.disabled=دنبال کنندگان
+buttons.remove=حذف دوست
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Fulfillments]
+supporter_tag.insufficient_paid=مقدار اهدا شده کمتر از مقدار مورد نیاز برای هدیه دادن نشان حامی g0v0! است ({0} > {1})
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Store.Product]
+insufficient_stock=به اندازه کافی از این مورد باقی نمانده است!
+must_separate=این مورد باید جدا از سایر موارد بررسی شود
+not_available=این مورد در دسترس نیست.
+too_many=شما فقط می توانید {0} از این مورد را در هر بار سفارش دهید.
+
+[osu.Game.Resources.Localisation.Web.News]
+index.title.info=صفحه اصلی
+
+[osu.Game.Resources.Localisation.Web.Notifications]
+delete=حذف اعلانات {0}
+loading=در حال بارگیری اعلانات خوانده نشده...
+
+[osu.Game.Resources.Localisation.Web.Paypal.Errors]
+instrument_declined=روش پرداخت انتخاب شده توسط پی پال رد شد.
+invalid_resource_id=هیچ اطلاعات پرداختی یافت نشد.
+invalid_token=در تکمیل پرداخت شما خطایی روی داد.
+old_format=لینک پرداخت منقضی شده است، لطفا دوباره امتحان کنید.
+resource_not_found=هیچ اطلاعات پرداختی یافت نشد.
+unknown=پرداخت رد شد، اما ما مطمئن نیستیم که چرا.
+
+[osu.Game.Resources.Localisation.Web.Report]
+comment.button=گزارش
+comment.title=گزارش نظر {0}؟
+user.button=گزارش
+user.title=گزارش {0}؟
+
+[osu.Game.Resources.Localisation.Web.Sort]
+_=مرتب‌سازی بر اساس
+all=همه
+friends=دوستان
+last_visit=فعالیت اخیر
+new=اخیر
+old=قدیمی
+rank=رتبه
+top=برتر
+username=نام کاربری
+
+[osu.Game.Resources.Localisation.Web.UserVerification]
+box.info.check_spam=اگر نمیتوانید ایمیل را پیدا کنید، پوشه ی هرزنامه های خود را هم برای اطمینان بررسی کنید.
+box.info.recover_link=روند بازیبابی ایمیل در اینجا
+box.info.reissue_link=درخواست یک کد دیگر بدهید
+box.info.logout_link=خارج شوید
+
+[osu.Game.Resources.Localisation.Web.Users]
+blocks.button.block=مسدود کردن
+blocks.button.unblock=لغو مسدود کردن
+card.send_message=ارسال پیام
+login.button=ورود
+login.password=کلمه عبور
+login.username=نام کاربری
+report.button_text=گزارش
+report.comments=توضیحات بیشتر
+report.placeholder=لطفا هر اطلاعاتی که فکر میکنید به درد میخورد را ارائه دهید.
+report.reason=علت
+report.thanks=از گزارش شما سپاسگزاریم!
+report.actions.send=ارسال گزارش
+report.options.cheating=تقلب
+report.options.insults=توهین به من یا دیگران
+report.options.multiple_accounts=استفاده از چند حساب کاربری
+report.options.nonsense=خارج از منطق
+report.options.other=موارد دیگر (پایین بنویسید)
+report.options.spam=اسپم کردن (هرز نویسی)
+report.options.unwanted_content=لینک کردن به محتوای نامناسب
+show.first_members=از آغاز اینحاست
+show.lastvisit_online=هم اکنون آنلاین
+show.previous_usernames=شناخته شده به
+show.cover.to_0=مخفی کردن پوشش
+show.cover.to_1=نمایش دادن پوشش
+show.edit.default_playmode.is_default_tooltip=حالت بازی پیشفرض
+show.extra.unranked=بازی اخیری وجود ندارد
+show.extra.beatmaps.title=بیت مپ ها
+show.extra.beatmaps.favourite.title=بیت مپ های مورد علاقه
+show.extra.beatmaps.graveyard.title=بیت مپ های فراموش شده
+show.extra.beatmaps.guest.title=بیت مپ های با مشارکت مهمان
+show.extra.beatmaps.loved.title=بیت مپ های "دوست داشته شده"
+show.extra.beatmaps.pending.title=بیت مپ های در انتظار
+show.extra.beatmaps.ranked.title=بیت مپ های "رتبه بندی شده"
+show.extra.historical.title=تاریخچه
+show.extra.historical.monthly_playcounts.title=سابقه بازی کردن
+show.extra.historical.monthly_playcounts.count_label=بازی کردن ها
+show.extra.historical.most_played.count=بار بازی شده
+show.extra.historical.most_played.title=بیت مپ های بیشتر بازی شده
+show.extra.historical.recent_plays.title=بازی های اخیر (24 ساعت)
+show.extra.historical.replays_watched_counts.title=سابقه تماشای بازپخش ها
+show.extra.historical.replays_watched_counts.count_label=بازپخش های تماشا شده
+show.extra.kudosu.title=Kudosu!
+show.extra.kudosu.total=Kudosu های کسب شده
+show.extra.kudosu.entry.empty=این کاربر هیچ kudosu ای دریافت نکرده است!
+show.extra.me.title=درباره من!
+show.extra.medals.title=مدال ها
+show.extra.recent_activity.title=اخیر
+show.extra.top_ranks.not_ranked=فقط به بیت مپ های "رتبه بندی شده" pp تعلق میگیرد
+show.extra.top_ranks.pp_weight={0} وزن شده
+show.extra.top_ranks.title=رتبه ها
+show.extra.top_ranks.best.title=بهترین اجرا ها
+show.extra.top_ranks.first.title=مقام های اول
+show.extra.top_ranks.pinned.title=امتیاز ها سنجاق شد
+show.rank.country_simple=رتبه کشوری
+show.rank.global_simple=رتبه جهانی
+show.stats.hit_accuracy=دقت ضربات
+show.stats.level=سطح {0}
+show.stats.level_progress=پیشروی تا سطح بعدی
+show.stats.maximum_combo=بیشترین کمبو
+show.stats.medals=مدال ها
+show.stats.play_count=تعداد بازی کردن ها
+show.stats.play_time=مجموع زمان بازی ها
+show.stats.ranked_score=امتیاز رتبه بندی شده
+show.stats.replays_watched_by_others=بازپخش های تماشا شده توسط بقیه
+show.stats.total_hits=مجموع ضربه ها
+show.stats.total_score=مجموع امتیاز ها
+status.all=همه
+status.online=آنلاین
+status.offline=آفلاین
+view_mode.brick=نمایش آجری
+view_mode.card=نمایش کارتی
+view_mode.list=نمایش لیستی
+
+[osu.Game.Resources.Localisation.Web.Wiki]
+show.fallback_translation=صفحه درخواستی شما هنوز به زبان انتخابی شما ({0}) ترجمه نشده است. نسخه انگلیسی را می بینید.
+show.incomplete_or_outdated=محتوای این صفحه ناتمام یا قدیمی است. اگر میتوانید کمک کنید ، لطفا مقاله را بروز کنید!
+show.needs_cleanup_or_rewrite=این صفحه با استاندارد های ویکی g0v0! مطابقت نمیکند و نیاز به پاکسازی یا نوشتن مجدد دارد. اگر میتوانید کمک کنید، لطفا مقاله را بروز کنید!
+show.stub=این مقاله ناقص است و منتظر است کسی آن را گسترش دهد.
+show.toc=محتوا
+show.edit.link=نمایش در گیت هاب
+show.translation.outdated=این صفحه دربرگیرنده ی یک ترجمه قدیمی از محتوای اصلی است. لطفا {0} را چک کنید برای دقیق ترین اطلاعات (و اگر میتوانید کمک کنید، مقاله را بروز کنید)!
+show.translation.default=نسخه انگلیسی

@@ -1,0 +1,1192 @@
+# ar. Keys must exist in en.lang; the English text lives in the code.
+
+[osu.Game.Resources.Localisation.AccountCreation]
+new_player_registration=تسجيل لاعب جديد
+lets_get_you_started=دعنا نبدأ
+lets_create_an_account=فلننشئ حساباً!
+multi_account_warning_help=النجدة، لا أستطيع الوصول إلى حسابي!
+multi_account_warning_accept=فهمت. هذا الحساب ليس لي.
+username_description=سيكون هذا وجودك العلني. لا يُسمح بالألفاظ الإباحية ولا بتقمّص الشخصيات. وتجنَّب الكشف عن تفاصيلك الشخصية!
+email_description_1=سيُستعمل للإشعارات وتوثيق الحساب وفي حالة نسيانك كلمة المرور. لن تتلقّى بريداً غير مرغوب فيه إطلاقاً.
+email_description_2=تأكّد من صحّة معلوماتك!
+
+[osu.Game.Resources.Localisation.AudioSettings]
+audio_section_header=الصوت
+audio_devices_header=الأجهزة
+volume_header=مستوى الصوت
+output_device=جهاز الإخراج
+positional_hitsound_audio_level=فصل اصوات النقر الى صوت ستيريو
+master_volume=الرئيسي
+master_volume_inactive=الرئيسي (للنافذة غير النشطة)
+effect_volume=التأثير
+music_volume=الموسيقى
+offset_header=ضبط الإزاحة
+audio_offset=إزاحة الصوت
+suggested_offset_note=العب بعض الخرائط لتحصل على إزاحة مقترحة!
+suggested_offset_value_received=بناءً على آخر {0} قيمز، الإزاحة المقترحة هي {1} ملي ثانية.
+apply_suggested_offset=تطبيق الإزاحة المقترحة
+offset_wizard=مُعالج الإزاحة
+
+[osu.Game.Resources.Localisation.BeatmapOffsetControl]
+beatmap_offset=إزاحة الصوت لهذه الخريطة
+previous_play=القيم السابق:
+previous_play_too_short_to_use_for_calibration=القيم السابق أقصر من اللازم للمعايرة
+calibrate_using_last_play=المعايرة بآخر قيم
+hit_objects_appear_later=(ستظهر الأجسام متأخرة)
+hit_objects_appear_earlier=(ستظهر الأجسام مبكرة)
+
+[osu.Game.Resources.Localisation.BeatmapOverlayStrings]
+understood=فهمت
+
+[osu.Game.Resources.Localisation.BindingSettings]
+shortcut_and_gameplay_bindings=ربط مفاتيح اللعب والاختصارات
+configure=ضبط
+change_bindings_button=تغيير مفاتيح الاختصار العامة ومفاتيح اللعب
+
+[osu.Game.Resources.Localisation.ButtonSystem]
+solo=فردي\u0020
+multi=متعدد
+playlists=قوائم التشغيل
+play=العب
+edit=تعديل
+browse=تصفح
+settings=الإعدادات
+back=العودة
+exit=الخروج
+daily_challenge=التحدّي اليومي
+
+[osu.Game.Resources.Localisation.Chat]
+header_title=المحادثة
+header_description=انضم إلى المناقشة في الوقت الفعلي
+mention_user=إشارة
+in_game_input_placeholder=اضغط {0} للمحادثة...
+
+[osu.Game.Resources.Localisation.Common]
+back=العودة
+next=التالي
+finish=إنهاء
+enabled=ممكّن
+disabled=معطّل
+default=افتراضي
+export=تصدير
+width=العرض
+height=الارتفاع
+downloading=جاري التحميل...
+importing=جارٍ الاستيراد...
+deselect_all=إلغاء تحديد الكل
+select_all=تحديد الكل
+beatmaps=الخرائط
+scores=الدرجات
+skins=المظاهر
+collections=المجموعات
+mod_presets=إعدادات النمط الجاهزة
+name=الاسم
+description=الوصف
+menu_bar_file=ملف
+menu_bar_edit=تعديل
+menu_bar_view=عرض
+undo=تراجع
+redo=إعادة
+cut=قص
+copy=نسخ
+paste=لصق
+clone=استنساخ
+exit=خروج
+caps_lock_is_active=زر الأحرف الكبيرة نشط
+revert_to_default=استعادة الإعدادات الافتراضية
+general=عام
+
+[osu.Game.Resources.Localisation.ContextMenu]
+view_profile=عرض الملف الشخصي
+view_beatmap=عرض الخريطة
+invite_player=دعوة اللاعب
+spectate_player=مشاهدة
+
+[osu.Game.Resources.Localisation.DebugSettings]
+import_files=استيراد الملفات
+run_latency_certifier=تشغيل موثّق وقت الاستجابة
+
+[osu.Game.Resources.Localisation.DeleteConfirmationContent]
+beatmaps=هل أنت متأكد من رغبتك حذف كل الخرائط؟
+beatmap_videos=هل أنت متأكد من رغبتك حذف كل فيديوهات الخرائط؟ لن تستطيع التراجع عن هذا!
+skins=هل أنت متأكد من رغبتك حذف كل المظاهر؟ لن تستطيع التراجع عن هذا!
+collections=هل أنت متأكد من رغبتك حذف كل المجموعات؟ لن تستطيع التراجع عن هذا!
+scores=هل أنت متأكد من رغبتك حذف كل الدرجات؟ لن تستطيع التراجع عن هذا!
+mod_presets=هل أنت متأكد من رغبتك حذف كل التعديلات المعدّة؟
+
+[osu.Game.Resources.Localisation.Dialog]
+header_text=تحذير
+confirm=نعم، واصل.
+cancel=لا! إلغاء
+
+[osu.Game.Resources.Localisation.Editor]
+beatmap_editor=محرر الخرائط
+waveform_opacity=شفافية شريط الموجات
+show_hit_markers=إظهار أثر الضغط
+auto_seek_on_placement=التقدّم تلقائياً بعد وضع كائن
+timing=المزامنة
+set_preview_point_to_current=تعيين الوقت الحالي كنقطة العرض المسبق
+export_for_editing=للتعديل (.olz)
+export_for_compatibility=للتوافق (.osz)
+create_new_difficulty=إنشاء مستوًى جديد
+change_difficulty=تغيير المستوى
+delete_difficulty=حذف المستوى
+setup_screen=الإعداد
+compose_screen=النظم
+design_screen=التصميم
+timing_screen=المزامنة
+verify_screen=التحقق
+playback_speed=سرعة التشغيل
+test_beatmap=تجريب!
+rotation_unsnapped={0:0}°
+rotation_snapped={0:0}° (مثبّت)
+must_be_in_editor_to_handle_links=يجب أن تكون في وضع التحرير لاستعمال روابط المحرر
+failed_to_parse_edtior_link=فشلت قراءة رابط المحرر
+timeline=الخط الزمني
+timeline_show_timing_changes=إظهار تغييرات المزامنة
+timeline_show_ticks=إظهار الدقّات
+
+[osu.Game.Resources.Localisation.EditorDialogs]
+new_difficulty_dialog_header=هل ترغب في إنشاء مستوًى فارغ؟
+create_new=نعم، لنبدأ من الصفر!
+create_copy=لا، أنشئ نسخة مطابقة لهذا المستوى
+keep_editing=غيرت رأيي، أريد الاستمرار في تعديل هذا المستوى
+save_dialog_header=هل تريد حفظ التغييرات؟
+save=احفظ هذه التحفة!
+forget_all_changes=إلغاء كافة التغييرات
+continue_editing=مواصلة التعديل
+editor_reload_dialog_header=تجب إعادة تحميل المحرر لتطبيق هذا التغيير. ستُحفظ الخريطة.
+
+[osu.Game.Resources.Localisation.EditorSetup]
+beatmap_setup=إعداد الخريطة
+beatmap_setup_description=تغيير إعدادات الخريطة العامة
+colours_header=الألوان
+hit_circle_slider_combos=كومبو الدوائر \\ السلايدرات
+design_header=التصميم
+enable_countdown=تمكين العد التنازلي
+countdown_description=في حالة تمكينه، سيُوضع عد تنازلي كـ"جاهز؟ 3، 2، 1، العب!" في بداية الخريطة بشرط وجود مجال كافٍ.
+countdown_speed=سرعة العد التنازلي
+countdown_offset_description=إذا بدا العد التنازلي خارج عن الوقت، استخدم هذا لتبكيره بنبضة أو اثنتين.
+countdown_offset=إزاحة العد التنازلي
+widescreen_support=دعم الشاشة الواسعة
+widescreen_support_description=يسمح للقصص المصورة باستخدام مساحة الشاشة كاملة بدل حصرها في مساحة 4:3.
+epilepsy_warning=تحذير الصرع
+epilepsy_warning_description=مستحسن إذا كانت القصة المصورة أو الفيديو يحتويان على مشاهد بألوان سريعة الوميض.
+letterbox_during_breaks=تأثير صندوق الرسائل خلال الاستراحات
+letterbox_during_breaks_description=يضيف تأثير صندوق الرسائل لإضفاء لمحة سينمائية خلال الاستراحات.
+samples_match_playback_rate=تطبيق معدَّل التشغيل على العينات
+samples_match_playback_rate_description=في حالة تمكينه، ستسرَّع جميع العينات أو تبَطَّأ بمودات تغيير السرعة.
+circle_size_description=حجم جميع الكائنات
+drain_rate_description=معدل استنزاف شريط الحياة خلال اللعب
+approach_rate_description=سرعة ظهور الكائنات للّاعب
+overall_difficulty_description=صرامة الدقة المطلوبة لنقْر الكائنات وصعوبة الكائنات الخاصة (مثل السْبِنَر)
+tick_rate=معدَّل الدقَّات
+tick_rate_description=يحدد عدد الدقَّات داخل الكائنات الطويلة. معدل دقَّات 1 سيُوَلّد دقّة لكل نبضة موسيقية، ومعدّل 2 يولّد دقّتين لكل نبضة وهكذا.
+base_velocity=السرعة المبدئية
+base_velocity_description=السرعة المبدئية للخريطة، وتؤثّر على أشياء مثل سرعة السلايدرات وسرعة الإنزال في بعض أنماط اللعبة.
+metadata_header=البيانات التعريفية
+romanised_artist=اسم الفنان بالأحرف الرومانية
+romanised_title=العنوان بالأحرف الرومانية
+creator=المُنشِئ
+source=المصدر
+difficulty_name=اسم المستوى
+resources_header=الموارد
+audio_track=المقطع الصوتي
+click_to_select_track=اضغط لاختيار مقطع
+click_to_select_background=اضغط لاختيار صورة خلفية
+ruleset=نمط اللعبة ({0})
+combo_colour_prefix=كومبو
+artist=اسم الفنان
+title=العنوان
+difficulty_header=المستوى
+drag_to_set_background=اسحب صورة هنا لتعيينها كخلفية للخريطة!
+
+[osu.Game.Resources.Localisation.FirstRunSetupBeatmapScreen]
+header=جارٍ تنزيل الخرائط
+description="الخرائط" يقصد بها مستويات اللعبة. g0v0! لا تحتوي على أي خرائط جاهزة، لذا فهذه الخطوة ستساعدك على البَدْء في تجميع خرائطك.
+bundled_description=لنُعينك على البَدْء، إليك بعض الخرائط الموصى بها.
+bundled_button=تنزيل الخرائط الموصى بها
+downloading_in_background=سيجري تنزيل الخرائط في الخلفية، يمكنك مواصلة التصطيب خلال ذلك.
+obtain_more_beatmaps=يمكنك تنزيل خرائط أكثر وقتما تشاء عن طريق الزر "تصفّح" في القائمة الرئيسة.
+currently_loaded_beatmaps=لديك حالياً {0} خرائط محمّلة!
+
+[osu.Game.Resources.Localisation.FirstRunSetupOverlay]
+get_started=البدء
+click_to_resume_first_run_setup_at_any_point=انقر لاستئناف إعداد التشغيل الأولي عند اي نقطة
+first_run_setup_title=إعداد التشغيل لأول مرة
+first_run_setup_description=قم بإعداد g0v0! لتناسب احتياجاتك
+welcome_title=مرحبا بك
+welcome_description=مرحبا بكم في دليل الإعداد لأول مرة!\n\ng0v0! لعبة قابلة للتخصيص للغاية، والغوص مباشرة في الإعدادات قد يكون في بعض الأحيان صعباََ. هذا الدليل سيساعدك على الحصول على الخيارات الضرورية لضمان تجربة أولى فريدة من نوعها!
+ui_scale_description=يمكن تعديل حجم واجهة المستخدم لـ g0v0! إلى الحجم الذي يعجبك.
+behaviour=سلوك
+behaviour_description=تم تنفيذ بعض الإعدادات الافتراضية الجديدة لسلوكيات اللعبة، بهدف تحسين تجربة اللعبة وجعلها متاحة للجميع.\n\nننصحك بإعطاء الافتراضات الجديدة محاولة، ولكن إذا كنت ترغب في أن تجعل الأشياء مثل الإصدارات الكلاسيكية من g0v0! يمكنك بسهولة تطبيق بعض الافتراضات العقلانية أدناه.
+new_defaults=الإفتراضيات الجديدة
+classic_defaults=الإفتراضيات القديمة
+
+[osu.Game.Resources.Localisation.GameplayMenuOverlay]
+continue=استمر
+retry=أعد المحاولة
+quit=الخروج
+failed_header=فشلت
+paused_header=متوقف مؤقتاً
+retry_count=عدد اعادة المحاولات:\u0020
+song_progress=التقدم المحرز للأغنية:\u0020
+
+[osu.Game.Resources.Localisation.GameplaySettings]
+gameplay_section_header=اللعب
+beatmap_header=الخريطة
+audio=الصوت
+h_u_d=الواجهة
+input=الإدخال
+background=الخلفية
+dim=درجة عتمة الخلفية
+blur=ضبابية الخلفية
+lighten_during_breaks=تشغيل اضواء الخلفية أثناء فترة الاستراحة
+hud_visibility_mode=وضع رؤية غِطاء الواجهة
+show_health_display_when_cant_fail=إظهار شريط الصحة حتى عند عدم الفشل في الخريطة
+show_replay_settings_overlay=إظهار خامة لإعدادات إعادة العرض
+fade_playfield_when_health_low=جعل الخلفية تتلاشى الى اللون الأحمر عندما ينخفض شريط الصحة
+key_overlay=إظهار المفاتيح الجانبية دائمًا اثناء اللعب
+gameplay_leaderboard=إظهار دائما لوحة المتصدرين اللعب
+always_play_first_combo_break=دائماََ شغل صوت تخريب اول كومبو
+score_display_mode=وضع عرض النتائج
+disable_win_key=تعطيل مفتاح ويندوز أثناء اللعب
+mods_header=المودات
+increase_first_object_visibility=زيادة وضوح اول شيء تراه اثناء اللعب عند تمكين إعدادات الضعف البصري
+hide_during_gameplay=إخفاء أثناء اللعب
+always_show_hud=دائمًا
+never_show_hud=ابدًا
+standardised_score_display=موحّد
+classic_score_display=تقليدي
+
+[osu.Game.Resources.Localisation.GeneralSettings]
+language_header=اللغة
+language_dropdown=اللغة
+prefer_original=تفضيل بيانات الخرائط بلغتها الأصلية
+prefer_24_hour_time_display=تفضيل عرض 24 ساعة
+update_header=التحديثات
+release_stream=نوع المِنصة
+check_update=تحقق من التحديثات
+open_osu_folder=فتح مجلد g0v0!
+export_logs=تصدير السجلات
+change_folder_location=تغيير موقع المجلد...
+run_setup_wizard=تشغيل معالج الإعداد
+running_latest_release=أنت تستخدم أحدث إصدار ({0})
+
+[osu.Game.Resources.Localisation.GlobalActionKeyBinding]
+toggle_chat=إظهار\\إخفاء الدردشة
+toggle_social=إظهار\\إخفاء القائِمة الإجتماعية
+reset_input_settings=إعادة تعيين إعدادات الإدخال
+toggle_toolbar=إظهار\\إخفاء شريط الأدوات
+toggle_settings=إظهار\\إخفاء الإعدادات
+toggle_beatmap_listing=إظهار\\إخفاء قائمة الخرائط
+increase_volume=رفع مستوي الصوت
+decrease_volume=خفض مستوي الصوت
+toggle_mute=كتم الصوت
+skip_cutscene=تخطي المشهد
+quick_retry=إعادة المحاولة بسرعة (إبقى ضاغِطاََ)
+take_screenshot=التقاط لقطة الشاشة
+toggle_gameplay_mouse_buttons=إطفاء\\تشغيل أزرار لعب الماوس
+back=عودة
+increase_scroll_speed=زيادة سرعة التمرير
+decrease_scroll_speed=تقليل سرعة التمرير
+select=حدّد
+quick_exit=الخروج سريعاََ (إبقى ضاغِطاََ)
+music_next=الأغنية التالية
+music_prev=الأغنية السابقة
+music_play=تشغيل / إيقاف مؤقت
+toggle_now_playing=إظهار\\إخفاء لائِحة "اللعب الأن"
+select_previous=الاختيار السابق
+select_next=التحديد التالي
+home=الرئيسية
+toggle_notifications=إطفاء\\تشغيل الإشعارات
+toggle_profile=تبديل الملف الشخصي
+pause_gameplay=إيقاف اللعبة مؤقتاََ
+editor_setup_mode=وضع الإعداد
+editor_compose_mode=وضع الإنشاء
+editor_design_mode=وضع التصميم
+editor_timing_mode=وضع التوقيت
+editor_tap_for_bpm=أنقر للحصول على الدقات لكل دقيقة
+editor_clone_selection=تحديد النسخة المشابهة
+editor_test_gameplay=اختبار اللعبة
+hold_for_hud=إبقى ضاغِطاََ لـ الواجهة
+random_skin=Skin عشوائي
+toggle_pause_replay=إيقاف مؤقت / استئناف الـReplay
+toggle_in_game_interface=إظهار\\إخفاء الواجهة اثناء اللعب
+toggle_mod_selection=تبديل اختيار المود
+deselect_all_mods=الغاء تحديد كل التعديلات
+select_next_random=عشوائي
+select_previous_random=إرجاع
+toggle_beatmap_options=خيارات الخريطة
+editor_verify_mode=وضع التحقق
+editor_nudge_left=دفع الإختيار نحو اليسار
+editor_nudge_right=دفع الإختيار نحو اليمين
+editor_flip_horizontally=قلب الاختيار أفقياً
+editor_flip_vertically=قلب الاختيار عمودياً
+editor_increase_distance_spacing=زيادة المسافة الفاصلة
+editor_decrease_distance_spacing=تقليل المسافة الفاصلة
+toggle_skin_editor=إظهار\\إخفاء محرر الـSkin
+toggle_fps_counter=تبديل عداد الـFPS
+previous_volume_meter=مقياس الصوت السابق
+next_volume_meter=مقياس الصوت التالي
+seek_replay_forward=تقديم الـReplay الى الأمام
+seek_replay_backward=تقديم الـReplay الى الوراء
+toggle_chat_focus=التبديل بين التركيز على الدردشة
+
+[osu.Game.Resources.Localisation.GraphicsSettings]
+graphics_section_header=الرسوميات
+renderer_header=العارِض
+renderer=العارِض
+frame_limiter=مُخَصِص حد الإطارات
+threading_mode=وضع المعالجة
+show_fps=إظهار المعدل الزمني لتحديث الإطارات
+layout_header=التصميم
+screen_mode=وضع الشاشة
+resolution=الدقة
+display=الشاشة
+ui_scaling=حجم واجهة المستخدم
+screen_scaling=نِطاق الشاشة
+horizontal_position=الموضع الأفقي
+vertical_position=الموضع العمودي
+horizontal_scale=المقياس الأفقي
+vertical_scale=المقياس العمودي
+not_fullscreen_note=التشغيل بدون وضع ملء الشاشة سيزيد من زمن الإستجابة!
+detail_settings_header=إعدادات التفاصيل
+storyboard_video=لوحة قِصصية / فيديو
+combo_colour_normalisation=الوان كومبو إعتيادية
+hit_lighting=اضواء النقر
+screenshots=لقطات الشاشة
+screenshot_format=تنسيق لقطة الشاشة
+show_cursor_in_screenshots=إظهار المؤشر في لقطات الشاشة
+video_header=فيديو
+use_hardware_acceleration=استخدام تسارع الأجهزة
+jpg_web_friendly=JPG (قابلة للوضع على الشبكة)
+png_lossless=PNG (بدون خسارة)
+change_renderer_configuration=من أجل تغيير العارِض، سيتم إغلاق اللعبة. يرجى فتحها مرة أخرى.
+minimise_on_focus_loss=تصغير g0v0! عند التبديل إلى تطبيق آخر
+shrink_game_to_safe_area=تقليص اللعبة لتجنب الكاميرات والنوتش
+
+[osu.Game.Resources.Localisation.HUD.BarHitErrorMeter]
+judgement_line_thickness=سُمك خط التقدير
+judgement_line_thickness_description=سُمك الخط الواحد.
+colour_bar_visibility=إظهار أشرطة الألوان
+show_moving_average=إظهار سهم المتوسط المتحرك
+show_moving_average_description=ما إذا كان ينبغي للسهم أن يتحرك تحت الشريط الذي يظهر متوسط الخطأ.
+centre_marker_style=توسيط شكل الدلالة
+centre_marker_style_description=كيفية الإشارة إلى مركز العرض
+centre_marker_styles_none=بلا
+centre_marker_styles_circle=دائرة
+centre_marker_styles_line=خط
+label_style=شكل الملصق
+label_style_description=كيفية إظهار التعديلات المبكرة/المتأخرة
+label_styles_none=بلا
+label_styles_icons=الأيقونات
+label_styles_text=النص
+
+[osu.Game.Resources.Localisation.HUD.ColourHitError]
+judgement_count=عدد التقدير
+judgement_count_description=عدد التقديرات المعروضة
+judgement_spacing=تباعد التقديرات
+judgement_spacing_description=المسافة بين كل تقدير معروض
+judgement_shape=شكل التقدير
+judgement_shape_description=شكل كل تقدير معروض
+shape_style_cricle=دائرة
+shape_style_square=مربع
+
+[osu.Game.Resources.Localisation.HUD.GameplayAccuracyCounter]
+accuracy_display=وضع إظهار الدقة
+accuracy_display_description=أيّ من أوضاع الدقة يتم عرضه.
+accuracy_display_mode_standard=أساسي
+accuracy_display_mode_max=الحد الأقصى
+accuracy_display_mode_min=الحد الأدنى
+
+[osu.Game.Resources.Localisation.HUD.JudgementCounterDisplay]
+judgement_display_mode=طريقة العرض
+flow_direction=اتجاه العداد
+show_judgement_names=إظهار أسماء الأحكام
+show_max_judgement=إظهار أقصى تقويم
+judgement_display_mode_simple=يسير
+judgement_display_mode_normal=عادي
+judgement_display_mode_all=الكل
+
+[osu.Game.Resources.Localisation.HUD.SongProgress]
+show_graph=اظهر رسم بياني للصعوبة
+show_graph_description=ما إذا كان يجب عرض رسم بياني يعرض الصعوبة في جميع أنحاء خريطة الإيقاع\n
+show_time=إظهار الوقت
+show_time_description=ما إذا كان ينبغي إظهار الوقت المنقضي والمتبقي
+
+[osu.Game.Resources.Localisation.InputSettings]
+input_section_header=الإدخال
+global_key_binding_header=العام
+overlays_section=شاشات مغطّية
+song_select_section=إختيار الأغنية
+replay_section=الإعادة
+audio_section=الصوت
+editor_section=المحرر
+reset_section_button=إعادة تعيين جميع الـ Binds في هذا القسم
+key_binding_panel_header=تكوين المفاتيح
+key_binding_panel_description=تخصيص المفاتيح!
+key_binding_conflict_detected=الربط الذي اخترته يتعارض مع ربط موجود آخر.
+keep_existing_binding=ابقاءه موجوداََ
+apply_new_binding=طبق الأن
+action_has_no_key_binding=(لا شيء)
+
+[osu.Game.Resources.Localisation.JoystickSettings]
+joystick_gamepad=عصا اللعب / جهاز التحكم بألعاب الفيديو
+deadzone_threshold=منطقة العطل
+
+[osu.Game.Resources.Localisation.LayoutSettings]
+checking_for_fullscreen_capabilities=جارِ التحقق من قدرات ملء الشاشة...
+osu_is_running_exclusive_fullscreen=g0v0! تقوم بتشغيل ملء الشاشة الحصري, مما يضمن تأخير منخفض!
+unable_to_run_exclusive_fullscreen=غير قادر على تشغيل ملء الشاشة الحصري. ستظل تواجه بعض التأخير عند الإدخال.
+fullscreen_macos_note=اشتخدام ملء الشاشة على macOS يجعل التفاعل مع شريط المهام و المسافات لا يعمل, و قد تؤدي إلى التجميد إذا تم تقديم مربع حوار النظام. يوصى بعدم إستخدام الحدود.
+scale_everything_excluding_overlays=استبعاد الطبقات
+scale_everything=كل شيء
+scale_gameplay=اللعب
+scaling_off=متوقف
+
+[osu.Game.Resources.Localisation.Leaderboard]
+couldnt_fetch_scores=تعذر جلب النتائج!
+please_select_a_beatmap=الرجاء تحديد خريطة!
+leaderboards_are_not_available_for_this_ruleset=لوحة المتصدرين غير متوفرة لهذه الخرائط!
+leaderboards_are_not_available_for_this_beatmap=لوحة المتصدرين غير متوفرة لهذه الخريطة!
+no_records_yet=لا نتائج حتى الأن!
+please_sign_in_to_view_online_leaderboards=الرجاء تسجيل الدخول لعرض النتائج عبر الإنترنت!
+no_team=أنت لست في فريق. ربما يجب عليك الانضمام إلى واحد!
+
+[osu.Game.Resources.Localisation.LoginPanel]
+do_not_disturb=وضع عدم الإزعاج
+appear_offline=الظهور كغير متصل
+signed_in=مُسَجَل
+sign_out=تسجيل الخروج
+account=الحساب
+remember_username=تذكر اسم المستخدم
+stay_signed_in=البقاء مسجل الدخول
+register=تسجيل
+code_sent=تم إرسال بريد إلكتروني إليك يحتوي على رمز التحقق. أدخل الرمز.
+enter_code=أدخل الرمز
+
+[osu.Game.Resources.Localisation.MaintenanceSettings]
+maintenance_section_header=الصيانة
+select_directory=اختر المسار
+migration_in_progress=عملية النسخ قيد التنفيذ
+migration_description=قد يستغرق هذا بضع دقائق اعتماداً على سرعة القرص الخاص بك.
+prohibited_interact_during_migration=الرجاء تجنب ضغط الأزرار!
+select_new_location=الرجاء تحديد موقع جديد
+target_directory_already_installed_osu=يبدو ان هذا المسار يحوي على نسخة g0v0! مثبتة مسبقاََ, هل تفضل إستعمال هذه البيانات؟
+delete_all_beatmaps=حذف جميع الخرائط
+delete_all_beatmap_videos=حذف جميع مقاطع الخرائط
+delete_all_scores=حذف جميع النتائج
+delete_all_skins=حذف جميع السكنات
+delete_all_collections=حذف جميع التشكيلات
+restore_all_hidden_difficulties=استعادة جميع الصعوبات المخفية
+restore_all_recently_deleted_beatmaps=استعادة جميع الخرائط المحذوفة مؤخرا
+delete_all_mod_presets=حذف كل إعدادات التعديل المسبقة
+restore_all_recently_deleted_mod_presets=إرجاع كل إعدادات التعديل المسبقة المحذوفة مؤخرًا
+deleted_all_collections=تم حذف جميع التشكيلات!
+no_collections_found_to_delete=لم يُعثر على أي مجموعة لحذفها!
+deleted_all_mod_presets=تم حذف كل إعدادات المودات المسبقة!
+no_mod_presets_found_to_delete=لم يُعثر على أي تعديلات معدّة لحذفها!
+restored_all_deleted_mod_presets=تم إسترجاع كل إعدادات المودات المسبقة المحذوفة مؤخرًا!
+no_mod_presets_found_to_restore=لم يُعثر على أي تعديلات معدّة لاستعادتها!
+stable_directory_select_header=الرجاء تحديد موقع تثبيت stable الخاص بك
+
+[osu.Game.Resources.Localisation.ModSelectOverlay]
+mod_select_title=اختيار التعديلات
+mod_select_description=التعديلات تعطي اساليبا مختلفة للإستمتاع باللعب. البعض لديه تأثير علي النقاط التي يمكن لك ان تحققها في خلال اللعب المصنف. وبعضها الاخر هو فقط من اجل التسلية.
+mod_customisation=تخصيص التعديلات
+personal_presets=الإعدادات المسبقة الشخصية
+add_preset=إضافة إعداد مسبق
+use_current_mods=استخدام المودات الحالية
+tab_to_search=إضغط زر تاب للبحث...
+score_multiplier=مضاعف النقاط
+
+[osu.Game.Resources.Localisation.MouseSettings]
+mouse=ماوس
+not_applicable_full_screen=غير قابل للتطبيق في وضع ملء الشاشة
+high_precision_mouse=ماوس عالي الدقة
+high_precision_mouse_tooltip=قم بتجاوز أي تأخير في نظام التشغيل. في ويندوز، هذا ما كان يعرف باسم "الإدخال الخام".
+confine_mouse_mode=تأكيد مؤشر الماوس إلى النافذة
+disable_mouse_wheel_volume_adjust=تعطيل ضبط مستوى الصوت عن طريق عجلة الماوس أثناء اللعب
+disable_mouse_wheel_volume_adjust_tooltip=لا يزال يمكن تغيير مستوى الصوت باستخدام عجلة الماوس بالضغط على "Alt" وتحريك العجلة
+disable_clicks=تعطيل نقرات الأزرار أثناء اللعب
+enable_high_precision_for_sensitivity_adjust=فِعل دقة الماوس العالية لتتمكن من ضبط الحساسية
+cursor_sensitivity=حساسية المؤشر
+high_precision_platform_warning=هذا الإعداد لديه مشاكل معروفة على نظامك. إذا واجهت مشاكل، فمن المستحسن ضبط الحساسية خارجيا وإبقاء هذا الاعداد معطلاً.
+always_confine=دائمًا
+confine_during_gameplay=أثناء اللعب
+never_confine=ابدًا
+
+[osu.Game.Resources.Localisation.MultiplayerMatchStrings]
+stop_countdown=اوقف العد التنازلي
+countdown_settings=إعدادات العد التنازلي
+start_match_width_countdown=بدء المباراة في {0}
+
+[osu.Game.Resources.Localisation.MultiplayerTeamResultsScreen]
+team_wins=الفريق {0} يفوز!
+the_teams_are_tied=الفرق متعادلة!
+
+[osu.Game.Resources.Localisation.NamedOverlayComponent]
+beatmap_listing_description=تصفح للحصول على خرائط جديدة
+changelog_description=تتبع تحديثات التطوير الجديدة في نظام g0v0!
+dashboard_description=عرض أصدقائك ومعلومات أخرى
+rankings_description=إعرِف من هو الأفضل الآن
+news_description=احصل على آخر أحداث المجتمع
+wiki_description=قاعدة المعرفة
+
+[osu.Game.Resources.Localisation.Notifications]
+header_title=الإشعارات
+header_description=تنتظرك
+running_tasks=مهام قيد التشغيل
+clear_all=ازالة الكل
+battery_low=مستوى البطارية منخفض! قم بشحن جهازك لمنع الانقطاعات أثناء اللعبة.
+game_volume_too_low=مستوى صوت اللعبة منخفض جدا لسماع أي شيء! انقر هنا لاستعادته.
+no_autoplay_mod=لا يتوافق مود اللعب التلقائي مع مجموعة القواعد هذه!
+audio_playback_issue=يبدو ان g0v0! لا تستطيع تشغيل الصوت بشكل جيد, \\n\\nيرجى تغيير اعدادات جهاز الصوت الى شيء افضل.
+score_overlay_disabled=نافذة النتائج معطلة حالياََ. تستطيع تشغيلها بضغط {0}.
+unsupported_or_dangerous_url_protocol=عنوان URL {0} لديه بروتوكول غير مدعوم أو خطير ولن يتم فتحه.
+subsequent_messages_logged=تم تسجيل الرسائل اللاحقة. انقر لعرض ملفات السجل.
+tablet_support_disabled_due_to_error=تعطيل دعم التابليت بسبب الخطأ: "{0}"
+encountered_tablet_warning=تحذير التابليت، قد لا يعمل جهازك اللوحي بشكل صحيح. انقر هنا للحصول على قائمة بجميع الأجهزة اللوحية (التابليت) المدعومة.
+unsupported_link_type=هذا النوع من الروابط غير مدعوم حالياََ!
+invited_you_to_the_multiplayer={0} دعاك إلى مباراة اللاعبين المتعددين "{1}"! انقر للإنضمام.
+missing_beatmap_for_replay=ليس لديك الخريطة لعرض هذه المحاولة.
+downloading_beatmap_for_replay=يتم تحميل الخريطة المفقودة لعرض هذه المحاولة...
+mismatching_beatmap_for_replay=يبدو أن نسختك المحلية من خريطة إعادة العرض (المحاولة) هذه مختلفة عن المتوقع. قد تحتاج إلى تحديثها أو إعادة تحميلها.
+game_version_after_update=أنت الآن في g0v0!{0}\nانقر لمعرفة الجديد!
+update_ready_to_install=التحديث جاهز للتثبيت. انقر لإعادة التشغيل!
+not_official_build=ليست هذه نسخة رسمية من اللعبة. لن يتم تسجيل الدرجات وقد لا تعمل بعض أنظمة الأونلاين كما ينبغي.
+downloading_update=تنزيل التحديث...
+
+[osu.Game.Resources.Localisation.NowPlaying]
+header_title=يُلعب الان
+header_description=تحكم بالاغنية التي يتم تشغيلها حالياً
+
+[osu.Game.Resources.Localisation.OnlinePlay]
+supporter_only_duration_notice=مدة قائمة التشغيل لأكثر من أسبوعين تتطلب علامة supporter.
+cant_invite_this_user_as=لا يمكن دعوة هذا المستخدم لأنك قمت بحظره أو قام بحظرك.
+cant_invite_this_user_as1=لا يمكن دعوة هذا المستخدم لأنه في وضع عدم الاتصال بغير الأصدقاء.
+
+[osu.Game.Resources.Localisation.OnlineSettings]
+online_section_header=على الانترنت
+alerts_and_privacy_header=التنبيهات والخصوصية
+notify_on_mentioned=إظهار إشعار عندما يذكر شخص اسمك
+notify_on_private_message=إظهار إشعار عند تلقي رسالة خاصة
+notify_on_friend_presence_change=إظهار نوافذ إشعارات عند تغيّر حالة الأصدقاء
+notify_on_friend_presence_change_tooltip=سيتم عرض الإشعارات عند اتصال الأصدقاء أو فصلهم عن الإنترنت.
+integrations_header=المدمجات
+discord_rich_presence=قائمة دسكورد التناغمية
+external_link_warning=حذِرني عِند فتح الروابط الخارجية
+prefer_no_video=تفضيل التنزيلات بدون فيديو
+automatically_download_missing_beatmaps=تنزيل الخرائط المفقودة تلقائيًا
+show_explicit_content=إظهار محتوى صريح في نتائج البحث
+hide_identifiable_information=إخفاء المعلومات القابلة للتحديد
+discord_presence_full=كامل
+discord_presence_off=متوقف
+hide_country_flags=إخفاء أعلام الدول
+
+[osu.Game.Resources.Localisation.PopupDialog]
+update_locally_modified_text=هل أنت متأكد من أنك تريد تحديث هذه الخريطة؟
+update_locally_modified_description=سيؤدي هذا إلى تجاهل جميع التغييرات المحلية لديك على هذه الخريطة.
+
+[osu.Game.Resources.Localisation.RulesetSettings]
+rulesets=Rulesets
+snaking_in_sliders=سلايدرات دودية نحو الداخل
+snaking_out_sliders=سلايدرات دودية نحو الخارج
+cursor_trail=ذيل المؤشر
+cursor_ripples=فقاعات المؤشر
+playfield_border_style=نمط حدود مساحة اللعب
+no_borders=بدون
+corner_borders=الزوايا
+full_borders=ممتلئة
+scrolling_direction=اتجاه التمرير
+scrolling_up=أعلى
+scrolling_down=أسفل
+scroll_speed=سرعة التمرير
+Timing_based_colouring=تلوين الدوائر وفق التوقيت
+ruleset={0}ملي ثانية (السرعة {1})
+
+[osu.Game.Resources.Localisation.ScreenImportFromStable]
+header=إستيراد
+description=إذا كان لديك تثبيت من إصدار g0v0! سابق، يمكنك اختيار ترحيل المحتوى الموجود لديك. لاحظ أن هذا سوف ينشئ نسخة، ولن يؤثر على التثبيت الموجود لديك.
+import_button=إستيراد المحتوي من الإصدار السابق
+import_in_progress=عملية الإستيراد الخاصة بك سوف تستمر في الخلفية. يمكنك التحقق من تقدمها في شريط الإشعارات الجانبي!
+calculating=جارٍ الحساب...
+
+[osu.Game.Resources.Localisation.Settings]
+header_title=الإعدادات
+header_description=غيّر الطريقة التي يتصرّف بها g0v0!
+copy_version=نسخ الإصدار
+
+[osu.Game.Resources.Localisation.SkinComponents.BeatmapAttributeText]
+attribute=السمة
+template=قالب
+template_description=يدعم {{Label}} و {{Value}}، ويشمل أيضاً سمات اعتباطية مثل {{StarRating}} (أنظر لقائمة السمات للقيم المدعومة).
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableComponentStrings]
+sprite_name=اسم الكائن
+font=الخط
+text_element_text=النص
+corner_radius=تقوس الزاوية
+corner_radius_description=مقدار انحناء الزوايا.
+show_label=عرض المسمّى
+
+[osu.Game.Resources.Localisation.SkinEditor]
+skin_editor=مُحرر السكنات
+components=المكونات
+scene_library=مكتبة المشهد
+song_select=إختيار الأغنية
+gameplay=أسلوب اللعب
+settings=الإعدادات ({0})
+currently_editing=تحت التحرير حاليا
+revert_to_default_description=سيتم إعادة تعيين جميع عناصر التخطيط للطبقات في الشاشة الحالية إلى الافتراضي.
+
+[osu.Game.Resources.Localisation.SkinSettings]
+skin_section_header=سكن
+current_skin=السكن الحالي
+skin_layout_editor=محرِر نمطية السكن
+gameplay_cursor_size=حجم مؤشر اللعبة
+auto_cursor_size=ضبط حجم مؤشر اللعبة بناء على الخريطة الحالية
+gameplay_cursor_during_touch=إظهار المؤشر أثناء اللمس
+beatmap_skins=سكنات الخريطة
+beatmap_colours=ألوان الخريطة
+beatmap_hitsounds=أصوات الخريطة
+
+[osu.Game.Resources.Localisation.SongSelect]
+locally_modified=محلي
+locally_modified_tooltip=تم تعديله محليًا
+for_all_difficulties=لجميع الصعوبات
+for_selected_difficulty=لصعوبة مختارة
+mark_as_played=تمميز كـ تم لعبها
+clear_all_local_scores=مسح جميع محاولات اللعب المحلية
+
+[osu.Game.Resources.Localisation.TabletSettings]
+tablet=تابلت
+no_tablet_detected=لم يتم اكتشاف أي تابلت!
+no_tablet_detected_description=إذا لم يتم اكتشاف الجهاز اللوحي الخاص بك، يرجى قراءة [هذه الأسئلة الشائعة] ({0}) لخطوات استكشاف الأخطاء وإصلاحها.
+reset_to_full_area=إعادة التعيين إلى منطقة كاملة
+conform_to_current_game_aspect_ratio=طابق مع ابعاد اللعبة
+x_offset=إزاحة X
+y_offset=إزاحة Y
+rotation=الدوران
+aspect_ratio=تناسب الأبعاد
+lock_aspect_ratio=قفل نسبة الأبعاد
+
+[osu.Game.Resources.Localisation.Toast]
+no_key_bound=لا يوجد مفتاح مرتبط
+music_playback=الموسيقى الحالية
+pause_track=إيقاف الأغنية مؤقتاََ
+play_track=تشغيل الأغنية
+restart_track=إعادة تشغيل الأغنية
+beatmap_saved=تم حفظ الخريطة
+skin_saved=تم حفظ السكن
+copied_to_clipboard=تم النسخ إلى الحافظة
+speed_changed=تم تغيير السرعة إلى {0:N2}x
+
+[osu.Game.Resources.Localisation.Toolbar]
+attempting_to_reconnect=تعذر الإتصال, سيعاود محاولة الإتصال...
+connecting=جارِ الإتصال...
+verification_required=التحقق مطلوب
+home_header_title=الرئيسية
+home_header_description=العودة إلى القائمة الرئيسية
+play_some_ruleset=تشغيل {0}
+time_running=قيد التشغيل
+
+[osu.Game.Resources.Localisation.TouchSettings]
+touch=لمس
+disable_taps_during_gameplay=تعطيل النقرات أثناء اللعب
+
+[osu.Game.Resources.Localisation.UserInterface]
+user_interface_section_header=واجهة المستخدم
+cursor_rotation=تدوير المؤشر عند الجَر
+menu_cursor_size=حجم المؤشر في القائمة
+show_menu_tips=نصائح القائمة
+parallax=مؤثِرات منظورة
+hold_to_confirm_activation_time=إبقى ضاغِطاََ لتأكيد وقت التفعيل
+main_menu_header=القائمة الرئيسية
+interface_voices=أصوات الواجهة
+osu_music_theme=سِمة الموسيقى في g0v0!
+intro_sequence=تسلسل المُقدِمة
+background_source=مصدر الخلفية
+seasonal_backgrounds=خلفيات حسب الموسم
+song_select_header=تحديد الأغنية
+right_mouse_scroll=جَر الماوس الأيمن للتمرير المطلق
+show_converted_beatmaps=إظهار الخرائط الهجينة
+stars_minimum=عرض الخرائط من
+stars_maximum=لِغاية
+random_selection_algorithm=خوارزمية إختيار عشوائية
+mod_select_hotkey_style=نوع مفتاح تحديد النمط
+mod_select_text_search_starts_active=التركز على مربع نص البحث تلقائياً خلال تحديد المود
+no_limit=بلا حدود
+beatmap_with_storyboard=خريطة الإيقاع (مع لوحة قصص / فيديو)
+always_seasonal_backgrounds=دائمّا
+never_seasonal_backgrounds=ابدًا
+sometimes_seasonal_backgrounds=أحيانّا
+mods_sequential_hotkeys=تسلسلي
+mods_classic_hotkeys=تقليدي
+never_repeat_random=لا تكرّر ابدًا
+true_random=عشوائي حقيقي
+
+[osu.Game.Resources.Localisation.Web.Accounts]
+notifications.title=الإشعارات
+privacy.friends_only=حظر الرسائل الخاصة من الأشخاص غير المدرجين في قائمة اصدقائك
+
+[osu.Game.Resources.Localisation.Web.Artist]
+tracklist.length=الطول
+
+[osu.Game.Resources.Localisation.Web.Authorization]
+require_login=الرجاء تسجيل الدخول للمضي قدما.
+comment.store.disabled=تم تعطيل التعليقات
+
+[osu.Game.Resources.Localisation.Web.Bbcode]
+bold=عريض
+help=مساعدة
+image=صورة
+italic=مائل
+link=الرابط
+list=قائمة
+
+[osu.Game.Resources.Localisation.Web.BeatmapDiscussions]
+index.form.beatmapset_status._=حالة الخريطة
+
+[osu.Game.Resources.Localisation.Web.Beatmappacks]
+show.created_by=بواسطة {0}
+
+[osu.Game.Resources.Localisation.Web.Beatmaps]
+hype.required_text=إشادة {0}/{1}
+nominations.required_text=الترشيحات: {0}/{1}
+listing.search.prompt=اكتب الكلمات المفتاحية...
+listing.search.not-found-quote=... لا, لا يوجد شيء.
+listing.search.filters.extra=اخرى
+listing.search.filters.general=عام
+listing.search.filters.genre=النوع
+listing.search.filters.language=اللغة
+listing.search.filters.mode=الوضع
+listing.search.filters.nsfw=خرائط ذو محتوى حساس
+listing.search.filters.played=لُعبت
+listing.search.filters.rank=المرتبة الحاصل عليها
+listing.search.filters.status=الفئات
+listing.search.sorting.title=العنوان
+listing.search.sorting.artist=الفنان
+listing.search.sorting.difficulty=الصعوبة
+listing.search.sorting.favourites=المفضلة
+listing.search.sorting.updated=حُدثت
+listing.search.sorting.ranked=Ranked
+listing.search.sorting.rating=التقييم
+listing.search.sorting.plays=مرات اللعب
+listing.search.sorting.relevance=الأهمية
+listing.search.sorting.nominations=الترشيحات
+general.converts=ادخال الخرائط المتحولة
+general.featured_artists=الفنانين المميزين
+general.follows=\nالمنشئين المشتركين
+general.recommended=الصعوبة الموصاة
+general.spotlights=الخرائط التي تم تسليط الضوء عليها
+mode.any=الكل
+status.any=الكل
+status.favourites=المفضلات
+status.graveyard=مقبورة
+status.leaderboard=تحتوي قائمة متصدرين
+status.loved=Loved
+status.mine=المراحل الخاصة بي
+status.pending=معلقة وتحت العمل
+status.wip=قيد العمل
+status.qualified=مؤهلة
+status.ranked=Ranked
+genre.any=الكل
+genre.unspecified=غير محدد
+genre.video-game=ألعاب الفيديو
+genre.anime=أنمي
+genre.rock=روك
+genre.pop=بوب
+genre.other=أخرى
+genre.novelty=فوق الطبيعة
+genre.hip-hop=هيب هوب
+genre.electronic=إلكتروني
+genre.metal=ميتال
+genre.classical=كلاسيكي
+genre.folk=شعبي
+genre.jazz=جاز
+language.any=الكل
+language.english=إنكليزية
+language.chinese=صينية
+language.french=فرنسية
+language.german=المانية
+language.italian=ايطالية
+language.japanese=يابانية
+language.korean=كورية
+language.spanish=إسبانية
+language.swedish=سويدية
+language.russian=روسية
+language.polish=بولندي
+language.instrumental=موسيقى فقط
+language.other=أخرى
+language.unspecified=غير محدد
+nsfw.exclude=إخفاء
+nsfw.include=إظهار
+played.any=الكل
+played.played=لُعبت
+played.unplayed=لم تُلعب
+extra.video=تحوي فديو
+extra.storyboard=تحوي لوحة قصصية
+rank.xh=SS فضي
+rank.sh=S فضي
+panel.playcount=مرات اللعب: {0}
+panel.favourites=التفضيلات: {0}
+variant.mania.4k=4K
+variant.mania.7k=7K
+
+[osu.Game.Resources.Localisation.Web.Beatmapsets]
+availability.disabled=هذه الخريطة غير متوفرة حاليا للتحميل.
+availability.parts-removed=تمت إزالة أجزاء من هذه الخريطة بناء على طلب المنشئ أو صاحب حقوق من طرف ثالث.
+availability.more-info=تحقق هنا للمزيد من المعلومات.
+download.limit_exceeded=تَمهل, ألعب أكثر.
+featured_artist_badge.label=الفنانين المميزين
+panel.download.all=تنزيل
+panel.download.video=تنزيل مع الفيديو
+panel.download.no_video=تنزيل بدون فيديو
+nsfw_badge.label=حَساس
+show.details.by_artist=بواسطة {0}
+show.details.favourite=تفضيل هذه الخريطة
+show.details.favourite_login=قم بتسجيل الدخول لتفضيل هذه الخريطة
+show.details.mapped_by=نشأت بواسطة {0}
+show.details.unfavourite=إلغاء تفضيل هذه الخريطة
+show.details.download._=تنزيل
+show.details.download.no-video=دون الفيديو
+show.details.download.video=مع الفيديو
+show.info.description=الوصف
+show.info.genre=النوع
+show.info.language=اللغة
+show.info.mapper_tags=وسوم صانع الخريطة
+show.info.nominators=المُرَشِحون
+show.info.points-of-failure=نقاط الفشل
+show.info.source=المصدر
+show.info.storyboard=تحتوي هذه الخريطة على لوحة قصصية
+show.info.success-rate=معدل النجاح
+show.info.user_tags=وسوم المستخدم
+show.info.video=تحتوي هذه الخريطة على فيديو
+show.scoreboard.country=ترتيب الدولة
+show.scoreboard.friend=ترتيب الأصدقاء
+show.scoreboard.global=الترتيب العالمي
+show.scoreboard.team=ترتيب الفريق
+show.scoreboard.headers.accuracy=الدقة
+show.scoreboard.headers.combo=اقصى كومبو
+show.scoreboard.headers.mods=المودات
+show.scoreboard.headers.player=اللاعب
+show.scoreboard.headers.rank=المرتبه
+show.scoreboard.headers.score=المجموع
+show.scoreboard.headers.score_total=مجموع النقاط
+show.scoreboard.headers.time=الوقت
+show.scoreboard.no_scores.country=لا احد من دولتك حصل على نتيجة بهذه الخريطة بعد!
+show.scoreboard.no_scores.friend=لا احد من اصدقائك حصل على نتيجة بهذه الخريطة بعد!
+show.scoreboard.no_scores.global=لا نتيجة بعد. ربما عليك الحصول على واحدة؟
+show.scoreboard.no_scores.team=لم يسجل أي أحد من فريقك نتيجة على هذه الخريطة بعد!
+show.stats.cs=حجم الدائرة
+show.stats.cs-mania=عدد المفاتيح
+show.stats.drain=استنزاف HP
+show.stats.accuracy=الدقة
+show.stats.ar=معدل الوصول
+show.stats.stars=نجوم الصعوبة
+show.stats.total_length=الطول
+show.stats.bpm=BPM
+show.stats.count_circles=عدد الدوائر
+show.stats.count_sliders=عدد المنزلقات
+show.stats.offset=الإزاحة على الإنترنت: {0}
+show.stats.user-rating=تصنيف المستخدم
+show.stats.rating-spread=انتشار التصنيف
+show.stats.nominations=الترشيحات
+show.stats.playcount=مرات اللعب
+show.stats.favourites=المفضلات
+show.stats.no_favourites=لا توجد مفضلات بعد
+show.status.ranked=Ranked
+show.status.approved=مقبولة
+show.status.loved=Loved
+show.status.qualified=مؤهلة
+show.status.wip=جارية
+show.status.pending=معلقة
+show.status.graveyard=مقبورة
+spotlight_badge.label=تسليط الضوء
+
+[osu.Game.Resources.Localisation.Web.Chat]
+talking_in=يتحدث في {0}
+talking_with=يتحدث مع {0}
+title_compact=محادثة
+channels.list.title.announce=الإعلانات
+channels.list.title.pm=الرسائل المباشرة
+channels.list.title.public=القنوات
+channels.list.title.team=الفريق
+input.placeholder=اكتب الرسالة...
+
+[osu.Game.Resources.Localisation.Web.Comments]
+deleted=حُذفت
+deleted_count={0} تعليق محذوف|{0} تعليقان محذوفان|{0} تعليقات محذوفه|{0} تعليق محذوف
+pinned=مُثَبَت
+empty=لا تعليقات بعد.
+load_replies=تحميل الردود
+replies_count={0} رد|{0} ردود
+title=التعليقات
+guest_button.new=سجل الدخول للتعليق
+guest_button.reply=سجل الدخول للرد
+placeholder.new=أدخل تعليق جديد هنا
+placeholder.reply=أدخل ردك هنا
+
+[osu.Game.Resources.Localisation.Web.Common]
+saved=تم الحفظ
+array_and.words_connector=,\u0020
+array_and.two_words_connector=\u0020و\u0020
+array_and.last_word_connector=, و\u0020
+buttons.back_to_previous=العودة إلى الحالة السابقة
+buttons.back_to_top=العودة إلى الأعلى
+buttons.cancel=إلغاء
+buttons.clear=محو
+buttons.delete=حذف
+buttons.edit=تعديل
+buttons.post=نشر
+buttons.reply=رد
+buttons.see_more=مشاهدة المزيد
+buttons.show_deleted=عرض المحذوف
+buttons.show_more=إعرض المزيد
+count.hours={0} ساعة|{0} ساعات
+count.minutes={0} دقيقة|{0} دقائق
+device.keyboard=لوحة مفاتيح
+device.mouse=ماوس
+device.tablet=تابلت لوحي
+device.touch=شاشة اللمس
+input.search=بحث...
+pagination.previous=السابق
+pagination.next=التالي
+time.days_ago={0} منذ يوم|{0} منذ أيام
+time.now=الآن
+
+[osu.Game.Resources.Localisation.Web.Errors]
+unknown=حدث خطأ غير معروف.
+
+[osu.Game.Resources.Localisation.Web.Events]
+empty=هذا المستخدم لم يقم بعمل اي نشاطات ملحوظة منذ فترة!
+
+[osu.Game.Resources.Localisation.Web.Follows]
+mapping.followers=مشتركي انشاء الخرائط
+
+[osu.Game.Resources.Localisation.Web.Forum]
+subforums=المنتديات الفرعية
+
+[osu.Game.Resources.Localisation.Web.Friends]
+title_compact=الأصدِقاء
+buttons.add=أضف كصديق
+buttons.disabled=المُتابِعون
+buttons.remove=إزالة الصديق
+
+[osu.Game.Resources.Localisation.Web.Home]
+search.placeholder=اكتب للبحث
+user.beatmaps.new=خرائط Ranked جديدة
+user.beatmaps.popular=خرائط شعبية
+
+[osu.Game.Resources.Localisation.Web.Layout]
+header.beatmapsets.show=معلومات
+header.changelog.index=جدولة
+header.help.index=الفهرس
+header.users.modding=الاِقتراح
+header.users.show=معلومات
+popup_login.login.forgot=لقد نسيت بياناتي
+
+[osu.Game.Resources.Localisation.Web.LegacyApiKey]
+new=مفتاح API كلاسيكي جديد
+
+[osu.Game.Resources.Localisation.Web.LegacyIrcKey]
+new=كلمة مرور IRC كلاسيكية جديدة
+
+[osu.Game.Resources.Localisation.Web.Matches]
+match.score.stats.combo=كومبو
+match.team_types.head_to_head=مواجهة مباشرة
+
+[osu.Game.Resources.Localisation.Web.ModelValidation]
+invalid=تم تحديد {0} خاطئ.
+user.attributes.user_email=عنوان البريد الإلكتروني
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Fulfillments]
+supporter_tag.insufficient_paid=التبرع أقل مما هو مطلوب لإهداء شارة supporter ({0} > {1})
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Store.Product]
+insufficient_stock=لم تتبقى كمية كافية من هذه السلعة!
+must_separate=يجب دفع هذه السلعة بانفراد عن السلع الأخرى
+not_available=هذه السلعة غير متوفره.
+too_many=يمكنك شراء {0} فقط من هذه السلعة لكل طلب.
+
+[osu.Game.Resources.Localisation.Web.News]
+index.title.info=المقدمة
+
+[osu.Game.Resources.Localisation.Web.Notifications]
+delete=حذف {0}
+loading=جاري تحميل الإشعارات غير المقروءة...
+item.channel.channel._=رسالة جديدة
+
+[osu.Game.Resources.Localisation.Web.Oauth]
+cancel=إلغاء
+
+[osu.Game.Resources.Localisation.Web.PageTitle]
+main.beatmapsets_controller.index=قائمة الخرائط
+main.beatmapsets_controller.show=معلومات الخريطة
+main.changelog_controller._=سِجل التغييرات
+main.home_controller.index=لوحة التحكم
+main.news_controller._=الأخبار
+main.ranking_controller._=الترتيب
+main.users_controller._=معلومات اللاعب
+main.wiki_controller._=ويكي
+
+[osu.Game.Resources.Localisation.Web.Paypal.Errors]
+instrument_declined=تم رفض طريقة الدفع المحددة من قبل Paypal.
+invalid_resource_id=لم يتم العثور على أي معلومات للدفع.
+invalid_token=حدث خطأ في إكمال الدفعة الخاصة بك.
+old_format=انتهت مدة صلاحية رابط الدفع، الرجاء المحاولة مرة أخرى.
+resource_not_found=لم يتم العثور على معلومات الدفع.
+unknown=تم رفض الدفع، لكننا لسنا متأكدين لماذا.
+
+[osu.Game.Resources.Localisation.Web.Rankings]
+filter.title=عرض
+kudosu.total=المُكتسب
+kudosu.available=متوفر
+kudosu.used=المُنفق
+matchmaking.plays=مرات اللعب
+matchmaking.rating=التقييم
+matchmaking.wins=مرات الفوز\n
+type.country=الدولة
+type.kudosu=كودوسو
+type.playlists=قوائم التشغيل
+spotlight.end_date=تاريخ الانتهاء
+spotlight.map_count=تعداد الخريطة
+spotlight.participants=المشاركون
+spotlight.start_date=تاريخ البداية
+stat.accuracy=ألدِقة
+stat.active_users=المستخدمين النشطين
+stat.play_count=مرات اللعب
+stat.performance=الأداء
+stat.total_score=مجموع النقاط
+stat.ranked_score=نتيجة Ranked
+stat.average_score=متوسط النقاط
+stat.average_performance=متوسط الاداء.
+
+[osu.Game.Resources.Localisation.Web.Report]
+comment.button=إبلاغ
+comment.title=الاِبلاغ عن تعليق {0}؟
+user.button=إبلاغ
+user.title=الاِبلاغ عن {0}؟
+
+[osu.Game.Resources.Localisation.Web.Scores]
+show.player.by=لُعِبَت بواسطة
+status.non_best=فقط أفضل الدرجات الشخصية تعود عليك بـ pp
+status.no_pp=هذه الدرجة لا تمنح pp
+status.processing=لا تزال النتائج قيد الحساب, وسوف تُعرض قريباََ
+
+[osu.Game.Resources.Localisation.Web.Sort]
+_=الفرز بـ
+all=الكل
+friends=الأصدقاء
+last_visit=نشط مؤخراً
+new=الأخيرة
+old=قديم
+rank=الترتيب
+top=الأحدث
+username=اسم المُستخدم
+
+[osu.Game.Resources.Localisation.Web.UserVerification]
+box.info.check_spam=تأكد من التحقق من مجلد الرسائل غير المرغوب فيها إذا لم تجد البريد الإلكتروني.
+box.info.recover_link=عملية استرداد البريد الإلكتروني هنا
+box.info.reissue_link=طلب رمز آخر
+box.info.logout_link=تسجيل الخروج
+box_totp.heading=الرجاء إدخال الرمز من تطبيق المصادقة الخاص بك.
+
+[osu.Game.Resources.Localisation.Web.Users]
+blocks.button.block=حظر
+blocks.button.unblock=إلغاء الحظر
+card.send_message=إرسال رسالة
+login.button=تسجيل الدخول
+login.password=كلمة السر
+login.username=اسم المستخدم
+report.button_text=اِبلاغ
+report.comments=تعليقات إضافية
+report.placeholder=يرجى تقديم أي معلومات تعتقد انه يمكن أن تكون مفيدة.
+report.reason=السبب
+report.thanks=شكرا لبلاغِك!
+report.actions.send=إرسال البلاغ
+report.options.cheating=لعب مؤذي/ غش
+report.options.inappropriate_chat=سلوك غير لائق في الدردشة
+report.options.insults=اهانتي / اهانة الاخرين
+report.options.multiple_accounts=استخدام حسابات متعددة
+report.options.nonsense=هُراء
+report.options.other=أخرى (اكتب أدناه)
+report.options.spam=إرسال رسائل مزعجة (سبام)
+report.options.unwanted_content=محتوى غير مناسب
+show.first_members=هنا منذ البداية
+show.lastvisit_online=متصل حالياً
+show.previous_usernames=سابقاََ
+show.cover.to_0=إخفاء الغلاف
+show.cover.to_1=إظهار الغلاف
+show.daily_challenge.daily_streak_best=أفضل تتابع يومي
+show.daily_challenge.daily_streak_current=التتابع اليومي الحالي
+show.daily_challenge.playcount=إجمالي المشاركات
+show.daily_challenge.title=التحدي\\nاليومي
+show.daily_challenge.top_10p_placements=أفضل 10% من المراكز
+show.daily_challenge.top_50p_placements=أفضل 50% من المراكز
+show.daily_challenge.weekly_streak_best=أفضل تتابع أسبوعي
+show.daily_challenge.weekly_streak_current=التتابع الأسبوعي الحالي
+show.edit.default_playmode.is_default_tooltip=وضع اللعبة الافتراضي
+show.extra.unranked=لا نتائج اخيرة
+show.extra.beatmaps.title=خرائط الايقاع
+show.extra.beatmaps.favourite.title=الخرائط المفضلة
+show.extra.beatmaps.graveyard.title=الخرائط المقبورة
+show.extra.beatmaps.guest.title=خرائط من مشاركات الضيف
+show.extra.beatmaps.loved.title=خرائط Loved
+show.extra.beatmaps.nominated.title=خرائط Ranked جديدة
+show.extra.beatmaps.pending.title=الخرائط المعلقة
+show.extra.beatmaps.ranked.title=الخرائط المصنفة (Ranked)
+show.extra.historical.title=التاريخ
+show.extra.historical.monthly_playcounts.title=تاريخ اللعب
+show.extra.historical.monthly_playcounts.count_label=مرات اللعب
+show.extra.historical.most_played.count=مرة لُعِبت
+show.extra.historical.most_played.title=الخرائط الاكثر لعباََ
+show.extra.historical.recent_plays.title=الخرائط الملعوبة اخر (24 ساعة)
+show.extra.historical.replays_watched_counts.title=تاريخ مشاهدات الـ Replays
+show.extra.historical.replays_watched_counts.count_label=الـ Replays التي شاهدتها
+show.extra.kudosu.title=كودوسو!
+show.extra.kudosu.total=عدد الكودوسو الحاصل عليها
+show.extra.kudosu.entry.empty=هذا المستخدم لم يحصل على اية كودوسو!
+show.extra.me.title=أنا!
+show.extra.medals.title=الاوسمة
+show.extra.recent_activity.title=الأخيرة
+show.extra.top_ranks.not_ranked=لا تمنح نقاط pp سوى خرائط الإيقاع المصنفة
+show.extra.top_ranks.pp_weight=موزون {0}
+show.extra.top_ranks.title=النتائج
+show.extra.top_ranks.best.title=أفضل أداء
+show.extra.top_ranks.first.title=المراكز الاولى
+show.extra.top_ranks.pinned.title=النتائج المثبتة
+show.matchmaking.title=اللعب المصنّف
+show.rank.country_simple=ترتيب الدولة
+show.rank.global_simple=الترتيب العالمي
+show.rank.highest=أعلى ترتيب: {0} في {1}
+show.season_stats.total_score=إجمالي النقاط
+show.stats.hit_accuracy=دقة التصويب
+show.stats.level=المستوى {0}
+show.stats.level_progress=التقدم للمستوى التالي
+show.stats.maximum_combo=اقصى كومبو
+show.stats.medals=الاوسمة
+show.stats.play_count=مرات اللعب
+show.stats.play_time=وقت اللعب الإجمالي
+show.stats.ranked_score=النتيجة المصنفة
+show.stats.replays_watched_by_others=الـ Replays التي شاهدها الأخرون
+show.stats.total_hits=مجموع التصويبات
+show.stats.total_score=مجموع النقاط
+status.all=الكل
+status.online=متصل
+status.offline=غير متصل
+view_mode.brick=عرض الطوب
+view_mode.card=العرض كبطاقة
+view_mode.list=عرض كلائحة
+
+[osu.Game.Resources.Localisation.Web.Wiki]
+show.fallback_translation=الصفحة المطلوبة لم تترجم بعد إلى اللغة المحددة ({0}). سيتم عرض نسخة اللغة الإنجليزية بدلاََ عن ذلك.
+show.incomplete_or_outdated=محتوى هذه الصفحة غير مكتمل أو منتهي الصلاحية. إن كنت قادراً على المساعدة، فكر في تحديث المقالة!
+show.needs_cleanup_or_rewrite=هذه الصفحة لا تفي بمعايير g0v0! وتحتاج الى ان تُمسَح او تعاد كتابتها. إن كنت قادراً على المساعدة، فكر في تحديث المقالة!
+show.stub=هذه المقالة غير مكتملة وتنتظر شخصًا ما لتوسيعها.
+show.toc=المحتويات
+show.edit.link=أظهر على GitHub
+show.translation.outdated=تحتوي هذه الصفحة على ترجمة قديمة من المحتوى الأصلي. الرجاء التحقق من {0} لمعلومات أكثر دقة (والنظر إلى تحديث الترجمة اذا كنت قادراً على المساعدة)!
+show.translation.default=النسخة الإنجليزية

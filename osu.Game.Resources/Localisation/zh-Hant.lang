@@ -1,0 +1,2843 @@
+# zh-Hant. Keys must exist in en.lang; the English text lives in the code.
+
+[osu.Game.Resources.Localisation.AccountCreation]
+new_player_registration=新玩家註冊
+lets_get_you_started=讓我們開始吧！
+lets_create_an_account=讓我們來建立一個全新的帳號！
+multi_account_warning_help=幫幫我，我沒辦法存取我的帳號！
+multi_account_warning_accept=我了解，這個帳號不是我的
+username_description=這將會是您未來在 g0v0! 的公開身分。請不要冒犯、假扮他人，亦不要透漏您的任何個人資料！
+email_description_1=將用於作為通知、帳號驗證，或當您忘記密碼時作為協助您恢復帳號的媒介。在其他狀況下我們不會打擾您。
+email_description_2=請務必填寫正確的電子郵件！
+
+[osu.Game.Resources.Localisation.AudioSettings]
+audio_section_header=音訊
+audio_devices_header=裝置
+volume_header=音量
+output_device=輸出裝置
+positional_hitsound_audio_level=打擊音效空間感
+master_volume=主音量
+master_volume_inactive=主音量（背景時）
+effect_volume=音效
+music_volume=音樂
+hitsound_volume=打擊音效
+offset_header=音訊偏移調整
+audio_offset=音訊偏移
+suggested_offset_note=玩一些圖譜來獲得推薦的偏移！
+suggested_offset_correct=根據最近的 {0} 次遊戲，你的偏移已被正確設置！
+suggested_offset_value_received=根據最近 {0} 次的遊玩，建議的偏移值為 {1} 毫秒。
+apply_suggested_offset=套用推薦的偏移設定
+offset_wizard=音訊偏移設定精靈
+adjust_beatmap_offset_automatically=自動調整圖譜偏移
+adjust_beatmap_offset_automatically_tooltip=若開啟，來自上一個圖譜遊玩紀錄的建議偏移設定會自動生效。
+legacy_audio_label=使用舊版音訊模式
+legacy_audio_tooltip=如果你有音訊方面的問題就開啟它。請留意在開啟這模式時會有較高的音訊延遲。
+restart_audio_engine=重新啟動音訊引擎
+exclusive_audio_mode=獨佔音訊模式
+exclusive_audio_mode_tooltip=繞過系統音訊混音器，以獲得盡可能低的音訊延遲。啟用後，其他應用程式將無法同時播放音訊。
+buffer_size=緩衝區大小（毫秒）
+buffer_size_tooltip=音訊緩衝區長度，單位為毫秒。設為 0 以使用支援的最小緩衝區大小。如果遇到音訊卡頓或斷音，請增大此值。
+auto_shared_audio_on_background=在背景時自動切換為共享音訊
+auto_shared_audio_on_background_tooltip=遊戲失去焦點時，自動退出獨佔音訊模式並切換為共享模式。
+period=週期（毫秒）
+period_tooltip=音訊更新的輪詢間隔，單位為毫秒。設為 0 以要求裝置支援的最小週期。如果音訊播放不穩定，請增大此值。
+
+[osu.Game.Resources.Localisation.BeatmapCarouselFilterGrouping]
+never_played=從未玩過
+other_symbols=其他
+today=今天
+yesterday=昨天
+last_week=一周內
+last_month=一個月內
+months_ago={0} 個月前|{0} 個月前
+over_months_ago={0} 個月之前
+unranked=未進榜
+under_bpm=低於 {0} BPM
+range_bpm={0} - {1} BPM
+over_bpm=高於 {0} BPM
+below_stars=低於 {0} 星
+stars={0} 星
+over_stars=高於 {0} 星
+minutes_or_less={0} 分鐘以內
+over_minutes={0} 分鐘以上
+unsourced=沒有來源
+not_in_collection=未收藏
+my_maps=我的圖譜
+unplayed=未曾玩過
+favourites=收藏
+
+[osu.Game.Resources.Localisation.BeatmapLeaderboardWedge]
+scope=排行類型
+local=本機
+global=全球
+country=國家
+friend=朋友
+team=戰隊
+sort=排序
+score=分數
+accuracy=準確率
+max_combo=最大連擊
+misses=失誤數
+date=時間
+personal_best=個人最佳成績
+personal_best_with_position=個人最佳成績 (#{0:N0} / {1:N0})
+
+[osu.Game.Resources.Localisation.BeatmapOffsetControl]
+beatmap_offset=圖譜音訊偏移
+previous_play=上次遊玩：
+previous_play_too_short_to_use_for_calibration=上次的遊玩時長過短，無法用於校準
+calibrate_using_last_play=使用上次的遊玩資料校準
+hit_objects_appear_later=(打擊物件延後出現)
+hit_objects_appear_earlier=(打擊物件提早出現)
+beatmap_offset_was_adjusted_to=圖譜偏移已被調整至 {0} ms。
+
+[osu.Game.Resources.Localisation.BeatmapOverlayStrings]
+understood=我了解了
+
+[osu.Game.Resources.Localisation.BeatmapStatisticStrings]
+circles=圓圈
+sliders=滑條
+spinners=轉盤
+hits=打擊
+drumrolls=黃長條
+swells=吹氣球
+fruits=水果
+juice_streams=果汁串
+banana_showers=香蕉群
+notes=音符
+hold_notes=長按音符
+
+[osu.Game.Resources.Localisation.BeatmapSubmission]
+beatmap_submission_title=圖譜發布
+beatmap_submission_description=和全世界分享你的圖譜！
+content_permissions=內容權限
+content_permissions_acknowledgement=我了解了
+frequently_asked_questions=常見問題
+submission_settings=提交設定
+confirm_submission=提交圖譜！
+exporting=正在匯出相容模式的圖譜……
+preparing=準備上傳……
+uploading=正在上傳圖譜內容……
+finishing=即將完成……
+content_permissions_disclaimer=在你繼續之前，請你檢查你正在上傳的內容是否受版權保護。請你明白，你需要對你上傳的內容負責。如果有任何疑問，請在上傳之前詢問內容創作者！
+check_content_usage_guidelines=查看內容使用指南以獲得更多資訊
+beatmap_ranking_criteria=圖譜進榜標準
+beatmap_ranking_criteria_description=不確定你的圖譜是不是符合進榜指標？檢查進榜標準列表，加快進榜過程！
+submission_process=提交進度
+submission_process_description=不確定提交流程嗎？請查看 wiki 頁面！
+mapping_help_forum=模圖說明論壇
+mapping_help_forum_description=對模圖和圖譜提交有疑問嗎？到論壇發問吧！
+modding_queues_forum=模圖列隊論壇
+modding_queues_forum_description=難以取得圖譜的意見回饋嗎？何不試試模圖列隊！
+beatmap_submission_target_caption=你想將圖譜提交到哪個類別呢？
+beatmap_submission_target_wip=尚未完工/需要幫助（未完成、沒準備進榜）
+beatmap_submission_target_pending=待處理（已完成、準備進榜）
+notify_for_discussion_replies=接收討論回覆的通知
+load_in_browser_after_submission=提交後在瀏覽器開啟圖譜頁面
+legacy_export_disclaimer=注意：為了讓舊用戶端也能遊玩你的圖譜，圖譜將以向後相容的格式匯出。雖然我們盡力保留預期的遊玩體驗，但舊用戶端不支援的部分功能資料可能遺失。
+empty_beatmaps_cannot_be_submitted=無法提交空白圖譜。
+update_beatmap=更新圖譜！
+upload_new_beatmap=上傳新圖譜！
+
+[osu.Game.Resources.Localisation.BindingSettings]
+shortcut_and_gameplay_bindings=快捷鍵與遊戲按鍵設定
+configure=設定
+change_bindings_button=變更全域快捷鍵以及遊戲按鍵設定
+
+[osu.Game.Resources.Localisation.BreakInfo]
+current_progress_title=目前進度
+show_info_grade=階級
+
+[osu.Game.Resources.Localisation.ButtonSystem]
+solo=單人遊戲
+multi=多人遊戲
+playlists=歌單
+play=遊玩
+edit=編輯
+browse=瀏覽
+settings=設定
+back=返回
+exit=離開
+daily_challenge=每日挑戰
+lounge=大廳
+quick_play=快速遊玩
+ranked_play=排位模式
+mobile_disclaimer_header=開發團隊有幾句話想告訴大家！
+mobile_disclaimer_body=雖然我們已經在行動平台上發布 g0v0!，以盡可能讓更多人享受遊戲，但我們的重心仍然在電腦版上。\n\n您的遊戲體驗可能不夠完美，甚至可能比不上那些專為行動裝置開發的遊戲。\n\n請多多包涵，我們會繼續為大家改善遊戲！
+mobile_disclaimer_ok_button=了解
+
+[osu.Game.Resources.Localisation.Catch.Action]
+move_left=往左移動
+move_right=往右移動
+dash=衝刺
+
+[osu.Game.Resources.Localisation.Catch.CatchEditor]
+fruit_tool=大果
+juice_stream_tool=水果串
+banana_shower_tool=香蕉雨
+
+[osu.Game.Resources.Localisation.Catch.CatchRuleset]
+circle_size_description=影響大果的大小。
+fruit_radius=大果半徑
+approach_rate_description=影響大果何時在畫面中淡入。
+fade_in_time=淡入時間
+
+[osu.Game.Resources.Localisation.Catch.Mods]
+easy_description=更大的水果，掉血更慢，準確率要求更低，還有三條命！
+floating_fruits_description=水果在...飄浮？
+hidden_description=水果會漸漸隱去。
+mirror_description=水果左右翻轉。
+moving_fast_description=預設一直衝刺，慢一點！
+no_scope_description=小人到哪去了？
+relax_description=用滑鼠來控制小人。
+difficulty_adjust_spicy_patterns_label=狂野排列
+difficulty_adjust_spicy_patterns_description=以啟用 Hard Rock 時的方式調整排列。
+
+[osu.Game.Resources.Localisation.Changelog]
+promotion_text=你也可以做些什麼！
+contribution_text=問題回報、功能建議，甚至直接提交 PR（AI 也可以）……你的貢獻真的能塑造 g0v0! 的未來。
+see_contribution_guide_link=想了解更多，請參閱我們的貢獻指南。
+
+[osu.Game.Resources.Localisation.Chat]
+header_title=聊天
+header_description=加入即時聊天
+mention_user=提及
+in_game_input_placeholder=按下 {0} 以聊天...
+report_confirmation=已通知聊天室管理員。感謝您的幫助。
+report_confirmation_pm=聊天管理員已收到檢舉。為保護你的隱私，管理員無法讀取被檢舉私訊的歷史記錄，請盡可能提供詳細資訊。\n必要時可以再次檢舉補充說明；如遇嚴重騷擾，請聯絡 g0v0! 團隊。\n你也可以在使用者個人頁面或聊天使用者名稱的右鍵選單中封鎖該使用者。
+
+[osu.Game.Resources.Localisation.Collections]
+manage_collections_title=管理收藏
+collection=收藏
+all_beatmaps=所有圖譜
+manage_collections=管理收藏...
+create_new=建立新的收藏
+remove_selected_beatmap=移除所選圖譜
+add_selected_beatmap=加入所選圖譜
+
+[osu.Game.Resources.Localisation.Common]
+back=返回
+next=下一步
+finish=完成
+enabled=已啟用
+disabled=已停用
+default=預設值
+rename=重新命名
+export=匯出
+width=寬度
+height=高度
+download=下載
+downloading=下載中...
+importing=匯入中...
+deselect_all=全部取消選取
+select_all=全部選取
+beatmaps=圖譜
+scores=分數
+skins=Skin
+collections=收藏夾
+mod_presets=Mod 預設
+name=名稱
+description=說明
+menu_bar_file=檔案
+menu_bar_edit=編輯
+menu_bar_view=檢視
+undo=還原
+redo=重做
+cut=剪下
+copy=複製
+paste=貼上
+clone=製作副本
+exit=離開
+caps_lock=大寫鎖定
+caps_lock_is_active=大寫鎖定已開啟
+revert_to_default=還原為預設值
+general=一般
+open_link=開啟
+copy_link=複製連結
+manage=管理...
+details=詳細資訊...
+mapper=譜師
+delete_with_confrmation=刪除……
+go_to_beatmap=開啟圖譜
+view_in_browser=在瀏覽器中查看
+create_copy=複製音樂清單
+items_count={0} 個項目
+beatmaps_count={0} 張圖譜|{0} 張圖譜
+
+[osu.Game.Resources.Localisation.CommonMods]
+adaptive_speed_description=讓曲速適應你。
+autoplay_description=來看看精彩絕倫的自動演出。
+accuracy_challenge_description=準確率過低即失敗！
+barrel_roll_description=整個遊玩區域都轉起來了！
+classic_description=想念 stable 了嗎？
+cinema_description=專心看影片，不受其他畫面干擾。
+constant_speed_description=棘手的變速不見了！
+daycore_description=嗚啊啊...
+difficulty_adjust_description=覆寫譜面的難度設定。
+double_time_description=加>>>>>>>>>>>速...
+flashlight_description=限制視野。
+half_time_description=減<<<<<<速...
+hard_rock_description=各方面的難度都提高了一點...
+muted_description=沒有音樂，你還能感受到節奏嗎？
+nightcore_description=動次打次動次打次...
+no_fail_description=不管怎樣，你都不會失敗。
+no_mod_description=未使用模組。
+perfect_description=不 SS，便失敗。
+score_v1_description=在早期 g0v0! 版本上使用經典 ScoreV1 計分演算法取得的成績。
+score_v2_description=在早期 g0v0! 版本上啟用 V2 計分演算法取得的成績。
+sudden_death_description=不全連，便失敗。
+synesthesia_description=依節奏為打擊物件上色。
+touch_device_description=使用觸控螢幕遊玩時自動套用。
+unknown_mod_description=遊戲無法解析此模組。
+wind_down_description=慢——下——來...
+wind_up_description=你跟得上嗎？
+initial_rate_label=初始速率
+initial_rate_description=音樂開始時的速度
+adjust_pitch_label=調整音調
+adjust_pitch_description=是否隨速度調整音調
+minimum_accuracy_label=最低準確率
+minimum_accuracy_description=準確率低於此數值時判定失敗。
+accuracy_mode_label=準確率模式
+accuracy_mode_description=判定失敗時所依據的準確率計算方式。
+roll_speed_label=旋轉速度
+roll_speed_description=每分鐘轉數
+direction_label=方向
+direction_description=旋轉方向
+speed_decrease_label=減速幅度
+speed_decrease_description=實際套用的減速量
+extended_limits_label=擴展限制
+extended_limits_description=允許將難度調整到超出正常範圍。
+speed_increase_label=加速幅度
+speed_increase_description=實際套用的加速量
+extra_lives_label=額外生命數
+extra_lives_description=額外生命的數量
+restart_on_fail_label=失敗時重試
+restart_on_fail_description=失敗時自動重試。
+flashlight_size_label=手電筒範圍大小
+flashlight_size_description=套用到預設手電筒範圍大小的倍率。
+flashlight_change_size_based_on_combo_label=依連擊數改變大小
+flashlight_change_size_based_on_combo_description=隨連擊數增加縮小手電筒範圍。
+start_muted_label=開始時靜音
+start_muted_description=音量隨連擊累積而增加。
+enable_metronome_label=啟用節拍器
+enable_metronome_description=加入節拍器音效，幫助你跟上節奏。
+final_volume_at_combo_label=達到最終音量的連擊數
+final_volume_at_combo_description=音樂達到最終音量時的連擊數。
+mute_hit_sounds_label=打擊音效靜音
+mute_hit_sounds_description=打擊音效也會隨音樂一同靜音。
+always_muted_label=一直靜音
+hidden_at_combo_label=隱藏時的連擊數
+hidden_at_combo_description=游標完全隱藏時的連擊數
+always_hidden_label=一直隱藏
+speed_change_label=速度變化
+seed_label=種子
+seed_description=使用自訂種子而非隨機種子
+final_rate_label=最終速率
+final_rate_description=最終要達到的速度
+on_state_label=開
+off_state_label=關
+
+[osu.Game.Resources.Localisation.ContextMenu]
+view_profile=檢視個人資料
+view_beatmap=檢視圖譜
+invite_player=邀請玩家
+spectate_player=旁觀
+duel_player=一對一單挑
+confirm_block_user=你確定要封鎖 {0} 嗎？
+confirm_unblock_user=你確定要解除封鎖 {0} 嗎？
+
+[osu.Game.Resources.Localisation.DailyChallenge]
+todays_daily_challenge_has_concluded=今天的每日挑戰已結束，感謝您的遊玩！\n\n明日的挑戰正在準備中，即將推出。
+todays_daily_challenge_is_now=今日的每日挑戰現已上線！按這裡開始挑戰。
+todays_challenge=今日挑戰
+difficulty_info=難度：{0}
+section_time_remaining=剩餘時間
+section_score_breakdown=分數分析
+section_total_passes=總共通過數
+section_cumulative_score=累計總分
+section_events=活動
+you=你
+score_breakdown_bar_tooltip=在 {1:N0} ～ {2:N0} 範圍內有 {0:N0} 個通過
+
+[osu.Game.Resources.Localisation.DailyChallengeStatsDisplay]
+unit_day={0} 天
+unit_week={0} 周
+
+[osu.Game.Resources.Localisation.DebugSettings]
+import_files=匯入檔案
+import_selected_file=匯入選擇的檔案
+import_all_files_from_directory=匯入目錄中所有檔案
+import_all_files_from_directory_tooltip=匯入目錄中所有 g0v0! 相關的檔案
+select_file=選擇檔案
+run_latency_certifier=執行延遲驗證程式
+
+[osu.Game.Resources.Localisation.DefaultRankDisplay]
+play_samples_on_rank_change=在評分改變時播放音效
+
+[osu.Game.Resources.Localisation.DeleteConfirmationContent]
+beatmaps=你確定你想刪除所有圖譜嗎？
+beatmap_videos=你確定你想刪除所有圖譜的影片嗎？這無法被復原！
+offsets=你確定你想刪除所有圖譜的偏移嗎？這無法被復原！
+skins=你確定你想刪除所有的 skin 嗎？這無法被復原！
+collections=你確定你想刪除所有的 collection 嗎？
+scores=您確定要刪除所有分數嗎? 這是不可逆的動作!
+mod_presets=你確定你想刪除所有的 mod 預設集嗎？
+
+[osu.Game.Resources.Localisation.Dialog]
+header_text=注意
+deletion_header_text=您確定要刪除此項嗎？
+confirm=是，請執行。
+cancel=不！中止任務
+stable_directory_location_header_text=無法自動定位 stable 的安裝位置。
+stable_directory_location_body_text=找不到現有的安裝位置。如果你知道它在哪，你可以幫忙定位它。
+stable_directory_location_ok_button=好啊！我知道它在哪！
+stable_directory_location_cancel_button=其實我沒有安裝 stable。
+beatmap_clear_scores_body_text=在 {0} 上的所有本機分數
+close_playlist_header_text=您確定要關閉下列的歌單：
+confirm_abort_match_header_text=您確定要取消這場遊戲？
+confirm_exit_header_text=您確定要離開 g0v0!？
+confirm_exit_body_text=最後一次回頭的機會
+confirm_exit_body_text_ongoing_operations=有些背景動作會在您繼續後停止作業：\n\n{0}
+confirm_exit_body_text_other_ongoing_operations=有些背景動作會在您繼續後停止作業：\n\n{0}\n\n和其他 {1} 個動作。
+confirm_exit_ok_button=讓我離開！
+confirm_exit_cancel_button=再一下下……
+confirm_discard_changes_header_text=您確定要返回嗎？
+confirm_discard_changes_body_text=這會拋棄所有未存檔的更動
+confirm_discard_changes_cancel_button=不，我並沒有要這樣做
+external_link_body_text=您確定要在瀏覽器中開啟此連結？\n\n{0}
+external_link_ok_button=在瀏覽器中開啟
+delete_comment_body_text=您確定要刪除這段留言？
+confirm_exit_multiplayer_match_body_text=您確定要離開這場多人遊戲？
+
+[osu.Game.Resources.Localisation.Disclaimer]
+title_part=這是\u0020
+based_on_paragraph=一款自由開放的節奏遊戲，基於\u0020
+original_code_paragraph=，其原始程式碼由 ppy Pty Ltd 開發。
+community_project_paragraph=本軟體為社群專案，與 ppy Pty Ltd 及 osu! 沒有任何關係。
+report_github_paragraph=若有任何問題，請至我們的 GitHub 儲存庫回報：
+
+[osu.Game.Resources.Localisation.DrawableRoomPlaylistItem]
+completed_tooltip=你已完成這張圖譜
+
+[osu.Game.Resources.Localisation.Editor]
+beatmap_editor=圖譜編輯器
+waveform_opacity=波聲形不透明度
+show_storyboard=顯示 Storyboard
+show_hit_markers=顯示打擊物件標記
+auto_seek_on_placement=在放置物件後自動搜尋
+timing=時間軸
+set_preview_point_to_current=將預覽時間點設為目前時間
+snap_all_notes_to_current_snap_divisor=將所有物件對齊到目前的拍點分割
+adjust_existing_objects_on_timing_changes=在時機改變時移動已放置的物件
+export_for_editing=編輯性優先 (.olz)
+export_for_compatibility=相容性優先 (.osz)
+export_guest_difficulty=客串難度 (.osu)
+create_new_difficulty=新增新難度
+change_difficulty=變更難度
+delete_difficulty=刪除難度
+edit_externally=外部編輯
+submit_beatmap=提交圖譜
+setup_screen=設定
+hitsounding_screen=打擊音效
+compose_screen=編排
+design_screen=設計
+timing_screen=時間軸
+verify_screen=驗證
+playback_speed=播放速度
+test_beatmap=測試！
+rotation_unsnapped={0:0}°
+rotation_snapped={0:0}° (吸附)
+limit_placement_to_current_time=僅在目前時間放置物件
+contract_sidebars=在滑鼠離開時合閉側邊欄
+must_be_in_editor_to_handle_links=必須在編輯模式才能處理編輯器連結
+failed_to_parse_edtior_link=編輯器連結解析失敗
+timeline=時間軸
+timeline_show_timing_changes=顯示時機變動
+Finish editing and import changes=完成編輯並匯入變更
+timeline_show_breaks=顯示休息時間
+timeline_show_ticks=顯示時間軸
+bookmarks=書籤
+add_bookmark=新增書籤
+remove_closest_bookmark=移除最近的書籤
+seek_to_previous_bookmark=前往上一個書籤
+seek_to_next_bookmark=前往下一個書籤
+reset_bookmarks...=重置書籤……
+open_info_page=開啟圖譜資訊頁面
+open_discussion_page=開啟圖譜討論頁面
+check_current_difficulty=目前難度
+check_entire_beatmap_set=整個圖譜
+ruleset_not_support_saving=此遊戲模式還不支援資料儲存，對不起！
+export_failed=匯出失敗！
+import_failed=導入失敗！
+open_folder=打開資料夾
+external_edit_cleaning_up=清除中……
+external_edit_exporting=正在為編輯匯出……
+beatmap_mounted_externally=圖譜已外部掛載
+external_edit_mounted_explanation=在被匯出的資料夾中進行的任何變更都會被匯入遊戲，包含新增檔案、修改與刪除。
+new_combo=新連擊
+bank=音色庫
+normal_bank=普通音效組
+addition_bank=額外音效組
+sample_volume=音量
+sample=音效
+sample_set=音效組
+select_tool=選擇
+synchronise=同步……
+seek_backwards=後退
+seek_forwards=前進
+seek_to_previous_timing_point=前往上一個時機點
+seek_to_next_timing_point=前往下一個時機點
+seek_to_start=前往第一個物件/歌曲開頭
+play_from_start=重頭播放
+toggle_pause=切換暫停
+seek_to_end=前往最後一個物件/歌曲結尾
+toggle_new_combo=切換新連擊
+toggle_whistle_sound=切換 whistle 音效
+toggle_finish_sound=切換 finish 音效
+toggle_clap_sound=切換 clap 音效
+toggle_normal_auto_bank=將基礎打擊音效設為自動配置
+toggle_normal_normal_bank=將基礎打擊音效設為 normal 組
+toggle_normal_soft_bank=將基礎打擊音效設為 soft 組
+toggle_normal_drum_bank=將基礎打擊音效設為 drum 組
+toggle_addition_auto_bank=將附加打擊音效設為自動配置
+toggle_addition_normal_bank=將附加打擊音效設為 normal 組
+toggle_addition_soft_bank=將附加打擊音效設為 soft 組
+toggle_addition_drum_bank=将附加打击音效设为 drum 组
+toggle_distance_snap=切換距離吸附網格
+
+[osu.Game.Resources.Localisation.EditorDialogs]
+new_difficulty_dialog_header=您想要新增一個空白難度嗎？
+create_new=好耶，讓我們從頭開始！
+create_copy=否，建立此難度的副本
+keep_editing=我改變心意了，繼續編輯這個難度
+save_dialog_header=你要儲存變更嗎？
+save=儲存我的大作！
+forget_all_changes=忘掉所有變更
+continue_editing=否，繼續編輯
+editor_reload_dialog_header=必須重新載入編輯器才能套用此變更。圖譜將會儲存。
+discard_unsaved_changes_dialog_header=確定要捨棄所有未儲存的變更？此動作無法復原。
+save_required_dialog_header=圖譜會因為此行動而存檔。
+sounds_good=聽起來不錯，來吧！
+delete_difficulty_details=難度「{0}」中的 {1} 個物件
+sync_metadata_confirmation_body=這會覆蓋所有難度的藝術家、標題、來源以及標籤。此動作無法復原。
+all_bookmarks=所有書籤
+snap_all_notes_confirmation_header=將所有物件對齊到目前的拍點分割？
+snap_all_notes_confirmation_body=此難度中的每個物件都會移動到最接近的拍點分割。滑條與長按的持續時間可能會改變。你可以在編輯器歷史中撤銷此操作。
+sync_timing_confirmation_header=同步時機屬性？
+sync_timing_confirmation_body=選擇該難度下的時機屬性並同步至其他難度。此動作無法復原。
+sync_timing_option_bookmarks=書籤
+sync_timing_option_preview_point=預覽時間點
+
+[osu.Game.Resources.Localisation.EditorSetup]
+beatmap_setup=圖譜設定
+beatmap_setup_description=變更你的圖譜的整體設定
+colours_header=顔色
+accent_colours_in_beatmap_background=取自圖譜背景的主色：
+hit_circle_slider_combos=點擊圈圈 / 滑條連擊數
+design_header=設計
+enable_countdown=開啟開頭前倒數動畫
+countdown_description=開啟後，如果有足夠時間的話，圖譜開始前會出現「Are you ready? 3, 2, 1, GO!」的倒數畫面。
+countdown_speed=倒數速度
+countdown_offset_description=如果倒數聲音聽起來有些對不上，請調整該設定讓倒數畫面提前一拍或是更多拍出來
+countdown_offset=倒數畫面時間偏移
+widescreen_support=寬螢幕支援
+widescreen_support_description=允許 Storyboard 佔滿全螢幕，而不是侷限在 4:3 比例的畫面中。
+epilepsy_warning=癲癇警告
+epilepsy_warning_description=如果 Storyboard 或是影片含有快速變換色彩的場景，建議將此設定開啟。
+letterbox_during_breaks=休息時顯示黑邊
+letterbox_during_breaks_description=休息時間時，在螢幕上下兩側添加電影風格的黑邊。
+samples_match_playback_rate=打擊音效符合播放速度
+samples_match_playback_rate_description=如果開啟，當使用了會影響歌曲速度的Mod，所有的打擊音效將會變快或變慢。
+circle_size_description=所有打擊物件的大小
+drain_rate_description=遊玩時的掉血速度
+approach_rate_description=物件出現的速度
+overall_difficulty_description=判定嚴格度和特殊物件難度（例如轉盤）
+tick_rate=滑條點倍率
+tick_rate_description=確定在長條物件中「滑條點」的數量。1 倍時，每一拍生成 1 個點，2 倍時則為每一拍 2 個點，依此類推
+base_velocity=基本滑條速度
+base_velocity_description=圖譜的基本滑條速度，影響一些遊戲模式中滑條的速度和滑動的速度。
+metadata_header=描述資料
+romanised_artist=演奏者的羅馬拼音
+romanised_title=標題的羅馬拼音
+creator=譜師
+source=來源
+difficulty_name=難度名稱
+resources_header=資源
+audio_track=音樂曲目
+video=影片
+video_hint=若有提供背景影片，則此影片會取代背景圖片在背景播放。下載圖譜時可選擇包含或不包含背景影片的選項，因此若提供了背景影片，則也須提供一張靜態的背景圖片。
+custom_sample_sets=自訂音效組
+click_to_select_track=按一下以選擇歌曲
+click_to_select_video=按一下以選取影片
+click_to_select_background=按一下以選擇背景圖片
+application_scope_selection_title=要將這項變更套用到所有難度嗎？
+apply_to_all_difficulties=套用到所有難度
+apply_to_this_difficulty=僅套用到這個難度
+sync_metadata_with_all_difficulties=同步所有難度的數據
+sync_metadata_with_all_difficulties_tooltip=將藝術家、標題、來源以及標籤複製到所有難度。
+ruleset=模式 ({0})
+combo_colour_prefix=連擊數
+artist=演出者
+title=標題
+difficulty_header=難度
+drag_to_set_background=將圖片拖曳至這裡即可將其設為圖譜背景！
+drag_to_set_video=拖曳影片到這裡以設定圖譜影片！
+
+[osu.Game.Resources.Localisation.FirstRunSetupBeatmapScreen]
+header=獲取圖譜
+description=「圖譜」指的是遊戲中可遊玩的關卡。g0v0! 預設並未包含任何圖譜。這個步驟將協助您開始建立您的圖譜收藏。
+bundled_description=我們準備了幾張推薦的圖譜，好讓您快速上手。
+bundled_button=下載推薦圖譜
+downloading_in_background=圖譜會在背景中被下載，你可以在下載的同時繼續完成設定！
+obtain_more_beatmaps=您也可以透過主選單的｢瀏覽｣按鈕來取得更多圖譜。
+currently_loaded_beatmaps=您目前已載入了 {0} 張圖譜！
+
+[osu.Game.Resources.Localisation.FirstRunSetupOverlay]
+get_started=讓我們開始吧！
+click_to_resume_first_run_setup_at_any_point=按一下以繼續首次執行設定
+first_run_setup_title=首次執行設定
+first_run_setup_description=設定 g0v0! 使其貼切您的遊玩習慣
+welcome_title=歡迎
+welcome_description=歡迎使用遊戲首次設定導引！\n\ng0v0! 是一款高度可自訂的遊戲，直接進入設定頁面可能會讓你不知所措。本導引將協助您完成重要的設定選項，以確保您擁有絕佳的初次體驗！
+ui_scale_description=g0v0! 的使用者介面可以被任意調整成你偏好的大小。
+behaviour=遊戲行為
+behaviour_description=目前已經啟用一部分新的遊戲行為預設值，目的是為了提升遊戲體驗，以及提升玩家遊玩的可近性。\n\n建議你先嘗試新的預設設定；如果更習慣 stable 的體驗，也可以在下方套用合適的預設。
+new_defaults=新版預設
+classic_defaults=傳統預設
+
+[osu.Game.Resources.Localisation.GameplayMenuOverlay]
+continue=繼續
+retry=再試一次
+quit=離開
+failed_header=失敗
+paused_header=已暫停
+retry_count=重試次數：
+song_progress=目前進度：
+
+[osu.Game.Resources.Localisation.GameplaySettings]
+gameplay_section_header=遊戲
+beatmap_header=圖譜
+audio=音訊設定
+h_u_d=HUD
+input=輸入設定
+background=背景
+dim=背景暗化
+blur=背景模糊
+lighten_during_breaks=休息時照亮遊戲區塊
+hud_visibility_mode=HUD 顯示模式
+show_health_display_when_cant_fail=即使不會失敗，依然顯示血量
+show_replay_settings_overlay=顯示重播設定介面
+fade_playfield_when_health_low=血量即將耗盡時，染紅整個遊戲區域
+star_fountains=恆星噴泉
+use_mod_specific_calculation=使用模組專屬的表現分與難度演算法
+use_mod_specific_calculation_description=是否啟用部分模組（如 Relax）的專屬演算法。已有的成績不會重新計算。
+key_overlay=永遠顯示按鍵提示框
+gameplay_leaderboard=永遠顯示排行榜
+always_show_hold_for_menu_button=一律顯示按住選單按鈕
+require_holding_key_to_pause_gameplay=需要按住按鍵才能暫停
+always_play_first_combo_break=一律播放第一次連擊失敗的提示音效
+score_display_mode=分數顯示模式
+disable_win_key=遊玩時停用 Windows 鍵
+mods_header=Mod
+increase_first_object_visibility=啟用視覺阻礙類型 Mod 時，增加第一個物件的可見度
+hide_during_gameplay=遊玩時隱藏
+always_show_hud=一律顯示
+never_show_hud=永不顯示
+standardised_score_display=標準化
+classic_score_display=經典
+apply_default_mod_presets=自動套用預設模組預設組合
+apply_default_mod_presets_description=啟動時以及切換規則集時，自動為每個規則集啟用所選的模組預設組合。
+default_mod_preset_for_ruleset=預設組合（{0}）
+no_mod_presets_hint=在現代模組選擇介面建立模組預設組合（例如 ScoreV1 或 Classic + ScoreV1），以便在此處選擇。
+
+[osu.Game.Resources.Localisation.GeneralSettings]
+language_header=語言
+language_dropdown=語言
+prefer_original=以原語言顯示圖譜資料
+prefer_24_hour_time_display=偏好以 24 小時制顯示時間
+installation_header=安裝設定
+quick_actions_header=快速動作
+update_header=更新
+disable_automatic_updates=停用自動更新
+release_stream=更新通道
+check_update=檢查更新
+checking_for_updates=正在檢查更新
+open_osu_folder=開啟 g0v0! 資料夾
+export_logs=匯出紀錄
+change_folder_location=變更資料夾位置...
+change_folder_location_tooltip=把你的資料移動至新的資料夾，或者為 g0v0! 定位一個存在備份資料的位置。
+run_setup_wizard=執行設定精靈
+report_issue=回報問題
+report_issue_tooltip=與開發者回報遊戲的問題。
+issue_report_dialog_header=回報問題
+issue_report_dialog_text=這將開啟本專案在 GitHub 上的問題頁面，你可以在那裡查看與建立問題回報（需要 GitHub 帳號）。\n回報問題前，我們建議先搜尋是否已有相同的問題，並匯出用戶端日誌以供日後參考。
+change_release_stream_package_warning=請透過您的套件管理器或供應商，處理其他發行管道。
+change_release_stream_confirmation=你確定要執行遊戲的潛在不穩定版本嗎？
+change_release_stream_confirmation_info=如果您在啟動遊戲時遇到問題，通常只要執行官方網站提供的安裝程式就能恢復。
+release_stream_non_stable_upgrade_information=就算你選擇了安裝不穩定版本，遊戲還是會在有最新的穩定版時進行更新。
+running_latest_release=您目前執行的是最新版本 ({0})
+
+[osu.Game.Resources.Localisation.GlobalActionKeyBinding]
+toggle_chat=顯示/隱藏聊天室
+toggle_social=顯示/隱藏社交介面
+reset_input_settings=重設輸入設定
+toggle_toolbar=顯示/隱藏工具列
+toggle_settings=顯示/隱藏設定選單
+toggle_beatmap_listing=顯示/隱藏圖譜清單
+increase_volume=調高音量
+decrease_volume=調低音量
+toggle_mute=靜音開關
+skip_cutscene=跳過過場
+quick_retry=快速重試 (長按)
+take_screenshot=擷取螢幕畫面
+take_and_upload_screenshot=擷取並上傳螢幕畫面
+toggle_gameplay_mouse_buttons=遊戲內滑鼠按鍵開關
+back=返回
+increase_scroll_speed=提高下落速度
+decrease_scroll_speed=降低下落速度
+select=選擇
+quick_exit=快速退出（長按）
+music_next=下一首
+music_prev=上一首
+music_play=播放／暫停
+toggle_now_playing=顯示/隱藏播放器
+select_previous=選取上一個
+select_next=選取下一個
+activate_previous_set=使用上個組合
+activate_next_set=使用下個組合
+expand_previous_group=擴展上一組
+expand_next_group=擴展下一組
+toggle_current_group=伸縮目前的組別
+home=主選單
+toggle_notifications=顯示/隱藏通知
+toggle_profile=顯示/隱藏個人檔案
+pause_gameplay=暫停/繼續遊戲
+editor_setup_mode=設定模式
+editor_compose_mode=創作模式
+editor_design_mode=設計模式
+editor_timing_mode=校時模式
+editor_tap_for_bpm=跟著節奏打擊以取得 BPM
+editor_clone_selection=複製所選
+editor_cycle_grid_spacing=循環網格間隔
+editor_cycle_grid_type=循環網格類型
+editor_test_gameplay=測試遊玩效果
+hold_for_hud=按住以顯示 HUD
+random_skin=隨機 Skin
+previous_skin=上一個 Skin
+next_skin=下一個 Skin
+toggle_pause_replay=暫停/繼續重播
+toggle_in_game_interface=顯示/隱藏遊戲內介面
+toggle_in_game_leaderboard=顯示遊戲内排行榜
+toggle_mod_selection=顯示/隱藏 Mod 選單
+deselect_all_mods=取消選取所有 Mod
+select_next_random=隨機選擇
+select_previous_random=跳回上次隨機選擇
+toggle_beatmap_options=圖譜選項
+editor_verify_mode=檢查模式
+editor_nudge_left=向左移動選取的物件
+editor_nudge_right=向右移動選取的物件
+editor_flip_horizontally=水平翻轉選取範圍
+editor_flip_vertically=垂直翻轉選取範圍
+editor_increase_distance_spacing=擴大間距
+editor_decrease_distance_spacing=縮短間距
+editor_cycle_previous_beat_snap_divisor=切換至上個拍點分割
+editor_cycle_next_snap_divisor=切換至下個拍點分割
+toggle_skin_editor=開啟/關閉 Skin 編輯器
+toggle_fps_counter=開關 FPS 顯示
+previous_volume_meter=切換至上一個音量條
+next_volume_meter=切換至下一個音量條
+seek_replay_forward=重播快轉
+seek_replay_backward=重播倒轉
+step_replay_forward=重播向前移動一影格
+step_replay_backward=重播向後移動一影格
+fast_forward_replay=加速重播
+toggle_chat_focus=切換聊天焦點
+toggle_replay_settings=切換重播設定
+save_replay=儲存重播
+export_replay=匯出重播
+increase_offset=提高偏移
+decrease_offset=降低偏移
+editor_toggle_rotate_control=顯示旋轉控制
+editor_toggle_scale_control=顯示尺寸控制
+editor_test_play_toggle_autoplay=切換自動播放
+editor_test_play_toggle_quick_pause=切換快速暫停
+editor_test_play_quick_exit_to_initial_time=快速退出至初始時間
+editor_test_play_quick_exit_to_current_time=快速退出至當前時間
+increase_mod_speed=增加模組速度
+decrease_mod_speed=減少模組速度
+editor_seek_to_previous_hit_object=看看上一個物件
+editor_seek_to_next_hit_object=看看下一個物件
+editor_seek_to_previous_sample_point=看看上一個音效點
+editor_seek_to_next_sample_point=看看下一個音效點
+editor_add_bookmark=新增書籤
+editor_remove_closest_bookmark=移除最近的書籤
+editor_seek_to_previous_bookmark=前往上一個書籤
+editor_seek_to_next_bookmark=前往下一個書籤
+absolute_scroll_song_list=歌單捲動固定速度
+editor_toggle_move_control=顯示移動控制
+editor_discard_unsaved_changes=捨棄未儲存的變更
+
+[osu.Game.Resources.Localisation.GraphicsSettings]
+graphics_section_header=圖形
+renderer_header=渲染器
+renderer=渲染器
+direct3d_presentation_model=Direct3D 呈現模型：{0}
+flip_discard=Flip 模型（FLIP_DISCARD）
+flip_sequential=Flip 模型（FLIP_SEQUENTIAL）
+bitblt_discard=BitBlt 模型（DISCARD）
+bitblt_sequential=BitBlt 模型（SEQUENTIAL）
+direct3d_exclusive_fullscreen=全螢幕獨佔：{0}
+vulkan_presentation_mode=Vulkan 呈現模式：{0}
+vulkan_exclusive_fullscreen=全螢幕獨佔：{0}
+vulkan_present_mode_immediate=Immediate（允許畫面撕裂）
+vulkan_present_mode_mailbox=Mailbox（快速同步）
+vulkan_present_mode_fifo=FIFO（垂直同步）
+vulkan_present_mode_fifo_relaxed=FIFO（寬鬆垂直同步）
+exclusive_fullscreen_active=作用中
+exclusive_fullscreen_inactive=非作用中
+presentation_unknown=未知
+frame_limiter=FPS 限制
+threading_mode=多執行緒模式
+show_fps=顯示 FPS
+layout_header=版面配置
+screen_mode=畫面模式
+resolution=解析度
+display=顯示
+ui_scaling=UI 縮放
+screen_scaling=螢幕縮放
+horizontal_position=水平位置
+vertical_position=垂直位置
+horizontal_scale=水平縮放比例
+vertical_scale=垂直縮放比例
+not_fullscreen_note=不使用「全螢幕」模式執行，可能會增加輸入延遲！
+detail_settings_header=詳細設定
+storyboard_video=Storyboard 和影片
+combo_colour_normalisation=連擊顏色標準化
+hit_lighting=打擊閃光效果
+screenshots=螢幕擷圖
+screenshot_format=螢幕擷圖格式
+show_cursor_in_screenshots=在螢幕擷圖中顯示選單游標
+video_header=影片
+use_hardware_acceleration=使用硬體加速
+jpg_web_friendly=JPG（較適合網頁）
+png_lossless=PNG（無損）
+change_renderer_configuration=為了變更渲染器，遊戲將會關閉。請再次開啟遊戲。
+minimise_on_focus_loss=當切換至其他應用程式時最小化 g0v0!
+shrink_game_to_safe_area=縮小遊戲畫面以避免畫面被相機抑或螢幕凹口所遮擋
+
+[osu.Game.Resources.Localisation.HUD.AimErrorMeterStrings]
+hit_marker_size=點擊標記大小
+hit_marker_size_description=控制點擊標記點的大小。
+hit_marker_style=點擊標記樣式
+hit_marker_style_description=點擊標記點的顯示樣式。
+average_marker_size=大概位置標記大小
+average_marker_size_description=控制大概位置標記點的大小。
+average_marker_style=大概位置標記樣式
+average_marker_style_description=大概位置標記點的顯示樣式。
+position_style=位置顯示模式
+position_style_description=控制指示器上的座標是絕對位置（與螢幕顯示一致）或標準化（相對於前一個物件的移動方向）。
+absolute=絕對位置
+normalised=標準化
+
+[osu.Game.Resources.Localisation.HUD.BarHitErrorMeter]
+judgement_line_thickness=判定線寬度
+judgement_line_thickness_description=判定誤差線的厚度
+colour_bar_visibility=顯示表示判定區的顔色列
+show_moving_average=顯示可滑動的平均誤差箭頭
+show_moving_average_description=這個箭頭表示平均誤差，將會在顔色列上移動。
+centre_marker_style=中心標記樣式
+centre_marker_style_description=元件顯示時的中心位置
+centre_marker_styles_none=無
+centre_marker_styles_circle=圓圈
+centre_marker_styles_line=直線
+label_style=標籤樣式
+label_style_description=如何顯示過早或過晚時的誤差
+label_styles_none=無
+label_styles_icons=圖示
+label_styles_text=文本
+
+[osu.Game.Resources.Localisation.HUD.ColourHitError]
+judgement_count=判定計數
+judgement_count_description=目前判定的計數
+judgement_spacing=判定間隔
+judgement_spacing_description=兩次判定間的顯示時間間隔
+judgement_shape=判定形狀
+judgement_shape_description=顯示目前判定的形狀
+shape_style_cricle=圓圈
+shape_style_square=正方形
+
+[osu.Game.Resources.Localisation.HUD.GameplayAccuracyCounter]
+accuracy_display=準確率顯示模式
+accuracy_display_description=應該顯示何種準確率模式。
+accuracy_display_mode_standard=常規
+accuracy_display_mode_max=目前理論最大值
+accuracy_display_mode_min=目前理論最小值
+
+[osu.Game.Resources.Localisation.HUD.JudgementCounterDisplay]
+judgement_display_mode=顯示模式
+flow_direction=計數器方向
+show_judgement_names=顯示判定名稱
+show_max_judgement=顯示完美判定
+judgement_display_mode_simple=簡單
+judgement_display_mode_misses_only=只限失誤
+judgement_display_mode_normal=普通
+judgement_display_mode_all=全部
+
+[osu.Game.Resources.Localisation.HUD.SongProgress]
+show_graph=顯示難度圖表
+show_graph_description=是否顯示一張概況了圖譜中各個難度的圖表
+show_time=顯示時間
+show_time_description=是否顯示已過及剩餘時間
+
+[osu.Game.Resources.Localisation.HUD.SpectatorList]
+spectator_count=旁觀者 ({0})
+
+[osu.Game.Resources.Localisation.HitSounding]
+objects=物件
+set=音效組 {0}
+user_skin=使用者皮膚
+custom_set=自訂 #{0}
+normal=普通
+soft=柔和
+drum=鼓
+additions=追加音效
+whistle=哨聲
+finish=掌聲
+clap=拍手
+auto=跟隨一般音效組
+bank_hint=點擊編輯音效組與編號 · 按住 Ctrl 點擊選擇 · 右鍵重設
+addition_hint=點擊開關該追加音效 · 按住 Ctrl 點擊選擇
+configure_addition_hint=先啟用一個追加音效，才能設定它的音效組
+body_sample=物件音效
+restore_defaults=恢復預設
+volume_hint=拖曳調整音量 · 雙擊精確編輯 · 按住 Ctrl 點擊從取樣點開始編輯
+ctrl_split_hint=按住 Ctrl 點擊以從該取樣點起編輯音量
+tooltip_click_edit_bank=點擊編輯音效與音效組
+tooltip_select_sample_point=選擇取樣點
+tooltip_restore_defaults=右鍵恢復預設
+tooltip_cycle_sample_sets=懸停時滾動切換音效組，無需選取
+tooltip_toggle_addition=點擊開關該追加音效
+tooltip_drag_volume=拖曳調整音量
+tooltip_double_click_volume=雙擊精確編輯音量
+tooltip_edit_volume_from_point=從取樣點起編輯音量
+tooltip_edit_volume_from_point_onwards=從該取樣點起編輯音量
+time_range={0} - {1}
+time=時間
+set_caption=音效組
+preview=試聽
+set_id=音效組編號
+search_sets=搜尋音效組…
+preview_length=試聽長度
+preview_highlights=開啟試聽範圍高亮
+selected=已選取
+play_preview=▶  播放試聽
+stop_preview=■  停止試聽
+tooltip_time=所選音效點的時間
+tooltip_selected_set=此物件的所有音效共用同一個音效組編號
+tooltip_selected_bank=點擊選擇普通音效庫
+tooltip_selected_addition=選擇附加音效庫
+tooltip_whistle=點擊切換口哨音效
+tooltip_finish=點擊切換鈸音效
+hotkey_toggle_whistle=切換所選音效點的口哨音效
+hotkey_toggle_finish=切換所選音效點的鈸音效
+hotkey_toggle_clap=切換所選音效點的拍手音效
+tooltip_preview=使用不同音效組試聽打擊音效！
+tooltip_search_sets=要篩選的音效組編號
+tooltip_preview_length=所選音效點前後的試聽長度
+tooltip_preview_highlights=開啟後顯示試聽範圍高亮
+tooltip_user_skin=使用目前使用者皮膚的音效
+default_normal=預設普通
+show_all_normal=不隱藏
+hide_normal_0=隱藏 Normal0
+hide_normal_1=隱藏 Normal1
+sample_gallery=樣本庫
+tooltip_sample_gallery=快速編輯音效組！
+expand_gallery_layout=展開樣本庫
+restore_gallery_layout=還原分割版面
+sample_sets_header=音效組
+add_set_button=新增音效組
+tooltip_add_set=新增音效組
+tooltip_remove_set=刪除音效組
+remove_set_confirmation=刪除音效組 {0} 並清除其指派？打擊物件的指派與其他音效組使用的來源音訊將保留。
+tooltip_assigned_slot_row=將檔案拖放至此處以取代已指派的樣本
+tooltip_assigned_slot_play=點擊播放指派到此槽位的樣本
+tooltip_empty_slot_click=點擊選擇樣本檔案
+tooltip_empty_slot_drop=將檔案拖放至此處以指派
+tooltip_drop_target=放開以將 {0} 指派到 {1}
+sample_files_header=樣本檔案
+add_files_button=新增檔案
+tooltip_add_files=將樣本檔案新增到此圖譜
+search_files_placeholder=搜尋別名或檔案名稱…
+tooltip_search_files=搜尋別名和原始檔案名稱
+files_count={0} 個檔案
+file_count_singular={0} 個檔案
+tooltip_file_tile_drag=將此檔案拖曳到樣本槽位上
+tooltip_file_tile_alias=雙擊編輯別名，不會重新命名原始檔案
+alias_confirm_hotkey=ENTER
+alias_confirm=確認別名
+files_hint=將檔案方塊拖曳到樹狀項目上以指派其樣本
+no_sample_files=尚無樣本檔案 — 使用「新增檔案」匯入一些
+no_matching_files=沒有檔案符合你的搜尋
+
+[osu.Game.Resources.Localisation.ImagePreviewOverlay]
+zoom_out=縮小
+zoom_in=放大
+save_image=儲存圖片
+close_preview=關閉預覽
+image_saved=圖片已儲存！點擊開啟所在資料夾。\n{0}
+image_save_failed=儲存圖片失敗。
+
+[osu.Game.Resources.Localisation.InputSettings]
+input_section_header=輸入
+device=裝置：{0}
+global_key_binding_header=全域按鍵
+overlays_section=遮罩
+song_select_section=歌曲選擇
+replay_section=圖譜播放器
+audio_section=音訊
+editor_section=編輯器
+editor_test_play_section=編輯器：試玩
+reset_section_button=重設區域中所有按鍵綁定設定
+key_binding_panel_header=按鍵設定
+key_binding_panel_description=自訂按鍵設定！
+key_binding_conflict_detected=欲選取的按鍵綁定與另一個已有的按鍵綁定相衝突。
+keep_existing_binding=保持舊的綁定
+apply_new_binding=套用新的修改
+action_has_no_key_binding=(無)
+press_akey_combination_to=按下按鍵以設定新的按鍵綁定……
+clear_binding_button=清除按鍵綁定
+auto_cursor_size=游標大小會依圓圈大小自動縮放。
+
+[osu.Game.Resources.Localisation.JoystickSettings]
+joystick_gamepad=搖桿 / 遊戲手把
+deadzone_threshold=盲區
+
+[osu.Game.Resources.Localisation.LayoutSettings]
+checking_for_fullscreen_capabilities=正在檢查是否可使用全螢幕功能...
+osu_is_running_exclusive_fullscreen=g0v0! 正在以獨佔全螢幕模式執行，您將能享受低延遲的遊戲體驗！
+unable_to_run_exclusive_fullscreen=無法以獨佔全螢幕模式執行。遊玩時可能會有輸入延遲。
+fullscreen_macos_note=在 macOS 上以全螢幕模式執行將使空白鍵和選單列無法使用。若系統對話框彈出還會導致當機。建議使用無邊框模式。
+scale_everything_excluding_overlays=排除遮罩
+scale_everything=所有介面
+scale_gameplay=遊玩介面
+scaling_off=關閉
+
+[osu.Game.Resources.Localisation.Leaderboard]
+couldnt_fetch_scores=無法取得成績！
+please_select_a_beatmap=請選擇圖譜！
+leaderboards_are_not_available_for_this_ruleset=這個遊戲模式無法使用排行榜！
+leaderboards_are_not_available_for_this_beatmap=此圖譜無法使用排行榜！
+no_records_yet=尚無成績！
+please_sign_in_to_view_online_leaderboards=請登入以檢視線上排行榜！
+no_team=你尚未加入團隊，也許你應該加入一個！
+
+[osu.Game.Resources.Localisation.LegacyRankingDialog]
+local_ranking=你在本機排行榜上取得了第 {0} 名的成績！
+save_replay=將回放儲存到 Replays 資料夾
+add_online_favourite=新增為線上收藏
+loading_results=正在載入成績…
+overall=總計
+accuracy=準確率
+ranked_score=排名分數
+total_score=總分
+max_combo=最大連擊
+performance=表現
+beatmap_ranking=圖譜排名
+overall_ranking=總排名
+new_mark=新！
+your_best=你的最佳：{0}
+plays_since=自 {1} 起共 {0:#,0} 次遊玩
+pass_rate={0}% 通過率
+rating_not_available=暫無評分。
+
+[osu.Game.Resources.Localisation.LoginPanel]
+do_not_disturb=請勿打擾
+appear_offline=隱身
+signed_in=已登入
+sign_out=登出
+account=帳號登入
+remember_username=記住我的使用者名稱
+stay_signed_in=保持登入狀態
+register=註冊
+code_sent=已傳送一封包含驗證碼的電子郵件  ，請輸入驗證碼。
+enter_code=輸入驗證碼
+
+[osu.Game.Resources.Localisation.LoungeSubScreen]
+room_filter_privacy_setting=隱私設定
+room_filter_in_progress=顯示正在遊玩的房間
+room_filter_in_progress_description=你仍然可以加入正在遊玩中的房間來觀戰或者等待下一輪。
+room_filter_full_rooms=顯示滿人的房間
+room_filter_full_rooms_description=一些房間可能會有房主設置的玩家上限。
+playlist_filter_category=類別
+room_filter_state=狀態
+
+[osu.Game.Resources.Localisation.MaintenanceSettings]
+maintenance_section_header=維護
+select_directory=選擇目錄
+migration_in_progress=轉移進行中
+migration_description=這可能需要幾分鐘時間，具體處理時間取決於您的硬碟速度。
+prohibited_interact_during_migration=請暫時不要與對遊戲進行操作！
+select_new_location=請選擇一個新的位置
+target_directory_already_installed_osu=目標資料夾似乎已有遊戲資料。是否使用這些資料？g0v0! 將重新啟動。
+delete_all_beatmaps=刪除「全部」圖譜
+delete_all_beatmap_videos=刪除「全部」圖譜的影片
+reset_all_offsets=重設所有圖譜的偏移
+delete_all_scores=刪除「全部」分數
+delete_all_skins=刪除「全部」Skin
+delete_all_collections=刪除「全部」收藏
+restore_all_hidden_difficulties=還原所有已隱藏的難度
+restore_all_recently_deleted_beatmaps=還原所有最近刪除的圖譜
+delete_all_mod_presets=刪除「全部」 Mod 預設
+restore_all_recently_deleted_mod_presets=還原所有最近刪除的 Mod 預設
+deleted_all_collections=已刪除所有收藏！
+no_collections_found_to_delete=未找到要刪除的收藏！
+deleted_all_mod_presets=已刪除所有 Mod 預設！
+no_mod_presets_found_to_delete=找不到要刪除的 Mod 預設！
+restored_all_deleted_mod_presets=已復原所有刪除的 Mod 預設！
+no_mod_presets_found_to_restore=找不到要復原的 Mod 預設！
+stable_directory_select_header=請選擇您的 stable安裝位置
+all_offsets_reset=已重置所有延遲設定！
+no_videos_found_to_delete=未發現任何可被刪除的影片！
+
+[osu.Game.Resources.Localisation.ManageScreen]
+title=管理與同步
+wordmark_prefix=g0v0!
+wordmark_suffix=管理
+empty_state_description=選擇一個安裝執行個體在此顯示
+select_instance=選擇安裝執行個體
+instance_stable=stable
+instance_lazer=lazer
+directory_missing=所選目錄已不存在。
+directory_not_installation=所選目錄不是 stable 或 lazer 安裝目錄。
+refresh=重新整理
+open_directory=開啟資料夾
+close=關閉
+tab_statistics=統計資訊
+tab_beatmaps=圖譜
+tab_skins=皮膚
+tab_collections=收藏
+tab_replays=重播
+tab_rulesets=規則
+tab_settings=設定
+copy_all=全部複製
+copy=複製
+sync=同步
+move_all=全部移動
+move=移動
+copy_all_tooltip=將本頁的全部項目複製到另一側。按住 Shift 則改為移動。
+copy_tooltip=將選取的項目複製到另一側。按住 Shift 則改為移動。
+sync_tooltip=顯示兩側的差異，然後讓它們保持一致。
+reverse_direction=反轉方向
+search_placeholder=搜尋
+statistics_client_version=用戶端版本
+statistics_database_version=資料庫版本
+statistics_beatmap_sets=圖譜集
+statistics_difficulties=難度
+statistics_skins=皮膚
+statistics_collections=收藏
+statistics_replays=重播
+statistics_rulesets=規則
+statistics_storage=已用儲存空間
+unknown=未知
+hide_difficulty=隱藏
+show_difficulty=顯示
+export=匯出
+delete=刪除
+delete_header=刪除 {0}？
+delete_body=這將從所選安裝執行個體中永久移除此項目，且無法復原。
+remove_from_collection=從收藏中移除
+edit=編輯
+edit_setting=編輯 {0}
+loading=正在載入…
+no_search_results=沒有符合搜尋的項目
+no_content=此安裝執行個體中沒有任何 {0}
+showing_first=顯示前 {0} 個符合項目，共 {1} 個
+nothing_selected=未選取任何項目
+transfer_completed=已複製 {0} 個項目
+move_completed=已移動 {0} 個項目
+transfer_failed=傳輸項目失敗：{0}
+operation_failed=操作失敗：{0}
+nothing_to_do=沒有需要處理的項目
+sync_header=讓兩側保持一致
+sync_description=項目依內容配對。選取的差異會被複製到缺少它們的一側。
+sync_only_in=僅存在於 {0}
+apply=套用
+cancel=取消
+select=選取
+select_all=全部選取
+built_in_skin=內建皮膚
+legacy_skin=傳統皮膚
+setting_type_tooltip=值類型：{0}
+setting_tooltip=鍵：{0}\n類型：{1}
+setting_type_boolean=布林值
+setting_type_number=數值
+setting_type_text=文字
+save=儲存
+
+[osu.Game.Resources.Localisation.Mania.Action]
+key={0} 號鍵
+
+[osu.Game.Resources.Localisation.Mania.ManiaEditor]
+note_tool=音符
+hold_note_tool=長按音符
+
+[osu.Game.Resources.Localisation.Mania.ManiaRuleset]
+key_count_description=影響遊玩區域中按鍵列的數量。
+accuracy_description=影響對音符的時機點要求。
+variant_description=按鍵數量
+
+[osu.Game.Resources.Localisation.Mania.Mods]
+cover_description=縮小遊玩區域的可見範圍。
+dual_stages_description=雙倍舞台，雙倍樂趣！
+easy_description=掉血更慢，準確率要求更低，還有三條命！
+fade_in_description=按鍵憑空出現！
+hidden_description=物件會在擊打之前漸漸隱去！
+hold_off_description=將所有長條替換為一般音符。
+invert_description=跟著節拍。按住按鍵。
+key_1_description=用 1 個按鍵來玩。
+key_mod_description=用 {0} 個按鍵來玩。
+mirror_description=音符左右翻轉。
+no_release_description=不必再考慮放開長條的時機了。
+random_description=隨機打亂按鍵排列！
+cover_coverage_label=覆蓋率
+cover_coverage_description=遊玩區域中隱藏音符的高度比例。
+cover_direction_description=遮蓋的方向
+perfect_require_perfect_hits_label=需要完美判定
+
+[osu.Game.Resources.Localisation.MatchmakingQueue]
+searching=搜尋中……
+match_found=已找到對局！
+waiting_for_opponents=正在等待對手……
+good_luck=祝你好運！
+
+[osu.Game.Resources.Localisation.MenuTip]
+toggle_toolbar_shortcut=在任何地方按下 {0} 來切換工具欄！
+game_settings_shortcut=在任何地方按下 {0} 來開啟設定！
+dynamic_settings=所有設定皆為動態且即時奏效。試試在觀看自動播放時變更 skin！
+new_features_are_coming_online=每次更新都會推出新功能。務必保持更新喔！
+ui_scaling_settings=如果覺得 UI 過大或過小，建議您到設定中調整「UI 縮放」！
+screen_scaling_settings=試試調整「螢幕縮放」模式，以改變你的遊戲或 UI 區域，即使在全螢幕模式下也能使用！
+free_osu_direct=圖譜下載向所有使用者開放，與網站一樣。你可以隨時按 {0} 存取！
+replay_seeking=拖曳下方的進度表或按左、右方向鍵可以在重播中調整播放時間！
+try_new_mods=試試在模組選擇畫面中向右滑動，你會發現一堆新的娛樂 mod 喔！
+embedded_web_content=大部分的網站內容（個人檔案、成績等）在遊戲裡工具列中的圖示都可以做使用！
+beatmap_right_click=在歌曲選單中，對圖譜的版面按右鍵可以取得更多資訊、隱藏或刪除圖譜！
+discover_playlists=來看看「歌單」系統，它能讓使用者建立自己專屬且永久的排行榜！
+toggle_advanced_fps_counter=按下 Ctrl-F11 可以切換進階的 FPS/執行緒統計資料！
+replay_pausing=你可以按下 {0} 來暫停重播！
+configurable_hotkeys=遊戲中大部分的快捷鍵都可以自行設定。去輸入設定中的按鍵綁定面板看看吧！
+skin_editor=你可以使用 skin 版面配置編輯器來調整您的遊戲 HUD。按下 {0} 就可以隨時開啟編輯器！
+mod_presets=您可以創造模組預設來更簡單地開啟您最喜歡的模組組合！
+mod_customisation_settings=許多模組具有自訂設定，可以大幅改變它們的功能。在模組選擇畫面中點擊「自訂」按鈕來查看設定！
+random_skin_shortcut=按下 {0} 可以切換到隨機 skin！你也可以使用 {1} 和 {2} 來輪流切換 skin。
+toggle_replay_settings_shortcut=在觀看重播時按 {0} 可以切換重播設定！
+copy_mods_from_score=您可以對排行榜的分數按右鍵來輕鬆地複製 mod！
+autoplay_beatmap_shortcut=在歌曲選單中按 Ctrl-Enter 可以以自動遊玩的方式開始！
+multithreading_support=多執行緒支援表示即使在低「FPS」的情況下，你的輸入和判斷依然會很準確！
+temporary_delete_operations=所有刪除操作在離開遊戲之前都是暫時性的。你可以從維護設定中還原不小心刪除的內容！
+global_statistics_shortcut=深入了解效能計數器，並使用 Ctrl-F2 啟用詳細效能記錄！
+peek_hud_when_hidden=當您的遊戲 HUD 隱藏時，可以按住 {0} 以暫時顯示！
+drag_and_drop_image_in_skin_editor=把任何圖片拖曳到 Skin 編輯器裡可以快速地載入！
+right_mouse_absolute_scroll=試試在圖譜輪播介面附近按住滑鼠右鍵，來快速捲動到絕對位置！
+shift_click_in_beatmap_overlay=在圖譜列表中，按住Shift並點擊一個圖譜可以直接下載或在歌曲選單中開啟圖譜！
+menu_tip_title=小提示：
+
+[osu.Game.Resources.Localisation.ModSelectOverlay]
+mod_select_title=Mod 選擇
+mods={0} 個 Mod
+all_mods=所有 Mod
+mod_select_description=Mod 提供了多種方式來享受遊戲樂趣。某些 Mod 會影響您遊玩進榜圖譜所能獲得的分數；某些則純屬娛樂。
+mod_customisation=自訂 Mod
+personal_presets=個人預設
+add_preset=建立預設
+use_current_mods=修改為目前已選的 Mod
+tab_to_search=按下 Tab 鍵以搜尋
+score_multiplier=分數倍率
+ranked=計分
+ranked_explanation=在這些模組啟用時仍可取得 pp。
+unranked=無計分
+unranked_explanation=在這些模組啟用時無法取得 pp。
+customisation_panel_header=自訂
+customisation_panel_disabled_reason=尚未選取可自訂的模組。
+
+[osu.Game.Resources.Localisation.MouseSettings]
+mouse=滑鼠
+not_applicable_full_screen=全螢幕模式下無作用
+high_precision_mouse=高精度滑鼠
+high_precision_mouse_tooltip=嘗試繞過任何作業系統的滑鼠加速度設定。Windows 上以前稱之為「原始輸入」。
+confine_mouse_mode=限制滑鼠游標只能在視窗移動
+disable_mouse_wheel_volume_adjust=遊玩時停用滑鼠滾輪調整音量
+disable_mouse_wheel_volume_adjust_tooltip=音量仍可以透過按下 "Alt" 鍵加上滑鼠滾輪來調整
+disable_clicks=遊玩時停用滑鼠點擊
+enable_high_precision_for_sensitivity_adjust=啟用高精度滑鼠以調整游標靈敏度
+cursor_sensitivity=游標靈敏度
+high_precision_platform_warning=這個設定在您使用的平台有已知問題。遇到問題時，建議在遊戲外調整靈敏度，且不要啟用這個設定。
+always_confine=一律限制
+confine_during_gameplay=遊玩時限制
+never_confine=永不限制
+cursor_sensitivity_for_tablets_elsewhere=想要更改繪圖板的筆敏感度嗎？請改用「繪圖筆敏感度」。
+
+[osu.Game.Resources.Localisation.MultiplayerMatchStrings]
+stop_countdown=停止倒數
+countdown_settings=倒數設定
+start_match_width_countdown=將在 {0} 秒後開始比賽
+required_mods_button_tooltip=選擇所有玩家應使用的 mod。
+free_mods_button_tooltip=每位玩家都可以從選擇的清單中選擇他們偏好的模組。
+freestyle_button_tooltip=每個玩家都可以選擇想要的難度、遊戲模式和模組。
+searching_for_opponents=正在尋找對手……
+match_is_ready=對戰已就緒！按一下即可加入。
+empty_slot=(空位)
+move_to_slot=移動到該欄位
+give_host=轉移房主
+kick=踢出
+
+[osu.Game.Resources.Localisation.MultiplayerTeamResultsScreen]
+team_wins={0} 隊贏了！
+the_teams_are_tied=平手！
+
+[osu.Game.Resources.Localisation.NamedOverlayComponent]
+beatmap_listing_description=瀏覽新圖譜
+changelog_description=追蹤 g0v0! 的開發進度
+dashboard_description=查看你的朋友與其他資訊
+rankings_description=看看誰出類拔萃！
+news_description=收到社群的最新動態
+wiki_description=知識庫
+
+[osu.Game.Resources.Localisation.Notifications]
+header_title=通知
+header_description=查看通知列表
+running_tasks=執行中的工作
+clear_all=全部清除
+battery_low=您的裝置電量不足！請立即將裝置接上電源，以避免遊玩過程被中斷。
+power_not_connected=你的裝置正在使用電池供電。連接電源轉接器以獲得穩定的遊戲效能。
+power_disconnected=電源轉接器已中斷連線。你的裝置正在使用電池供電，這可能會影響遊戲效能。
+game_volume_too_low=您的遊戲音量似乎有點太低囉！按這裡來還原音量。
+no_autoplay_mod=目前的遊戲模式沒有提供「自動播放」Mod。
+audio_playback_issue=g0v0! 偵測到目前無法正常輸出聲音。\n\n請嘗試更改您的音效設定來修正這個問題。
+score_overlay_disabled=遊戲介面 (HUD) 已關閉，您可以按下 {0} 來重新開啟或關閉。
+unsupported_or_dangerous_url_protocol=該網址 {0} 使用了不支援或危險的通訊協定，為了安全起見，此網址將不會被開啟。
+subsequent_messages_logged=相關錯誤訊息已經寫入到記錄檔中，按這裡來查看記錄檔。
+tablet_support_disabled_due_to_error=因為遇到錯誤: "{0}"，已自動取消繪圖板支援
+encountered_tablet_warning=請注意，您的繪圖板可能不會正常運作。按這裡來查看所有支援的繪圖板清單。
+unsupported_link_type=目前暫時不支援這種連結類型！
+invited_you_to_the_multiplayer={0} 邀請你加入多人遊戲 「{1}」！點選以加入。
+missing_beatmap_for_replay=你沒有對應此重播檔的圖譜。
+downloading_beatmap_for_replay=正在下載此重播檔所需的圖譜...
+mismatching_beatmap_for_replay=本機圖譜與重播檔所需的圖譜有所不同。你可能需要更新或重新下載這張圖譜。
+game_version_after_update=g0v0! 已經更新至最新版本：{0}！\n按這裡看看更新了什麼！
+update_ready_to_install=已準備好安裝更新。點選以重新啟動遊戲！
+not_official_build=這不是遊戲的正式發行版本。所取得的成績皆不會提交，並且部分線上系統可能無法依預期工作。
+downloading_update=正在下載更新...
+multiplayer_room_ended=此多人遊戲房間已結束，點擊這裡來查看成績。
+mention=提及
+mention_details=在{1}的{0}
+friend_online=線上：{0}
+friend_offline=已下線：{0}
+api_connection_interrupted=與線上服務的連線已中斷。g0v0! 會在部分功能受限下繼續運作。
+another_device_disconnect=由於您的帳號已在另一部裝置上登入，已在這部裝置上登出。
+account_change_disconnect=由於您的帳號發生變更，帳號已登出。請重新登入。
+downloading=正在下載 {0}
+collections_import_initialising=正在初始化收藏匯入...
+reading_collections=讀取收藏...
+collections_import_progress=已匯入 {0} 個收藏
+collections_import_progress_total=已匯入 {0}/{1} 個收藏
+error_automatically_reported=該錯誤已自動回報給開發團隊。
+update_available=發現了新的 g0v0! 版本 ({0} → {1})。
+update_available_manual_install=點擊這裡來下載最新版本，可以直接覆蓋現有版本。
+update_available_package_managed=請檢查您的軟體包管理員或供應商，以將 g0v0! 更新至最新版本！
+action_interrupted_by_dialog=因顯示對話方塊而中斷動作。
+file_export_ongoing=正在匯出 {0}...
+file_export_finished=已匯出 {0}！點擊查看。
+logs_export_ongoing=正在匯出紀錄...
+logs_export_finished=紀錄已匯出！點擊查看。
+elevated_privileges=以 {0} 身分開啟 g0v0! 並不會提升效能，可能會破壞整合並造成安全問題。請以標準使用者身分開啟遊戲。
+macos_app_location=在 macOS 裡，把 g0v0! 安裝在不是「/Applications」或者「{0}/Applications」的資料夾會導致遊戲的更新系統出現問題。請把您的遊戲安裝檔移動到其中一個位置。
+screenshot_saved=螢幕擷圖已儲存！按一下即可檢視。\n{0}
+uploading_screenshot=正在上傳螢幕截圖...
+screenshot_upload_success=螢幕截圖已上傳！連結已複製到剪貼簿上。
+screenshot_upload_failure=螢幕截圖上傳失敗。
+screenshot_too_many_uploads=你上傳太多螢幕截圖了！
+multiplayer_server_shutting_down_immediately=多人遊戲伺服器正在維護中，請稍後再進行遊玩...
+multiplayer_server_shutting_down_remaining=多人遊戲伺服器將於 {0} 後重新啟動。
+collection_created=創建新的收藏夾 "{0}"，包含了 {1} 張圖譜。
+collection_beatmaps_added=新增 {0} 張圖譜至收藏 "{1}"。
+ruleset_error=自定義模式錯誤
+ruleset_unable_to_load=無法載入以下遊戲模式：
+ruleset_unknown_exception=部分錯誤無法明確來源，請查看日誌取得詳情。
+ruleset_load_suggestion=可嘗試從開發者處取得更新，或向他們回報問題。
+ruleset_exception=遊戲模式「{0}」出了點問題。
+ruleset_caused_crash=遊戲模式「{0}」似乎導致了遊戲崩潰，為了避免更多問題，已將其暫時停用。
+ruleset_crash_suggestion=你可以隨時從設定中將其恢復，但在這之前，最好還是將這個問題向模式開發者回饋一下！
+exception_title=砰！
+limited_processor_acceleration=您的裝置處理器較舊。遊戲可能會出現卡頓。
+cannot_start_play=無法開始遊戲
+score_will_not_be_submitted=分數將不會提交
+failed_to_retrieve_score_submission_token=分數提交權杖獲取失敗。
+prevent_submitting_with_outdated_client=請確認使用的遊戲是最新官方版本。
+prevent_submitting_with_invalid_beatmap_hash=譜面版本與線上版本不同。請更新或重新下載該譜面。
+prevent_submitting_with_expired_token=系統時鐘設定有誤。請檢查日期、時間與時區設定。
+online_functionality_is_not_available=線上功能無法使用。
+server_outage_in_progress=伺服器故障中
+server_outage_explanation=由於故障，線上功能暫時無法使用。造成不便，敬請見諒。
+user_challenged_you_to_duel={0} 向你發起了對決（{1}）。點擊接受。
+task_completed=任務已完成！
+preparing_to_delete_all=正在準備刪除所有{0}……
+deleting_models=正在刪除{0}（{1}/{2}）
+deleted_all=已刪除所有{0}！
+no_models_found_to_delete=沒有找到要刪除的{0}！
+no_models_found_to_restore=沒有找到要恢復的{0}！
+restoring_models=正在恢復（{0}/{1}）
+restored_all_deleted_items=已恢復所有已刪除的項目！
+preparing_to_delete_all_videos=正在準備刪除所有{0}的影片……
+deleted_videos=已刪除{1}的 {0} 個影片！
+deleting_videos_from=正在刪除{0}的影片（已刪除 {1} 個）
+model_beatmap=譜面
+model_score=成績
+model_skin=皮膚
+no_models_found_to_import=沒有找到要匯入的{0}！
+import_initialising={0}匯入正在初始化……
+imported_x_of_y=已匯入{2}（{0}/{1}）
+import_failed={0}匯入失敗！查看日誌了解更多資訊。
+imported_x_of_y_completed=已匯入{2}（{0}/{1}）。
+imported_count=已匯入 {0} 個{1}！
+imported_named=已匯入{0}！
+import_paused=遊戲進行中，{0}匯入已暫停……
+import_resuming={0}匯入正在恢復……
+with_click_to_view={0}點擊查看。
+failed_to_join_room=加入房間失敗。
+reprocessing_star_ratings=正在重新處理譜面星級
+star_ratings_updated=譜面星級已更新
+updating_online_data=正在更新譜面線上資料
+online_data_updated=譜面線上資料已更新
+populating_beatmap_statistics=正在補全譜面缺失的統計資訊
+beatmap_statistics_populated=已為譜面補全缺失的統計資訊
+populating_score_statistics=正在補全成績缺失的統計資訊
+score_statistics_populated=已為成績補全缺失的統計資訊
+upgrading_mod_multipliers=正在將成績升級到新的模組倍率
+mod_multipliers_upgraded=成績已升級到新的模組倍率
+upgrading_scoring_algorithm=正在將成績升級到新的計分演算法
+scoring_algorithm_upgraded=成績已升級到新的計分演算法
+adjusting_score_ranks=正在調整成績排名
+score_ranks_adjusted=成績現已獲得更準確的排名。
+populating_submission_dates=正在補全缺失的提交日期和排名日期
+submission_dates_populated=譜面集現已擁有正確的提交日期和排名日期。
+updating_user_tags=正在更新使用者標籤
+user_tags_updated=譜面標籤已更新。此操作每月執行一次，以便搜尋使用者標籤。
+
+[osu.Game.Resources.Localisation.NowPlaying]
+header_title=正在播放
+header_description=管理目前播放的歌曲
+
+[osu.Game.Resources.Localisation.OnlineError]
+load_failed_title=無法載入此內容
+load_failed_description=無法連線至伺服器。請檢查網路連線後重試。
+page_unavailable_description=此頁面可能不存在，或者伺服器暫時無法存取。
+retry=重試
+back_to_home=返回首頁
+copy_error_description=複製錯誤描述
+
+[osu.Game.Resources.Localisation.OnlinePlay]
+multiplayer_screen_title=多人遊戲
+playlists_screen_title=歌單
+lounge_title=大廳
+room_title=房間
+playlist_title=歌單
+song_selection_title=選歌
+style_selection_title=風格選擇
+supporter_only_duration_notice=超過兩週的播放清單需要有效的支持者身分。
+cant_invite_this_user_as=無法邀請玩家，你已經封鎖對方，或是對方已經封鎖你。
+cant_invite_this_user_as1=無法邀請玩家，因為對方只接收好友私訊。
+footer_button_playlist_add=加入至歌單
+footer_button_playlist_close_past_grace_period=歌單只能在建立後 5 分鐘內關閉。
+footer_button_playlist_close_already_closed=你已經關閉了此歌單。
+footer_button_playlist_play=開始遊玩！
+footer_button_beatmap_not_downloaded=譜面未下載
+footer_button_playlist_play_no_time=沒有剩餘時間了！
+footer_button_playlist_play_no_attempts=嘗試次數已用完！
+footer_button_freemods=自選 Mod
+footer_button_freestyle=自由模式
+footer_button_win_condition=勝利條件
+playlist_tray_description=回上一頁來管理歌單
+multiplayer_beatmap_queue=點歌單
+win_condition_badge_tooltip=以 {0} 取勝
+playlist_progress=進度
+playlist_leaderboard=排行榜
+difficulty=難度
+chat=聊天室
+close_playlist=關閉歌單
+
+[osu.Game.Resources.Localisation.OnlineSettings]
+online_section_header=線上
+alerts_and_privacy_header=提醒與隱私
+notify_on_mentioned=當有人提及您的名稱時顯示通知
+notify_on_private_message=收到私訊時顯示通知
+notify_on_friend_presence_change=好友線上狀態改變時顯示通知
+notify_on_friend_presence_change_tooltip=好友上線/下線時顯示通知。
+integrations_header=整合
+discord_rich_presence=Discord 活動狀態整合
+content_and_downloads=外部內容與下載
+external_link_warning=開啟外部連結時發出警告
+prefer_no_video=偏好不下載影片
+automatically_download_missing_beatmaps=自動下載缺少的圖譜
+show_explicit_content=在搜尋結果中顯示兒少不宜內容
+hide_identifiable_information=隱藏個資
+discord_presence_full=完整資訊
+discord_presence_off=關閉
+hide_country_flags=隱藏國旗
+custom_api_url=自訂 API 伺服器網址
+custom_api_url_restart_required=此設定需要重新啟動後才會生效。
+custom_api_risky_warning=你正嘗試連線到 ppy 的官方伺服器。不建議這麼做，這會導致帳號被封鎖。
+custom_api_url_invalid=自訂 API 伺服器位址無效。請只輸入主機名稱（可附帶連接埠），不可包含路徑。
+connected_to_default_server=已連線到預設伺服器
+server_information=伺服器資訊
+current_server=目前伺服器：{0}
+official_server=g0v0! 官方伺服器 (g0v0.top)
+default_server=預設伺服器
+
+[osu.Game.Resources.Localisation.Osu.Action]
+left_button=左鍵
+right_button=右鍵
+smoke=煙霧
+
+[osu.Game.Resources.Localisation.Osu.Mods]
+alternate_description=不要連續按同一個鍵！
+approach_different_description=永遠別相信縮圈...
+autopilot_description=游標會自動移動，跟著節奏點擊就好。
+blinds_description=在螢幕上加入盲區。
+bloom_description=游標開花了...變成更大的游標！
+bubbles_description=別被爆開的它們分了心！
+depth_description=3D。基本上如此。
+easy_description=更大的圓圈，掉血更慢，準確率要求更低，還有三條命！
+freeze_frame_description=把這些物件牢牢記住。
+hidden_description=沒有縮圈，圓圈與滑條會漸隱。
+magnetised_description=不必追著圓圈跑了——你的游標就是磁鐵！
+mirror_description=物件沿所選的軸翻轉。
+no_scope_description=游標到哪去了？
+random_description=永遠不會無聊！
+relax_description=你不需要點擊，只需移動。讓你點擊／敲擊用的手指休息一下吧。
+relax_perfect_timing_label=完美時機
+relax_perfect_timing_description=只在物件的開始時間精確觸發擊打，讓遊戲更具挑戰。
+single_tap_description=只能使用一個按鍵！
+spin_in_description=圓圈旋轉進場。沒有縮圈。
+spun_out_description=轉盤會自動完成。
+strict_tracking_description=開始滑條後，沒有精準跟上就會 Miss。
+target_practice_description=練習跟上歌曲的節拍。
+traceable_description=相信縮圈吧...
+transform_description=一切都在旋轉。一切。
+wiggle_description=它們就是無法靜止不動...
+object_scale_tween_description=在大小剛好的時候擊打它們！
+repel_description=打擊物件逃跑了！
+approach_different_initial_size_label=初始大小
+approach_different_initial_size_description=變更縮圈相對於打擊圈的初始大小。
+approach_different_style_label=樣式
+approach_different_style_description=變更縮圈的動畫樣式。
+bloom_max_size_at_combo_label=達到最大尺寸的連擊數
+bloom_max_size_at_combo_description=游標達到最大尺寸時的連擊數
+bloom_final_size_multiplier_label=最終大小倍率
+bloom_final_size_multiplier_description=連擊數達到最大值時套用到游標大小的倍率
+classic_no_slider_head_accuracy_requirement_label=移除滑條頭的準確率要求
+classic_no_slider_head_accuracy_requirement_description=依命中的滑條節點數量按比例為滑條計分。
+classic_apply_note_lock_label=套用經典物件鎖
+classic_apply_note_lock_description=在整個判定區間套用物件鎖。
+classic_always_play_slider_tail_sample_label=總是播放滑條尾音效
+classic_always_play_slider_tail_sample_description=無論是否命中，都播放滑條尾的音效。
+classic_fade_out_hit_circles_earlier_label=提前漸隱打擊圈
+classic_fade_out_hit_circles_earlier_description=打擊圈會在漸隱後顯示 Miss，而不是先顯示 Miss 再漸隱。
+classic_health_label=經典血量機制
+classic_health_description=更貼近原版的掉血機制。
+depth_maximum_depth_label=最大深度
+depth_maximum_depth_description=物件出現時的距離。
+depth_show_approach_circles_label=顯示縮圈
+depth_show_approach_circles_description=是否顯示縮圈。
+flashlight_follow_delay_label=跟隨延遲
+flashlight_follow_delay_description=手電筒範圍到達游標位置所需的毫秒數
+hidden_only_fade_approach_circles_label=僅隱藏縮圈
+hidden_only_fade_approach_circles_description=啟用後，物件本體不會漸隱。
+magnetised_attraction_strength_label=吸引強度
+magnetised_attraction_strength_description=游標吸引物件的強度。
+mirror_flipped_axes_label=翻轉軸
+object_scale_tween_starting_size_label=初始大小
+object_scale_tween_starting_size_description=套用到所有物件的初始大小倍率。
+random_angle_sharpness_label=角度銳利度
+random_angle_sharpness_description=物件間夾角的銳利程度
+repel_repulsion_strength_label=斥力強度
+repel_repulsion_strength_description=游標排斥打擊物件的強度。
+sudden_death_also_fail_slider_tail_label=Miss 滑條尾時也判定失敗
+target_practice_metronome_ticks_label=節拍器音效
+target_practice_metronome_ticks_description=是否在背景播放節拍器音效
+wiggle_strength_label=強度
+wiggle_strength_description=套用到物件晃動強度的倍率。
+score_v1_description=使用 ScoreV1 計分演算法遊玩。
+score_v2_description=使用 ScoreV2 計分演算法遊玩。
+show_slider_head_judgements_label=顯示滑條頭判定
+show_slider_head_judgements_description=命中滑條頭時顯示準確率判定。
+classic_slider_judgement=經典滑條判定
+classic_slider_judgement_description=在固定時間點判定滑條節點和尾端，與 stable 一致。
+
+[osu.Game.Resources.Localisation.Osu.OsuEditor]
+hit_circle_tool=打擊圈
+slider_tool=滑條
+spinner_tool=轉盤
+grid_from_points_tool=網格
+toggle_grid_snap=切換位置吸附網格
+
+[osu.Game.Resources.Localisation.Osu.OsuEditorSetupStrings]
+stack_leniency=堆疊度
+stack_leniency_description=遊玩模式下，g0v0! 自動堆疊同一位置的物件。增加此值意味著物件之間會在更遠的時間間隔上吸附並堆疊在一起。
+
+[osu.Game.Resources.Localisation.Osu.OsuResultsScreen]
+accuracy_heatmap_panel_header=準確率熱圖
+accuracy_heatmap_undershoot=欠衝
+accuracy_heatmap_overshoot=過衝
+
+[osu.Game.Resources.Localisation.Osu.OsuRuleset]
+circle_size_description=影響圓圈和滑條的大小。
+hit_circle_radius=圓圈半徑
+approach_rate_description=影響物件在打擊時機前多早出現在螢幕上。
+approach_time=縮圈時間
+accuracy_description=影響圓圈的時機要求和轉盤的轉速要求。
+rpm_required_to_clear_spinners=完成轉盤需要的RPM
+rpm_required_to_get_full_spinner_bonus=取得所有轉盤加分需要的RPM
+
+[osu.Game.Resources.Localisation.PenSettings]
+tablet_external=繪圖板（外部）
+pen_sensitivity=繪圖筆敏感度
+
+[osu.Game.Resources.Localisation.PlaybackSettings]
+step_backward_frame=向後移動一影格
+step_forward_frame=向前移動一影格
+seek_backward_seconds=後退 {0} 秒
+seek_forward_seconds=前進 {0} 秒
+previous_miss=上一個 Miss
+next_miss=下一個 Miss
+seek_to_previous_miss=跳至上一個 Miss 的前一秒
+seek_to_next_miss=跳至下一個 Miss 的前一秒
+playback_speed=播放速度
+show_click_markers=顯示點擊標記
+show_frame_markers=顯示影格標記
+show_cursor_path=顯示指標路徑
+hide_gameplay_cursor=隱藏遊戲指標
+display_length=顯示長度
+playback_title=播放
+visual_settings_title=視覺設定
+audio_settings_title=音訊設定
+input_settings_title=輸入設定
+analysis_settings_title=分析設定
+
+[osu.Game.Resources.Localisation.PlayerLoader]
+epilepsy_warning_title=這張圖譜含有快速變換色彩的場景
+epilepsy_warning_content=如果你罹患癲癇，請務必注意。
+loved_beatmap_disclaimer_title=這個圖譜是社群喜愛狀態
+loved_beatmap_disclaimer_content=不會給予任何 pp。\n排行榜可能會被重設。
+qualified_beatmap_disclaimer_title=這張圖譜已給予上架資格
+qualified_beatmap_disclaimer_content=不會給予任何 pp。\n並且圖譜進榜時排行榜將進行重設。
+loading_paused=暫停載入……
+
+[osu.Game.Resources.Localisation.PopupDialog]
+update_locally_modified_text=您確定要更新此圖譜嗎？
+update_locally_modified_description=這將捨棄您對該圖譜所做的所有本機變更。
+
+[osu.Game.Resources.Localisation.RankedPlay]
+rating_to_next_division=分即可晉級下一段位
+
+[osu.Game.Resources.Localisation.RankingStatisticsStrings]
+average_hit_error_title=平均打擊偏差
+unstable_rate_title=不穩定係數
+early=快 {0:N2} ms
+late=慢 {0:N2} ms
+not_available=（無法使用）
+classic_scoring_always_used=該數據將使用經典分數模式。
+
+[osu.Game.Resources.Localisation.ReplayFailIndicator]
+replay_failed=重播已失敗
+go_to_results=查看成績
+
+[osu.Game.Resources.Localisation.ResultsScreen]
+achieved_on_date=達成於 {0:g}
+no_pp_for_unranked_beatmaps=因為這個圖譜沒有進榜，無法在本次遊玩中獲得 pp。
+no_pp_for_unranked_mods=因為啟用了無計分的模組，無法在本次遊玩中獲得 pp。
+no_pp_for_failed_scores=失敗成績不會獲得 pp。
+performance_points_header=表現分
+leaderboard_and_details=排行榜 / 更多資訊
+score_overview=成績概覽
+more_info=更多資訊
+play_again=再次遊玩
+screenshot=截圖
+upload_screenshot_short=上傳截圖
+mapped_by=譜面作者：{0}
+achieved_on=達成於 {0}
+mods=MODS
+no_mods=未使用 Mod
+replay_unavailable=重播不可用
+downloading_replay=正在下載重播……
+retry_unavailable=遊玩此譜面後即可重試。
+personal_best=個人最佳
+legacy_health_graph_tooltip_text=準確度：\n誤差：{0:0.00}ms - {1:0.00}ms 平均\n不穩定率：{2:0.00}
+legacy_online_ranking_button_text=▼ 線上排名 ▼
+combo=連擊
+featured_artist=精選藝術家
+if_full_combo=若全連 {0}pp
+if_full_combo_tooltip=達成 FC 後可獲得的 PP。
+ranking_footer_button_text=排名
+more_statistics_footer_button_text=更多統計
+catalogue_footer_button_text=曲庫
+watch_replay_footer_button_text=觀看回放
+play_again_footer_button_text=再次遊玩
+mod_score_multiplier_caption=倍率
+no_replay_data_placeholder=觀看重播後才能查看詳細統計資料！
+global_statistics_update_panel_header=綜合排名
+timing_statistics_panel_header=打擊時機
+timing_distribution_graph_panel_header=打擊時機分布
+health_graph_panel_header=血量
+performance_breakdown_panel_header=表現分明細
+performance_breakdown_achieved_pp=獲得的 PP
+
+[osu.Game.Resources.Localisation.RoomStatusPill]
+ended=已結束
+playing=正在遊玩
+open_private=開放（私人）
+open=開放
+
+[osu.Game.Resources.Localisation.RulesetSettings]
+hidden_hit_feedback=使用 Hidden 時顯示命中回饋
+hidden_hit_feedback_description=使用 Hidden 時，在圓圈和滑條頭成功命中後播放皮膚的命中動畫。需要命中動畫。停用時保留 lazer 的 Hidden 淡出效果。
+legacy_slider_tick_visibility=使用 stable 的滑條刻度可見性
+legacy_slider_tick_visibility_description=遊玩時隱藏位於滑條兩端圓圈內的刻度。刻度仍會被判定。停用時使用 lazer 的可見刻度。
+legacy_slider_tick_fading=使用 stable 的滑條刻度淡入
+legacy_slider_tick_fading_description=在重複段使用 200ms 淡入，包括 Hidden 的淡出時機。停用時使用 lazer 的 150ms。
+rulesets=規則集
+snaking_in_sliders=滑條漸入
+snaking_out_sliders=滑條漸出
+cursor_trail=游標軌跡
+cursor_ripples=點擊波紋
+playfield_border_style=遊戲區域邊框樣式
+no_borders=無
+corner_borders=角落
+full_borders=全邊框
+scrolling_direction=滾動方向
+scrolling_up=向上
+scrolling_down=向下
+scroll_speed=捲動速度
+Timing_based_colouring=根據節拍對拍點上色
+rate_adjusted_hit_animation=按速率調整擊打動畫
+rate_adjusted_hit_animation_tooltip=譜面速率隨 Mod 變更時，擊打動畫也將同步加快或減慢。
+hit_animations=打擊動畫
+hit_animations_taiko_tooltip=開啟時，被打擊的音符會飛出畫面。關閉時，音符會立即消失。
+hit_animations_osu_tooltip=開啟時，打擊圈在被打擊時會播放動畫。關閉時，打擊圈幾乎會立即消失。
+ruleset={0} 毫秒（速度 {1:N1}）
+touch_control_scheme=觸控控制方案
+touch_drum_size=觸控鼓面大小
+mobile_layout=行動裝置版面配置
+portrait=縱向顯示
+landscape=橫向顯示
+landscape_expanded_columns=橫向顯示（放大按鍵）
+touch_overlay=觸控疊加層
+ruleset_management=模式管理
+ruleset_management_subheading=管理支援的遊戲模式！
+local_rulesets=本機模式
+loaded_rulesets=已載入的模式
+broken_rulesets=損壞的模式
+broken_rulesets_note=以下模式曾導致遊戲當機，因此已被暫時停用。
+unknown_version_placeholder=<未知版本>
+builtin_prefix=(內建)
+show_assembly_in_file_manager=在檔案管理員中顯示來源檔案
+trusted_mode=信任模式
+trusted_mode_tooltip=新加入的模式預設不會啟用。
+local_ruleset_restart_note=對本機模式的變更將在重新啟動遊戲用戶端後生效。
+restore=還原
+online_rulesets=線上模式
+online_rulesets_source=伺服器：{0}
+online_rulesets_fetching=正在從伺服器取得模式資訊……
+refresh_online_rulesets=重新整理
+online_rulesets_unsupported_server=此伺服器不提供模式資訊。
+online_rulesets_fetch_failed=無法從伺服器取得模式資訊，請重新整理後再試一次。
+online_rulesets_login_required=登入後即可查看伺服器提供的模式。
+ruleset_builtin=內建
+ruleset_provided_by_server=由伺服器提供
+ruleset_not_installed=未安裝
+ruleset_no_version_information=沒有可用的版本資訊
+ruleset_unsupported=不支援的版本
+ruleset_update_available=有可用更新
+download_ruleset=下載
+download_ruleset_confirmation_header=要下載 {0}（{1}）嗎？
+download_ruleset_confirmation_body=下載網址：{0}\n警告：下載網址由伺服器提供。請留意潛在的惡意程式碼。
+ruleset_version=v{0}
+show_slider_head_judgements=顯示滑條頭判定
+show_slider_head_judgements_description=命中滑條頭時顯示準確率判定。
+keep_overlap_circles_visible=使用 Stable 風格的 2B 繪製
+keep_overlap_circles_visible_description=依 Stable 的繪製優先度分別排列滑條軌道、圓圈和標記。不會改變命中判定。下次進入遊玩時生效。
+show_hidden_sliders=顯示隱藏滑條
+show_hidden_sliders_description=顯示短於 1 毫秒的滑條，包括其圓圈和標記。不會改變命中判定。
+slider_viewport_size=滑條視口尺寸
+slider_viewport_size_description=大型滑條軌道的視口上限。預設使用 32768x32768，自訂則使用指定的寬度與高度。
+slider_viewport_default=預設
+slider_viewport_custom=自訂
+slider_viewport_custom_size=自訂視口尺寸
+slider_viewport_custom_size_description=輸入一個數字表示正方形視口，或輸入「寬 x 高」（每個維度 1–65536 像素）。提交時會正規化輸入。無效輸入將保留上次有效的尺寸。
+legacy_holds_as_spinners=將長按音符轉換為轉盤
+legacy_holds_as_spinners_description=將標準模式譜面中的長按音符轉換為位於自身位置的轉盤，與 lazer 的行為一致。停用時保留 stable 的行為，即作為圓圈遊玩。對之後載入的譜面生效。
+negative_spinners_interrupt_snaking=負時長轉盤會打斷滑條伸入
+negative_spinners_interrupt_snaking_description=與 stable 一致，允許結束時間早於開始時間的轉盤阻止後續滑條軌道繪製或伸入。停用時，此類轉盤被視為在開始時間結束。
+
+[osu.Game.Resources.Localisation.ScoreSubmission]
+cannot_start_play=無法開始遊玩
+not_submitting_score=成績將不會被提交
+token_retrieval_failure=無法取得成績提交權杖。
+invalid_client=請確認你使用的是最新版本的官方遊戲。
+beatmap_mismatch=此譜面與線上版本不符。請更新或重新下載此譜面。
+invalid_time=你的系統時鐘設定有誤。請檢查系統的時間、日期與時區。
+online_unavailable=線上服務目前無法使用。
+submission_blocked_hint=本次成績只會儲存在本機。
+
+[osu.Game.Resources.Localisation.ScreenImport]
+source_label=匯入自
+source_stable=stable 安裝
+source_lazer=其他 g0v0! 或 lazer 安裝
+lazer_description=你也可以從其他 g0v0! 或 lazer 安裝遷移資料。請選擇其資料所在的資料夾（即包含 "client.realm" 的資料夾）。
+locate_directory_label=先前的安裝位置
+locate_directory_placeholder=點擊以定位先前的安裝
+second_copy_will_be_made=匯入時會為所有檔案再建立一份副本。若要避免這種情況，請確保 g0v0! 資料夾與你要匯入的安裝位於同一個磁碟上（且檔案系統支援硬連結）。
+database_unreadable=無法讀取所選安裝的資料庫，它可能是由不相容的版本所建立。
+
+[osu.Game.Resources.Localisation.ScreenImportFromStable]
+header=匯入
+description=如果你有安裝過stable 用戶端，你可以選擇移入現有的資料。請注意，本操作不會影響你目前安裝的先前的 stable 安裝。
+import_button=從舊版本匯入內容
+import_in_progress=匯入作業將繼續在背景執行。您可以到通知側邊欄中查看進度！
+calculating=正在計算...
+data_migration_no_extra_space=資料遷移將使用「硬連結」。 這將不會使用額外的磁碟空間，您也可以隨時刪除任意一個安裝版本，其他版本的 stable 不會受此影響。
+learn_about_hard_links=詳細了解「硬連結」的工作原理
+lightweight_linking_not_supported=您的作業系統尚不支援輕量檔案連結，因此在匯入過程中將建立所有檔案的副本。
+second_copy_will_be_made_windows=匯入過程中將建立所有檔案的副本。為避免這種情況，請確保 g0v0 的資料夾與您先前安裝的 stable 位於同一磁碟機上 (並使用 NTFS 檔案系統)。
+second_copy_will_be_made_other_platforms=匯入過程中將建立所有檔案的副本。為避免這種情況，請確保 g0v0 的資料夾與您先前安裝的 stable 位於同一磁碟機上 (並且檔案系統支援硬連結)。
+
+[osu.Game.Resources.Localisation.ScreenshotManager]
+uploading_screenshot=正在上傳截圖…
+upload_success=截圖已上傳！連結已複製到剪貼簿。
+upload_failure=上傳截圖失敗。
+
+[osu.Game.Resources.Localisation.ScreenshotOverlay]
+title=截圖
+description=檢視並管理你上傳的截圖
+retention_note=長時間未被存取的截圖會被伺服器定期清理。
+empty_title=尚無截圖
+empty_description=截圖並上傳後即可在此查看。
+unsupported_title=不支援截圖管理
+unsupported_description=目前伺服器不支援管理截圖。
+delete_confirmation=刪除這張截圖？已有連結將失效。
+deleted=截圖已刪除。
+delete_failed=刪除截圖失敗。
+
+[osu.Game.Resources.Localisation.ServerError]
+account_restricted=你的帳號已被限制，無法執行此操作。
+achievement_not_found=找不到成就
+already_in_team=你已經加入了一個團隊
+api_key_not_found=找不到 API 金鑰
+audio_file_too_large=音訊檔案過大
+audio_preview_not_available=此圖譜集沒有可用的音訊試聽
+audio_preview_not_found=找不到此圖譜集的音訊試聽
+auth_code_required=需要授權碼
+beatmap_id_mismatch_playlist_item=播放清單項目中的圖譜 ID 不相符
+beatmap_lookup_args_missing=必須至少提供 'id'、'checksum' 或 'filename' 其中之一。
+beatmap_not_found=找不到圖譜
+beatmapset_has_been_rated=你已經評價過此圖譜集
+beatmapset_has_not_been_played=你還沒有玩過此圖譜集
+beatmapset_ids_too_many=beatmapset_ids 不能超過 50 項
+beatmapset_not_found=找不到圖譜集
+beatmapset_rating_forbidden=使用者無法評價此圖譜集
+cannot_add_relationship_to_self=不能與自己建立關係
+cannot_calculate_difficulty=無法為指定的規則集計算難度
+cannot_check_relationship_with_self=不能查看與自己的關係
+cannot_delete_current_session=無法刪除目前的工作階段
+cannot_delete_current_trusted_device=無法刪除目前的受信任裝置
+cannot_leave_as_team_leader=你是團隊隊長，無法退出
+channel_not_found=找不到頻道
+error_processing_image=處理圖片時發生錯誤：{0}
+failed_connect_osu_servers=無法連線到 g0v0! 伺服器
+fields_missing=以下欄位為必填：{0}
+file_empty=檔案不能為空
+file_size_exceeds_limit=檔案大小超過 10MB 限制
+forbidden=你沒有權限執行此操作
+forbidden_not_owner=禁止存取：你不是此應用程式的擁有者
+image_dimensions_exceed_limit=圖片尺寸超過 {0} 的限制
+incorrect_signin=登入資訊不正確
+insufficient_scope=權限範圍不足
+internal_error_fetching_audio=取得音訊時伺服器內部錯誤
+invalid_api_key=API 金鑰無效
+invalid_auth_client=用戶端認證無效
+invalid_auth_code=授權碼無效
+invalid_beatmapset_type=圖譜集類型無效
+invalid_client_hash=用戶端雜湊無效
+invalid_image_format=圖片格式無效
+invalid_or_expired_token=權杖無效或已過期
+invalid_or_missing_beatmap_hash=beatmap_hash 無效或缺少
+invalid_password=密碼無效
+invalid_profile_colour_hex=個人檔案顏色十六進位值無效
+invalid_profile_order=個人檔案排序無效
+invalid_refresh_token=重新整理權杖無效
+invalid_ruleset_id=規則集 ID 無效
+invalid_scope=要求的權限範圍無效、未知或格式錯誤。用戶端不能同時要求多個權限範圍。
+invalid_totp_code=TOTP 驗證碼無效
+invalid_totp_format=TOTP 驗證碼格式無效。需要 6 位數驗證碼或 {0} 位數備用碼。
+invalid_totp_or_backup_code=TOTP 驗證碼或備用碼無效
+invalid_username=使用者名稱無效
+invalid_verification_token=驗證權杖無效或已過期
+join_request_already_exists=加入申請已存在
+join_request_not_found=找不到加入申請
+leader_not_found=找不到隊長
+leader_not_team_member=隊長不是團隊成員
+max_attempts_reached=你已達到此房間的最大嘗試次數
+messaging_restricted=你已被限制傳送訊息。
+mismatch_scope=要求的權限範圍與用戶端允許的範圍不相符
+missing_api_key=缺少 API 金鑰
+missing_beatmap_id_playlist=部分播放清單項目缺少 beatmap_id
+name_already_exists=名稱已存在
+no_download_endpoints_available=沒有可用的下載節點
+no_totp_setup_or_invalid_data=沒有進行中的 TOTP 設定，或資料無效
+not_authenticated=未通過身分驗證
+not_found=找不到
+not_team_leader=你不是隊長
+oauth_app_not_found=找不到 OAuth 應用程式
+password_incorrect=目前密碼不正確
+password_required=需要密碼
+playlist_empty_on_creation=建立房間至少需要一個播放清單項目
+playlist_item_already_played=播放清單項目已經播放過
+playlist_item_expired=播放清單項目已過期
+playlist_item_not_found=找不到播放清單項目
+playlist_not_found=找不到播放清單
+playlist_win_condition_invalid=播放清單項目的勝利條件無效（可能啟用了自由選圖？）
+redirect_uri_not_allowed=此用戶端不允許使用該重新導向 URI
+refresh_token_required=需要重新整理權杖
+relationship_not_found=找不到關係
+relationship_type_mismatch=關係類型不相符
+replay_file_not_found=找不到重播檔案
+room_ended_cannot_accept_new=房間已結束，無法接受新的參與者
+room_has_ended=房間已結束
+room_invalid_password=密碼無效
+room_not_found=找不到房間
+room_password_required=需要密碼
+ruleset_mismatch_playlist_item=播放清單項目的規則集不相符
+ruleset_version_check_failed=規則集版本檢查失敗
+scope_not_allowed=此方法不允許該權限範圍
+score_not_pinned=分數未被置頂
+score_token_not_found=找不到分數權杖
+score_token_playlist_item_mismatch=分數權杖與播放清單項目不相符
+score_token_room_mismatch=分數權杖與房間不相符
+score_token_user_mismatch=分數權杖與使用者不相符
+screenshot_not_found=找不到截圖
+session_fallback_unneeded=目前的工作階段不需要使用備用驗證方式
+session_not_found=找不到工作階段
+short_name_already_exists=簡稱已存在
+signin_info_required=需要使用者名稱和密碼
+tag_not_found=找不到標籤
+target_user_not_found=找不到目標使用者
+team_not_found=找不到團隊
+too_many_failed_attempts=失敗次數過多，請重新開始。
+totp_already_enabled=此使用者已啟用 TOTP
+totp_code_required=需要 TOTP 驗證碼。請提供 6 位數驗證碼或備用碼。
+totp_not_enabled=此使用者未啟用 TOTP
+trusted_device_not_found=找不到受信任裝置
+unknown=發生了點問題，請稍後再試。
+user_already_team_member=使用者已是團隊成員
+user_not_found=找不到使用者
+user_not_team_member=使用者不是團隊成員
+username_exists=使用者名稱已存在
+you_are_not_in_channel=你不在此頻道中
+you_cannot_end_realtime_room_by_api=無法透過 API 結束即時房間
+you_cannot_end_room=你無法結束此房間
+you_cannot_join_or_leave_realtime_room_by_api=無法透過 API 加入或離開即時房間
+you_cannot_let_others_join_or_remove=你無法讓他人加入或將其移除此房間
+
+[osu.Game.Resources.Localisation.Settings]
+header_title=設定
+header_description=調整 g0v0! 的設定
+copy_version=複製版本號碼
+
+[osu.Game.Resources.Localisation.SkinComponents.BeatmapAttributeText]
+attribute=屬性
+template=模板
+template_description=可以鍵入 {{Label}} 與 {{Value}}，但是也可以鍵入任意的屬性，例如 {{StarRating}} (有關其他可鍵入的屬性請參閲屬性列表)。
+max_pp=最大PP
+
+[osu.Game.Resources.Localisation.SkinComponents.LegacySkinnableComponent]
+text_shadow=文字陰影
+text_shadow_description=在文字下方繪製陰影。
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableComponentStrings]
+sprite_name=立繪名稱
+font=字型
+text_element_text=文本
+corner_radius=圓角半徑
+corner_radius_description=各角落的圓角半徑
+show_label=顯示標籤
+show_labels=顯示標籤
+visible_range=可見時間範圍
+colour=顏色
+text_colour=文本顏色
+text_weight=字重
+use_relative_size=使用相對大小
+collapse_during_gameplay=遊玩時折疊
+if_enabled_the_leaderboard_will=如果啟用，排行榜將在遊玩時變得更精簡。
+opacity=不透明度
+animation_sequence=動畫序列
+wireframe_opacity=線框不透明度
+wireframe_opacity_description=控制數字後方線框的不透明度。
+inverted_shear=反向傾斜
+bar_height=血條高度
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableModDisplay]
+show_extended_information=顯示額外資訊
+whether_to_show_extended_information=是否顯示模組的更多資訊。
+display_direction=顯示方向
+expansion_mode=重疊方式
+how_the_mod_display_expands=模組圖示的顯示方式，以及與游標的互動方式。
+expand_on_hover=游標懸停時展開
+always_contracted=一律重疊
+always_expanded=一律展開
+
+[osu.Game.Resources.Localisation.SkinEditor]
+skin_editor=Skin 編輯器
+components=元件
+scene_library=場景櫃
+song_select=歌曲選擇
+gameplay=遊玩介面
+main_hud_components=HUD
+playfield=遊玩區域
+results=結算介面
+results_background=結算介面（背景）
+results_foreground=結算介面（前景）
+working_layer_of_ruleset={0}（僅限「{1}」）
+settings=設定 ({0})
+currently_editing=目前正在編輯\u0020
+revert_to_default_description=目前畫面中所有圖層的版面配置元素都將重設為預設值。
+closest=最靠近的
+anchor=錨
+origin=原點
+reset_position=重設位置
+reset_rotation=重設轉向
+reset_scale=重設大小
+bring_to_front=提至最頂層
+send_to_back=降至最底層
+current_working_layer=正在使用的階層
+navigate_to_skinnable_screen=請使用場景庫移動至可編輯 Skin 的畫面
+return_to_game=返回遊戲
+skin_mounted_externally=Skin 已外部掛載
+
+[osu.Game.Resources.Localisation.SkinSettings]
+skin_section_header=Skin
+current_skin=目前的 Skin
+skin_name=Skin 名稱
+skin_layout_editor=Skin 版面編輯器
+gameplay_cursor_size=遊戲中游標大小
+auto_cursor_size=根據目前圖譜調整遊戲游標大小
+gameplay_cursor_during_touch=使用觸控螢幕時顯示游標
+beatmap_skins=圖譜 Skin
+beatmap_colours=圖譜顏色
+beatmap_hitsounds=圖譜打擊音效
+hitsound_volume=打擊音效音量
+remember_separate_skin_for_each_ruleset=為每個遊戲模式記住單獨的皮膚
+
+[osu.Game.Resources.Localisation.SoloSpectatorScreen]
+spectator_mode=旁觀模式
+start_watching=開始觀看
+
+[osu.Game.Resources.Localisation.SongSelect]
+mods=模組
+random=隨機選擇
+rewind=回復
+options=選項
+locally_modified=本機
+locally_modified_tooltip=已於本機修改
+status_unknown=未知
+total_plays=總遊玩次數
+personal_plays=個人遊玩紀錄
+circle_size=圓圈大小
+key_count=按鍵數
+approach_rate=縮圈速度
+accuracy=準確率
+hit_result_window={0} 判定範圍
+hp_drain=扣血速度
+hp_drain_description=影響扣血的嚴苛程度，以及失誤時的血量懲罰。
+scroll_speed=捲動速度
+this_value_is_being_adjusted_by_mods=此值正被模組調整（{0:0.0#} → {1:0.0#}）。
+submitted=已提交
+ranked=已進榜
+details=詳細資訊
+ranking=進榜
+use_these_mods=使用這些模組
+watch_replay=觀看重播
+for_all_difficulties=所有難度
+for_selected_difficulty=已選取的難度
+update_beatmap_tooltip=更新圖譜並套用線上版本
+mark_as_played=標記為已玩過
+remove_from_played=從遊玩紀錄刪除
+clear_all_local_scores=清除所有本機成績
+restore_all_hidden=回復所有隱藏項目
+stars={0} 星
+sort=排序
+group=群組
+none=無
+title=標題
+artist=作曲者
+author=製譜者
+bpm=BPM
+date_submitted=提交日期
+date_ranked=進榜日期
+date_added=加入日期
+last_played=最近遊玩
+difficulty=難度
+length=長度
+favourites=收藏次數
+my_maps=我的圖譜
+collections=收藏
+rank_achieved=成績等第
+ranked_status=圖譜狀態
+source=來源
+no_matching_beatmaps=沒有相符的圖譜
+no_matching_beatmaps_description=沒有符合篩選條件的圖譜！
+temporarily_showing_all_difficulties_in=暫時顯示此譜面的所有難度：
+mostly_bpm=大部分 {0}
+matches_count={0:#,0} 個相符項目
+
+[osu.Game.Resources.Localisation.StorageErrorDialog]
+storage_error=g0v0! 儲存空間錯誤
+location_is_not_accessible=無法存取指定的 g0v0! 資料位置 ("{0}")。如果它位於外部儲存空間上，請在重新連接裝置後重試。
+location_is_empty=指定的 g0v0! 資料位置 ("{0}") 是空的。如果你已經移動了檔案，請關閉 g0v0!，並將那些檔案移回來。
+try_again=請重試
+use_default_location=在重啟之前使用預設儲存位置
+reset_to_default_location=重設為預設位置
+start_fresh=重新整理指定位置
+
+[osu.Game.Resources.Localisation.TabletSettings]
+tablet=繪圖板
+no_tablet_detected=未偵測到繪圖板！
+no_tablet_detected_description=如果你的平板電腦未被偵測到，請閱讀[這份常見問題]({0})以取得疑難排解步驟。
+reset_to_full_area=重設回完整區塊
+conform_to_current_game_aspect_ratio=與目前遊戲的長寬比例一致
+x_offset=X 軸偏移
+y_offset=Y 軸偏移
+rotation=旋轉
+aspect_ratio=長寬比
+lock_aspect_ratio=鎖定長寬比
+tip_pressure_for_click=筆尖點擊壓力閾值
+
+[osu.Game.Resources.Localisation.Taiko.Action]
+left_rim=左 (外框)
+left_centre=左 (鼓面)
+right_centre=右 (鼓面)
+right_rim=右 (外框)
+
+[osu.Game.Resources.Localisation.Taiko.Mods]
+easy_description=物件移動變慢，準確率要求更低！
+hidden_description=物件會在擊打之前漸漸隱去！
+random_description=隨機打亂物件顏色！
+relax_description=不必再記住哪個鍵是對的了！
+single_tap_description=一個鍵打咚，一個鍵打咔。
+simplified_rhythm_description=簡化棘手的節奏！
+swap_description=咚變成咔，咔變成咚！
+difficulty_adjust_scroll_speed_label=捲動速度
+difficulty_adjust_scroll_speed_description=調整譜面設定的捲動速度
+simplified_rhythm_1_3_to_1_2_conversion_label=1/3 轉換為 1/2
+simplified_rhythm_1_3_to_1_2_conversion_description=將 1/3 節奏的排列轉換為 1/2。
+simplified_rhythm_1_6_to_1_4_conversion_label=1/6 轉換為 1/4
+simplified_rhythm_1_6_to_1_4_conversion_description=將 1/6 節奏的排列轉換為 1/4。
+simplified_rhythm_1_8_to_1_4_conversion_label=1/8 轉換為 1/4
+simplified_rhythm_1_8_to_1_4_conversion_description=將 1/8 節奏的排列轉換為 1/4。
+
+[osu.Game.Resources.Localisation.Taiko.TaikoEditor]
+hit_tool=太鼓音符
+drum_roll_tool=長條
+swell_tool=波浪鼓
+
+[osu.Game.Resources.Localisation.Taiko.TaikoRuleset]
+accuracy_description=影響音符的時間判定要求和氣球的擊打速度要求。
+hits_per_second_required_to_clear_swells=完成氣球的每秒擊打次數
+scroll_speed_description=遊玩區域中應用於基礎滾動速度的倍率。
+
+[osu.Game.Resources.Localisation.ThemeMusic]
+theme_music_header=主題音樂
+use_custom_theme_music=使用自訂主題音樂
+use_custom_theme_music_description=啟動時播放所選譜面的音訊，取代 g0v0! 主題音樂。
+start_from_preview_point=主題音樂從預覽點播放
+start_from_preview_point_description=僅對自訂主題音樂生效。
+use_as_theme_music=設為主題音樂
+current_theme_music=目前主題音樂：{0}
+no_theme_music=目前未設定主題音樂譜面。
+theme_music_not_found=找不到已設為主題音樂的譜面集。
+theme_music_unavailable=主題音樂無法使用，譜面已被刪除或缺少音訊：{0}
+reset_theme_music=重設主題音樂
+reset_theme_music_confirmation=將清除已選取的主題音樂，並還原預設的音樂主題。
+
+[osu.Game.Resources.Localisation.Toast]
+no_key_bound=沒有按鍵綁定
+music_playback=音樂播放
+pause_track=暫停歌曲
+play_track=播放歌曲
+restart_track=重播歌曲
+beatmap_saved=圖譜已儲存
+skin_saved=Skin 已儲存
+copied_to_clipboard=已複製到剪貼簿
+speed_changed=已更改速度為 {0:N2}x
+
+[osu.Game.Resources.Localisation.Toolbar]
+attempting_to_reconnect=連線中斷，將嘗試重新連線...
+connecting=連線中...
+verification_required=需要驗證
+home_header_title=首頁
+home_header_description=回到主選單
+play_some_ruleset=遊玩 {0} 模式
+time_running=已執行
+toolbar_settings_header=工具列
+more_icons=更多圖示
+hidden_icons_header=已隱藏的圖示
+manage_toolbar_icons=管理工具列圖示…
+manage_toolbar_icons_description=選擇要在工具列中顯示的圖示、它們的順序與隱藏行為。
+hide_icon=隱藏此圖示
+show_icon=顯示此圖示
+auto_hide_icons=空間不足時自動隱藏圖示
+auto_hide_icons_description=空間不足時從左側開始隱藏工具列圖示，以保持模式選擇器可見。
+restore_default_order=還原預設排序
+restore_default_settings=還原預設設定
+
+[osu.Game.Resources.Localisation.TouchSettings]
+touch=觸控螢幕
+disable_taps_during_gameplay=遊玩時停用觸控點擊
+
+[osu.Game.Resources.Localisation.UserInterface]
+user_interface_section_header=使用者介面
+cursor_rotation=拖曳時旋轉游標
+menu_cursor_size=游標大小（在選單時）
+show_menu_tips=選單提示
+parallax=選單視差效果
+hold_to_confirm_activation_time=長按確認的延遲時長
+main_menu_header=主選單
+interface_voices=介面語音
+osu_music_theme=g0v0! 主題音樂
+intro_sequence=啟動動畫
+intro_random=隨機
+background_source=背景來源
+seasonal_backgrounds=季節限定背景圖片
+song_select_header=歌曲選擇
+right_mouse_scroll=按住滑鼠右鍵並拖曳進行絕對捲動
+show_converts=顯示轉換圖譜
+show_converted_beatmaps=顯示已轉換的圖譜
+stars_minimum=圖譜顯示星級
+stars_maximum=最多
+random_selection_algorithm=隨機選擇演算法
+mod_select_hotkey_style=Mod 選擇快捷鍵樣式
+mod_select_text_search_starts_active=在選擇 Mod 時自動聚焦搜尋框
+no_limit=無限制
+beatmap_with_storyboard=圖譜 (包含 Storyboard / 影片)
+always_seasonal_backgrounds=一律顯示
+never_seasonal_backgrounds=永不
+sometimes_seasonal_backgrounds=偶而
+mods_sequential_hotkeys=順序
+mods_classic_hotkeys=經典
+never_repeat_random=不重複
+true_random=真隨機
+selected_mods=所選模組
+hold_for_menu=長按以顯示選單
+press_for_menu=輕觸以顯示選單
+device=裝置
+show_hidden=顯示隱藏的資料夾
+currently_online=目前在線
+user_search=使用者搜尋
+use_v2_results_screen=使用 V2 結果畫面
+use_v2_results_screen_description=在單人結果畫面顯示大型分數與排名圓環。停用後使用原始版面。
+song_select_appearance_header=歌曲選擇外觀
+legacy_song_select=舊版歌曲選擇
+legacy_song_select_description=使用 stable 風格的歌曲選擇介面，帶可使用皮膚的底欄與排名面板，不含現代篩選欄或資訊面板。包含舊版底欄。重新開啟歌曲選擇介面後生效。
+use_inter_font=在舊版歌曲選擇中使用 Inter 字型
+use_inter_font_description=在舊版歌曲選擇元件中使用 Inter 取代預設介面字型。重新開啟歌曲選擇介面後生效。
+legacy_song_select_footer=舊版歌曲選擇底欄
+legacy_song_select_footer_description=在標準歌曲選擇介面上顯示 stable 風格底欄與排名面板。啟用舊版歌曲選擇時始終開啟；獨立的底欄偏好會被保留。重新開啟歌曲選擇介面後生效。
+results_header=結果
+results_screen_style=結果畫面樣式
+results_screen_style_description=跟隨皮膚提供的版面，或一律使用預設配置、現代風格的分數與排名環，或是支援更換皮膚的 stable 風格結算面板。套用於新開啟的結算畫面。
+default_results_style=預設
+v2_results_style=g0v0 V2
+legacy_results_style=Torii（舊版）
+pinned_seasonal_background=釘選季節性背景
+pinned_seasonal_background_index=釘選背景編號
+skin_background=皮膚背景
+beatmap_background=譜面背景
+random_seasonal_background=隨機季節性背景
+pinned_seasonal_background_item=釘選的季節性背景 #{0}
+unavailable=無法使用
+background_editor=背景編輯
+export_background=儲存背景至檔案
+save_and_exit=儲存並退出
+background_exported=背景已儲存至 {0}
+background_export_failed=儲存目前背景失敗。
+legacy_options=舊版選項選單
+legacy_options_description=還原 stable 經典滑動選項側邊欄的外觀與樣式。
+legacy_options_restart_required=重新啟動遊戲以套用此變更。
+legacy_gameplay_screens=舊版遊玩畫面
+legacy_gameplay_screens_description=依 stable 的樣式顯示載入、暫停和失敗畫面，並使用皮膚中的暫停與失敗材質。下次遊玩時生效。
+legacy_visual_settings_background_dim=背景變暗：
+legacy_visual_settings_dim_tooltip=已變暗 {0}%
+legacy_visual_settings_toggles=開關
+legacy_visual_settings_disable_storyboard=停用故事板
+legacy_visual_settings_ignore_beatmap_skin=忽略譜面皮膚
+legacy_visual_settings_ignore_beatmap_hitsounds=忽略譜面打擊音效
+legacy_fail_view_replay=按 F1 檢視重播
+legacy_skip=略過
+legacy_fps_counter=舊版幀率計數器
+legacy_fps_counter_description=依 stable 的樣式顯示幀率計數器。
+legacy_notifications=舊版通知
+legacy_notifications_description=以 stable 的 toast 形式在右下角顯示通知。通知仍會保留在通知面板中。
+legacy_song_select_aspect_ratio=皮膚長寬比
+legacy_song_select_aspect_ratio_description=讓舊版歌曲選擇、載入、遊玩與舊版結算使用相同的長寬比，以符合你的皮膚。
+legacy_song_select_follow_window=跟隨視窗
+legacy_beatmap_options_prompt=你想對這張圖譜做什麼？
+legacy_beatmap_options_remove_from_unplayed=從「未遊玩」中移除
+legacy_beatmap_options_clear_local_scores=清除本機成績
+legacy_online_prompt=請登入以啟用在線功能。
+legacy_beatmap_count=你有 {0} 張圖譜可用！
+legacy_main_menu=舊版主選單
+legacy_main_menu_description=使用 stable 經典主選單，帶圓形 logo 按鈕、兩級子選單與右上角音樂控制。
+legacy_mod_select=舊版模組選擇
+legacy_mod_select_description=使用 stable 經典的三分類模組選擇視窗，附分數倍率顯示與快速鍵。
+legacy_mods_description=模組提供不同的遊玩方式。部分模組會影響你在排名遊玩中可獲得的分數，其餘則僅供娛樂。
+legacy_guest=訪客
+legacy_sign_in=點擊登入！
+legacy_score_multiplier=分數倍率：{0}
+more_mods=3. 更多模組
+special_mods=特殊
+reset_all_mods=1. 重設所有模組
+difficulty_reduction=難度降低
+difficulty_increase=難度提升
+close_dialog=2. 關閉
+
+[osu.Game.Resources.Localisation.VideoRecording]
+video_bitrate=影片位元速率
+bitrate_value={0} Mbps
+video_frame_rate=影片影格率
+encoder_profile=H.264 設定檔
+encoder_automatic=自動
+recording_settings_help=變更將在下一次錄影、直播或重播匯出時生效。
+encoder_help=除非需要特定設定檔，否則請使用「自動」。不受支援的設定檔將無法編碼。
+recording_backend=編碼後端
+recording_backend_help=用於錄影、直播和重播匯出。「自動」在 Windows 上使用 Media Foundation，在 Linux/macOS 上使用 FFmpeg。使用 FFmpeg 需要安裝支援 libx264 和 AAC 的 FFmpeg。
+media_foundation_backend=Media Foundation 硬體 H.264（Windows）
+ffmpeg_backend=FFmpeg（libx264）
+ffmpeg_path=FFmpeg 執行檔路徑
+started=錄影已開始。
+saved=錄影已儲存：{0}
+failed=錄影失敗，輸出可能不完整：{0}
+export_replay=產生影片
+export_autoplay=產生自動遊玩影片
+export_preparing=正在準備匯出重播影片…
+export_finalising=正在完成影片…
+export_progress=正在算繪重播：{0}/{1} 影格（{2:0.00}×）
+export_cancel=取消
+stream_title=直播
+stream_help=請輸入完整的 RTMPS 推流網址（包含串流金鑰）。網址僅在本次工作階段中保存在記憶體裡。你的遊戲視窗與遊戲音訊將被直播。
+stream_destination=RTMPS 推流網址
+stream_ffmpeg_notice=此次直播由 FFmpeg 發佈，網址會傳給 FFmpeg 處理程序，這台電腦上的其他程式可以讀取到它。
+stream_start=開始直播
+stream_started=直播已開始。
+stream_stopped=直播已停止。
+stream_failed=無法直播。請檢查推流網址、網路連線和影片編碼器。
+capture_busy=請先停止目前的錄影或直播，再開始新的錄製。
+capture_settings=錄影與直播
+record_toggle=開始錄影
+record_stop=停止錄影
+stream_stop=停止直播
+toggle_recording=開始 / 停止錄影
+toggle_streaming=開啟直播對話方塊 / 停止直播
+
+[osu.Game.Resources.Localisation.Web.Accounts]
+notifications.title=通知
+privacy.friends_only=封鎖非好友的私人訊息
+privacy.friends_only_info=這個封鎖設定也適用於 lazer 的多人遊戲邀請和排位對戰決鬥請求
+
+[osu.Game.Resources.Localisation.Web.Artist]
+tracklist.length=長度
+
+[osu.Game.Resources.Localisation.Web.Authorization]
+require_login=登入以繼續。
+comment.store.disabled=留言已停用
+
+[osu.Game.Resources.Localisation.Web.Bbcode]
+bold=粗體
+help=說明
+image=圖片
+italic=斜體
+link=超連結
+list=無序列表
+
+[osu.Game.Resources.Localisation.Web.BeatmapDiscussions]
+index.form.beatmapset_status._=圖譜狀態
+
+[osu.Game.Resources.Localisation.Web.Beatmappacks]
+show.created_by=作者：{0}
+
+[osu.Game.Resources.Localisation.Web.Beatmaps]
+hype.required_text=推薦進度：{0}/{1}
+nominations.required_text=提名數：{0}/{1}
+listing.search.prompt=輸入關鍵字...
+listing.search.not-found-quote=...呃，什麼都沒找到。
+listing.search.filters.extra=其他資訊
+listing.search.filters.general=一般
+listing.search.filters.genre=曲風
+listing.search.filters.language=語言
+listing.search.filters.mode=模式
+listing.search.filters.nsfw=成人內容
+listing.search.filters.played=玩過
+listing.search.filters.rank=成績
+listing.search.filters.status=分類
+listing.search.sorting.title=曲名
+listing.search.sorting.artist=演出者
+listing.search.sorting.difficulty=難度
+listing.search.sorting.favourites=收藏數
+listing.search.sorting.updated=更新時間
+listing.search.sorting.ranked=進榜
+listing.search.sorting.rating=評分
+listing.search.sorting.plays=遊玩次數
+listing.search.sorting.relevance=相關度
+listing.search.sorting.nominations=提名狀態
+general.converts=包括轉換圖譜
+general.featured_artists=精選藝術家
+general.follows=已訂閱的譜師
+general.recommended=推薦難度
+general.spotlights=聚光燈圖譜
+mode.any=所有
+status.any=所有
+status.favourites=收藏
+status.graveyard=閒置
+status.leaderboard=擁有排行榜
+status.loved=社群喜愛
+status.mine=我的圖譜
+status.pending=待處理
+status.wip=尚未完工 (WIP)
+status.qualified=已合格
+status.ranked=已進榜
+genre.any=所有
+genre.unspecified=未指定
+genre.video-game=電子遊戲
+genre.anime=動畫
+genre.rock=搖滾
+genre.pop=流行樂
+genre.other=其他
+genre.novelty=新奇
+genre.hip-hop=嘻哈
+genre.electronic=電音
+genre.metal=重金屬
+genre.classical=古典樂
+genre.folk=民謠
+genre.jazz=爵士樂
+language.any=所有
+language.english=英文
+language.chinese=漢語
+language.french=法文
+language.german=德文
+language.italian=義大利文
+language.japanese=日文
+language.korean=韓文
+language.spanish=西班牙文
+language.swedish=瑞典文
+language.russian=俄文
+language.polish=波蘭文
+language.instrumental=樂器演奏
+language.other=其他
+language.unspecified=未指定
+nsfw.exclude=隱藏
+nsfw.include=顯示
+played.any=所有
+played.played=玩過
+played.unplayed=未曾玩過
+extra.video=有影像
+extra.storyboard=有 Storyboard
+rank.xh=白銀 SS
+rank.sh=白銀 S
+panel.playcount=遊玩次數：{0}
+panel.favourites=收藏次數：{0}
+variant.mania.4k=4K
+variant.mania.7k=7K
+
+[osu.Game.Resources.Localisation.Web.Beatmapsets]
+availability.disabled=該圖譜現在無法下載。
+availability.parts-removed=因作者或第三方版權擁有者的要求，故該圖譜已經下架。
+availability.more-info=按這裡查看更多資訊。
+download.limit_exceeded=欲速則不達。
+featured_artist_badge.label=精選藝術家
+panel.download.all=下載
+panel.download.video=下載並包含影片
+panel.download.no_video=下載並不包含影片
+nsfw_badge.label=成人內容
+show.details.by_artist=作者：{0}
+show.details.favourite=收藏這張圖譜
+show.details.favourite_login=登入後才能把這張圖譜加到最愛
+show.details.mapped_by=由 {0} 製作
+show.details.unfavourite=取消收藏
+show.details.download._=下載
+show.details.download.no-video=不含影片
+show.details.download.video=含影片
+show.info.description=詳情
+show.info.genre=曲風
+show.info.language=語言
+show.info.mapper_tags=譜師標籤
+show.info.nominators=提名者
+show.info.points-of-failure=失敗位置
+show.info.source=來源
+show.info.storyboard=這張圖譜包含 Storyboard
+show.info.success-rate=成功率
+show.info.user_tags=玩家標籤
+show.info.video=此圖譜包含背景影片
+show.scoreboard.country=國內排行榜
+show.scoreboard.friend=好友排名
+show.scoreboard.global=全球排名
+show.scoreboard.team=隊伍排名
+show.scoreboard.headers.accuracy=準確率
+show.scoreboard.headers.combo=最大連擊
+show.scoreboard.headers.mods=Mods
+show.scoreboard.headers.player=玩家
+show.scoreboard.headers.rank=排行榜
+show.scoreboard.headers.score=得分
+show.scoreboard.headers.score_total=總分
+show.scoreboard.headers.time=時間
+show.scoreboard.no_scores.country=您的所在地玩家尚未上傳成績！
+show.scoreboard.no_scores.friend=您的好友尚未上傳成績！
+show.scoreboard.no_scores.global=沒有任何玩家上傳過成績，來挑戰嗎？
+show.scoreboard.no_scores.team=您的隊員尚未在此圖譜上傳任何分數！
+show.stats.cs=圓圈大小
+show.stats.cs-mania=鍵位數量
+show.stats.drain=扣血速度
+show.stats.accuracy=準確率
+show.stats.ar=縮圈速度
+show.stats.stars=難度星級
+show.stats.total_length=長度
+show.stats.bpm=BPM
+show.stats.count_circles=圓圈總數
+show.stats.count_sliders=滑條總數
+show.stats.offset=線上偏移調整：{0}
+show.stats.user-rating=玩家評價
+show.stats.rating-spread=評分狀況
+show.stats.nominations=提名
+show.stats.playcount=遊玩次數
+show.stats.favourites=收藏
+show.stats.no_favourites=無人收藏
+show.status.ranked=已進榜
+show.status.approved=已核准
+show.status.loved=社群喜愛
+show.status.qualified=已合格
+show.status.wip=製作中
+show.status.pending=待處理
+show.status.graveyard=閒置
+spotlight_badge.label=聚光燈
+
+[osu.Game.Resources.Localisation.Web.Chat]
+talking_in=在 {0} 聊天
+talking_with=與 {0} 聊天
+title_compact=聊天
+channels.list.title.announce=公告
+channels.list.title.pm=私訊
+channels.list.title.public=頻道
+channels.list.title.team=隊伍
+input.placeholder=輸入訊息...
+
+[osu.Game.Resources.Localisation.Web.Comments]
+deleted=已刪除
+deleted_count={0} 已刪除評論|{0} 已刪除評論
+pinned=已置頂
+empty=還沒有評論
+load_replies=載入回覆
+replies_count={0} 個回覆
+title=評論
+guest_button.new=登入以留言。
+guest_button.reply=登入以回覆。
+placeholder.new=在這裡輸入新留言
+placeholder.reply=在此輸入你的回覆
+
+[osu.Game.Resources.Localisation.Web.Common]
+saved=已儲存
+array_and.words_connector=，
+array_and.two_words_connector=和
+array_and.last_word_connector=和
+buttons.back_to_previous=返回到上一個位置
+buttons.back_to_top=返回頂部
+buttons.cancel=取消
+buttons.clear=清空
+buttons.delete=刪除
+buttons.edit=編輯
+buttons.post=發表
+buttons.reply=回覆
+buttons.see_more=查看更多
+buttons.show_deleted=顯示刪除的項目
+buttons.show_more=顯示更多
+count.hours={0} 小時
+count.minutes={0} 分鐘|{0} 分鐘
+device.keyboard=鍵盤
+device.mouse=滑鼠
+device.tablet=繪圖板
+device.touch=觸控螢幕
+input.search=搜尋...
+pagination.previous=上一頁
+pagination.next=下一頁
+time.days_ago={0} 天前
+time.now=現在
+
+[osu.Game.Resources.Localisation.Web.Errors]
+unknown=發生了未知的錯誤。
+
+[osu.Game.Resources.Localisation.Web.Events]
+empty=該使用者最近沒有活動！
+
+[osu.Game.Resources.Localisation.Web.Follows]
+mapping.followers=圖譜訂閱者
+
+[osu.Game.Resources.Localisation.Web.Forum]
+subforums=其他相關討論
+
+[osu.Game.Resources.Localisation.Web.Friends]
+title_compact=好友
+buttons.add=新增好友
+buttons.disabled=粉絲
+buttons.remove=刪除好友
+
+[osu.Game.Resources.Localisation.Web.GroupHistory]
+view=查看群組歷史
+
+[osu.Game.Resources.Localisation.Web.Home]
+search.placeholder=請輸入以搜尋
+user.beatmaps.new=新進榜圖譜
+user.beatmaps.popular=熱門圖譜
+
+[osu.Game.Resources.Localisation.Web.Layout]
+header.beatmapsets.show=資訊
+header.changelog.index=清單
+header.help.index=索引
+header.users.modding=摸圖
+header.users.show=資訊
+popup_login.login.forgot=忘記登入資訊？
+
+[osu.Game.Resources.Localisation.Web.LegacyApiKey]
+new=新增舊版 API 金鑰
+
+[osu.Game.Resources.Localisation.Web.LegacyIrcKey]
+new=新增舊版 IRC 密碼
+
+[osu.Game.Resources.Localisation.Web.Matches]
+match.score.stats.combo=連擊
+match.team_types.head_to_head=對戰
+match.team_types.team_versus=團隊對戰
+
+[osu.Game.Resources.Localisation.Web.ModelValidation]
+invalid=所指定的 {0} 無效。
+user.attributes.user_email=電郵地址
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Fulfillments]
+supporter_tag.insufficient_paid=要獲得 supporter 的標籤，你的贊助金額還不夠喔。 ({0} > {1})
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Store.Product]
+insufficient_stock=這個物品沒有存貨了！
+must_separate=這件物品必須和其他物品分開結帳。
+not_available=此物品不可用。
+too_many=每個訂單只能訂購本物品 {0} 個
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Token]
+invalid_scope.all_scope_no_client_credentials=* 不是允許的憑證
+invalid_scope.all_scope_no_mix=* 不符合其他類型
+invalid_scope.client_missing_owner=這個使用者缺乏擁有者。
+invalid_scope.client_unauthorized=這個使用者沒有被授權。
+invalid_scope.delegate_bot_only=委託使用者憑證只能用於聊天室機器人。
+invalid_scope.client_credentials_only=此權限範圍僅對客戶端憑證模式的令牌有效。
+invalid_scope.delegate_invalid_combination=委託不適用於多重範圍。
+invalid_scope.delegate_required=必須包含委託範圍。
+invalid_scope.empty=沒有範圍的憑證碼是不合格的。
+invalid_scope.bot_only=這個範圍僅適用於聊天室機器人或你自己的使用者。
+
+[osu.Game.Resources.Localisation.Web.News]
+index.title.info=首頁
+
+[osu.Game.Resources.Localisation.Web.Notifications]
+delete=刪除 {0}
+loading=正在載入未讀通知...
+item.channel.channel._=新訊息
+
+[osu.Game.Resources.Localisation.Web.Oauth]
+cancel=取消
+
+[osu.Game.Resources.Localisation.Web.PageTitle]
+main.beatmapsets_controller.index=圖譜清單
+main.beatmapsets_controller.show=圖譜資訊
+main.changelog_controller._=更新日誌
+main.home_controller.index=儀表板
+main.news_controller._=新聞
+main.ranking_controller._=排行榜
+main.users_controller._=玩家資訊
+main.wiki_controller._=wiki
+
+[osu.Game.Resources.Localisation.Web.Paypal.Errors]
+instrument_declined=選擇的付款方式遭 Paypal 拒絕。
+invalid_resource_id=找不到付款資訊。
+invalid_token=完成您的付款時發生錯誤。
+old_format=付款連結已過期，請再試一次。
+resource_not_found=找不到付款資訊。
+unknown=由於不明原因，您的付款遭到拒絕。
+
+[osu.Game.Resources.Localisation.Web.Rankings]
+filter.title=顯示
+kudosu.total=獲得
+kudosu.available=可用
+kudosu.used=已使用
+matchmaking.plays=遊玩次數
+matchmaking.rating=評級
+matchmaking.wins=獲勝次數
+type.country=國家
+type.kudosu=kudosu
+type.playlists=歌單
+spotlight.end_date=結束日期
+spotlight.map_count=圖譜數量
+spotlight.participants=參加者
+spotlight.start_date=開始日期
+stat.accuracy=準確率
+stat.active_users=活躍的使用者
+stat.play_count=遊戲次數
+stat.performance=成績
+stat.total_score=總分
+stat.ranked_score=Ranked 總分
+stat.average_score=平均總分
+stat.average_performance=平均成績
+
+[osu.Game.Resources.Localisation.Web.Report]
+comment.button=檢舉
+comment.title=檢舉 {0} 的評論？
+user.button=檢舉
+user.title=要檢舉 {0} 嗎？
+
+[osu.Game.Resources.Localisation.Web.Scores]
+show.player.by=玩家
+status.non_best=pp 只授予個人最佳成績
+status.no_pp=此成績沒有 pp
+status.processing=成績仍在結算中，不久後就會顯示
+
+[osu.Game.Resources.Localisation.Web.Sort]
+_=排序
+all=全部
+friends=朋友
+last_visit=最近活躍
+new=最新
+old=最舊
+rank=排名
+top=熱門
+username=使用者名稱
+
+[osu.Game.Resources.Localisation.Web.UserVerification]
+box.info.check_spam=如果找不到電子郵件，請檢查垃圾郵件箱。
+box.info.recover_link=由此找回電子郵件
+box.info.reissue_link=重發驗證碼
+box.info.logout_link=登出
+box_totp.heading=請輸入您驗證器應用程式中的代碼。
+
+[osu.Game.Resources.Localisation.Web.Users]
+blocks.button.block=封鎖
+blocks.button.unblock=解除封鎖
+card.send_message=傳送訊息
+login.button=登入
+login.password=密碼
+login.username=使用者名稱
+report.button_text=檢舉
+report.comments=補充評論
+report.placeholder=請提供任何您覺得有用的資訊。
+report.reason=原因
+report.thanks=感謝您的檢舉！
+report.actions.send=傳送檢舉
+report.options.cheating=違規 / 作弊
+report.options.inappropriate_chat=不適當的聊天行為
+report.options.insults=侮辱我 / 其他人
+report.options.multiple_accounts=使用多個帳號
+report.options.nonsense=無意義內容
+report.options.other=其他（在下方輸入原因）
+report.options.spam=垃圾訊息
+report.options.unwanted_content=連結不適當的內容
+show.first_members=元老玩家
+show.lastvisit_online=上線中
+show.previous_usernames=曾用名為
+show.cover.to_0=隱藏封面
+show.cover.to_1=顯示封面
+show.daily_challenge.daily_streak_best=最佳每日連續次數
+show.daily_challenge.daily_streak_current=目前每日連續次數
+show.daily_challenge.playcount=總遊玩次數
+show.daily_challenge.title=每日挑戰
+show.daily_challenge.top_10p_placements=前10% 名次
+show.daily_challenge.top_50p_placements=前50% 名次
+show.daily_challenge.weekly_streak_best=最佳每週連續次數
+show.daily_challenge.weekly_streak_current=目前每週連續次數
+show.edit.default_playmode.is_default_tooltip=預設遊戲模式
+show.extra.unranked=近期沒有遊玩記錄
+show.extra.beatmaps.title=圖譜
+show.extra.beatmaps.favourite.title=收藏的圖譜
+show.extra.beatmaps.graveyard.title=已閒置的圖譜
+show.extra.beatmaps.guest.title=客串的圖譜
+show.extra.beatmaps.loved.title=社群喜愛的圖譜
+show.extra.beatmaps.nominated.title=已提名 & 進榜的圖譜
+show.extra.beatmaps.pending.title=待處理的圖譜
+show.extra.beatmaps.ranked.title=已進榜 & 批准的圖譜
+show.extra.historical.title=歷史記錄
+show.extra.historical.monthly_playcounts.title=遊玩紀錄
+show.extra.historical.monthly_playcounts.count_label=遊玩次數
+show.extra.historical.most_played.count=遊玩次數
+show.extra.historical.most_played.title=玩過次數最多的圖譜
+show.extra.historical.recent_plays.title=最近24小時遊玩
+show.extra.historical.replays_watched_counts.title=重播觀看的歷史記錄
+show.extra.historical.replays_watched_counts.count_label=重播觀看次數
+show.extra.kudosu.title=Kudosu!
+show.extra.kudosu.total=總共獲得 kudosu
+show.extra.kudosu.entry.empty=該使用者尚未收到任何 kudosu!
+show.extra.me.title=個人檔案！
+show.extra.medals.title=成就
+show.extra.recent_activity.title=最近活動
+show.extra.top_ranks.not_ranked=僅被列入排名的圖譜才能獲得 pp。
+show.extra.top_ranks.pp_weight=權重 {0}
+show.extra.top_ranks.title=排名
+show.extra.top_ranks.best.title=最佳成績
+show.extra.top_ranks.first.title=第一名
+show.extra.top_ranks.pinned.title=已置頂成績
+show.matchmaking.title=排位模式
+show.rank.country_simple=國內排名
+show.rank.global_simple=全球排名
+show.rank.highest=最高排名{0}於{1}
+show.score_processing.title=新的難度星級與 PP 演算法： {0}。
+show.score_processing.title_link=正在實裝
+show.score_processing.message=較新的分數可能不會馬上影響使用者帳戶。
+show.season_stats.division_top_percentage=前 {0}
+show.season_stats.label=聚光燈
+show.season_stats.total_score=總分
+show.solo.title=單人遊玩
+show.stats.hit_accuracy=準確率
+show.stats.hits_per_play=每次遊玩打擊數
+show.stats.level=等級 {0}
+show.stats.level_progress=距離下一級的進度
+show.stats.maximum_combo=最大連擊
+show.stats.medals=成就
+show.stats.play_count=遊玩次數
+show.stats.play_time=總遊玩時間
+show.stats.ranked_score=進榜圖譜總分
+show.stats.replays_watched_by_others=重播被觀看的次數
+show.stats.total_hits=總命中次數
+show.stats.total_score=總分
+status.all=全部
+status.online=線上
+status.offline=離線
+view_mode.brick=方塊檢視
+view_mode.card=卡片檢視
+view_mode.list=列表檢視
+
+[osu.Game.Resources.Localisation.Web.Wiki]
+show.fallback_translation=請求的頁面還未被翻譯為選中語言 ({0})，現在正顯示英文版本。
+show.incomplete_or_outdated=此頁面上的內容不完整或過時。 如果您能夠提供幫助，請考慮更新文章！
+show.needs_cleanup_or_rewrite=該頁面並沒有達到 g0v0! wiki 的標準並需要整理或者修正。如果您可以幫助修正，請考慮更新這篇文章！
+show.stub=這篇文章尚未完成，正在等待補充。
+show.toc=目錄
+show.edit.link=在 GitHub 上顯示
+show.translation.outdated=此頁面包含原始內容的過時翻譯。請檢查 {0} 獲取最準確的資訊（及如果您能夠提供幫助，請考慮更新翻譯）！
+show.translation.default=英文版本
+
+[osu.Game.Resources.Localisation.WindowsAssociationManager]
+osu_beatmap=圖譜
+osu_replay=重播
+osu_skin=外觀
+osu_protocol=遊戲連結
+osu_multiplayer=多人遊戲

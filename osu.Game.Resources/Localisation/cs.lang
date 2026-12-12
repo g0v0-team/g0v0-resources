@@ -1,0 +1,1904 @@
+# cs. Keys must exist in en.lang; the English text lives in the code.
+
+[osu.Game.Resources.Localisation.AccountCreation]
+new_player_registration=Registrace nového hráče
+lets_get_you_started=Pusťme se do toho
+lets_create_an_account=Pojďme vytvořit účet!
+multi_account_warning_help=Pomoc, nemám přístup ke svému účtu!
+multi_account_warning_accept=Chápu. Tento účet není pro mě.
+username_description=Tohle bude tvůj veřejný vzhled. Žádná sprostá slova, žádné vydávání se za někoho jiného. Vyhni se také odhalování svých osobních údajů!
+email_description_1=Bude použita pro oznámení, ověření účtu a v případě, že zapomeneš svoje heslo. Žádný spam, nikdy.
+email_description_2=\u0020Ujisti se, že je zadán správně!
+
+[osu.Game.Resources.Localisation.AudioSettings]
+audio_section_header=Zvuk
+audio_devices_header=Zařízení
+volume_header=Hlasitost
+output_device=Výstupní zařízení
+positional_hitsound_audio_level=Stereo oddělení zvuků úderů
+master_volume=Celková hlasitost
+master_volume_inactive=Celková hlasitost (neaktivní okno)
+effect_volume=Efekty
+music_volume=Hudba
+offset_header=Změna offsetu
+audio_offset=Offset zvuku
+suggested_offset_note=Zahraj si pár beatmap, abys obdržel doporučený offset!
+suggested_offset_correct=Na základě poslední {0} hry je tvůj offset nastaven správně!|Na základě posledních {0} her je tvůj offset nastaven správně!|Na základě posledních {0} her je tvůj offset nastaven správně!
+suggested_offset_value_received=Na základě poslední {0} hry je doporučený offset {1} ms.|Na základě posledních {0} her je doporučený offset {1} ms.|Na základě posledních {0} her je doporučený offset {1} ms.
+apply_suggested_offset=Použít doporučený offset
+offset_wizard=Průvodce offsetem
+adjust_beatmap_offset_automatically=Automaticky upravovat offset beatmapy
+adjust_beatmap_offset_automatically_tooltip=Je-li povoleno, automaticky se aplikuje offset navržený dle poslední hry na beatmapě.
+legacy_audio_label=Použít starý režim zvuku
+legacy_audio_tooltip=Použij tuto možnost, pokud máš problémy se zvukem. Ber na vědomí, že latence zvuku bude vyšší, když je toto zapnuto.
+
+[osu.Game.Resources.Localisation.BeatmapCarouselFilterGrouping]
+never_played=Nikdy
+other_symbols=Ostatní
+today=Dnes
+yesterday=Včera
+last_week=Minulý týden
+last_month=Minulý měsíc
+months_ago=Před {0} měsícem|Před {0} měsíci|Před {0} měsíci
+over_months_ago=Před více jak {0} měsícem|Před více jak {0} měsíci|Před více jak {0} měsíci
+unranked=Nehodnocené
+under_bpm=Méně než {0} BPM
+range_bpm={0} - {1} BPM
+over_bpm=Více jak {0} BPM
+below_stars=Méně než {0} hvězda|Méně než {0} hvězdy|Méně než {0} hvězd
+stars={0} hvězda|{0} hvězdy|{0} hvězd
+over_stars=Více jak {0} hvězda|Více jak {0} hvězdy|Více jak {0} hvězd
+minutes_or_less={0} minuta nebo méně|{0} minuty nebo méně|{0} minut nebo méně
+over_minutes=Více jak {0} minuta|Více jak {0} minuty|Více jak {0} minut
+unsourced=Bez zdroje
+not_in_collection=V žádné kolekci
+my_maps=Moje mapy
+unplayed=Neodehrané
+favourites=Oblíbené
+
+[osu.Game.Resources.Localisation.BeatmapLeaderboardWedge]
+scope=Rozsah
+local=Lokální
+global=Svět
+country=Stát
+friend=Přátelé
+team=Tým
+sort=Řazení
+score=Skóre
+accuracy=Přesnost
+max_combo=Maximální kombo
+misses=Minutí
+date=Datum
+personal_best=Osobní rekord
+personal_best_with_position=Osobní rekord (#{0:N0} z {1:N0})
+
+[osu.Game.Resources.Localisation.BeatmapOffsetControl]
+beatmap_offset=Offset zvuku (tato beatmapa)
+previous_play=Předchozí hra:
+previous_play_too_short_to_use_for_calibration=Předchozí hra je příliš krátká pro použití ke kalibraci
+calibrate_using_last_play=Kalibrovat dle předchozí
+hit_objects_appear_later=(hit objekty se objeví později)
+hit_objects_appear_earlier=(hit objekty se objeví dříve)
+beatmap_offset_was_adjusted_to=Offset beatmapy byl upraven na {0} ms.
+
+[osu.Game.Resources.Localisation.BeatmapOverlayStrings]
+understood=Rozumím
+
+[osu.Game.Resources.Localisation.BeatmapStatisticStrings]
+circles=Koleček
+sliders=Sliderů
+spinners=Spinnerů
+hits=Úderů
+drumrolls=Virblů
+swells=Šejkrů
+fruits=Ovoce
+juice_streams=Proudů džusu
+banana_showers=Banánových spršek
+notes=Not
+hold_notes=Dlouhých not
+
+[osu.Game.Resources.Localisation.BeatmapSubmission]
+beatmap_submission_title=Odeslání beatmapy
+beatmap_submission_description=Sdílej svou beatmapu s celým světem!
+content_permissions=Oprávnění k použití obsahu
+content_permissions_acknowledgement=Chápu
+frequently_asked_questions=Často kladené otázky
+submission_settings=Nastavení odeslání
+confirm_submission=Odeslat beatmapu!
+exporting=Exportování beatmapy pro kompatibilitu...
+preparing=Příprava na nahrání...
+uploading=Nahrávání obsahu beatmapy...
+finishing=Dokončování...
+content_permissions_disclaimer=Než budeš pokračovat, prosíme tě, abys zkontroloval, zda obsah, který nahráváš, je v pořádku pro nahrání. Měj prosím na paměti, že jsi odpovědný za obsah, který na platformu nahráváš, a pokud si nejsi jistý, tak bys měl pro použití obsahu požádat svolení od tvůrců před nahráním!
+check_content_usage_guidelines=Podívej se na pokyny k používání obsahu pro více informací
+beatmap_ranking_criteria=Kritéria hodnocení beatmapy
+beatmap_ranking_criteria_description=Nejsi si jistý, zda splňuješ požadavky? Podívej se na jejich seznam a urychli tím proces hodnocení!
+submission_process=Proces odesílání
+submission_process_description=Nejsi si jistý procesem odesílání? Podívej se na tuto wiki stránku!
+mapping_help_forum=Fórum pro pomoc s mapováním
+mapping_help_forum_description=Máš nějaké otázky ohledně mapování a odesílání? Zeptej se na ně na fórech!
+modding_queues_forum=Fórum módovacích front
+modding_queues_forum_description=Máš problém se získáváním zpětné vazby? Proč se nezeptat ve módovací frontě!
+beatmap_submission_target_caption=Kam bys chtěl odeslat svou beatmapu?
+beatmap_submission_target_wip=Rozdělané / Vyžadující pomoc (nedokončená, není připravená k hodnocení)
+beatmap_submission_target_pending=Čekající (dokončená, připravená k hodnocení)
+notify_for_discussion_replies=Dostávat oznámení o odpovědích v diskuzi
+load_in_browser_after_submission=Načíst v prohlížeči po odeslání
+legacy_export_disclaimer=Poznámka: Aby bylo možné pro uživatele všech verzí g0v0! tvoji beatmapu hrát, bude vyexportována ve zpětně kompatibilním formátu. Ačkoli jsme se snažili zajistit, aby tento proces zachoval beatmapu hratelnou v zamýšlené podobě, některá data související s funkcemi, které starší verze g0v0! nepodporují, mohou být ztracena.
+empty_beatmaps_cannot_be_submitted=Prázdné beatmapy nelze odeslat.
+update_beatmap=Aktualizovat beatmapu!
+upload_new_beatmap=Nahrát NOVOU beatmapu!
+
+[osu.Game.Resources.Localisation.BindingSettings]
+shortcut_and_gameplay_bindings=Zkratky a nastavení kláves
+configure=Nastavit
+change_bindings_button=změnit globální zkratky a nastavení kláves
+
+[osu.Game.Resources.Localisation.BreakInfo]
+current_progress_title=Aktuální postup
+show_info_grade=Známka
+
+[osu.Game.Resources.Localisation.ButtonSystem]
+solo=sólo
+multi=multi
+playlists=playlisty
+play=hrát
+edit=editovat
+browse=procházet
+settings=nastavení
+back=zpět
+exit=ukončit
+daily_challenge=denní výzva
+lounge=klubovna
+quick_play=rychlá hra
+ranked_play=hodnocená hra
+mobile_disclaimer_header=Pár důležitých slov od vašeho vývojářského týmu!
+mobile_disclaimer_body=Přestože jsme vydali g0v0! na mobilních platformách, abychom maximalizovali počet lidí, kteří si mohou hru užít, naše zaměření je stále na počítačové verzi.\n\nTvůj zážitek nemusí být dokonalý a může se dokonce zdát méně kvalitní ve srovnání s hrami, které jsou vytvořeny primárně pro mobilní zařízení.\n\nProsíme o trpělivost, zatímco budeme pro vás hru dále vylepšovat!
+mobile_disclaimer_ok_button=Rozumím
+
+[osu.Game.Resources.Localisation.Catch.Action]
+move_left=Pohyb vlevo
+move_right=Pohyb vpravo
+dash=Zahájit sprint
+
+[osu.Game.Resources.Localisation.Catch.CatchEditor]
+fruit_tool=Ovoce
+juice_stream_tool=Proud džusu
+banana_shower_tool=Banánová sprška
+
+[osu.Game.Resources.Localisation.Catch.CatchRuleset]
+circle_size_description=Ovlivňuje velikost ovoce.
+fruit_radius=Poloměr ovoce
+approach_rate_description=Ovlivňuje, jak brzy se ovoce postupně objevuje na obrazovce.
+fade_in_time=Čas postupného zjevování
+
+[osu.Game.Resources.Localisation.Chat]
+header_title=chat
+header_description=připoj se k diskuzi v reálném čase
+mention_user=Zmínit
+in_game_input_placeholder=stiskni {0} pro chatování...
+report_confirmation=Moderátoři chatu byli upozorněni. Děkujeme za tvoji pomoc.
+report_confirmation_pm=Moderátoři chatu byli upozorněni. Nahlásil jsi soukromou zprávu, takže nebudou moci číst historii pro zachování tvého soukromí. Přilož tedy prosím co nejvíce podrobností.\nV případě potřeby můžeš hlášení odeslat znovu s dalšími podrobnostmi nebo kontaktovat g0v0!, pokud je uživatel mimořádně urážlivý.\nMůžeš také zablokovat uživatele pomocí tlačítka blokování na jejich uživatelském profilu nebo kliknutím pravým tlačítkem myši na jejich jméno v chatu a výběrem "Blokovat".
+
+[osu.Game.Resources.Localisation.Collections]
+manage_collections_title=Spravovat kolekce
+collection=Kolekce
+all_beatmaps=Všechny beatmapy
+manage_collections=Spravovat kolekce...
+create_new=Vytvořit novou kolekci
+remove_selected_beatmap=Odebrat vybranou beatmapu
+add_selected_beatmap=Přidat vybranou beatmapu
+
+[osu.Game.Resources.Localisation.Common]
+back=Zpět
+next=Další
+finish=Dokončit
+enabled=Povoleno
+disabled=Zakázáno
+default=Výchozí
+rename=Přejmenovat
+export=Exportovat
+width=Šířka
+height=Výška
+download=Stáhnout
+downloading=Stahování...
+importing=Importování...
+deselect_all=Zrušit Výběr
+select_all=Vybrat vše
+beatmaps=Beatmapy
+scores=Skóre
+skins=Skiny
+collections=Kolekce
+mod_presets=Předvolby módů
+name=Název
+description=Popis
+menu_bar_file=Soubor
+menu_bar_edit=Editovat
+menu_bar_view=Zobrazit
+undo=Vrátit zpět
+redo=Znovu
+cut=Vyjmout
+copy=Zkopírovat
+paste=Vložit
+clone=Duplikovat
+exit=Ukončit
+caps_lock=Caps Lock
+caps_lock_is_active=Caps Lock je aktivní
+revert_to_default=Nastavit výchozí
+general=Obecné
+open_link=Otevřít
+copy_link=Kopírovat odkaz
+manage=Spravovat...
+details=Podrobnosti...
+mapper=Tvůrce
+delete_with_confrmation=Smazat...
+go_to_beatmap=Přejít na beatmapu
+view_in_browser=Otevřít v prohlížeči
+create_copy=Vytvořit kopii
+items_count={0} položka|{0} položky|{0} položek
+beatmaps_count={0} beatmapa|{0} beatmapy|{0} beatmap
+
+[osu.Game.Resources.Localisation.ContextMenu]
+view_profile=Zobrazit profil
+view_beatmap=Zobrazit beatmapu
+invite_player=Pozvat hráče
+spectate_player=Sledovat
+duel_player=Duel
+confirm_block_user=Opravdu chceš zablokovat {0}?
+confirm_unblock_user=Opravdu chceš odblokovat {0}?
+
+[osu.Game.Resources.Localisation.DailyChallenge]
+todays_daily_challenge_has_concluded=Dnešní denní výzva skončila – děkujeme za účast!\n\nZítřejší výzva je nyní připravována a brzy se objeví.
+todays_daily_challenge_is_now=Dnešní denní výzva je nyní dostupná! Chceš-li hrát, klikni sem.
+todays_challenge=Dnešní výzva
+difficulty_info=Obtížnost: {0}
+section_time_remaining=Zbývající čas
+section_score_breakdown=Členění podle skóre
+section_total_passes=Celkový počet úspěšných zahrání
+section_cumulative_score=Kumulativní celkové skóre
+section_events=Události
+you=Ty
+score_breakdown_bar_tooltip={0:N0} úspěšných zahrání v rozmezí {1:N0} - {2:N0}
+
+[osu.Game.Resources.Localisation.DailyChallengeStatsDisplay]
+unit_day={0}d
+unit_week={0}t
+
+[osu.Game.Resources.Localisation.DebugSettings]
+import_files=Importovat soubory
+import_selected_file=Importovat vybraný soubor
+import_all_files_from_directory=Importovat všechny soubory z adresáře
+import_all_files_from_directory_tooltip=Importuje všechny g0v0! soubory z vybraného adresáře
+select_file=Vyber soubor
+run_latency_certifier=Spustit certifikátor latence
+
+[osu.Game.Resources.Localisation.DefaultRankDisplay]
+play_samples_on_rank_change=Zvukový efekt při změně známky
+
+[osu.Game.Resources.Localisation.DeleteConfirmationContent]
+beatmaps=Opravdu chceš odstranit všechny beatmapy?
+beatmap_videos=Opravdu chceš odstranit všechna videa beatmap? Tuto akci nelze vrátit zpět!
+offsets=Opravdu chceš resetovat všechny offsety lokálních beatmap? Tuto akci nelze vrátit zpět!
+skins=Opravdu chceš odstranit všechny skiny? Tuto akci nelze vrátit zpět!
+collections=Opravdu chceš odstranit všechny kolekce? Tuto akci nelze vrátit zpět!
+scores=Opravdu chceš odstranit všechna skóre? Tuto akci nelze vrátit zpět!
+mod_presets=Opravdu chceš odstranit všechny předvolby módů?
+
+[osu.Game.Resources.Localisation.Dialog]
+header_text=Pozor
+deletion_header_text=Opravdu chceš odstranit následující:
+confirm=Ano. Směle do toho.
+cancel=Ne! Zruš operaci
+stable_directory_location_header_text=Nepodařilo se automaticky najít instalaci stable.
+stable_directory_location_body_text=Existující instalaci se nepodařilo najít. Pokud víš, kde je, tak nám ji můžeš pomoct najít.
+stable_directory_location_ok_button=Jasně! Vím, kde se nachází!
+stable_directory_location_cancel_button=Vlastně nemám nainstalované stable.
+beatmap_clear_scores_body_text=Všechna lokální skóre na {0}
+close_playlist_header_text=Opravdu chceš uzavřít tento playlist:
+confirm_abort_match_header_text=Opravdu chceš zrušit tento zápas?
+confirm_exit_header_text=Opravdu chcete ukončit g0v0!?
+confirm_exit_body_text=Poslední šance vrátit se zpět
+confirm_exit_body_text_ongoing_operations=Momentálně probíhají na pozadí určité operace, které budou přerušeny, pokud budeš pokračovat:\n\n{0}
+confirm_exit_body_text_other_ongoing_operations=Momentálně probíhají na pozadí určité operace, které budou přerušeny, pokud budeš pokračovat:\n\n{0}\n\na {1} další operace.
+confirm_exit_ok_button=Pusťte mě pryč!
+confirm_exit_cancel_button=Ještě chviličku...
+confirm_discard_changes_header_text=Opravdu chceš jít zpět?
+confirm_discard_changes_body_text=Toto zahodí všechny neuložené změny
+confirm_discard_changes_cancel_button=Ne, to jsem nechtěl
+external_link_body_text=Opravdu chceš otevřít následující odkaz ve webovém prohlížeči?\n\n{0}
+external_link_ok_button=Otevřít v prohlížeči
+delete_comment_body_text=Opravdu chceš smazat svůj komentář?
+confirm_exit_multiplayer_match_body_text=Opravdu chceš opustit tento multiplayer zápas?
+
+[osu.Game.Resources.Localisation.DrawableRoomPlaylistItem]
+completed_tooltip=Dokončil jsi tuto beatmapu
+
+[osu.Game.Resources.Localisation.Editor]
+beatmap_editor=Editor beatmap
+waveform_opacity=Průhlednost zvukové vlny
+show_storyboard=Zobrazit storyboard
+show_hit_markers=Zobrazit značky zásahů
+auto_seek_on_placement=Automatický posun po umístění objektů
+timing=Časování
+set_preview_point_to_current=Nastavit bod náhledu na aktuální čas
+snap_all_notes_to_current_snap_divisor=Přichytit všechny noty k aktuálnímu oddělovači taktů...
+adjust_existing_objects_on_timing_changes=Přesunout již umístěné objekty při změně časování
+export_for_editing=Pro úpravy (.olz)
+export_for_compatibility=Pro kompatibilitu (.osz)
+export_guest_difficulty=Obtížnost hosta (.osu)
+create_new_difficulty=Vytvořit novou obtížnost
+change_difficulty=Změnit obtížnost
+delete_difficulty=Odstranit obtížnost...
+edit_externally=Upravit externě...
+submit_beatmap=Odeslat beatmapu...
+setup_screen=nastavení
+compose_screen=skládání
+design_screen=design
+timing_screen=časování
+verify_screen=ověření
+playback_speed=Rychlost přehrávání
+test_beatmap=Otestovat!
+rotation_unsnapped={0:0}°
+rotation_snapped={0:0}° (po krocích)
+limit_placement_to_current_time=Omezit umisťování na aktuální čas
+contract_sidebars=Smrštit postranní panely, když nad nimi není ukazatel myši
+must_be_in_editor_to_handle_links=Pro zpracování odkazů pro editor je třeba být v režimu úprav
+failed_to_parse_edtior_link=Nepodařilo se zpracovat odkaz pro editor
+timeline=Časová osa
+timeline_show_timing_changes=Zobrazit změny časování
+Finish editing and import changes=Dokončit úpravy a naimportovat změny
+timeline_show_breaks=Zobrazit přestávky
+timeline_show_ticks=Zobrazit tiky
+bookmarks=Záložky
+add_bookmark=Přidat záložku
+remove_closest_bookmark=Odebrat nejbližší záložku
+seek_to_previous_bookmark=Přejít na předchozí záložku
+seek_to_next_bookmark=Přejít na další záložku
+reset_bookmarks...=Resetovat záložky...
+open_info_page=Otevřít stránku s informacemi beatmapy
+open_discussion_page=Otevřít stránku diskusí k beatmapě
+check_current_difficulty=Aktuální obtížnost
+check_entire_beatmap_set=Celá sada beatmap
+ruleset_not_support_saving=Omlouváme se, ale kládání není zatím pro tento ruleset podporováno.
+export_failed=Export selhal!
+import_failed=Import selhal!
+open_folder=Otevřít složku
+external_edit_cleaning_up=Probíhá čištění...
+external_edit_exporting=Exportování pro editaci...
+beatmap_mounted_externally=Beatmapa je otevřena externě
+external_edit_mounted_explanation=Veškeré změny provedené v exportované složce budou importovány do hry, včetně nových souborů, jejich změn a smazání.
+new_combo=Nové kombo
+bank=Zvuková banka
+normal_bank=Normální banka
+addition_bank=Dodatečná banka
+sample_volume=Hlasitost
+sample=Zvukový vzorek
+sample_set=Sada vzorků
+select_tool=Vybrat
+synchronise=Synchronizovat...
+seek_backwards=Přetočit dozadu
+seek_forwards=Přetočit dopředu
+seek_to_previous_timing_point=Přejít k předchozímu časovému bodu
+seek_to_next_timing_point=Přejít k dalšímu časovému bodu
+seek_to_start=Přejít na první objekt / začátek skladby
+play_from_start=Hrát od začátku skladby
+toggle_pause=Začít/skončit pauzu
+seek_to_end=Přejít na poslední objekt / konec skladby
+toggle_new_combo=Začít/skončit nové kombo
+toggle_whistle_sound=Zapnout/vypnout zvuk pískání
+toggle_finish_sound=Zapnout/vypnout zvuk finiše
+toggle_clap_sound=Zapnout/vypnout zvuk tleskání
+toggle_normal_auto_bank=Nastavit normální banku zvukového vzorku na auto
+toggle_normal_normal_bank=Nastavit normální banku zvukového vzorku na normální
+toggle_normal_soft_bank=Nastavit normální banku zvukového vzorku na tlumenou
+toggle_normal_drum_bank=Nastavit normální banku zvukového vzorku na buben
+toggle_addition_auto_bank=Nastavit dodatečnou banku zvukového vzorku na auto
+toggle_addition_normal_bank=Nastavit dodatečnou banku zvukového vzorku na normální
+toggle_addition_soft_bank=Nastavit dodatečnou banku zvukového vzorku na tlumenou
+toggle_addition_drum_bank=Nastavit dodatečnou banku zvukového vzorku na buben
+toggle_distance_snap=Zapnout/vypnout mřížku vzdáleností
+
+[osu.Game.Resources.Localisation.EditorDialogs]
+new_difficulty_dialog_header=Chceš vytvořit prázdnout obtížnost?
+create_new=Ano, začít od začátku!
+create_copy=Ne, vytvořit kopii této obtížnosti
+keep_editing=Rozmyslel jsem se, chci upravovat tuto obížnost
+save_dialog_header=Chceš uložit svoje změny?
+save=Uložit mé mistrovské dílo!
+forget_all_changes=Zapomenout všechny změny
+continue_editing=Jejda, pokračovat v úpravách
+editor_reload_dialog_header=Pro aplikování této změny musí být editor znovu načten. Beatmapa bude uložena.
+discard_unsaved_changes_dialog_header=Zahodit všechny neuložené změny? Tuto akci nelze vrátit zpět.
+save_required_dialog_header=Beatmapa bude uložena, aby se mohla tato operace provést.
+sounds_good=V pořádku, jdeme na to!
+delete_difficulty_details=Obtížnost "{0}" s {1} objekty
+sync_metadata_confirmation_body=Toto přepíše umělce, název, zdroj a označení ve všech ostatních obtížnostech. Tuto akci nelze vrátit zpět.
+all_bookmarks=Všechny záložky
+snap_all_notes_confirmation_header=Přichytit všechny noty k aktuálnímu oddělovači taktů?
+snap_all_notes_confirmation_body=Každý hit objekt v této obtížnosti se přesune na nejbližší tik pro tvůj aktuální oddělovač taktů. Délky sliderů a doby držení se mohou změnit. Toto lze vrátit pomocí historie editoru.
+sync_timing_confirmation_header=Synchronizovat atributy časování?
+sync_timing_confirmation_body=Vyber atributy časování, které chceš synchronizovat z této obtížnosti do všech ostatních obtížností. Tuto akci nelze vrátit zpět.
+sync_timing_option_bookmarks=Záložky
+sync_timing_option_preview_point=Místo náhledu
+
+[osu.Game.Resources.Localisation.EditorSetup]
+beatmap_setup=Nastavení Beatmapy
+beatmap_setup_description=změnit obecné nastavení beatmapy
+colours_header=Barvy
+accent_colours_in_beatmap_background=Paleta barev z pozadí beatmapy:
+hit_circle_slider_combos=Komba hit koleček / sliderů
+design_header=Design
+enable_countdown=Povolit odpočet
+countdown_description=Pokud je povoleno, "Připaven? 3, 2, 1, TEĎ!" odpočet bude vsunut na začátek beatmapy za předpokladu, že je zde dostatek prostoru.
+countdown_speed=Rychlost odpočtu
+countdown_offset_description=Pokud odpočet zní mimo rytmus, použij tuto volbu, aby se objevil o jeden či více úderů dříve.
+countdown_offset=Posunutí odpočtu
+widescreen_support=Podpora pro širokoúhlou obrazovku
+widescreen_support_description=Povoluje storyboardům použití celé obrazovky spíše než, aby byly omezené na 4:3 oblast.
+epilepsy_warning=Výstraha na epileptický obsah
+epilepsy_warning_description=Doporučuje se, pokud storyboard nebo video obsahuje obsah s rychle měnícími se barvami.
+letterbox_during_breaks=Ohraničení během přestávek
+letterbox_during_breaks_description=Přidá horizontální ohraničení pro kinematografický efekt.
+samples_match_playback_rate=Zvukové vzorky se shodují s rychlostí přehrávání
+samples_match_playback_rate_description=Pokud povoleno, všechny zvukové vzorky budou zrychleny či zpomaleny, když jsou vybrány módy měnící rychlost.
+circle_size_description=Velikost všech hit objektů
+drain_rate_description=Rychlost pasivního vysávání životů v průběhu hraní
+approach_rate_description=Rychlost, kterou se objekty ukazují hráči
+overall_difficulty_description=Velikost časového okna pro kliknutí objektů a obtížnost zvláštních objektů (např. spinnerů)
+tick_rate=Frekvence tiků
+tick_rate_description=Určuje, kolik "tiků" budou mít dlouhé hit objekty. Frekvence 1 bude generovat jeden tik pro každý takt, frekvence 2 dva tiky na takt, atd.
+base_velocity=Základní rychlost
+base_velocity_description=Základní rychlost beatmapy, promítá se například do rychlosti sliderů nebo scrollování v některých rulesetech.
+metadata_header=Metadata
+romanised_artist=Umělec v latince
+romanised_title=Název v latince
+creator=Tvůrce
+source=Zdroj
+difficulty_name=Název obtížnosti
+resources_header=Zdroje
+audio_track=Zvuková Stopa
+video=Video
+video_hint=Video bude použito namísto statického pozadí, když je přítomno. Stahování beatmap je nabízeno jak s videem, tak bez videa, takže pokud přidáš video, měl bys poskytnout také odpovídající pozadí.
+custom_sample_sets=Vlastní sady zvukových vzorků
+click_to_select_track=Klikni pro výběr stopy
+click_to_select_video=Klikni pro výběr videa
+click_to_select_background=Klikni pro zvolení obrázku pozadí
+application_scope_selection_title=Použít tuto změnu pro všechny obtížnosti?
+apply_to_all_difficulties=Použít pro všechny obtížnosti
+apply_to_this_difficulty=Použít pouze pro tuto obtížnost
+sync_metadata_with_all_difficulties=Synchronizovat metadata se všemi obtížnostmi
+sync_metadata_with_all_difficulties_tooltip=Zkopíruje umělce, název, zdroj a označení do všech obtížností.
+ruleset=Ruleset ({0})
+combo_colour_prefix=Kombo
+artist=Umělec
+title=Název
+difficulty_header=Obtížnost
+drag_to_set_background=Přetáhni sem obrázek pro nastavení pozadí beatmapy!
+drag_to_set_video=Přetáhni sem video pro nastavení videa beatmapy!
+
+[osu.Game.Resources.Localisation.FirstRunSetupBeatmapScreen]
+header=Získávání Beatmap
+description=Sadám hratelných úrovní říkáme "Beatmapy". g0v0! nemá v základu žádné předinstalované beatmapy. Tento krok ti pomůže založit si vlastní kolekci beatmap.
+bundled_description=Na rozjezd jsme pro tebe připravili několik doporučených beatmap.
+bundled_button=Stáhnout doporučené beatmapy
+downloading_in_background=Beatmapy budou staženy na pozadí. Můžeš pokračovat v dalším nastavování, zatímco stahování běží!
+obtain_more_beatmaps=Také si můžeš kdykoli stáhnout více beatmap kliknutí na tlačítko "procházet" v hlavním menu.
+currently_loaded_beatmaps=Právě máš načtenou {0} beatmapu!|Právě máš načtené {0} beatmapy!|Právě máš načteno {0} beatmap!
+
+[osu.Game.Resources.Localisation.FirstRunSetupOverlay]
+get_started=Začít
+click_to_resume_first_run_setup_at_any_point=Klikněte pro obnovení nastavení pro první spuštění v libovolném bodě
+first_run_setup_title=Nastavení prvního spuštění
+first_run_setup_description=Nastav si hru tak, aby ti vyhovovala
+welcome_title=Vítej
+welcome_description=Vítej v průvodci nastavením prvního spuštění!\n\ng0v0! je velmi nastavitelná hra a přechod přímo do nastavení může být někdy trošku ohromující. Tento průvodce ti pomůže dostat důležitá rozhodnutí z cesty k zajištění perfektní první zkušenosti!
+ui_scale_description=Velikost uživatelského rozhraní může být upravena podle tvého přání.
+behaviour=Chování hry
+behaviour_description=Byly implementovány nové výchozí hodnoty pro nastavení s cílem zlepšit herní zážitek a udělat hru více přístupnou pro všechny.\n\nDoporučujeme vyzkoušet nová výchozí nastavení, ale pokud raději chceš mít nastavení více jako v klasické verzi g0v0!, můžeš snadno použít klasická nastavení níže.
+new_defaults=Nová výchozí nastavení
+classic_defaults=Klasická výchozí nastavení
+
+[osu.Game.Resources.Localisation.GameplayMenuOverlay]
+continue=Pokračovat
+retry=Opakovat
+quit=Opustit
+failed_header=selháno
+paused_header=pozastaveno
+retry_count=Počet opakování:\u0020
+song_progress=Postup písně:\u0020
+
+[osu.Game.Resources.Localisation.GameplaySettings]
+gameplay_section_header=Hra
+beatmap_header=Beatmapa
+audio=Zvuk
+h_u_d=HUD
+input=Vstup
+background=Pozadí
+dim=Ztmavení pozadí
+blur=Rozostření pozadí
+lighten_during_breaks=Rozjasnit herní plochu během přestávky
+hud_visibility_mode=Mód zobrazování HUD
+show_health_display_when_cant_fail=Zobrazovat život, i když nelze prohrát
+show_replay_settings_overlay=Zobrazit překrytí nastavení záznamu
+fade_playfield_when_health_low=Zčervenat herní plochu při nízkém životě
+star_fountains=Hvězdotrysky
+key_overlay=Vždy zobrazovat překrytí kláves
+gameplay_leaderboard=Vždy ukazovat žebříček hry
+always_show_hold_for_menu_button=Vždy zobrazovat tlačítko podržení pro menu
+require_holding_key_to_pause_gameplay=Vyžadovat podržení tlačítka pro pozastavení hry
+always_play_first_combo_break=Vždy přehrát první zvuk přerušení komba
+score_display_mode=Režim zobrazení skóre
+disable_win_key=Zakázat tlačítko Windows během hry
+mods_header=Módy
+increase_first_object_visibility=Zvýšit viditelnost prvního objektu s módy, které snižují viditelnost
+hide_during_gameplay=Skrýt během hraní
+always_show_hud=Vždy
+never_show_hud=Nikdy
+standardised_score_display=Standardizovaný
+classic_score_display=Klasický
+
+[osu.Game.Resources.Localisation.GeneralSettings]
+language_header=Jazyk
+language_dropdown=Jazyk
+prefer_original=Preferovat metadata v původním jazyce
+prefer_24_hour_time_display=Preferovat 24 hodinový formát
+installation_header=Instalace
+quick_actions_header=Rychlé akce
+update_header=Aktualizace
+release_stream=Verze aktualizace
+check_update=Vyhledat aktualizace
+checking_for_updates=Hledání aktualizací
+open_osu_folder=Otevřít složku g0v0!
+export_logs=Exportovat logy
+change_folder_location=Změnit umístění složky...
+change_folder_location_tooltip=Přesuň svoje současná data do nové složky, nebo nasměruj g0v0! k zálohovaným datům v existující lokaci.
+run_setup_wizard=Spustit průvodce spuštěním
+report_issue=Nahlásit problém
+report_issue_tooltip=Nahlásit vývojářům problém s hrou.
+change_release_stream_package_warning=Podívej se svého správce / poskytovatele balíčků pro jiné verze aktualizací.
+change_release_stream_confirmation=Opravdu chceš spustit potenciálně nestabilní verzi hry?
+change_release_stream_confirmation_info=Pokud narazíš na problémy při spouštění hry, obvykle můžeš spustit instalační program z oficiálních stránek pro obnovení.
+release_stream_non_stable_upgrade_information=Nezapomeň, že při používání nestabilních verzí se hra může stále aktualizovat na stabilní verzi, pokud je novější.
+running_latest_release=Používáš nejnovější verzi ({0})
+
+[osu.Game.Resources.Localisation.GlobalActionKeyBinding]
+toggle_chat=Otevřít/zavřít překrytí chatu
+toggle_social=Otevřít/zavřít nástěnku
+reset_input_settings=Obnovit nastavení vstupu
+toggle_toolbar=Zobrazit/schovat nástrojovou lištu
+toggle_settings=Otevřít/zavřít nastavení
+toggle_beatmap_listing=Otevřít/zavřít seznam beatmap
+increase_volume=Zvýšit hlasitost
+decrease_volume=Snížit hlasitost
+toggle_mute=Vypnout/zapnout zvuk
+skip_cutscene=Přeskočit cutscénu
+quick_retry=Rychlé opakování (podržet)
+take_screenshot=Pořídit snímek obrazovky
+take_and_upload_screenshot=Pořídit a nahrát snímek obrazovky
+toggle_gameplay_mouse_buttons=Vypnout/zapnout tlačítka myši ve hře
+back=Zpět
+increase_scroll_speed=Zvýšit rychlost scrollování
+decrease_scroll_speed=Snížit rychlost scrollování
+select=Vybrat
+quick_exit=Rychlé ukončení (podržet)
+music_next=Další skladba
+music_prev=Předchozí skladba
+music_play=Přehrát / pozastavit
+toggle_now_playing=Přepnout překrytí "právě hraje"
+select_previous=Předchozí položka
+select_next=Následující položka
+activate_previous_set=Aktivovat předchozí sadu
+activate_next_set=Aktivovat další sadu
+expand_previous_group=Rozbalit předchozí skupinu
+expand_next_group=Rozbalit další skupinu
+toggle_current_group=Rozbalit/sbalit aktuální skupinu
+home=Domů
+toggle_notifications=Vypnout/zapnout oznámení
+toggle_profile=Zobrazit/skrýt profil
+pause_gameplay=Pozastavit hru / pokračovat ve hře
+editor_setup_mode=Režim nastavení
+editor_compose_mode=Režim editace
+editor_design_mode=Návrhářský režim
+editor_timing_mode=Režim časování
+editor_tap_for_bpm=Klepni pro BPM
+editor_clone_selection=Kopírovat výběr
+editor_cycle_grid_spacing=Procházet šířkami mřížky
+editor_cycle_grid_type=Procházet typy mřížky
+editor_test_gameplay=Otestovat gameplay
+hold_for_hud=Držet pro HUD
+random_skin=Náhodný skin
+previous_skin=Předchozí skin
+next_skin=Další skin
+toggle_pause_replay=Pozastavit / obnovit přehrávání záznamu
+toggle_in_game_interface=Vypnout/zapnout rozhraní ve hře
+toggle_in_game_leaderboard=Žebříček během hry
+toggle_mod_selection=Otevřít/zavřít výběr módu
+deselect_all_mods=Zrušit Výběr všech Módů
+select_next_random=Náhodná
+select_previous_random=Přetočit
+toggle_beatmap_options=Možnosti beatmapy
+editor_verify_mode=Ověřovací režim
+editor_nudge_left=Posunout výběr doleva
+editor_nudge_right=Posunout výběr doprava
+editor_flip_horizontally=Převrátit výběr vodorovně
+editor_flip_vertically=Převrátit výběr svisle
+editor_increase_distance_spacing=Zvýšit odstup vzdálenosti
+editor_decrease_distance_spacing=Snížit odstup vzdálenosti
+editor_cycle_previous_beat_snap_divisor=Přepínání mezi předchozími oddělovači taktů
+editor_cycle_next_snap_divisor=Přepínání mezi následujícími oddělovači taktů
+toggle_skin_editor=Zobrazit/schovat editor skinu
+toggle_fps_counter=Zapnout/vypnout FPS počítadlo
+previous_volume_meter=Předchozí volič hlasitosti
+next_volume_meter=Následující volič hlasitosti
+seek_replay_forward=Posunout záznam vpřed
+seek_replay_backward=Posunout záznam zpět
+step_replay_forward=Posunout záznam vpřed o jeden snímek
+step_replay_backward=Posunout záznam zpět o jeden snímek
+fast_forward_replay=Rychle přetáčet záznam vpřed
+toggle_chat_focus=Vypnout/zapnout zaměření chatu
+toggle_replay_settings=Vypnout/zapnout nastavení záznamu
+save_replay=Uložit záznam
+export_replay=Exportovat záznam
+increase_offset=Zvýšit offset
+decrease_offset=Snížit offset
+editor_toggle_rotate_control=Otevřít/zavřít ovládání otáčení
+editor_toggle_scale_control=Otevřít/zavřít ovládání velikosti
+editor_test_play_toggle_autoplay=Vypnout/zapnout automatické přehrávání
+editor_test_play_toggle_quick_pause=Vypnout/zapnout rychlou pauzu
+editor_test_play_quick_exit_to_initial_time=Rychlé ukončení do počátečního času
+editor_test_play_quick_exit_to_current_time=Rychlé ukončení do aktuálního času
+increase_mod_speed=Zvýšit rychlost módu
+decrease_mod_speed=Snížit rychlost módu
+editor_seek_to_previous_hit_object=Přejít na předchozí hit objekt
+editor_seek_to_next_hit_object=Přejít na další hit objekt
+editor_seek_to_previous_sample_point=Přejít k předchozímu bodu zvukového vzorku
+editor_seek_to_next_sample_point=Přejít k dalšímu bodu zvukového vzorku
+editor_add_bookmark=Přidat záložku
+editor_remove_closest_bookmark=Odebrat nejbližší záložku
+editor_seek_to_previous_bookmark=Přejít na předchozí záložku
+editor_seek_to_next_bookmark=Přejít na další záložku
+absolute_scroll_song_list=Absolutní posun v seznamu skladeb
+editor_toggle_move_control=Otevřít/zavřít ovládání pohybu
+editor_discard_unsaved_changes=Zahodit neuložené změny...
+
+[osu.Game.Resources.Localisation.GraphicsSettings]
+graphics_section_header=Grafika
+renderer_header=Vykreslovač
+renderer=Vykreslovač
+frame_limiter=Omezovač snímků
+threading_mode=Počet vláken
+show_fps=Zobrazit FPS
+layout_header=Rozložení
+screen_mode=Režim obrazovky
+resolution=Rozlišení
+display=Displej
+ui_scaling=Škálování uživatelského rozhraní
+screen_scaling=Škálování obrazovky
+horizontal_position=Vodorovná pozice
+vertical_position=Svislá pozice
+horizontal_scale=Vodorovné měřítko
+vertical_scale=Svislé měřítko
+not_fullscreen_note=Hraní bez režimu celé obrazovky zvýší tvoji vstupní latenci!
+detail_settings_header=Nastavení detailů
+storyboard_video=Storyboard / video
+combo_colour_normalisation=Normalizace barev u komba
+hit_lighting=Osvětlení úderu
+screenshots=Snímky obrazovky
+screenshot_format=Formát snímku obrazovky
+show_cursor_in_screenshots=Zobrazovat kurzor menu na snímcích obrazovky
+video_header=Video
+use_hardware_acceleration=Použít hardwarovou akceleraci
+jpg_web_friendly=JPG (vhodné pro web)
+png_lossless=PNG (bezztrátové)
+change_renderer_configuration=Aby se dal změnit vykreslovač, hra se ukončí. Prosím, otevřete ji znovu.
+minimise_on_focus_loss=Minimalizovat g0v0! při přepnutí do jiné aplikace
+shrink_game_to_safe_area=Zmenšit hru, aby se vyhnula kamerám a notchům
+
+[osu.Game.Resources.Localisation.HUD.AimErrorMeterStrings]
+hit_marker_size=Velikost značek zásahů
+hit_marker_size_description=Určuje velikost zobrazených značek po každém zásahu.
+hit_marker_style=Styl značek zásahů
+hit_marker_style_description=Vizuální styl značek zásahů.
+average_marker_size=Velikost značky průměrné pozice
+average_marker_size_description=Určuje velikost značky zobrazující průměrnou pozici zásahu.
+average_marker_style=Styl značky průměrné pozice
+average_marker_style_description=Vizuální styl značky průměrné pozice.
+position_style=Styl zobrazení pozic
+position_style_description=Určuje, zda jsou pozice zobrazené na ukazateli absolutní (jak je lze vidět na obrazovce) nebo normalizované (vzhledem ke směru pohybu od předchozího objektu).
+absolute=Absolutní
+normalised=Normalizované
+
+[osu.Game.Resources.Localisation.HUD.BarHitErrorMeter]
+judgement_line_thickness=Tloušťka čáry hodnocení
+judgement_line_thickness_description=Jak tlusté mají být jednotlivé čáry.
+colour_bar_visibility=Zobrazit barevné čáry
+show_moving_average=Zobrazit šipku klouzavého průměru
+show_moving_average_description=Zda se má šipka pohybovat pod čarou zobrazující průměrnou chyby.
+centre_marker_style=Styl ukazatele středu
+centre_marker_style_description=Jak zvýraznit střed obrazovky
+centre_marker_styles_none=Žádné
+centre_marker_styles_circle=Kruh
+centre_marker_styles_line=Čára
+label_style=Styl popisku
+label_style_description=Jak zobrazit začátek a konec skály
+label_styles_none=Žádné
+label_styles_icons=Ikony
+label_styles_text=Text
+
+[osu.Game.Resources.Localisation.HUD.ColourHitError]
+judgement_count=Počet hodnocení
+judgement_count_description=Počet zobrazených hodnocení
+judgement_spacing=Odstup hodnocení
+judgement_spacing_description=Prostor mezi každým zobrazeným hodnocením
+judgement_shape=Tvar hodnocení
+judgement_shape_description=Tvar každého zobrazeného hodnocení\u0020
+shape_style_cricle=Kruh
+shape_style_square=Čtverec
+
+[osu.Game.Resources.Localisation.HUD.GameplayAccuracyCounter]
+accuracy_display=Režim zobrazení přesnosti
+accuracy_display_description=Který režim přesnosti by měl být zobrazen.
+accuracy_display_mode_standard=Standardní
+accuracy_display_mode_max=Dosažitelné maximum
+accuracy_display_mode_min=Dosažitelné minimum
+
+[osu.Game.Resources.Localisation.HUD.JudgementCounterDisplay]
+judgement_display_mode=Režim zobrazení
+flow_direction=Směr počítadla
+show_judgement_names=Zobrazovat názvy hodnocení
+show_max_judgement=Zobrazit maximální hodnocení
+judgement_display_mode_simple=Jednoduchý
+judgement_display_mode_misses_only=Pouze minutí
+judgement_display_mode_normal=Normální
+judgement_display_mode_all=Vše
+
+[osu.Game.Resources.Localisation.HUD.SongProgress]
+show_graph=Zobrazit graf obtížnosti\u0020
+show_graph_description=Zda má být zobrazen graf zobrazující obtížnost v průběhu beatmapy
+show_time=Zobrazit čas
+show_time_description=Zdali má být zobrazen uběhnutý a zbývající čas
+
+[osu.Game.Resources.Localisation.HUD.SpectatorList]
+spectator_count=Diváci ({0})
+
+[osu.Game.Resources.Localisation.InputSettings]
+input_section_header=Vstup
+device=Zařízení: {0}
+global_key_binding_header=Globální
+overlays_section=Rozhraní
+song_select_section=Výběr skladby
+replay_section=Záznam\u0020
+audio_section=Zvuk
+editor_section=Editor
+editor_test_play_section=Otestování
+reset_section_button=Resetovat všechna přiřazení v této sekci
+key_binding_panel_header=konfigurace kláves
+key_binding_panel_description=Nastav si své klávesy!
+key_binding_conflict_detected=Zvolený bind nelze použít protože konfliktuje s již existujícím bindem.
+keep_existing_binding=Ponechat existující
+apply_new_binding=Použít nové
+action_has_no_key_binding=(žádný)
+press_akey_combination_to=Zmáčkni kombinaci kláves pro nastavení nové zkratky...
+clear_binding_button=Vymazat přiřazení
+
+[osu.Game.Resources.Localisation.JoystickSettings]
+joystick_gamepad=Joystick / Gamepad
+deadzone_threshold=Mrtvá zóna
+
+[osu.Game.Resources.Localisation.LayoutSettings]
+checking_for_fullscreen_capabilities=Kontroluji možnosti celé obrazovky...
+osu_is_running_exclusive_fullscreen=g0v0! běží exkluzivně přes celou obrazovku. Nízka latence zaručena!
+unable_to_run_exclusive_fullscreen=Hra nemůže běžet exkluzivně přes celou obrazovku. Stále můžeš pociťovat určitou vstupní latenci.
+fullscreen_macos_note=Použití celé obrazovky na macOS způsobuje, že interakce s horní lištou a prostory nebudou fungovat. Otevření systémového dialogu může vést k zmrazení hry. Doporučujeme pužívat "borderless" režim obrazovky.
+scale_everything_excluding_overlays=Mimo nabídek
+scale_everything=Vše
+scale_gameplay=Herní plochu
+scaling_off=Vypnuto
+
+[osu.Game.Resources.Localisation.Leaderboard]
+couldnt_fetch_scores=Nepodařilo se načíst skóre!
+please_select_a_beatmap=Prosím vyber beatmapu!
+leaderboards_are_not_available_for_this_ruleset=Žebříčky nejsou k dispozici pro tento ruleset!
+leaderboards_are_not_available_for_this_beatmap=Žebříčky nejsou k dispozici pro tuto beatmapu!
+no_records_yet=Zatím žádné záznamy!
+please_sign_in_to_view_online_leaderboards=Pro zobrazení online žebříčků se prosím přihlas!
+no_team=Nejsi v žádném týmu. Možná by ses měl do některého přidat!
+
+[osu.Game.Resources.Localisation.LoginPanel]
+do_not_disturb=Nerušit
+appear_offline=Neviditelný
+signed_in=Přihlášen
+sign_out=Odhlásit se
+account=Účet
+remember_username=Pamatovat si uživatelské jméno
+stay_signed_in=Zůstat přihlášen
+register=Zaregistrovat se
+code_sent=Poslali jsme ti email s ověřovacím kódem. Zadej ho prosím.
+enter_code=Zadej kód
+
+[osu.Game.Resources.Localisation.LoungeSubScreen]
+room_filter_privacy_setting=Nastavení soukromí
+room_filter_in_progress=Zobrazit probíhající místnosti
+room_filter_in_progress_description=Můžeš se připojit i k multiplayer místnostem pro více hráčů, které ještě probíhají, a buď sledovat ostatní nebo počkat na další kolo.
+room_filter_full_rooms=Zobrazit plné místnosti
+room_filter_full_rooms_description=Některé místnosti mohou mít horní limit na počet hráčů stanovený hostitelem místnosti.
+playlist_filter_category=Kategorie
+room_filter_state=Stav
+
+[osu.Game.Resources.Localisation.MaintenanceSettings]
+maintenance_section_header=Údržba
+select_directory=Vybrat adresář
+migration_in_progress=Migrace stále probíhá
+migration_description=Toto může zabrat několik minut v závislosti na rychlosti disku.
+prohibited_interact_during_migration=Prosím, vyhněte se interakci se hrou!
+select_new_location=Vyberte novou lokaci
+target_directory_already_installed_osu=Zdá se, že cílový adresář již obsahuje existující g0v0! instalaci. Chceš raději použít tato data? g0v0! se restartuje.
+delete_all_beatmaps=Smazat VŠECHNY beatmapy
+delete_all_beatmap_videos=Odstranit VŠECHNA videa beatmap
+reset_all_offsets=Resetovat VŠECHNY offsety beatmap
+delete_all_scores=Vymazat VŠECHNA skóre
+delete_all_skins=Smazat VŠECHNY skiny
+delete_all_collections=Smazat VŠECHNY kolekce
+restore_all_hidden_difficulties=Obnovit všechny skryté obtížnosti
+restore_all_recently_deleted_beatmaps=Obnovit všechny nedávno smazané beatmapy
+delete_all_mod_presets=Odstranit VŠECHNY předvolby módů
+restore_all_recently_deleted_mod_presets=Obnovit všechny nedávno smazané předvolby módů
+deleted_all_collections=Všechny kolekce byly smazány!
+no_collections_found_to_delete=Nebyly nalezeny žádné kolekce k odstranění!
+deleted_all_mod_presets=Všechny předvolby módů byly smazány!\n
+no_mod_presets_found_to_delete=Nenalezeny žádné předvolby modů k odstranění!
+restored_all_deleted_mod_presets=Všechny smazané předvolby módů byly obnoveny!
+no_mod_presets_found_to_restore=Nenalezeny žádné předvolby modů k obnovení!
+stable_directory_select_header=Vyberte prosím lokaci, kde je nainstalováno stable
+all_offsets_reset=Všechny offsety byly resetovány!
+no_videos_found_to_delete=Nebyla nalezena žádná videa k odstranění!
+
+[osu.Game.Resources.Localisation.Mania.Action]
+key=Klávesa {0}
+
+[osu.Game.Resources.Localisation.Mania.ManiaEditor]
+note_tool=Nota
+hold_note_tool=Dlouhá nota
+
+[osu.Game.Resources.Localisation.Mania.ManiaRuleset]
+key_count_description=Ovlivňuje počet sloupců (kláves) na herní ploše.
+accuracy_description=Ovlivňuje požadavky na načasování pro noty.
+variant_description=Klávesy
+
+[osu.Game.Resources.Localisation.MenuTip]
+toggle_toolbar_shortcut=Stiskni {0} kdekoli ve hře pro zobrazení/skrytí nástrojové lišty!
+game_settings_shortcut=Stiskni {0} kdekoli ve hře pro přístup k nastavení!
+dynamic_settings=Všechna nastavení jsou dynamická a projeví se v reálném čase. Zkus změnit skin při sledování autoplaye!
+new_features_are_coming_online=Nová funkcionalita je přidávána při každé aktualizaci. Nezapomeň vždy aktualizovat na nejnovější verzi!
+ui_scaling_settings=Pokud se ti zdá uživatelské rozhraní příliš velké nebo malé, zkus upravit měřítko uživatelského rozhraní v nastavení!
+screen_scaling_settings=Zkus upravit režim "škálování obrazovky" pro změnu oblasti hry nebo uživatelského rozhraní, a to i v režimu celé obrazovky!
+free_osu_direct=Co bývalo "direct" je k dispozici všem uživatelům stejně jako na webové stránce. Můžeš na něj kdekoli přejít pomocí {0}!
+replay_seeking=Pohybování se v záznamech je možné tažením na panelu postupu v dolní části obrazovky nebo pomocí kláves šipek vlevo a vpravo!
+try_new_mods=Zkus se posunout doprava ve výběru módu, abys objevil spoustu nových zábavných módů!
+embedded_web_content=Většina webového obsahu (profily, žebříčky, atd.) je k dispozici nativně ve hře pomocí ikon na nástrojové liště!
+beatmap_right_click=Získej více podrobností, skryj nebo odstraň beatmapu kliknutím pravým tlačítkem myši na její panel při výběru skladby!
+discover_playlists=Vyzkoušej si systém "playlistů", který uživatelům umožňuje vytvářet své vlastní a trvalé žebříčky!
+toggle_advanced_fps_counter=Vypni/zapni pokročilé statistiky snímků / vláken pomocí Ctrl-F11!
+replay_pausing=Přehrávání záznamu můžeš pozastavit stisknutím {0}!
+configurable_hotkeys=Většina klávesových zkratek ve hře je konfigurovatelná a může být změněna na cokoliv, co tě napadne. Podívej se do sekce nastavení kláves v nastavení vstupu!
+skin_editor=Tvoje herní HUD si můžeš přizpůsobit pomocí editoru rozložení skinu. Otevřít ho můžeš kdykoli pomocí {0}!
+mod_presets=Můžeš si vytvořit předvolby módů, které ti usnadní přepínání tvých oblíbených kombinací módů!
+mod_customisation_settings=Mnoho módů má podrobnější nastavení, která drasticky mění způsob jejich fungování. Kliknutím na tlačítko Přizpůsobit ve výběru módu si můžeš toto nastavení zobrazit!
+random_skin_shortcut=Stiskni {0} pro přepnutí na náhodný skin! Můžeš také použít {1} a {2} pro postupné přepínání mezi skiny.
+toggle_replay_settings_shortcut=Při sledování záznamu můžeš zobrazit/skrýt nastavení přehrávání stisknutím klávesy {0}!
+copy_mods_from_score=Módy za skóre na žebříčku můžeš snadno zkopírovat kliknutím pravým tlačítkem myši!
+autoplay_beatmap_shortcut=Ctrl-Enter při výběru skladby spustí beatmapu v autoplay režimu!
+multithreading_support=Podpora multithreadingu znamená, že i s nízkým počtem "FPS" bude tvůj vstup a hodnocení přesné!
+temporary_delete_operations=Všechny operace smazání jsou dočasné do ukončení aplikace. Obnov omylem smazaný obsah pomocí sekce Údržba v nastavení!
+global_statistics_shortcut=Pomocí Ctrl-F2 se podívej pod kapotu na počítadla výkonu a povol jeho podrobné logování!
+peek_hud_when_hidden=Když je tvoje herní HUD skryté, tak si jej můžeš dočasně zobrazit stisknutím a podržením {0}!
+drag_and_drop_image_in_skin_editor=Přetáhni a pusť jakýkoli obrázek do editoru skinu pro jeho rychlé přidání!
+right_mouse_absolute_scroll=Zkus podržet pravé tlačítko myši poblíž seznamu beatmap pro rychlý přechod na absolutní pozici!
+shift_click_in_beatmap_overlay=Klikni se Shiftem na panel beatmapy v překrytí seznamu beatmap, abys sis ji rychle stáhnul nebo zobrazil ve výběru skladby!
+menu_tip_title=tip:
+
+[osu.Game.Resources.Localisation.ModSelectOverlay]
+mod_select_title=Výběr módů
+mods={0} módů
+all_mods=všechny módy
+mod_select_description=Módy poskytují různé způsoby, jak si užít hru. Některé mají vliv na skóre, kterého můžete dosáhnout během hodnocené hry. Ostatní jsou jen pro zábavu.
+mod_customisation=Přizpůsobení módů
+personal_presets=Osobní předvolby
+add_preset=Přidat předvolbu
+use_current_mods=Použít aktuální mody
+tab_to_search=tabulátor pro vyhledávání...
+score_multiplier=Násobitel skóre
+ranked=Hodnoceno
+ranked_explanation=Výkonnostní body mohou být uděleny pro aktivní módy.
+unranked=Nehodnoceno
+unranked_explanation=Výkonnostní body nebudou uděleny kvůli aktivním módům.
+customisation_panel_header=Přizpůsobit
+customisation_panel_disabled_reason=Nebyl vybrán žádný mód, který by mohl být přizpůsoben.
+
+[osu.Game.Resources.Localisation.MouseSettings]
+mouse=Myš
+not_applicable_full_screen=Nelze použít v režimu celé obrazovky
+high_precision_mouse=Myš s vysokou přesností
+high_precision_mouse_tooltip=Pokusí se obejít zrychlování myši jakéhokoliv operačního systému. Na windowsech to odpovídá tomu, co bylo známo jako "Přímý vstup".
+confine_mouse_mode=Omezit kurzor myši na okno
+disable_mouse_wheel_volume_adjust=Vypnout možnost měnit hlasitost zvuku pomocí kolečka myši během hry
+disable_mouse_wheel_volume_adjust_tooltip=Hlasitost lze stále upravit pomocí kolečka myši a podržením klávesy „Alt“
+disable_clicks=Zakázat klikání během hry
+enable_high_precision_for_sensitivity_adjust=Musíš povolit myš s vysokou přesností pro úpravu citlivosti
+cursor_sensitivity=Citlivost kurzoru
+high_precision_platform_warning=Toto nastavení má na tvojí platformě známé problémy. Pokud na ně narazíš, je doporučeno upravit citlivost externě a ponechat toto vypnuté.
+always_confine=Vždy
+confine_during_gameplay=Během Hry
+never_confine=Nikdy
+cursor_sensitivity_for_tablets_elsewhere=Chceš změnit citlivost pera tabletu? Vyhledej místo toho citlivost pera.
+
+[osu.Game.Resources.Localisation.MultiplayerMatchStrings]
+stop_countdown=Zastavit odpočítávání
+countdown_settings=Nastavení odpočítávání
+start_match_width_countdown=Začít zápas za {0}
+required_mods_button_tooltip=Vyber módy, se kterými budou hrát všichni hráči.
+free_mods_button_tooltip=Každý hráč si může zvolit své preferované módy z vybraného seznamu.
+freestyle_button_tooltip=Každý hráč si může vybrat svou preferovanou obtížnost, ruleset a módy.
+searching_for_opponents=Vyhledávání soupeřů...
+match_is_ready=Tvůj zápas je připraven! Klikni pro připojení.
+empty_slot=(prázdná pozice)
+move_to_slot=Přesunout se na pozici
+give_host=Předat roli hostitele
+kick=Vyhodit
+
+[osu.Game.Resources.Localisation.MultiplayerTeamResultsScreen]
+team_wins=Tým {0} vyhrává!
+the_teams_are_tied=Týmy jsou vyrovnané!
+
+[osu.Game.Resources.Localisation.NamedOverlayComponent]
+beatmap_listing_description=najdi nové beatmapy
+changelog_description=sleduj nedávné aktualizace vývojářů v ekosystému g0v0!
+dashboard_description=zobraz své přátele a další informace
+rankings_description=zjisti, kdo je právě teď nejlepší
+news_description=získej aktuální informace o dění v komunitě
+wiki_description=znalostní báze
+
+[osu.Game.Resources.Localisation.Notifications]
+header_title=oznámení
+header_description=na tebe čekají
+running_tasks=Spuštěné Úlohy
+clear_all=Vyčistit Vše
+battery_low=Tvoje baterie je téměř vybitá! Nabij své zařízení, aby se zábránilo přerušení během hry.
+game_volume_too_low=Tvoje hlasitost je moc nízká. Klikni zde pro obnovení výchozí hodnoty.
+no_autoplay_mod=V aktuálním rulesetu není dostupný autoplay mód!
+audio_playback_issue=g0v0! má potíže s přehráváním zvuku.\n\nZkuste prosím změnit nastavení svého zvukového zařízení.
+score_overlay_disabled=Zobrazení skóre je aktuálně vypnuto. Toto můžete změnit stisknutím {0}.
+unsupported_or_dangerous_url_protocol=Adresa URL {0} má nepodporovaný nebo nebezpečný protokol a nebude otevřena.
+subsequent_messages_logged=Následné zprávy byly zaznamenány. Klikněte, aby jste zobrazili soubory protokolu.
+tablet_support_disabled_due_to_error=Vypnuta podpora tabletu kvůli chybě: "{0}"
+encountered_tablet_warning=Narazili jsme na varování tabletu, tvůj tablet nemusí fungovat správně. Klikni sem pro seznam všech podporovaných tabletů.
+unsupported_link_type=Tento typ odkazu ještě není podporován!
+invited_you_to_the_multiplayer={0} tě pozval do multiplayerového zápasu "{1}"! Klikni pro připojení.
+missing_beatmap_for_replay=Nemáš beatmapu pro tento záznam.
+downloading_beatmap_for_replay=Stahování chybějící beatmapy pro tento záznam...
+mismatching_beatmap_for_replay=Tvoje místní kopie beatmapy pro tento záznam se zdá býti jiná, než se očekávalo. Možná ji bude třeba aktualizovat nebo znovu stáhnout.
+game_version_after_update=Nyní používáš g0v0! {0}.\nKliknutím zobrazíš, co je nového!
+update_ready_to_install=Aktualizace je připravena k instalaci. Klikni pro restartování!
+not_official_build=Toto není oficiální sestavení hry. Skóre nebudou odesílána a další online systémy nemusí správně fungovat.
+downloading_update=Stahování aktualizace...
+multiplayer_room_ended=Tato místnost pro více hráčů skončila. Klepnutím zobrazíš výsledky místnosti.
+mention=Zmínka
+mention_details={0} v {1}
+friend_online=Online: {0}
+friend_offline=Offline: {0}
+api_connection_interrupted=Připojení k online službám bylo přerušeno. g0v0! bude fungovat s omezenou funkcionalitou.
+another_device_disconnect=Byl jsi odhlášen na tomto zařízení z důvodu přihlášení se k tvému účtu z jiného zařízení.
+account_change_disconnect=Byl jsi odhlášen z důvodu změny na tvém účtu. Přihlas se prosím znovu.
+downloading=Stahování {0}
+collections_import_initialising=Import kolekcí se inicializuje...
+reading_collections=Čtení kolekcí...
+collections_import_progress=Importováno {0} kolekcí
+collections_import_progress_total=Importováno {0} z {1} kolekcí
+error_automatically_reported=Tato chyba byla automaticky nahlášena vývojářskému týmu.
+update_available=Bylo nalezeno novější vydání g0v0! ({0} → {1}).
+update_available_manual_install=Klikni sem pro stažení nové verze, která může být nainstalována místo tvojí stávající instalace.
+update_available_package_managed=Zkonzultuj se svým správcem balíčků / poskytovatelem, abys zaktualizoval g0v0!
+action_interrupted_by_dialog=Akce byla přerušena, neboť se zobrazovalo dialogové okno.
+file_export_ongoing=Exportování {0}...
+file_export_finished=Vyexportována {0}! Klikni pro zobrazení.
+logs_export_ongoing=Exportování logů...
+logs_export_finished=Logy vyexportovány! Klikni pro zobrazení.
+elevated_privileges=Spuštění g0v0! jako {0} nezlepší výkon, může rozbít integrace a představuje bezpečnostní riziko. Spusť prosím hru jako normální uživatel.
+macos_app_location=Instalování g0v0! na macOS do jiného adresáře než /Applications nebo {0}/Applications může způsobit problémy s aktualizováním hry. Přesuň prosím svou instalaci hri na jedno z těchto míst.
+screenshot_saved=Snímek obrazovky uložen! Klikni pro zobrazení. {0}
+uploading_screenshot=Nahrávání snímku obrazovky...
+screenshot_upload_success=Snímek obrazovky nahrán! Odkaz byl zkopírován do schránky.
+screenshot_upload_failure=Nepodařilo se nahrát snímek obrazovky.
+screenshot_too_many_uploads=Pokoušíš se nahrávat snímky obrazovky příliš rychle!
+multiplayer_server_shutting_down_immediately=Server hry pro více hráčů bude hned zpátky...
+multiplayer_server_shutting_down_remaining=Server hry pro více hráčů se restartuje za {0}.
+collection_created=Vytvořena nová kolekce "{0}" s {1} beatmapami.
+collection_beatmaps_added=Přidáno {0} beatmap do kolekce "{1}".
+
+[osu.Game.Resources.Localisation.NowPlaying]
+header_title=právě hraje
+header_description=spravovat aktuálně přehrávanou skladbu
+
+[osu.Game.Resources.Localisation.OnlinePlay]
+supporter_only_duration_notice=Délky playlistů delší než 2 týdny vyžadují aktivní supporter členství.
+cant_invite_this_user_as=Nelze pozvat tohoto uživatele protože je jsi ho zablokoval nebo tě zablokoval on.
+cant_invite_this_user_as1=Nelze pozvat tohoto uživatele protože má vypnutou komunikaci mimo přátele.
+footer_button_playlist_add=Přidat do playlistu
+footer_button_freemods=Volné módy
+footer_button_freestyle=Volný styl
+playlist_tray_description=Spravuj položky na předchozí obrazovce
+multiplayer_beatmap_queue=Fronta beatmap
+playlist_progress=Postup
+playlist_leaderboard=Žebříček
+difficulty=Obtížnost
+chat=Chat
+close_playlist=Uzavřít playlist
+
+[osu.Game.Resources.Localisation.OnlineSettings]
+online_section_header=Online
+alerts_and_privacy_header=Upozornění a soukromí
+notify_on_mentioned=Zobrazit upozornění, když někdo zmíní tvoje jméno
+notify_on_private_message=Zobrazit upozornění, když obdržíš soukromou zprávu
+notify_on_friend_presence_change=Zobrazovat vyskakovací upozornění při změně stavu přátel
+notify_on_friend_presence_change_tooltip=Upozornění se budou zobrazovat, když přátelé změní stav na online/offline.
+integrations_header=Integrace
+discord_rich_presence=Discord Rich Presence
+content_and_downloads=Externí obsah a stahování
+external_link_warning=Upozornit před otevřením externích odkazů
+prefer_no_video=Preferovat stahování bez videa
+automatically_download_missing_beatmaps=Automaticky stahovat chybějící beatmapy
+show_explicit_content=Zobrazovat explicitní obsah ve výsledcích hledání
+hide_identifiable_information=Skrýt informace, kterými vás lze identifikovat
+discord_presence_full=Úplná
+discord_presence_off=Vypnuto
+hide_country_flags=Skrýt všechny vlajky zemí
+
+[osu.Game.Resources.Localisation.Osu.Action]
+left_button=Levé tlačítko
+right_button=Pravé tlačítko
+smoke=Kouř
+
+[osu.Game.Resources.Localisation.Osu.OsuEditor]
+hit_circle_tool=Hit kolečko
+slider_tool=Slider
+spinner_tool=Spinner
+grid_from_points_tool=Mřížka
+toggle_grid_snap=Zapnout/vypnout mřížku pozice
+
+[osu.Game.Resources.Localisation.Osu.OsuEditorSetupStrings]
+stack_leniency=Mírnost štosů
+stack_leniency_description=V režimu hry, g0v0! automaticky seskupuje do štosu noty, které se odehrávají na stejné lokaci. Zvyšování této hodnoty znamená, že se častěji budou seskupovat noty s delším časovým úsekem mezi sebou.
+
+[osu.Game.Resources.Localisation.Osu.OsuRuleset]
+circle_size_description=Ovlivňuje velikost hit koleček a sliderů.
+hit_circle_radius=Poloměr hit kolečka
+approach_rate_description=Ovlivňuje, jak brzy se objekty objevují na obrazovce vzhledem k jejich času zásahu.
+approach_time=Čas zjevování
+accuracy_description=Ovlivňuje požadavky na načasování pro hit kolečka a požadavky na rychlost otáčení pro spinnery.
+rpm_required_to_clear_spinners=RPM potřebné pro splnění spinnerů
+rpm_required_to_get_full_spinner_bonus=RPM potřebné pro plný spinner bonus
+
+[osu.Game.Resources.Localisation.PenSettings]
+tablet_external=Tablet (Externí)
+pen_sensitivity=Citlivost pera
+
+[osu.Game.Resources.Localisation.PlaybackSettings]
+step_backward_frame=Posunout zpět o jeden snímek
+step_forward_frame=Posunout vpřed o jeden snímek
+seek_backward_seconds=Posunout zpět o {0} sekund
+seek_forward_seconds=Posunout vpřed o {0} sekund
+playback_speed=Rychlost přehrávání
+show_click_markers=Zobrazit značky kliknutí
+show_frame_markers=Zobrazit značky snímků
+show_cursor_path=Zobrazit cestu kurzoru
+hide_gameplay_cursor=Skrýt herní kurzor
+display_length=Zobrazovaná délka
+playback_title=Přehrávání
+visual_settings_title=Nastavení vzhledu
+audio_settings_title=Nastavení zvuku
+input_settings_title=Nastavení vstupu
+analysis_settings_title=Nastavení analýzy
+
+[osu.Game.Resources.Localisation.PlayerLoader]
+epilepsy_warning_title=Tato beatmapa obsahuje scény s rychle blikajícími barvami
+epilepsy_warning_content=Buďte prosím opatrní, pokud jste postiženi epilepsií.
+loved_beatmap_disclaimer_title=Tato beatmapa je oblíbená komunitou
+loved_beatmap_disclaimer_content=Žádné výkonnostní body nebudou uděleny.\nŽebříčky mohou být resetovány.
+qualified_beatmap_disclaimer_title=Tato beatmapa je kvalifikovaná
+qualified_beatmap_disclaimer_content=Žádné výkonnostní body nebudou uděleny.\nŽebříčky budou resetovány, jakmile se beatmapa stane hodnocenou.
+loading_paused=Načítání pozastaveno...
+
+[osu.Game.Resources.Localisation.PopupDialog]
+update_locally_modified_text=Jsi si jistý, že chceš aktualizovat tuto beatmapu?
+update_locally_modified_description=Toto zahodí všechny lokální změny, které byly provedeny na této beatmapě.
+
+[osu.Game.Resources.Localisation.RankingStatisticsStrings]
+average_hit_error_title=Průměrná chyba úderů
+unstable_rate_title=Míra nestability
+early={0:N2} ms brzy
+late={0:N2} ms pozdě
+not_available=(není k dispozici)
+classic_scoring_always_used=Tato statistika vždy používá režim klasického skórování.
+
+[osu.Game.Resources.Localisation.ReplayFailIndicator]
+replay_failed=Hráč v přehrávání selhal
+go_to_results=Přejít na výsledky
+
+[osu.Game.Resources.Localisation.ResultsScreen]
+no_pp_for_unranked_beatmaps=Výkonnostní body nebudou uděleny, protože beatmapa není hodnocená.
+no_pp_for_unranked_mods=Výkonnostní body nebudou uděleny kvůli nehodnoceným módům.
+no_pp_for_failed_scores=Výkonnostní body se neudělují pro neprocházející skóre.
+
+[osu.Game.Resources.Localisation.RoomStatusPill]
+ended=Skončila
+playing=Ve hře
+open_private=Otevřená (Soukr.)
+open=Otevřená
+
+[osu.Game.Resources.Localisation.RulesetSettings]
+rulesets=Rulesety
+snaking_in_sliders=Postupné najíždění sliderů
+snaking_out_sliders=Postupné mizení sliderů
+cursor_trail=Stopa kurzoru
+cursor_ripples=Vlnky kolem kurzoru
+playfield_border_style=Styl okraje hrací plochy
+no_borders=Žádné
+corner_borders=Okrajové
+full_borders=Úplné
+scrolling_direction=Směr posouvání
+scrolling_up=Nahoru
+scrolling_down=Dolů
+scroll_speed=Rychlost posouvání
+Timing_based_colouring=Zabarvení noty podle času
+rate_adjusted_hit_animation=Animace úderů dle rychlosti
+rate_adjusted_hit_animation_tooltip=Údery budou přilétávat rychleji nebo pomaleji, když je rychlost beatmapy upravena pomocí módů.
+hit_animations=Animace úderů
+hit_animations_taiko_tooltip=Pokud povoleno, zásahy budou odlétat z obrazovky. Pokud vypnuto, zásahy zmizí okamžitě.
+hit_animations_osu_tooltip=Pokud povoleno, hit kolečka přehrají animaci při zásahu. Pokud vypnuto, zmizí téměř okamžitě.
+ruleset={0}ms (rychlost {1:N1})
+touch_control_scheme=Schéma ovládání dotykem
+mobile_layout=Mobilní rozložení
+portrait=Na výšku
+landscape=Na šířku
+landscape_expanded_columns=Na šířku (rozšířené sloupce)
+touch_overlay=Překrytí pro dotek
+
+[osu.Game.Resources.Localisation.ScreenImportFromStable]
+header=Importovat
+description=Pokud již máš nainstalovanou předchozí verzi g0v0!, můžeš importovat všechen existující obsah. Toto nijak neovlivní soubory tvojí stávající instalace.
+import_button=Importovat obsah z předchozí verze
+import_in_progress=Tvůj import bude pokračovat na pozadí. Zkontroluj jeho průběh v postranním panelu oznámení!
+calculating=probíhá výpočet...
+data_migration_no_extra_space=Migrace dat použije "pevné odkazy". Nebude využito žádné nové místo na disku a je kdykoli možné odstranit libovolnou složku s daty bez ovlivnění druhé instalace.
+learn_about_hard_links=Dovědět se více o tom, jak "pevné odkazy" fungují
+lightweight_linking_not_supported=Lightweight linkování souborů není zatím na tvém operačním systému podporováno, takže během importu bude provedena kopie všech souborů.
+second_copy_will_be_made_windows=Druhá kopie všech souborů bude vytvořena během importu. Aby ses tomu vyhnul, ujisti se, že složka s daty g0v0u je na stejném disku jako tvoje předchozí instalace g0v0! (a souborový systém je NTFS).
+second_copy_will_be_made_other_platforms=Druhá kopie všech souborů bude vytvořena během importu. Aby ses tomu vyhnul, ujisti se, že složka s daty g0v0u je na stejném disku jako tvoje předchozí instalace g0v0! (a souborový systém podporuje pevné odkazy).
+
+[osu.Game.Resources.Localisation.Settings]
+header_title=nastavení
+header_description=změň, jak se g0v0! chová
+copy_version=Zkopírovat verzi
+
+[osu.Game.Resources.Localisation.SkinComponents.BeatmapAttributeText]
+attribute=Atribut
+template=Šablona
+template_description=Podporuje {{Label}} a {{Value}}, ale také libovolné atributy jako {{StarRating}} (viz seznam atributů s podporovanými hodnotami).
+max_pp=Max. PP
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableComponentStrings]
+sprite_name=Název spritu
+font=Písmo
+text_element_text=Text
+corner_radius=Poloměr okrajů\u0020
+corner_radius_description=Jak moc by měly být okraje zaobleny.
+show_label=Zobrazit popisek
+colour=Barva
+text_colour=Barva textu
+text_weight=Tučnost textu
+use_relative_size=Použít relativní velikost
+collapse_during_gameplay=Sbalit během hraní
+if_enabled_the_leaderboard_will=Pokud je povoleno, žebříček bude kompaktnější během aktivní hry.
+opacity=Neprůhlednost
+animation_sequence=Pořadí animace
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableModDisplay]
+show_extended_information=Zobrazit rozšířené informace
+whether_to_show_extended_information=Zda zobrazovat rozšířené informace pro každý mód.
+display_direction=Směr zobrazení
+expansion_mode=Režim rozbalování
+how_the_mod_display_expands=Jak se zobrazení módů rozbalí při interakci s ním.
+expand_on_hover=Rozbalit při najetí kurzorem
+always_contracted=Vždy smrštěné
+always_expanded=Vždy rozbalené
+
+[osu.Game.Resources.Localisation.SkinEditor]
+skin_editor=Editor skinu
+components=Komponenty
+scene_library=Knihovna scén
+song_select=Výběr skladby
+gameplay=Hra
+settings=Nastavení ({0})
+currently_editing=Právě upravuješ
+revert_to_default_description=Všechny prvky rozložení vrstev na aktuální obrazovce budou obnoveny na výchozí.
+closest=Nejbližší
+anchor=Kotva
+origin=Počátek
+reset_position=Obnovit pozici
+reset_rotation=Obnovit rotaci
+reset_scale=Obnovit velikost
+bring_to_front=Přenést do popředí
+send_to_back=Přenést do pozadí
+current_working_layer=Aktuální pracovní vrstva
+navigate_to_skinnable_screen=Prosím přejdi na skinovatelnou obrazovku pomocí knihovny scén
+return_to_game=Vrátit se do hry
+skin_mounted_externally=Skin je otevřen externě
+
+[osu.Game.Resources.Localisation.SkinSettings]
+skin_section_header=Skin
+current_skin=Aktuální skin
+skin_name=Jméno skinu
+skin_layout_editor=Editor rozložení skinu
+gameplay_cursor_size=Velikost herního kurzoru
+auto_cursor_size=Upravit velikost herního kurzoru podle aktuální beatmapy
+gameplay_cursor_during_touch=Zobrazit kurzor během hraní na dotykových obrazovkách
+beatmap_skins=Skiny beatmap
+beatmap_colours=Barvy beatmapy
+beatmap_hitsounds=Zvuky úderů beatmapy
+
+[osu.Game.Resources.Localisation.SoloSpectatorScreen]
+spectator_mode=Režim diváka
+start_watching=Začít sledovat
+
+[osu.Game.Resources.Localisation.SongSelect]
+mods=Módy
+random=Náhodná
+rewind=Zpátky
+options=Možnosti
+locally_modified=Lokální
+locally_modified_tooltip=Byla lokálně upravena
+status_unknown=Neznámý
+total_plays=Celkem zahrání
+personal_plays=Tvoje zahrání
+circle_size=Velikost koleček
+key_count=Počet kláves
+approach_rate=Rychlost zjevování
+accuracy=Přesnost
+hit_result_window=Okno {0} zásahu
+hp_drain=Vysávání životů
+hp_drain_description=Ovlivňuje drsnost vysávání životů a penalizací životů za minutí.
+scroll_speed=Rychlost posouvání
+submitted=Odeslána
+ranked=Hodnocena
+details=Podrobnosti
+ranking=Žebříček
+use_these_mods=Použít tyto módy
+watch_replay=Zhlédnout záznam
+for_all_difficulties=Pro všechny obtížnosti
+for_selected_difficulty=Pro vybranou obtížnost
+update_beatmap_tooltip=Aktualizovat beatmapu o změny online
+mark_as_played=Označit jako odehranou
+remove_from_played=Odebrat z odehraných
+clear_all_local_scores=Vymazat všechna lokální skóre...
+restore_all_hidden=Obnovit všechny skryté
+stars={0} hvězd
+sort=Řazení
+group=Uskupení
+none=Žádné
+title=Název
+artist=Umělec
+author=Autor
+bpm=BPM
+date_submitted=Datum odeslání
+date_ranked=Datum hodnocení
+date_added=Datum přidání
+last_played=Naposledy hráno
+difficulty=Obtížnost
+length=Délka
+favourites=Oblíbené
+my_maps=Moje mapy
+collections=Kolekce
+rank_achieved=Získaná známka
+ranked_status=Stav hodnocení
+source=Zdroj
+no_matching_beatmaps=Žádné odpovídající beatmapy
+no_matching_beatmaps_description=Žádné beatmapy neodpovídají tvým filtrům!
+mostly_bpm=převážně {0}
+matches_count={0:#,0} výsledek|{0:#,0} výsledky|{0:#,0} výsledků
+
+[osu.Game.Resources.Localisation.StorageErrorDialog]
+storage_error=Chyba g0v0! úložiště
+location_is_not_accessible=Uvedené umístění dat g0v0! ("{0}") není dostupné. Pokud je na externím úložišti, prosím odpoj a připoj toto zařízení a zkus to znovu.
+location_is_empty=Uvedené umístění dat g0v0! ("{0}") je prázdné. Pokud jsi soubory přesunul, zavři prosím g0v0! a přesuň je zpět.
+try_again=Zkusit znovu
+use_default_location=Používat výchozí umístění do restartu
+reset_to_default_location=Resetovat na výchozí umístění
+start_fresh=Začít s čistým štítem na uvedeném umístění
+
+[osu.Game.Resources.Localisation.TabletSettings]
+tablet=Tablet
+no_tablet_detected=Nebyl detekován žádný tablet!
+no_tablet_detected_description=Pokud tvůj tablet není detekován, přečti si prosím [toto FAQ]({0}) zahrnující kroky pro řešení problémů.
+reset_to_full_area=Obnovit na celou oblast
+conform_to_current_game_aspect_ratio=Přizpůsobit aktuálnímu poměru stran hry
+x_offset=Odsazení X
+y_offset=Odsazení Y
+rotation=Otočení
+aspect_ratio=Poměr stran
+lock_aspect_ratio=Uzamknout poměr stran
+tip_pressure_for_click=Tlak hrotu pera pro kliknutí
+
+[osu.Game.Resources.Localisation.Taiko.Action]
+left_rim=Levý (ráfek)
+left_centre=Levý (střed)
+right_centre=Pravý (střed)
+right_rim=Pravý (ráfek)
+
+[osu.Game.Resources.Localisation.Taiko.TaikoEditor]
+hit_tool=Úder
+drum_roll_tool=Virbl
+swell_tool=Šejkr
+
+[osu.Game.Resources.Localisation.Taiko.TaikoRuleset]
+accuracy_description=Ovlivňuje požadavky na načasování pro údery a požadavky na rychlost klikání pro šejkry.
+hits_per_second_required_to_clear_swells=Úderů za sekundu potřeba pro splnění šejkrů
+scroll_speed_description=Násobitel aplikovaný na základní rychlost posouvání herní plochy.
+
+[osu.Game.Resources.Localisation.Toast]
+no_key_bound=nepřiřazena žádná klávesa
+music_playback=Přehrávání hudby
+pause_track=Pozastavit skladbu
+play_track=Přehrát skladbu
+restart_track=Restartovat skladbu
+beatmap_saved=Beatmapa uložena
+skin_saved=Skin uložen
+copied_to_clipboard=Zkopírováno do schránky
+speed_changed=Rychlost změněna na {0:N2}x
+
+[osu.Game.Resources.Localisation.Toolbar]
+attempting_to_reconnect=Připojení přerušeno, pokusíme se znovu připojit...
+connecting=Připojování...
+verification_required=Vyžadováno ověření
+home_header_title=domů
+home_header_description=návrat do hlavního menu
+play_some_ruleset=zahraj si {0}
+time_running=běží
+
+[osu.Game.Resources.Localisation.TouchSettings]
+touch=Dotyk
+disable_taps_during_gameplay=Zakázat dotyk během hry
+
+[osu.Game.Resources.Localisation.UserInterface]
+user_interface_section_header=Uživatelské rozhraní
+cursor_rotation=Otáčet kurzor při přetahování
+menu_cursor_size=Velikost kurzoru menu
+show_menu_tips=Tipy v menu
+parallax=Parallax
+hold_to_confirm_activation_time=Aktivační doba držení pro potvrzení
+main_menu_header=Hlavní menu
+interface_voices=Hlasy rozhraní
+osu_music_theme=g0v0! hudební motiv
+intro_sequence=Úvodní sekvence
+intro_random=Náhodná
+background_source=Zdroj pozadí
+seasonal_backgrounds=Sezónní pozadí
+song_select_header=Výběr skladby
+right_mouse_scroll=Tažení pravým tlačítkem myši pro absolutní posun
+show_converts=Zobrazit překonvertované
+show_converted_beatmaps=Zobrazovat překonvertované beatmapy
+stars_minimum=Zobrazit beatmapy od
+stars_maximum=až do
+random_selection_algorithm=Algoritmus náhodného výběru
+mod_select_hotkey_style=Styl vybrání modů pomocí zkratky
+mod_select_text_search_starts_active=Automaticky zaměřit vyhledávací textové pole ve výběru módů
+no_limit=bez omezení
+beatmap_with_storyboard=Beatmapa (se storyboardem / videem)
+always_seasonal_backgrounds=Vždy
+never_seasonal_backgrounds=Nikdy
+sometimes_seasonal_backgrounds=Občas
+mods_sequential_hotkeys=Postupné
+mods_classic_hotkeys=Klasické
+never_repeat_random=Bez opakování
+true_random=Skutečně náhodný
+selected_mods=Vybrané módy
+hold_for_menu=podrž pro menu
+press_for_menu=stiskni pro menu
+device=Zařízení
+show_hidden=Zobrazit skryté
+currently_online=Momentálně online
+user_search=Hledání uživatelů
+
+[osu.Game.Resources.Localisation.Web.Accounts]
+notifications.title=Oznámení
+privacy.friends_only=blokovat soukromé zprávy od lidí, kteří nejsou v tvém seznamu přátel
+privacy.friends_only_info=toto blokování se také vztahuje na lazer multiplayer pozvánky a požadavky na duel v hodnocené hře
+
+[osu.Game.Resources.Localisation.Web.Artist]
+tracklist.length=délka
+
+[osu.Game.Resources.Localisation.Web.Authorization]
+require_login=Pro pokračování se prosím přihlaste.
+comment.store.disabled=Komentáře jsou vypnuty
+
+[osu.Game.Resources.Localisation.Web.Bbcode]
+bold=Tučně
+help=Nápověda
+image=Obrázek
+italic=Kurzíva
+link=Odkaz
+list=Seznam
+
+[osu.Game.Resources.Localisation.Web.BeatmapDiscussions]
+index.form.beatmapset_status._=Stav Beatmapy
+
+[osu.Game.Resources.Localisation.Web.Beatmappacks]
+show.created_by=od {0}
+
+[osu.Game.Resources.Localisation.Web.Beatmaps]
+hype.required_text=Bodů podpory: {0}/{1}
+nominations.required_text=Nominace: {0}/{1}
+listing.search.prompt=zadej klíčová slova...
+listing.search.not-found-quote=... ups, nic nebylo nalezeno.
+listing.search.filters.extra=Extra
+listing.search.filters.general=Obecné
+listing.search.filters.genre=Žánr
+listing.search.filters.language=Jazyk
+listing.search.filters.mode=Mód
+listing.search.filters.nsfw=Explicitní obsah
+listing.search.filters.played=Již odehrané
+listing.search.filters.rank=Získané hodnocení
+listing.search.filters.status=Kategorie
+listing.search.sorting.title=Název
+listing.search.sorting.artist=Umělec
+listing.search.sorting.difficulty=Obtížnost
+listing.search.sorting.favourites=Oblíbené
+listing.search.sorting.updated=Aktualizováno
+listing.search.sorting.ranked=Hodnoceno
+listing.search.sorting.rating=Hodnocení
+listing.search.sorting.plays=Zahrání
+listing.search.sorting.relevance=Relevance
+listing.search.sorting.nominations=Nominací
+general.converts=Zahrnout překonvertované beatmapy
+general.featured_artists=Oficiální umělci
+general.follows=Odebíraní autoři map
+general.recommended=Doporučená obtížnost
+general.spotlights=Zvýrazněné beatmapy
+mode.any=Jakýkoliv
+status.any=Jakákoliv
+status.favourites=Tvoje oblíbené
+status.graveyard=Hřbitov
+status.leaderboard=Má žebříček
+status.loved=Oblíbené komunitou
+status.mine=Moje mapy
+status.pending=Čekající
+status.wip=Rozdělané
+status.qualified=Kvalifikované
+status.ranked=Hodnocené
+genre.any=Jakýkoliv
+genre.unspecified=Nespecifikováno
+genre.video-game=Videohry
+genre.anime=Anime
+genre.rock=Rock
+genre.pop=Pop
+genre.other=Jiné
+genre.novelty=Novinka
+genre.hip-hop=Hip Hop
+genre.electronic=Elektronická
+genre.metal=Metal
+genre.classical=Klasická Hudba
+genre.folk=Folk
+genre.jazz=Jazz
+language.any=Jakýkoliv
+language.english=Angličtina
+language.chinese=Čínština
+language.french=Francouzština
+language.german=Němčina
+language.italian=Italština
+language.japanese=Japonština
+language.korean=Korejština
+language.spanish=Španělština\u0020
+language.swedish=Švédština
+language.russian=Ruština
+language.polish=Polština
+language.instrumental=Instrumentální
+language.other=Jiné
+language.unspecified=Nespecifikováno
+nsfw.exclude=Skrýt
+nsfw.include=Zobrazit
+played.any=Jakékoliv
+played.played=Odehrané
+played.unplayed=Neodehrané
+extra.video=S videem
+extra.storyboard=Se storyboardem
+rank.xh=Stříbrné SS
+rank.sh=Stříbrné S
+panel.playcount=Počet zahrání: {0}
+panel.favourites=V oblíbených: {0}
+variant.mania.4k=4K
+variant.mania.7k=7K
+
+[osu.Game.Resources.Localisation.Web.Beatmapsets]
+availability.disabled=Tato beatmapa není momentálně dostupná ke stažení.
+availability.parts-removed=Část této beatmapy byla smazána na žádost tvůrce nebo vlastníka třetí strany.
+availability.more-info=Pro více informací klikněte zde.
+download.limit_exceeded=Zpomal, více hraj.
+featured_artist_badge.label=Oficiální umělec
+panel.download.all=stáhnout
+panel.download.video=stáhnout s videem
+panel.download.no_video=stáhnout bez videa
+nsfw_badge.label=Explicitní
+show.details.by_artist=od {0}
+show.details.favourite=přidat do mých oblíbených
+show.details.favourite_login=pro přidání beatmapy do oblíbených se přihlas
+show.details.mapped_by=beatmapu vytvořil {0}
+show.details.unfavourite=odebrat z mých oblíbených
+show.details.download._=Stáhnout
+show.details.download.no-video=bez Videa
+show.details.download.video=s Videem
+show.info.description=Popis
+show.info.genre=Žánr
+show.info.language=Jazyk
+show.info.mapper_tags=Označení od autora
+show.info.nominators=Nominátoři
+show.info.points-of-failure=Body neúspěchů
+show.info.source=Zdroj
+show.info.storyboard=Tato beatmapa obsahuje storyboard
+show.info.success-rate=Úspěšnost
+show.info.user_tags=Označení od uživatelů
+show.info.video=Tato beatmapa obsahuje video
+show.scoreboard.country=Státní žebříčky
+show.scoreboard.friend=Žebříček přátel
+show.scoreboard.global=Celosvětové žebříčky
+show.scoreboard.team=Žebříček týmu
+show.scoreboard.headers.accuracy=Přesnost
+show.scoreboard.headers.combo=Maximální kombo
+show.scoreboard.headers.mods=Módy
+show.scoreboard.headers.player=Hráč
+show.scoreboard.headers.rank=Umístění
+show.scoreboard.headers.score=Skóre
+show.scoreboard.headers.score_total=Celkové skóre
+show.scoreboard.headers.time=Čas
+show.scoreboard.no_scores.country=Nikdo ve vaší zemi na této mapě zatím žádné skóre nenahrál!
+show.scoreboard.no_scores.friend=Nikdo z vašich přátel na této mapě zatím žádné skóre nenahrál!
+show.scoreboard.no_scores.global=Zatím žádné skóre. Možná by ses o to měl pokusit!
+show.scoreboard.no_scores.team=Nikdo z tvého týmu na této mapě zatím žádné skóre nenahrál!
+show.stats.cs=Velikost koleček
+show.stats.cs-mania=Počet kláves
+show.stats.drain=Vysávání životů
+show.stats.accuracy=Přesnost
+show.stats.ar=Rychlost zjevování
+show.stats.stars=Počet hvězd
+show.stats.total_length=Délka (Délka vysávání životů: {0})
+show.stats.bpm=BPM
+show.stats.count_circles=Počet koleček
+show.stats.count_sliders=Počet sliderů
+show.stats.offset=Online offset: {0}
+show.stats.user-rating=Uživatelské hodnocení
+show.stats.rating-spread=Graf hodnocení
+show.stats.nominations=Nominace
+show.stats.playcount=Počet zahrání
+show.stats.favourites=V oblíbených
+show.stats.no_favourites=Nikdo ještě nepřidal do oblíbených
+show.status.ranked=Hodnocená
+show.status.approved=Schválená
+show.status.loved=Oblíbená komunitou
+show.status.qualified=Kvalifikovaná
+show.status.wip=Rozdělaná
+show.status.pending=Čekající
+show.status.graveyard=Hřbitov
+spotlight_badge.label=Zvýrazněná
+
+[osu.Game.Resources.Localisation.Web.Chat]
+talking_in=píšete do {0}
+talking_with=píšete si s {0}
+title_compact=chat
+channels.list.title.announce=Oznámení
+channels.list.title.pm=Přímé zprávy
+channels.list.title.public=Kanály
+channels.list.title.team=Tým
+input.placeholder=napiš zprávu...
+
+[osu.Game.Resources.Localisation.Web.Comments]
+deleted=odstraněno
+deleted_count={0} smazaný komentář|{0} smazané komentáře|{0} smazaných komentářů
+pinned=připnuto
+empty=Zatím zde nejsou žádné komentáře.
+load_replies=načíst odpovědi
+replies_count={0} odpověď|{0} odpovědi|{0} odpovědí
+title=Komentáře
+guest_button.new=Přihlaste se pro možnost komentovat
+guest_button.reply=Přihlaste se pro možnost odpovídat
+placeholder.new=Sem napiš nový komentář
+placeholder.reply=Sem napiš svou odpověď
+
+[osu.Game.Resources.Localisation.Web.Common]
+saved=Uloženo
+array_and.words_connector=,\u0020
+array_and.two_words_connector=\u0020a\u0020
+array_and.last_word_connector=, a\u0020
+buttons.back_to_previous=Zpátky na předchozí pozici
+buttons.back_to_top=Zpátky nahoru
+buttons.cancel=Zrušit
+buttons.clear=Vymazat
+buttons.delete=Smazat
+buttons.edit=Upravit
+buttons.post=Přidat příspěvek
+buttons.reply=Odpovědět
+buttons.see_more=zobrazit více
+buttons.show_deleted=Zobrazit smazané
+buttons.show_more=zobrazit více
+count.hours={0} hodina|{0} hodiny|{0} hodin
+count.minutes={0} minuta|{0} minuty|{0} minut
+device.keyboard=Klávesnicí
+device.mouse=Myší
+device.tablet=Tabletem
+device.touch=Dotykem
+input.search=hledat...
+pagination.previous=předchozí
+pagination.next=další
+time.days_ago=před {0} dnem|před {0} dny|před {0} dny
+time.now=nyní
+
+[osu.Game.Resources.Localisation.Web.Errors]
+unknown=Vyskytla se neznámá chyba.
+
+[osu.Game.Resources.Localisation.Web.Events]
+empty=Tento uživatel neudělal v nejbližší minulosti nic pozoruhodného!
+
+[osu.Game.Resources.Localisation.Web.Follows]
+mapping.followers=odběratelé mapování
+
+[osu.Game.Resources.Localisation.Web.Forum]
+subforums=Subfóra
+
+[osu.Game.Resources.Localisation.Web.Friends]
+title_compact=přátelé
+buttons.add=přidat přítele
+buttons.disabled=přátelé
+buttons.remove=odebrat z přátel
+
+[osu.Game.Resources.Localisation.Web.GroupHistory]
+view=Zobrazit historii skupin
+
+[osu.Game.Resources.Localisation.Web.Home]
+search.placeholder=zadej hledaný výraz
+user.beatmaps.new=Nově hodnocené beatmapy
+user.beatmaps.popular=Populární beatmapy
+
+[osu.Game.Resources.Localisation.Web.Layout]
+header.beatmapsets.show=info
+header.changelog.index=výpis
+header.help.index=index
+header.users.modding=módování
+header.users.show=informace
+popup_login.login.forgot=Zapomněl jsem své údaje
+
+[osu.Game.Resources.Localisation.Web.LegacyApiKey]
+new=Nový Legacy API Klíč
+
+[osu.Game.Resources.Localisation.Web.LegacyIrcKey]
+new=Nové Legacy IRC Heslo
+
+[osu.Game.Resources.Localisation.Web.Matches]
+match.score.stats.combo=Kombo
+match.team_types.head_to_head=Head-to-head
+match.team_types.team_versus=Team VS
+
+[osu.Game.Resources.Localisation.Web.ModelValidation]
+invalid=Zadaná neplatná {0}.
+user.attributes.user_email=E-mailová adresa
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Fulfillments]
+supporter_tag.insufficient_paid=Váš dar je nižší, než je částka vyžadována pro darování statusu g0v0!podporovatele ({0} > {1})
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Store.Product]
+insufficient_stock=Není zde dostatečné množství tohoto zboží!
+must_separate=Tato položka musí být zakoupena zvlášť od ostatních položek
+not_available=Tato položka není k dispozici.
+too_many=Můžete si objednat pouze {0} kusů na jednu objednávku.
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Token]
+invalid_scope.all_scope_no_client_credentials=* není povoleno s klientskými údaji
+invalid_scope.all_scope_no_mix=* není platný s jinými rozsahy
+invalid_scope.client_missing_owner=Klientovi chybí vlastník.
+invalid_scope.client_unauthorized=Klient není autorizován.
+invalid_scope.delegate_bot_only=Delegace s klientskými údaji je k dispozici pouze pro boty.
+invalid_scope.client_credentials_only=Tento rozsah je platný pouze pro client_credentials tokeny.
+invalid_scope.delegate_invalid_combination=Pro tuto kombinaci rozsahů není delegace podporována.
+invalid_scope.delegate_required=rozsah delegáta je vyžadován.
+invalid_scope.empty=Tokeny bez rozsahu nejsou platné.
+invalid_scope.bot_only=Tento rozsah je dostupný pouze pro boty nebo pro tvoje vlastní klienty.
+
+[osu.Game.Resources.Localisation.Web.News]
+index.title.info=hlavní stránka
+
+[osu.Game.Resources.Localisation.Web.Notifications]
+delete=Odstranit {0}
+loading=Načítání nepřečtených oznámení...
+item.channel.channel._=Nová zpráva
+
+[osu.Game.Resources.Localisation.Web.Oauth]
+cancel=Zrušit
+
+[osu.Game.Resources.Localisation.Web.PageTitle]
+main.beatmapsets_controller.index=seznam beatmap
+main.beatmapsets_controller.show=info o beatmapě
+main.changelog_controller._=seznam změn
+main.home_controller.index=nástěnka
+main.news_controller._=novinky
+main.ranking_controller._=žebříček
+main.users_controller._=informace o hráči
+main.wiki_controller._=wiki
+
+[osu.Game.Resources.Localisation.Web.Paypal.Errors]
+instrument_declined=Zvolená platební metoda byla zamítnuta platební bránou PayPal.
+invalid_resource_id=Nebyly nalezeny žádné informace o platbě.
+invalid_token=Při dokončování vaší platby došlo k chybě.
+old_format=Odkaz k platbě vypršel, zkuste to prosím znovu.
+resource_not_found=Nebyly nalezeny žádné platební údaje.
+unknown=Platba byla zamítnuta, ale nejsme si jisti proč.
+
+[osu.Game.Resources.Localisation.Web.Rankings]
+filter.title=Zobrazit
+kudosu.total=Získáno
+kudosu.available=Dostupné
+kudosu.used=Použito
+matchmaking.plays=Zahrání
+matchmaking.rating=Hodnocení
+matchmaking.wins=Výher
+type.country=stát
+type.kudosu=kudosu
+type.playlists=playlisty
+spotlight.end_date=Datum ukončení
+spotlight.map_count=Počet map
+spotlight.participants=Účastníci
+spotlight.start_date=Datum začátku
+stat.accuracy=Přesnost
+stat.active_users=Aktivní uživatelé
+stat.play_count=Počet zahrání
+stat.performance=Výkon
+stat.total_score=Celkové skóre
+stat.ranked_score=Hodnocené skóre
+stat.average_score=Prům. skóre
+stat.average_performance=Prům. výkon
+
+[osu.Game.Resources.Localisation.Web.Report]
+comment.button=Nahlásit
+comment.title=Chcete nahlásit komentář od {0}?
+user.button=Nahlásit
+user.title=Nahlásit {0}?
+
+[osu.Game.Resources.Localisation.Web.Scores]
+show.player.by=Zahrál
+status.non_best=Pouze osobní nejlepší skóre ocenění
+status.no_pp=pp není za toto skóre uděleno
+status.processing=Toto skóre se stále počítá a bude brzy zobrazeno
+
+[osu.Game.Resources.Localisation.Web.Sort]
+_=Seřadit podle
+all=Vše
+friends=Přátelé
+last_visit=Nedávno aktivní
+new=Nedávné
+old=Nejstarší
+rank=Umístění
+top=Nejlepší
+username=Uživatelské jméno
+
+[osu.Game.Resources.Localisation.Web.UserVerification]
+box.info.check_spam=Pokud email nevidíš, zkus se podívat do složky se spamem.
+box.info.recover_link=procesu pro obnovení emailu zde
+box.info.reissue_link=vyžádat další kód
+box.info.logout_link=se odhlásit
+box_totp.heading=Zadej prosím kód z tvojí ověřovací aplikace.
+
+[osu.Game.Resources.Localisation.Web.Users]
+blocks.button.block=Blokovat
+blocks.button.unblock=Odblokovat
+card.send_message=Odeslat zprávu
+login.button=Přihlásit se
+login.password=Heslo
+login.username=Uživatelské jméno
+report.button_text=Nahlásit
+report.comments=Poznámky
+report.placeholder=Uveďte prosím jakékoliv informace, které si myslíte, že by mohly být užitečné.
+report.reason=Důvod
+report.thanks=Děkujeme za vaše nahlášení!
+report.actions.send=Odeslat nahlášení
+report.options.cheating=Podvádění
+report.options.inappropriate_chat=Nevhodné chování v chatu
+report.options.insults=Uráží mě / ostatní
+report.options.multiple_accounts=Používání více účtů
+report.options.nonsense=Nesmysl
+report.options.other=Jiný (napiš níže)
+report.options.spam=Spamování
+report.options.unwanted_content=Nevhodný obsah
+show.first_members=Zde od počátku
+show.lastvisit_online=Momentálně online
+show.previous_usernames=dříve znám jako
+show.cover.to_0=Skrýt záhlaví
+show.cover.to_1=Zobrazit záhlaví
+show.daily_challenge.daily_streak_best=Nejvíce dnů v řadě
+show.daily_challenge.daily_streak_current=Aktuálně dnů v řadě
+show.daily_challenge.playcount=Celková účast
+show.daily_challenge.title=Denní\\nvýzva
+show.daily_challenge.top_10p_placements=Umístění v Top 10%
+show.daily_challenge.top_50p_placements=Umístění v Top 50%
+show.daily_challenge.weekly_streak_best=Nejvíce týdnů v řadě
+show.daily_challenge.weekly_streak_current=Aktuálně týdnů v řadě
+show.edit.default_playmode.is_default_tooltip=výchozí herní mód
+show.extra.unranked=Žádné poslední údaje o hraní
+show.extra.beatmaps.title=Beatmapy
+show.extra.beatmaps.favourite.title=Oblíbené beatmapy
+show.extra.beatmaps.graveyard.title=Pohřbené beatmapy
+show.extra.beatmaps.guest.title=Beatmapy s účastí jako host
+show.extra.beatmaps.loved.title=Beatmapy oblíbené komunitou
+show.extra.beatmaps.nominated.title=Nominované hodnocené beatmapy
+show.extra.beatmaps.pending.title=Čekající beatmapy
+show.extra.beatmaps.ranked.title=Hodnocené beatmapy
+show.extra.historical.title=Historické
+show.extra.historical.monthly_playcounts.title=Herní historie
+show.extra.historical.monthly_playcounts.count_label=Her
+show.extra.historical.most_played.count=počet zahrání
+show.extra.historical.most_played.title=Nejhranější beatmapy
+show.extra.historical.recent_plays.title=Nedávno zahráno (24h)
+show.extra.historical.replays_watched_counts.title=Historie zhlédnutí záznamů
+show.extra.historical.replays_watched_counts.count_label=Záznamů přehráno
+show.extra.kudosu.title=Kudosu!
+show.extra.kudosu.total=Celkově získané Kudosu
+show.extra.kudosu.entry.empty=Tento uživatel zatím neobdržel žádné kudosu!
+show.extra.me.title=já!
+show.extra.medals.title=Medaile
+show.extra.recent_activity.title=Nedávné
+show.extra.top_ranks.not_ranked=Pouze hodnocené mapy udělují pp
+show.extra.top_ranks.pp_weight=váženo na {0}
+show.extra.top_ranks.title=Skóre
+show.extra.top_ranks.best.title=Nejlepší výkon
+show.extra.top_ranks.first.title=Skóre na prvním místě
+show.extra.top_ranks.pinned.title=Připnuté skóre
+show.matchmaking.title=Hodnocená hra
+show.rank.country_simple=Místní pozice
+show.rank.global_simple=Světová pozice
+show.rank.highest=Nejvyšší umístění {0} dne {1}
+show.score_processing.title={0} nového algoritmu pro počet hvězd / PP.
+show.score_processing.title_link=Dochází k nasazování
+show.score_processing.message=Nedávná skóre nemusí být okamžitě zohledněna na uživatelských profilech.
+show.season_stats.division_top_percentage=Top {0}
+show.season_stats.label=Zvýrazněné
+show.season_stats.total_score=Celkové skóre
+show.solo.title=Sólo hra
+show.stats.hit_accuracy=Přesnost zásahů
+show.stats.hits_per_play=Zásahů za hru
+show.stats.level=Úroveň {0}
+show.stats.level_progress=postup do dalšího levelu
+show.stats.maximum_combo=Maximální kombo
+show.stats.medals=Medaile
+show.stats.play_count=Počet zahrání
+show.stats.play_time=Celkový čas hraní
+show.stats.ranked_score=Hodnocené skóre
+show.stats.replays_watched_by_others=Záznamy zhlédnuty ostatními
+show.stats.total_hits=Celkově zásahů
+show.stats.total_score=Celkové skóre
+status.all=Všichni
+status.online=Online
+status.offline=Offline
+view_mode.brick=Zobrazit jako cihly
+view_mode.card=Zobrazit jako karty
+view_mode.list=Zobrazit jako seznam
+
+[osu.Game.Resources.Localisation.Web.Wiki]
+show.fallback_translation=Vyžadovaná stránka ještě nebyla přeložena do vybraného jazyka ({0}). Zobrazuji Anglickou verzi.
+show.incomplete_or_outdated=Tato stránka je nedodělaná nebo zastaralá. Pokud chcete, můžete pomoci s aktualizací článku!
+show.needs_cleanup_or_rewrite=Tato stránka nesplňuje standardy g0v0! wiki a potřebuje být vylepšena nebo přepsána. Pokud chcete, můžete pomoci s aktualizací článku!
+show.stub=Tento článek je neúplný a čeká na někoho, kdo ho rozšíří.
+show.toc=Obsah
+show.edit.link=Zobrazit na GitHubu
+show.translation.outdated=Tato stránka obsahuje zastaralý překlad původního obsahu. Prosím, koukněte na {0} pro co nejvíc přesné informace (a zvažujte aktualizaci překladu, pokud je to možné pomoci)!
+show.translation.default=Anglická verze
+
+[osu.Game.Resources.Localisation.WindowsAssociationManager]
+osu_beatmap=g0v0! Beatmapa
+osu_replay=g0v0! Záznam
+osu_skin=g0v0! Skin
+osu_protocol=g0v0!
+osu_multiplayer=g0v0! Multiplayer

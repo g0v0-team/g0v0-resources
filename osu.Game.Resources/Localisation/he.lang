@@ -1,0 +1,985 @@
+# he. Keys must exist in en.lang; the English text lives in the code.
+
+[osu.Game.Resources.Localisation.AccountCreation]
+new_player_registration=רישום משתמש חדש
+lets_get_you_started=בואו נעזור לכם להתחיל
+lets_create_an_account=קדימה, ניצור חשבון!
+multi_account_warning_help=הצילו, אין לי גישה לחשבון שלי!
+multi_account_warning_accept=הבנתי. החשבון הזה אינו בשבילי.
+username_description=זו תהיה הנוכחות הפומבית שלכם. אין להשתמש בשפה לא נאותה, ואין להתחזות לאחר. הימנעו מחשיפת פרטים אישיים גם כן!
+email_description_1=ישמש להתראות, אימות משתמש ולמקרה ששכחת את הסיסמה שלך. שום דואר זבל, אף פעם.
+email_description_2=\u0020כדאי לוודא שהוא רשום נכון!
+
+[osu.Game.Resources.Localisation.AudioSettings]
+audio_section_header=שמע
+audio_devices_header=התקנים
+volume_header=עוצמת שמע
+output_device=התקן פלט
+positional_hitsound_audio_level=הפרדת סטריאו עבור צלילי פגיעה
+master_volume=ראשי
+master_volume_inactive=ראשי (חלון לא פעיל)
+effect_volume=אפקט
+music_volume=מוזיקה
+offset_header=תיקון היסט
+audio_offset=היסט שמע
+suggested_offset_note=שחקו כמה מפות על מנת לקבל היסט מומלץ!
+suggested_offset_correct=בהתחשבות על {0} המשחק(ים) האחרונים, ההתהיה שלך מוגדרת נכון!
+suggested_offset_value_received=על בסיס {0} המשחקים האחרונים, ההיסט המומלץ הוא {1} מילי־שניות.
+apply_suggested_offset=החל היסט מומלץ
+offset_wizard=אשף היסט שמע
+
+[osu.Game.Resources.Localisation.BeatmapOffsetControl]
+beatmap_offset=היסט שמע (מפה נוכחית)
+previous_play=נסיון קודם:
+previous_play_too_short_to_use_for_calibration=הניסיון הקודם קצר מידי עבור כיול
+calibrate_using_last_play=כייל לפי ניסיון אחרון
+hit_objects_appear_later=(עצמי פגיעה מופיעים מאוחר יותר)
+hit_objects_appear_earlier=(עצמי פגיעה מופיעים מוקדם יותר)
+
+[osu.Game.Resources.Localisation.BeatmapOverlayStrings]
+understood=הבנתי
+
+[osu.Game.Resources.Localisation.BindingSettings]
+shortcut_and_gameplay_bindings=מקשי קיצור דרך ומקשי משחק
+configure=קביעת תצורה
+change_bindings_button=שינוי מקשי קיצור דרך כלליים ומקשי משחק
+
+[osu.Game.Resources.Localisation.ButtonSystem]
+solo=יחיד
+multi=מרובה משתתפים
+playlists=רשימות השמעה
+play=נגן
+edit=ערוך
+browse=עיין
+settings=הגדרות
+back=חזרה
+exit=יציאה
+daily_challenge=אתגר יומי
+
+[osu.Game.Resources.Localisation.Chat]
+header_title=צ׳ט
+header_description=הצטרפות לדיון בזמן אמת
+mention_user=אזכור
+in_game_input_placeholder=לחצו Enter בשביל לשוחח...
+
+[osu.Game.Resources.Localisation.Common]
+back=הקודם
+next=הבא
+finish=סיום
+enabled=מופעל
+disabled=כבוי
+default=ברירת מחדל
+export=ייצוא
+width=רוחב
+height=גובה
+downloading=מוריד...
+importing=מייבא...
+deselect_all=בטל בחירה של הכל
+select_all=בחר את הכל
+beatmaps=מפות
+scores=תוצאות
+skins=סקינים
+collections=אוספים
+mod_presets=סדרות מודים שמורות
+name=שם
+description=תיאור
+menu_bar_file=קובץ
+menu_bar_edit=עריכה
+menu_bar_view=הצג
+undo=ביטול
+redo=בצע מחדש
+cut=גזור
+copy=העתק
+paste=הדבק
+clone=שכפל
+exit=יציאה
+caps_lock_is_active=מקש הCaps Lock פעיל
+revert_to_default=חזור לערכי ברירת המחדל
+general=כללי
+
+[osu.Game.Resources.Localisation.ContextMenu]
+view_profile=צפייה בפרופיל
+view_beatmap=צפייה במפה\n
+invite_player=הזמנה לחדר
+spectate_player=צפייה
+
+[osu.Game.Resources.Localisation.DailyChallenge]
+todays_daily_challenge_has_concluded=האתגר היומי של היום הסתיים - תודה ששיחקתם!\n\nהאתגר של מחר כרגע בהכנה ויופיע בקרוב.
+todays_daily_challenge_is_now=האתגר היומי של היום החל כעת! לחצו כאן בשביל לשחק.
+
+[osu.Game.Resources.Localisation.DailyChallengeStatsDisplay]
+unit_day={0} יום
+unit_week={0} שבועות
+
+[osu.Game.Resources.Localisation.DebugSettings]
+import_files=ייבוא קבצים
+run_latency_certifier=הרץ מסמיך עיקוב זמן
+
+[osu.Game.Resources.Localisation.DeleteConfirmationContent]
+beatmaps=אתם בטוחים שאתם רוצים למחוק את כל המפות?
+beatmap_videos=אתם בטוחים שאתם רוצים למחוק את כל סרטוני המפות? לא ניתן לחזור מפעולה זו!
+offsets=אתם בטוחים שאתם רוצים לאפס את כל היסטי המפות המקומיות? לא ניתן לחזור מפעולה זו!
+skins=אתם בטוחים שאתם רוצים למחוק את כל הסקינים? לא ניתן לחזור מפעולה זו!
+collections=אתם בטוחים שאתם רוצים למחוק את כל האוספים? לא ניתן לחזור מפעולה זו!
+scores=אתם בטוחים שאתם רוצים למחוק את כל התוצאות? לא ניתן לחזור מפעולה זו!
+mod_presets=אתה בטוח שאתה רוצה למחוק את כל סדרות המודים השמורות?
+
+[osu.Game.Resources.Localisation.Dialog]
+header_text=זהירות
+deletion_header_text=אתם בטוחים שאתם רוצים למחוק את הדבר הבא:
+confirm=כן. לך על זה.
+cancel=לא! בטל משימה
+
+[osu.Game.Resources.Localisation.Editor]
+beatmap_editor=עורך מפות
+waveform_opacity=שקיפות תצוגת גל הקול
+show_hit_markers=הצג סמני פגיעה
+auto_seek_on_placement=הזזת הסמן אוטומטית לאחר השמת עצמים
+timing=תזמון
+set_preview_point_to_current=שינוי נקודת התצוגה המקדימה לזמן הנוכחי
+export_for_editing=עבור עריכה (.olz)
+export_for_compatibility=עבור תאימות (.osz)
+create_new_difficulty=יצירת רמת קושי חדשה
+change_difficulty=שינוי רמת קושי
+delete_difficulty=מחיקת רמת קושי
+setup_screen=הגדרת תצורה
+compose_screen=יצירה
+design_screen=עיצוב
+timing_screen=תזמון
+verify_screen=אימות
+playback_speed=מהירות השמעה
+test_beatmap=ניסוי!
+rotation_unsnapped={0:0}°
+rotation_snapped={0:0}° (מוצמד)
+must_be_in_editor_to_handle_links=יש להיות במצב עריכה על מנת לטפל בקישורים של העורך
+failed_to_parse_edtior_link=כישלון בניתוח קישור העורך
+timeline=ציר זמן
+timeline_show_timing_changes=הצג שינויי תזמון
+timeline_show_ticks=הצג סימונים
+
+[osu.Game.Resources.Localisation.EditorDialogs]
+new_difficulty_dialog_header=האם תרצו ליצור רמת קושי ריקה?
+create_new=יאללה, בואו נתחיל מהתחלה!
+create_copy=לא, תיצור שכפול מדויק של רמת הקושי הזו
+keep_editing=שיניתי את דעתי, אני רוצה להמשיך לערוך את רמת הקושי הזו
+save_dialog_header=האם תרצו לשמור את השינויים שלכם?
+save=שמור את יצירת האומנות שלי!
+forget_all_changes=שכח את כל השינויים
+continue_editing=אופס, תחזור לעריכה
+editor_reload_dialog_header=יש לאתחל את העורך מחדש על מנת להחיל את השינוי הזה.
+
+[osu.Game.Resources.Localisation.EditorSetup]
+beatmap_setup=בניית מפה
+beatmap_setup_description=שינוי הגדרות כלליות של המפה שלך
+colours_header=צבעים
+hit_circle_slider_combos=קומבוים של עיגול פגיעה / גלשן
+design_header=עיצוב
+enable_countdown=הפעלת ספירה לאחור
+countdown_description=אם מופעל, ספירה לאחור של "מוכנים? 3, 2, 1, צאו לדרך!" תתווסף בתחילת המפה, בהנחה שיש מספיק זמן עבורה.
+countdown_speed=מהירות ספירה לאחור
+countdown_offset_description=אם הספירה לאחור נשמעת לא מתוזמנת, השתמשו בזה כדי לגרום לה להופיע פעימה אחת או יותר לפני.
+countdown_offset=הסטת תזמון ספירה לאחור
+widescreen_support=תמיכה במסכים רחבים
+widescreen_support_description=מאפשר לסטוריבורד להשתמש בכל חלל המסך, במקום להיות מוגבל לאיזור של 4:3.
+epilepsy_warning=אזהרת אפילפסיה
+epilepsy_warning_description=מומלץ אם הסטוריבורד או סרטון מכילים סצנות עם הבזקי צבע תכופים.
+letterbox_during_breaks=פסים שחורים במהלך הפסקות
+letterbox_during_breaks_description=מוסיף פסים אופקיים שחורים במהלך הפסקות בשביל מראה קולנועי.
+
+[osu.Game.Resources.Localisation.FirstRunSetupBeatmapScreen]
+header=השגת מפות
+description="מפות" זה מה שאנו קוראים לאוסף של שלבי משחק. g0v0! לא מגיע עם מפות טעונות מראש. הצעד הזה יעזור לכם להתחיל את אוסף המפות שלכם.
+bundled_description=בשביל לשים לכם רגל על הקרקע, הנה כמה מפות מומלצות.
+bundled_button=השג מפות מומלצות
+downloading_in_background=מפות יהיו מורדות ברקע. אתם יכולים להמשיך עם ההגדרה בזמן שזה קורה!
+obtain_more_beatmaps=אתם יכולים להשיג עוד מפות מתוך הכפתור "גלוש" בתפריט הראשי בכל זמן.
+currently_loaded_beatmaps=יש לכם כרגע {0} מפות טעונות!
+
+[osu.Game.Resources.Localisation.FirstRunSetupOverlay]
+get_started=צאו לדרך
+click_to_resume_first_run_setup_at_any_point=לחצו כאן בשביל להמשיך בהגדרת התצורה הראשונית בכל שלב
+first_run_setup_title=הגדרת תצורה ראשונית
+first_run_setup_description=הגדר את g0v0! בצורה שתתאים אליכם
+welcome_title=ברוכים הבאים
+welcome_description=ברוכים הבאים למדריך קביעת התצורה הראשונית!\n\ng0v0! הוא משחק בעל הרבה אפשרויות תצורה, וצלילה ישירה אל תוך ההגדרות עלולה לפעמים להיות מעט מתישה. המדריך הזה יעזור לכם לקבל את כל הבחירות החשובות קודם כל כדי שתוכלו להנות מחווית משחק ראשונה נהדרת!
+ui_scale_description=גודל ממשק המשתמש של g0v0! יכול להיות מוגדר לטעמכם.
+behaviour=התנהגות
+behaviour_description=מומשו ברירות מחדל חדשות עבור התנהגויות המשחק, עם הכוונה לשפר את חווית המשחק ולהפוך אותה לנגישה יותר לכולם.\n\nאנחנו ממליצים שתתנו ניסיון לברירות המחדל החדשות, אבל אם תרצו במקום שהדברים ירגישו יותר כמו גרסאות קלאסיות של g0v0!, תוכלו בקלות להחל מספר ברירות מחדל שפויות למטה.
+new_defaults=ברירות מחדל חדשות
+classic_defaults=ברירות מחדל קלאסיות
+
+[osu.Game.Resources.Localisation.GameplayMenuOverlay]
+continue=המשך
+retry=נסו שוב
+quit=צא
+failed_header=נכשלת
+paused_header=מושהה
+retry_count=מספר ניסיונות:
+song_progress=התקדמות השיר:
+
+[osu.Game.Resources.Localisation.GameplaySettings]
+gameplay_section_header=משחקיות
+beatmap_header=מפה
+audio=שמע
+h_u_d=HUD
+input=קלט
+background=רקע
+dim=שקיפות רקע
+blur=טשטוש רקע
+lighten_during_breaks=האר שדה משחק במהלך הפסקות
+hud_visibility_mode=מצב ראות של HUD overlay
+show_health_display_when_cant_fail=הראה צג חיים גם כאשר אתה לא יכול להיכשל
+fade_playfield_when_health_low=עמעם את שדה המשחק לאדום כשהחיים נמוכים
+always_play_first_combo_break=תמיד השמע את צליל השבירת קומבו
+score_display_mode=מצב תצוגה של תוצאה
+disable_win_key=כיבוי כפתור הWindows במהלך המשחק
+mods_header=מודים
+increase_first_object_visibility=הגברת הנראות של האובייקט הראשון כאשר מודים לליקויי ראייה מופעל
+
+[osu.Game.Resources.Localisation.GeneralSettings]
+language_header=שפה
+language_dropdown=שפה
+prefer_original=העדף נתוני מפה בשפה המקורית
+prefer_24_hour_time_display=העדף תצוגת זמן של 24 שעות
+update_header=עדכונים
+release_stream=זרם שחרורים
+check_update=חפש עדכונים
+open_osu_folder=פתח את תיקיית g0v0!
+export_logs=ייצא לוגים
+change_folder_location=שנה את מיקום התיקייה...
+run_setup_wizard=הרץ את אשף הגדרת התצורה
+running_latest_release=אתם מריצים את הגרסה העדכנית ביותר ({0})
+
+[osu.Game.Resources.Localisation.GlobalActionKeyBinding]
+toggle_chat=מתג שכבת הצ'ט
+toggle_social=מתג שכבת החברה
+reset_input_settings=איפוס הגדרות
+toggle_toolbar=מתג סרגל הכלים
+toggle_settings=מתג הגדרות
+toggle_beatmap_listing=מתג רשימת מפות
+increase_volume=הגבר את עוצמת הקול
+decrease_volume=הנמך את עוצמת הקול
+toggle_mute=מתג השתקה
+skip_cutscene=דילוג על סרטון המעבר
+quick_retry=ניסיון חדש מהיר (החזק)
+take_screenshot=צלם מסך
+toggle_gameplay_mouse_buttons=מתג כפתורי עכבר במהלך משחק
+back=הקודם
+increase_scroll_speed=הגבר מהירות גלילה
+decrease_scroll_speed=הנמך מהירות גלילה
+select=בחר
+quick_exit=יציאה מהירה (החזק)
+music_next=שיר הבא
+music_prev=שיר קודם
+music_play=נגן / הפסק
+toggle_now_playing=מתג שכבת משחק כעת
+select_previous=לבחירה הקודמת
+select_next=לבחירה הבאה
+home=ראשי
+toggle_notifications=מתג התראות
+toggle_profile=מתג פרופיל
+pause_gameplay=עצור משחק
+editor_setup_mode=מצב הגדרת תצורה
+editor_compose_mode=מצב יצירה
+editor_design_mode=מצב עיצוב
+editor_timing_mode=מצב תזמון
+editor_tap_for_bpm=לחץ עבור BPM
+editor_clone_selection=שכפל בחירה
+editor_cycle_grid_spacing=החלף סביב בין מרווחי רשת
+editor_cycle_grid_type=החלף סביב בין סוגי רשת
+editor_test_gameplay=בחן מהלך משחק
+hold_for_hud=החזק עבור תצוגה עילית
+random_skin=סקין אקראי
+toggle_pause_replay=עצור / המשך שידור חוזר
+toggle_in_game_interface=מתג ממשק בתוך המשחק
+toggle_in_game_leaderboard=מתג לוח תוצאות בתוך המשחק
+toggle_mod_selection=מתג בחירת מודים
+deselect_all_mods=בטל בחירת כל המודים
+select_next_random=רנדומלי
+select_previous_random=החזר לאחור
+toggle_beatmap_options=אפשרויות מפה
+editor_verify_mode=מצב וידוא
+editor_nudge_left=הינד בחירה שמאלה
+editor_nudge_right=הינד בחירה ימינה
+editor_flip_horizontally=הפוך בחירה אופקית
+editor_flip_vertically=הפוך בחירה אנכית
+editor_increase_distance_spacing=הגבר מרווחי מרחק
+editor_decrease_distance_spacing=הנמך מרווחי מרחק
+editor_cycle_previous_beat_snap_divisor=החלף סביב למחלק צימוד הפעימות הקודם
+editor_cycle_next_snap_divisor=החלף סביב למחלק צימוד הפעימות הבא
+toggle_skin_editor=מתג עורך הסקינים
+toggle_fps_counter=מתג מונה FPS
+previous_volume_meter=מד ווליום קודם
+next_volume_meter=מד ווליום הבא
+seek_replay_forward=חפש קדימה בשידור חוזר
+seek_replay_backward=חפש אחורה בשידור חוזר
+step_replay_forward=הינד קדימה בשידור חוזר פריים בודד
+step_replay_backward=הינד אחורה בשידור חוזר פריים בודד
+toggle_chat_focus=מתג התמקדות בצ'ט
+toggle_replay_settings=מתג הגדרות שידור חוזר
+save_replay=שמור הילוך חוזר
+export_replay=ייצוא שידור חוזר
+increase_offset=הגבר היסט
+decrease_offset=הנמך היסט
+editor_toggle_rotate_control=מתג שולט סיבוב
+editor_toggle_scale_control=מתג שולט קנה מידה
+editor_test_play_toggle_autoplay=מתג שיחוק אוטומטי
+editor_test_play_toggle_quick_pause=מתג עצירה מהירה
+editor_test_play_quick_exit_to_initial_time=יציאה מהירה לזמן ראשוני
+editor_test_play_quick_exit_to_current_time=יציאה מהירה לזמן נוכחי
+increase_mod_speed=הגבר מהירות מוד
+decrease_mod_speed=הנמך מהירות מוד
+editor_seek_to_previous_hit_object=חפש עצם פגיעה קודם
+editor_seek_to_next_hit_object=חפש עצם פגיעה הבא
+editor_seek_to_previous_sample_point=חפש נקודת דוגמית קול קודמת
+editor_seek_to_next_sample_point=חפש נקודת דוגמית קול הבאה
+
+[osu.Game.Resources.Localisation.GraphicsSettings]
+graphics_section_header=גרפיקות
+renderer_header=מתצג
+renderer=מתצג
+frame_limiter=מגביל תמוניות
+threading_mode=מצב תהליכוניות
+show_fps=הצג FPS
+layout_header=שכבת על
+screen_mode=מצב מסך
+resolution=רזולוציה
+display=תצוגה
+ui_scaling=קנה מידה של ממשק המשתמש
+screen_scaling=קנה מידת מסך
+horizontal_position=מיקום אופקי
+vertical_position=מיקום אנכי
+horizontal_scale=קנה מידה אופקי
+vertical_scale=קנה מידה אנכי
+not_fullscreen_note=הרצה ללא מצב מסך מלא תגביר את עיקוב הזמן שלכם!\u0020
+detail_settings_header=הגדרות פרטים
+storyboard_video=סטוריבורד / סרטון
+combo_colour_normalisation=נרמול צבעי קומבו
+hit_lighting=תאורת פגיעה
+screenshots=צילומי מסך
+screenshot_format=פורמט צילומי מסך
+show_cursor_in_screenshots=הצג מצביע תפריט בצילומי מסך
+video_header=סרטון
+use_hardware_acceleration=עשה שימוש בהאצת חומרה
+jpg_web_friendly=JPG (חברותי-לרשת)
+png_lossless=PNG (ללא איבוד איכות)
+change_renderer_configuration=במטרה לשנות את המתצג, המשחק יסגר. בבקשה פיתחו את המשחק בשנית.
+minimise_on_focus_loss=מזער את g0v0! בהחלפה לאפליקצייה אחרת
+shrink_game_to_safe_area=הקטן את המשחק על מנת להימנע ממצלמות וחריצים
+
+[osu.Game.Resources.Localisation.HUD.BarHitErrorMeter]
+judgement_line_thickness=עובי קו שיפוט
+judgement_line_thickness_description=כמה עבה כל קו יחיד צריך להיות.
+colour_bar_visibility=הראה עמודות צבעים
+show_moving_average=הראה חץ ממוצע זז
+show_moving_average_description=האם חץ צריך לזוז מתחת לעמודה המראה את השגיאה הממוצעת.
+centre_marker_style=סגנון סמן מרכז
+centre_marker_style_description=כיצד לסמן את מרכז המסך
+centre_marker_styles_none=ללא
+centre_marker_styles_circle=עיגול
+centre_marker_styles_line=קו
+label_style=עיצוב תווית
+label_style_description=כיצד להציג קצוות מוקדמות/מאוחרות
+label_styles_none=ללא
+label_styles_icons=סמלים
+label_styles_text=טקסט
+
+[osu.Game.Resources.Localisation.HUD.ColourHitError]
+judgement_count=ספירת שיפוט
+judgement_count_description=מספר השיפוטים המוצגים
+judgement_spacing=מרווח שיפוט
+judgement_spacing_description=המרחב בין כל שיפוט מוצג
+judgement_shape=צורת שיפוט
+judgement_shape_description=הצורה של כל שיפוט מוצג
+shape_style_cricle=מעגל
+shape_style_square=ריבוע
+
+[osu.Game.Resources.Localisation.HUD.GameplayAccuracyCounter]
+accuracy_display=מצב תצוגה של דיוק
+accuracy_display_description=איזה מצב דיוק יש להציג.
+accuracy_display_mode_standard=רגיל
+accuracy_display_mode_max=המרבי שניתן להשיג
+accuracy_display_mode_min=המועט שניתן להשיג
+
+[osu.Game.Resources.Localisation.HUD.JudgementCounterDisplay]
+judgement_display_mode=מצב תצוגה
+flow_direction=נגד כיוון
+show_judgement_names=הראה שמות שיפוט
+show_max_judgement=הראה שיפוט מירבי
+judgement_display_mode_simple=פשוט
+judgement_display_mode_normal=רגיל
+judgement_display_mode_all=הכל
+
+[osu.Game.Resources.Localisation.HUD.SongProgress]
+show_graph=הראה גרף קושי
+show_graph_description=האם יש להציג גרף המראה את רמת הקושי לאורך המפה
+show_time=הצג זמן
+show_time_description=האם יש להציג זמן שחלף וזמן שנותר
+
+[osu.Game.Resources.Localisation.HUD.SpectatorList]
+spectator_count=צופים ({0})
+
+[osu.Game.Resources.Localisation.InputSettings]
+input_section_header=קלט
+global_key_binding_header=גלובלי
+overlays_section=שכבות
+song_select_section=בחירת שיר
+replay_section=שידור חוזר
+audio_section=שמע
+editor_section=עורך
+editor_test_play_section=עורך: נסיעת מבחן
+reset_section_button=אפס את כל הגדרות המקשים בגזרה\u0020
+key_binding_panel_header=שילובי מקשים
+key_binding_panel_description=התאימו אישית את המקשים שלכם!
+key_binding_conflict_detected=הגדרת המקש שבחרת מתנגשת עם הגדרת מקש קיימת אחרת.
+keep_existing_binding=השאר נוכחי
+apply_new_binding=החל חדש
+action_has_no_key_binding=(אין)
+
+[osu.Game.Resources.Localisation.JoystickSettings]
+joystick_gamepad=מוט היגוי / שלט
+deadzone_threshold=אזור מת
+
+[osu.Game.Resources.Localisation.LayoutSettings]
+checking_for_fullscreen_capabilities=בודק יכולות מסך מלא...
+osu_is_running_exclusive_fullscreen=g0v0! כרגע רץ במצב מסך מלא בלעדי, דבר המבטיח עיכוב זמן נמוך!
+unable_to_run_exclusive_fullscreen=אין יכולת לרוץ במצב מסך מלא בלעדי. ייתכן ותחוו מעט עיכוב זמן.
+fullscreen_macos_note=שימוש במצב מסך מלא ב-macOS גורם לאינטרקציה עם שורת התפריט ורווחים להפסיק לעבוד, ובנוסף עלולה להוביל לקיפאונות אם מוצג דיאלוג מערכת. מומלץ השימוש במצב מסך "ללא-גבול".
+scale_everything_excluding_overlays=מבלי לכלול שכבות
+scale_everything=הכל
+scale_gameplay=משחק
+scaling_off=כבוי
+
+[osu.Game.Resources.Localisation.Leaderboard]
+couldnt_fetch_scores=אי הצלחה בהשגת תוצאות!
+please_select_a_beatmap=אנא בחרו מפה!
+leaderboards_are_not_available_for_this_ruleset=לוחות התוצאות אינם זמינים עבור סט החוקים הזה!
+leaderboards_are_not_available_for_this_beatmap=לוחות התוצאות לא זמינים עבור המפה הזו!
+no_records_yet=אין רשומות כעת!
+please_sign_in_to_view_online_leaderboards=אנא התחברו בשביל להציג את לוחות התוצאות המקוונים!
+
+[osu.Game.Resources.Localisation.LoginPanel]
+do_not_disturb=נא לא להפריע
+appear_offline=היראה לא מקוון
+signed_in=מחובר
+sign_out=התנתק
+account=חשבון
+remember_username=זכור שם משתמש
+stay_signed_in=הישאר מחובר
+register=הירשם
+
+[osu.Game.Resources.Localisation.MaintenanceSettings]
+maintenance_section_header=תחזוקה
+select_directory=בחר תיקייה
+migration_in_progress=הגירה בתהליך
+migration_description=זה עלול לקחת מספר דקות בהתאם למהירות הדיסק(ים) שלכם.
+prohibited_interact_during_migration=אנא הימנעו מאינטרקציה עם המשחק!
+select_new_location=אנא בחרו מיקום חדש
+target_directory_already_installed_osu=זה נראה שכבר קיים התקנת g0v0! בתיקיית היעד. להשתמש במידע זה במקום?
+delete_all_beatmaps=מחק את כל המפות
+delete_all_beatmap_videos=מחק את כל סרטוני המפות
+reset_all_offsets=אפס את כל היסטי המפות
+delete_all_scores=מחק את כל התוצאות
+delete_all_skins=מחק את הכל הסקינים
+delete_all_collections=מחק את כל האוספים
+restore_all_hidden_difficulties=שחזר את כל רמות הקושי המוסתרות
+restore_all_recently_deleted_beatmaps=שחזר את כל המפות שנמחקו לאחרונה
+delete_all_mod_presets=מחק את כל סדרות המודים השמורות
+restore_all_recently_deleted_mod_presets=שחזר את כל סדרות המודים השמורות שנמחקו לאחרונה
+deleted_all_collections=כל האוספים נמחקו!
+no_collections_found_to_delete=לא נמצאו שום אוספים למחיקה!
+deleted_all_mod_presets=כל סדרות המודים השמורות נמחקו!
+no_mod_presets_found_to_delete=לא נמצאו שום סדרות מודים שמורות למחיקה!
+restored_all_deleted_mod_presets=כל סדרות המודים השמורות שוחזרו!
+no_mod_presets_found_to_restore=לא נמצאו שום סדרות מודים שמורות לשחזר!
+stable_directory_select_header=אנא בחרו את מיקום ההתקנה של ה-stable שלכם
+
+[osu.Game.Resources.Localisation.ModSelectOverlay]
+mod_select_title=בחירת מוד
+mods={0} מודים
+mod_select_description=מודים מספקים דרכים שונות ומהנות לשחק. לחלקם יש השפעה על התוצאה שאתם מסוגלים להשיג בזמן משחק מדורג ואחרים הם סתם בשביל הכיף.
+mod_customisation=התאמה אישית למוד
+personal_presets=סדרות מודים אישיות שמורות
+add_preset=אוסף סדרה שמורה
+use_current_mods=השתמש במודים הנוכחיים
+tab_to_search=tab על מנת לחפש...
+score_multiplier=מכפלת תוצאה
+ranked=מדורג
+ranked_explanation=ניתן לקבל נקודות ביצועים עבור המודים הפעילים.
+unranked=לא מדורג
+unranked_explanation=לא ניתן לקבל נקודות ביצועים עקב המודים הפעילים.
+customisation_panel_header=התאמה אישית
+customisation_panel_disabled_reason=אין מוד שנבחר שניתן להתאים אישית.
+
+[osu.Game.Resources.Localisation.MouseSettings]
+mouse=עכבר
+not_applicable_full_screen=לא קביל במצב מסך מלא
+high_precision_mouse=דיוק עכבר גבוה
+high_precision_mouse_tooltip=מנסה לעקוף כל האצת עכבר שנעשית על ידי מערכת ההפעלה. ב-Windows, זה שווה ערך למה שנודע בעבר בתור "Raw Input".
+confine_mouse_mode=הגבל את מצביע העכבר לחלון המשחק
+disable_mouse_wheel_volume_adjust=בטל שינויים בעוצמת השמע באמצעות גלגלת העכבר תוך כדי משחק
+disable_mouse_wheel_volume_adjust_tooltip=עדיין ניתן לשנות את עוצמת הקול עם גלגלת העכבר בהחזקת הכפתור "Alt"
+disable_clicks=מנע לחיצות עכבר בזמן משחק
+enable_high_precision_for_sensitivity_adjust=הפעל מצב דיוק גבוה בשביל לשנות את רגישות העכבר
+cursor_sensitivity=רגישות עכבר
+high_precision_platform_warning=להגדרה זו בעיות ידועות בפלטפורמה שלכם. אם אתם נתקלים בתקלות, מומלץ לשנות את רגישות העכבר באופן חיצוני ולהשאיר את ההגדרה הזו כבויה לבינתיים.
+always_confine=תמיד
+confine_during_gameplay=בזמן משחק
+never_confine=אף פעם
+
+[osu.Game.Resources.Localisation.MultiplayerMatchStrings]
+stop_countdown=עצור ספירה לאחור
+countdown_settings=הגדרות ספירה לאחור
+start_match_width_countdown=תחילת משחק בעוד {0}
+
+[osu.Game.Resources.Localisation.MultiplayerTeamResultsScreen]
+team_wins=צוות {0} ניצח!
+the_teams_are_tied=תיקו בין הצוותים!
+
+[osu.Game.Resources.Localisation.NamedOverlayComponent]
+beatmap_listing_description=גלשו עבור מפות חדשות
+changelog_description=עקבו אחר חדשות הפיתוח האחרונות במערכת האקולוגית של g0v0!
+dashboard_description=הציגו את החברים שלכם וצפו בשחקנים אחרים
+rankings_description=גלו מי הטוב ביותר נכון לעכשיו
+news_description=התעדכנו לגבי אירועים קהילתיים
+wiki_description=מאגרי ידע
+
+[osu.Game.Resources.Localisation.Notifications]
+header_title=התראות
+header_description=ממתינות בשבילכם
+running_tasks=משימות רצות
+clear_all=נקה הכל
+battery_low=אחוז הסוללה שלכם נמוך! הטעינו את המכשיר שלכם בשביל להימנע מהפרעות במהלך המשחק.
+game_volume_too_low=מד הווליום שלכם נמוך מדי בשביל לשמוע משהו! לחצו כאן בשביל לשחזר אותו.
+no_autoplay_mod=אין מוד שיחוק אוטומטי זמין עבור סט החוקים הנוכחי!
+audio_playback_issue=זה נראה ש-g0v0! אינו מצליח השמיע שמע באופן תקין.\n\nנסו לשנות את התקן השמע שלכם להגדרה עובדת.
+score_overlay_disabled=שכבת התוצאה מבוטלת כעת. ניתן למתג זאת בלחיצה על {0}.
+unsupported_or_dangerous_url_protocol=הקישור {0} בעל פרוטוקול לא נתמך או מסוכן ולכן לא ייפתח.
+subsequent_messages_logged=\u0020ההודעות העוקבות נרשמו. לחץ בשביל להציג את קבצי הלוג.
+tablet_support_disabled_due_to_error=התמיכה בלוחות גרפיים הושבתה עקב תקלה: "{0}"
+encountered_tablet_warning=נתקלנו באזהרת לוח גרפי, הלוח הגרפי שלכם עלול לא לפעול כשורה. לחץ כאן עבור רשימה של כל הלוחות הגרפיים הנתמכים.
+unsupported_link_type=סוג הקישור הזה עדיין לא נתמך!
+invited_you_to_the_multiplayer={0} הזמין אותך למשחק רב משתתפים "{1}"! לחצו בשביל להצטרף.
+missing_beatmap_for_replay=אין לכם את המפה עבור שידור חוזר זה.
+downloading_beatmap_for_replay=מוריד מפות חסרות עבור שידור חוזר זה...
+mismatching_beatmap_for_replay=זה נראה שההעתק המקומי של המפה שלכם שונה במעט מהמצופה עבור שידור חוזר זה. ייתכן ותצטרכו לעדכן אותה או להוריד אותה מחדש.
+game_version_after_update=אתם כעת מריצים את g0v0! {0}.\nלחצו כאן בשביל לראות מה חדש!
+update_ready_to_install=העדכון מוכן להתקנה. לחצו בשביל לאתחל!
+not_official_build=זוהי איננה בנייה רשמית של המשחק. תוצאות לא יוגשו החוצה ומערכות מקוונות אחרות עלולות שלא לעבוד כמתוכנן.
+downloading_update=מוריד עדכון...
+
+[osu.Game.Resources.Localisation.NowPlaying]
+header_title=מתנגן כעת
+header_description=נהל את השיר המתנגן כעת
+
+[osu.Game.Resources.Localisation.SkinComponents.BeatmapAttributeText]
+attribute=מאפיין
+template=תבנית
+template_description=תומך ב{{Label}} וב{{Value}}, אך מכליל גם מאפיינים שרירותיים כגון {{StarRating}} (ניתן לבדוק ערכים נתמכים ברשימת המאפיינים).
+max_pp=מקסימום PP
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableComponentStrings]
+sprite_name=שם טקסט התמונה
+font=גופן
+text_element_text=טקסט
+corner_radius=רדיוס פינה
+corner_radius_description=כמה מעוגלות הפינות אמורות להיות.
+show_label=הצג תווית
+colour=צבע
+text_colour=צבע טקסט
+text_weight=בהירות הטקסט
+use_relative_size=השתמש בגודל יחסי
+collapse_during_gameplay=הסתר בזמן המשחק
+if_enabled_the_leaderboard_will=אם דולק, טבלת המובילים תהפוך לנסתרת בזמן משחק פעיל.
+
+[osu.Game.Resources.Localisation.Web.Accounts]
+notifications.title=התראות
+privacy.friends_only=לחסום הודעות פרטיות מאנשים לא ברשימת החברים שלך
+
+[osu.Game.Resources.Localisation.Web.Artist]
+tracklist.length=אורך
+
+[osu.Game.Resources.Localisation.Web.Authorization]
+require_login=אנא כנס כדי להמשיך.
+
+[osu.Game.Resources.Localisation.Web.Bbcode]
+bold=מודגש
+help=עזרה
+image=תמונה
+italic=נטוי
+link=קישור
+list=רשימה
+
+[osu.Game.Resources.Localisation.Web.BeatmapDiscussions]
+index.form.beatmapset_status._=סטטוס מפות
+
+[osu.Game.Resources.Localisation.Web.Beatmappacks]
+show.created_by=נוצר על ידי {0}
+
+[osu.Game.Resources.Localisation.Web.Beatmaps]
+hype.required_text=הייפ: {0}/{1}
+nominations.required_text=מינויים: {0}/{1}
+listing.search.prompt=הקלד מילות מפתח...
+listing.search.not-found-quote=... לא, לא נמצא כלום.
+listing.search.filters.extra=נוסף
+listing.search.filters.general=כללי
+listing.search.filters.genre=ז'אנר
+listing.search.filters.language=שפה
+listing.search.filters.mode=מצב
+listing.search.filters.nsfw=תוכן חושפני
+listing.search.filters.played=שוחקה
+listing.search.filters.rank=דרגה הושגה
+listing.search.filters.status=קטגוריות
+listing.search.sorting.title=כותרת
+listing.search.sorting.artist=אמן
+listing.search.sorting.difficulty=דרגת קושי
+listing.search.sorting.favourites=מועדפות
+listing.search.sorting.updated=עודכנה
+listing.search.sorting.ranked=מדורגת
+listing.search.sorting.rating=דירוג
+listing.search.sorting.plays=שיחוקים
+listing.search.sorting.relevance=רלוונטיות
+listing.search.sorting.nominations=מינויים
+general.converts=כלול מפות מומרות
+general.recommended=דרגת קושי מומלצת
+mode.any=הכל
+status.any=הכל
+status.favourites=מועדפים
+status.graveyard=קבורה
+status.leaderboard=יש לוח מובילים
+status.loved=אהובה
+status.mine=המפות שלי
+status.pending=בתהליך * WIP
+status.qualified=מוסמכת
+status.ranked=מדורג
+genre.any=הכל
+genre.unspecified=לא מוגדר
+genre.video-game=משחק וידאו
+genre.anime=אנימה
+genre.rock=רוק
+genre.pop=פופ
+genre.other=אחר
+genre.novelty=Novelty
+genre.hip-hop=היפ הופ
+genre.electronic=אלקטרוני
+genre.metal=מטאל
+genre.classical=קלאסי
+genre.folk=פולק
+genre.jazz=ג'אז
+language.english=אנגלית
+language.chinese=סינית
+language.french=צרפתית
+language.german=גרמנית
+language.italian=איטלקית
+language.japanese=יפנית
+language.korean=קוריאנית
+language.spanish=ספרדית
+language.swedish=שוודית
+language.russian=רוסית
+language.polish=פולנית
+language.instrumental=אינסטרומנטלי
+language.other=אחר
+language.unspecified=לא מוגדר
+played.any=הכל
+played.played=שוחקה
+played.unplayed=לא שוחקה
+extra.video=יש וידאו
+extra.storyboard=יש Storyboard
+rank.xh=SS כסוף
+rank.sh=S כסוף
+panel.playcount=מספר משחקים: {0}
+panel.favourites=מועדפות: {0}
+variant.mania.4k=4K
+variant.mania.7k=7K
+
+[osu.Game.Resources.Localisation.Web.Beatmapsets]
+availability.disabled=מפה זו לא זמינה להורדה כרגע.
+availability.parts-removed=חלקים ממפה זו הוסרו לבקשת היוצר או מחזיק זכויות מצד שלישי.
+availability.more-info=בדוק כאן למידע נוסף.
+panel.download.all=להוריד
+panel.download.video=להוריד עם סירטון
+panel.download.no_video=להוריד בלי סירטון
+show.details.favourite=הוסף מפה למועדפות
+show.details.mapped_by=נוצרה על ידי {0}
+show.details.unfavourite=הסר מפה ממועדפות
+show.details.download._=הורד
+show.details.download.no-video=ללא וידאו
+show.details.download.video=עם וידאו
+show.info.description=תיאור
+show.info.genre=ז'אנר
+show.info.language=שפה
+show.info.points-of-failure=נקודות כשל
+show.info.source=מקור
+show.info.success-rate=אחוז הצלחה
+show.scoreboard.country=דירוג מדינה
+show.scoreboard.friend=דירוג חברים
+show.scoreboard.global=דירוג עולמי
+show.scoreboard.headers.accuracy=דיוק
+show.scoreboard.headers.combo=קומבו מירבי
+show.scoreboard.headers.mods=מודים
+show.scoreboard.headers.player=שחקן
+show.scoreboard.headers.rank=דירוג
+show.scoreboard.headers.score=ציון
+show.scoreboard.headers.score_total=ציון כולל
+show.scoreboard.headers.time=זמן
+show.scoreboard.no_scores.country=אף אחד מהמדינה שלך השיג ציון על מפה זאת עדיין!
+show.scoreboard.no_scores.friend=אף אחד מהחברים שלך השיג ציון על מפה זאת עדיין!
+show.scoreboard.no_scores.global=אין ציונים עדיין. אולי תנסה להשיג כמה?
+show.stats.cs=גודל העיגול
+show.stats.cs-mania=כמות המקשים
+show.stats.drain=התרוקנות HP
+show.stats.accuracy=דיוק
+show.stats.ar=קצב ההתקרבות
+show.stats.stars=קושי כוכב
+show.stats.total_length=אורך
+show.stats.bpm=BPM
+show.stats.count_circles=מספר עיגולים
+show.stats.count_sliders=מספר סליידרים
+show.stats.user-rating=דירוג משתמשים
+show.stats.rating-spread=התפרסות דירוג
+show.stats.nominations=מינויים
+show.stats.playcount=מספר משחקים
+show.status.ranked=Ranked
+show.status.approved=Approved
+show.status.loved=Loved
+show.status.qualified=Qualified
+show.status.wip=WIP
+show.status.pending=בהמתנה
+show.status.graveyard=ננטש
+
+[osu.Game.Resources.Localisation.Web.Chat]
+talking_in=מדבר ב- {0}
+talking_with=מדבר עם {0}
+title_compact=צ'אט
+input.placeholder=הקלד הודעה...
+
+[osu.Game.Resources.Localisation.Web.Comments]
+deleted=נמחק
+deleted_count={0} תגובה שנמחקה|{0} תגובות שנמחקו
+pinned=נעוץ
+empty=אין תגובות עדיין.
+load_replies=טען תגובות
+replies_count={0} תגובה {0} תגובות
+title=תגובות
+guest_button.new=התחבר כדי לפרסם
+guest_button.reply=התחבר כדי להגיב
+placeholder.new=הקלד תגובה חדשה כאן
+placeholder.reply=הקלד את תגובתך כאן
+
+[osu.Game.Resources.Localisation.Web.Common]
+saved=נשמר
+array_and.words_connector=,\u0020
+array_and.two_words_connector=\u0020וגם\u0020
+array_and.last_word_connector=, וגם\u0020
+buttons.back_to_previous=חזור למיקום הקודם
+buttons.back_to_top=חזרה למעלה
+buttons.cancel=בטל
+buttons.clear=נקה
+buttons.delete=מחק
+buttons.edit=ערוך
+buttons.post=פרסם
+buttons.reply=השב
+buttons.see_more=ראה עוד
+buttons.show_deleted=הצג שנמחק
+buttons.show_more=הצג עוד
+count.hours={0} שעה|{0} שעות
+count.minutes={0} דקה|{0} דקות
+device.keyboard=מקלדת
+device.mouse=עכבר
+device.tablet=טאבלט
+device.touch=מסך מגע
+input.search=חפש...
+pagination.previous=קודם
+pagination.next=הבא
+time.days_ago=לפני {0} יום|לפני {0} ימים
+time.now=עכשיו
+
+[osu.Game.Resources.Localisation.Web.Errors]
+unknown=אירעה שגיאה לא ידועה.
+
+[osu.Game.Resources.Localisation.Web.Events]
+empty=משתמש זה לא עשה משהו ראוי לציון לאחרונה!
+
+[osu.Game.Resources.Localisation.Web.Follows]
+mapping.followers=עוקבי המפה
+
+[osu.Game.Resources.Localisation.Web.Forum]
+subforums=תת פורומים
+
+[osu.Game.Resources.Localisation.Web.Friends]
+title_compact=חברים
+buttons.add=הוסף חבר
+buttons.disabled=חברים
+buttons.remove=הסר חבר
+
+[osu.Game.Resources.Localisation.Web.Home]
+search.placeholder=הקלד לחיפוש
+user.beatmaps.new=מפות מדורגות חדשות
+user.beatmaps.popular=מפות פופולריות
+
+[osu.Game.Resources.Localisation.Web.Layout]
+header.changelog.index=רשימה
+header.help.index=אינדקס
+header.users.modding=מודינג
+header.users.show=מידע
+popup_login.login.forgot=שכחתי את הפרטים שלי
+
+[osu.Game.Resources.Localisation.Web.Matches]
+match.score.stats.combo=רצף
+
+[osu.Game.Resources.Localisation.Web.ModelValidation]
+invalid=לא נתון {0} ספציפי.
+user.attributes.user_email=כתובת דוא"ל
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Fulfillments]
+supporter_tag.insufficient_paid=התרומה נמוכה מהנדרש בשביל מתנה של תג supporter ({0} > {1})
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Store.Product]
+insufficient_stock=אין מספיק מפריט זה!
+must_separate=פריט זה חייב להיבחר בנפרד מפריטים אחרים
+not_available=פריט זה אינו זמין.
+too_many=אתה יכול להזמין {0} מפריט זה בכל הזמנה.
+
+[osu.Game.Resources.Localisation.Web.News]
+index.title.info=דף ראשי
+
+[osu.Game.Resources.Localisation.Web.Notifications]
+delete=מחק {0}
+loading=טוען התראות שלא נקראו...
+item.channel.channel._=הודעה חדשה
+
+[osu.Game.Resources.Localisation.Web.Oauth]
+cancel=בטל
+
+[osu.Game.Resources.Localisation.Web.PageTitle]
+main.beatmapsets_controller.index=רשימת מפות
+main.beatmapsets_controller.show=מידע על המפה
+main.changelog_controller._=יומן שינויים
+main.home_controller.index=לוח בקרה
+main.news_controller._=חדשות
+main.ranking_controller._=דירוג
+main.users_controller._=מידע שחקן
+main.wiki_controller._=מאגר נתונים
+
+[osu.Game.Resources.Localisation.Web.Paypal.Errors]
+instrument_declined=שיטת התשלום שנבחרה נדחתה על ידי Paypal.
+invalid_resource_id=פרטי התשלום לא נמצאו.
+unknown=התשלום נדחה, אבל אנו לא בטוחים מדוע.
+
+[osu.Game.Resources.Localisation.Web.Rankings]
+filter.title=הצג
+type.country=מדינה
+spotlight.end_date=תאריך סיום
+spotlight.map_count=כמות מפות
+spotlight.participants=משתתפים
+spotlight.start_date=תאריך התחלה
+stat.accuracy=דיוק
+stat.active_users=משתמשים פעילים
+stat.play_count=מספר משחקים
+stat.performance=ביצועים
+stat.total_score=תוצאה סופית
+stat.ranked_score=תוצאה מדורגת
+stat.average_score=תוצאה ממוצעת
+stat.average_performance=ממוצע ביצועים
+
+[osu.Game.Resources.Localisation.Web.Report]
+comment.button=דווח
+comment.title=דווח על התגובה של {0}?
+user.button=דיווח
+user.title=דווח על {0}?
+
+[osu.Game.Resources.Localisation.Web.Scores]
+show.player.by=שוחק על ידי
+
+[osu.Game.Resources.Localisation.Web.Sort]
+_=סדר לפי
+all=הכל
+friends=חברים
+last_visit=פעיל לאחרונה
+new=אחרון
+old=ישן
+rank=דירוג
+top=עליון
+username=שם משתמש
+
+[osu.Game.Resources.Localisation.Web.UserVerification]
+box.info.check_spam=ודא לבדוק את תיקיית הספאם במידה ואתם לא מוצאים את הדוא"ל.
+box.info.recover_link=תהליך שחזור אימייל כאן
+box.info.reissue_link=בקש קוד נוסף
+box.info.logout_link=יציאה
+
+[osu.Game.Resources.Localisation.Web.Users]
+blocks.button.block=חסום
+blocks.button.unblock=בטל חסימה
+card.send_message=שלח הודעה
+login.button=התחבר
+login.password=סיסמה
+login.username=שם משתמש
+report.button_text=דווח
+report.comments=הערות נוספות
+report.placeholder=נא ספק כל מידע שאתה מאמין שיכול להיות שימושי.
+report.reason=סיבה
+report.thanks=תודה על הדיווח שלך!
+report.actions.send=שלח דיווח
+report.options.cheating=אי הוגנות / רמאות
+report.options.insults=העליב אותי / אחרים
+report.options.nonsense=שטויות
+report.options.other=אחר (הקלד למטה)
+report.options.spam=ספאם
+report.options.unwanted_content=שולחים קישורים לתוכן לא הולם
+show.first_members=כאן מההתחלה
+show.lastvisit_online=כרגע מחובר
+show.previous_usernames=לשעבר ידוע בתור
+show.edit.default_playmode.is_default_tooltip=מצב משחק ברירת מחדל
+show.extra.unranked=לא שיחק לאחרונה
+show.extra.beatmaps.title=מפות
+show.extra.beatmaps.favourite.title=מפות מועדפות
+show.extra.beatmaps.graveyard.title=מפות בבית הקברות
+show.extra.beatmaps.loved.title=מפות אהובות
+show.extra.historical.title=היסטורי
+show.extra.historical.monthly_playcounts.title=היסטוריית משחק
+show.extra.historical.monthly_playcounts.count_label=שיחוקים
+show.extra.historical.most_played.count=פעמים ששוחקו
+show.extra.historical.most_played.title=המפות הכי משוחקות
+show.extra.historical.recent_plays.title=משחקים אחרונים (24ש)
+show.extra.historical.replays_watched_counts.title=היסטוריית שידורים חוזרים שנצפו
+show.extra.historical.replays_watched_counts.count_label=שידורים חוזרים שנצפו
+show.extra.kudosu.title=Kudosu!
+show.extra.kudosu.total=Kudosu כולל שהושג
+show.extra.kudosu.entry.empty=משתמש זה לא קיבל kudosu כלל!
+show.extra.me.title=אני!
+show.extra.medals.title=מדליות
+show.extra.recent_activity.title=אחרון
+show.extra.top_ranks.not_ranked=רק מפות מדורגות נותנות pp.
+show.extra.top_ranks.pp_weight={0} משוקלל
+show.extra.top_ranks.title=דירוגים
+show.extra.top_ranks.best.title=הביצוע הטוב ביותר
+show.extra.top_ranks.first.title=דירוגים של מקום ראשון
+show.rank.country_simple=דירוג מדינה
+show.rank.global_simple=דירוג עולמי
+show.stats.hit_accuracy=דיוק פגיעה
+show.stats.level=רמה {0}
+show.stats.level_progress=התקדמות לרמה הבאה
+show.stats.maximum_combo=רצף מירבי
+show.stats.medals=מדליות
+show.stats.play_count=מספר משחקים
+show.stats.play_time=סך הכל זמן משחק
+show.stats.ranked_score=תוצאה מדורגת
+show.stats.replays_watched_by_others=שידורים חוזרים שנצפו על ידי אחרים
+show.stats.total_hits=סך כל הפגיעות
+show.stats.total_score=סך כל התוצאות
+status.all=הכל
+status.online=מחובר
+status.offline=מנותק
+view_mode.brick=תצוגה מלבנית
+view_mode.card=תצוגת כרטיס
+view_mode.list=תצוגת רשימה
+
+[osu.Game.Resources.Localisation.Web.Wiki]
+show.fallback_translation=הדף המבוקש עדיין לא תורגם לשפה ({0}). מציג את הגרסה האנגלית.
+show.incomplete_or_outdated=התוכן בדף זה לא הושלם או לא מעודכן. אם ביכולתך לעזור, שקול בבקשה על לעדכן את המאמר!
+show.needs_cleanup_or_rewrite=העמוד לא מתאים לפי חוקי הויקיפדיה של !osu וצריך להיות מחוק או משונה. אם אתה מוכן לעזור, אנא שקול לעדכן את המאמר!
+show.toc=תכנים
+show.edit.link=הראה ב-GitHub
+show.translation.outdated=דף זה מכיל תרגום מיושן של התוכן המקורי. אנא בדוק את ה{0} בשביל המידע המדויק ביותר (וגם תשקלו לעדכן את התרגום אם אתם יכולים לעזור)!
+show.translation.default=גרסה אנגלית

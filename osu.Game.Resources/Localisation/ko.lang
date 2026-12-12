@@ -1,0 +1,1904 @@
+# ko. Keys must exist in en.lang; the English text lives in the code.
+
+[osu.Game.Resources.Localisation.AccountCreation]
+new_player_registration=신규 플레이어 등록
+lets_get_you_started=시작해 볼까요
+lets_create_an_account=계정을 만들어 봅시다!
+multi_account_warning_help=로그인이 안 돼요, 도와주세요!
+multi_account_warning_accept=이해했어요. 제 계정이 아니예요.
+username_description=모두에게 보여질 정보입니다. 모욕, 사칭은 안 돼요. 또한, 개인 정보 노출도 가급적 피해 주세요!
+email_description_1=알림, 계정 확인, 그리고 비밀번호 찾기에 사용돼요. 스팸 메일은 절대, 절대 보내지 않을게요.
+email_description_2=\u0020맞는 주소를 기입했는지 확인해 주세요!
+
+[osu.Game.Resources.Localisation.AudioSettings]
+audio_section_header=오디오
+audio_devices_header=장치
+volume_header=음량
+output_device=출력 장치
+positional_hitsound_audio_level=히트사운드 스테레오 분리
+master_volume=마스터
+master_volume_inactive=마스터 (비활성 창일 때)
+effect_volume=효과
+music_volume=음악
+offset_header=오프셋 조정
+audio_offset=오디오 오프셋
+suggested_offset_note=비트맵 몇 판만 플레이하시면 오프셋 추천값을 찾아드릴게요!
+suggested_offset_correct={0} 판의 플레이를 살펴보니, 오프셋이 올바르게 설정된 상태네요!
+suggested_offset_value_received={0} 판의 플레이를 살펴보니, 오프셋 설정은 {1} ms가 적당해 보이네요.
+apply_suggested_offset=추천 오프셋 적용
+offset_wizard=오프셋 마법사
+adjust_beatmap_offset_automatically=자동으로 비트맵 오프셋을 조정
+adjust_beatmap_offset_automatically_tooltip=활성화하실 경우, 마지막으로 플레이하신 비트맵의 추천 오프셋이 자동으로 적용돼요.
+legacy_audio_label=레거시 오디오 모드 사용
+legacy_audio_tooltip=오디오에 문제가 있을 때 사용하세요. 이 모드를 사용할 경우 오디오 지연 시간이 늘어날 수 있습니다.
+
+[osu.Game.Resources.Localisation.BeatmapCarouselFilterGrouping]
+never_played=플레이한 적 없음
+other_symbols=기타
+today=오늘
+yesterday=어제
+last_week=지난주
+last_month=지난달
+months_ago={0}개월 전|{0}개월 전
+over_months_ago={0}개월 이전|{0}개월 이전
+unranked=랭크되지 않음
+under_bpm={0} BPM 미만
+range_bpm={0} - {1} BPM
+over_bpm={0} BPM 초과
+below_stars={0}성 미만|{0}성 미만
+stars={0}성|{0}성
+over_stars={0}성 초과|{0}성 초과
+minutes_or_less={0}분 이하|{0}분 이하
+over_minutes={0}분 초과|{0}분 초과
+unsourced=출처 없음
+not_in_collection=모음집에 없음
+my_maps=내 비트맵
+unplayed=플레이하지 않은 맵
+favourites=즐겨찾기
+
+[osu.Game.Resources.Localisation.BeatmapLeaderboardWedge]
+scope=범위
+local=로컬
+global=글로벌
+country=국가
+friend=친구
+team=팀
+sort=정렬
+score=점수
+accuracy=정확도
+max_combo=최대 콤보
+misses=미스 횟수
+date=날짜
+personal_best=개인 최고 기록
+personal_best_with_position=개인 최고 기록 ({1:N0} 중 #{0:N0})
+
+[osu.Game.Resources.Localisation.BeatmapOffsetControl]
+beatmap_offset=오디오 오프셋 (비트맵 단독)
+previous_play=이전 플레이:
+previous_play_too_short_to_use_for_calibration=이전의 플레이가 너무 짧아서 보정값을 낼 수가 없었어요
+calibrate_using_last_play=마지막 플레이로 보정
+hit_objects_appear_later=(히트 오브젝트가 늦게 나타나요)
+hit_objects_appear_earlier=(히트 오브젝트가 빨리 나타나요)
+beatmap_offset_was_adjusted_to=비트맵 오프셋이 {0} ms로 변경되었어요.
+
+[osu.Game.Resources.Localisation.BeatmapOverlayStrings]
+understood=이해했어요
+
+[osu.Game.Resources.Localisation.BeatmapStatisticStrings]
+circles=동그라미 갯수
+sliders=슬라이더 갯수
+spinners=스피너 횟수
+hits=히트 갯수
+drumrolls=연타 횟수
+swells=풍선 수
+fruits=과일 갯수
+juice_streams=쥬스 스트림 횟수
+banana_showers=바나나 샤워 횟수
+notes=노트 수
+hold_notes=홀드 노트 갯수
+
+[osu.Game.Resources.Localisation.BeatmapSubmission]
+beatmap_submission_title=비트맵 제출
+beatmap_submission_description=비트맵을 세상과 공유해보세요!
+content_permissions=콘텐츠 권한
+content_permissions_acknowledgement=이해했어요
+frequently_asked_questions=자주 묻는 질문
+submission_settings=제출 설정
+confirm_submission=비트맵 제출하기!
+exporting=호환용 비트맵을 내보내는 중...
+preparing=업로드 준비 중...
+uploading=비트맵 내용 업로드 중...
+finishing=마무리 중...
+content_permissions_disclaimer=진행하시기 전에, 업로드 승인을 받은 컨텐츠를 업로드하고 계시는지 확인해주시길 부탁드려요. 업로드하시는 컨텐츠의 책임자는 이용자임을 이해해 주시고, 필요한 경우에는 업로드 전에 작곡가에게 업로드 권한을 요청하시길 바래요!
+check_content_usage_guidelines=자세한 정보는 컨텐츠 이용 규칙을 확인해 주세요
+beatmap_ranking_criteria=비트맵 랭크 기준
+beatmap_ranking_criteria_description=규칙을 만족하는지 확실하지 않다면? 리스트를 확인해서 랭크 과정에 걸리는 시간을 줄일 수 있답니다!
+submission_process=제출 절차
+submission_process_description=제출 과정이 어렵다면? 위키 항목을 확인해 보세요!
+mapping_help_forum=매핑 도움 포럼
+mapping_help_forum_description=매핑과 제출에 관해 궁금한 점이 있다면? 포럼에 질문해 보세요!
+modding_queues_forum=모딩 큐 포럼
+modding_queues_forum_description=피드백을 받는 데에 어려움이 있다면? 모드 대기열에 질문을 올려보시길 추천드려요!
+beatmap_submission_target_caption=비트맵을 어디에 게시할까요?
+beatmap_submission_target_wip=제작 중 / 도움 필요 (미완성, 랭크 준비 안됨)
+beatmap_submission_target_pending=대기 중 (완성, 랭크 준비 완료)
+notify_for_discussion_replies=토론 답변 알림 받기
+load_in_browser_after_submission=제출 후 브라우저에서 로드하기
+legacy_export_disclaimer=참고: 모든 버전의 g0v0! 클라이언트에서 비트맵을 즐길 수 있도록 하기 위해, 하위 호환이 가능한 형식으로 내보낼게요. 이 과정은 본 비트맵을 본래의 의도된 형식대로 즐길 수 있도록 하는 최선의 방안이지만, 이전 버전의 g0v0! 에서 지원하지 않는 몇 가지의 기능들은 누락될 수도 있다는 점을 참고해 주세요.
+empty_beatmaps_cannot_be_submitted=빈 비트맵은 제출할 수 없어요.
+update_beatmap=비트맵 업데이트하기!
+upload_new_beatmap=새 비트맵 업로드하기!
+
+[osu.Game.Resources.Localisation.BindingSettings]
+shortcut_and_gameplay_bindings=단축키 및 게임 플레이 키 할당
+configure=구성하기
+change_bindings_button=전역 단축키와 게임 플레이 키 지정을 변경할 수 있어요
+
+[osu.Game.Resources.Localisation.BreakInfo]
+current_progress_title=현재 진행도
+show_info_grade=등급
+
+[osu.Game.Resources.Localisation.ButtonSystem]
+solo=솔로 플레이
+multi=멀티 플레이
+playlists=플레이리스트
+play=플레이
+edit=편집
+browse=탐색
+settings=설정
+back=뒤로
+exit=종료
+daily_challenge=일일 도전
+lounge=라운지
+quick_play=빠른 대전
+ranked_play=랭크 플레이
+mobile_disclaimer_header=개발팀에서 보내는 중요한 메시지예요!
+mobile_disclaimer_body=최대한 더 많은 분들께서 g0v0!를 접할 수 있도록 모바일 플랫폼으로 출시하긴 했지만, 아직은 PC 버전에 더 초점이 맞춰져 있습니다.\n\n다소 불편하실 수 있으며, 모바일 중심으로 제작된 게임들과 비교 시 부족함이 느껴질 수도 있어요.\n\n더 나은 게임을 제공하기 위해 항상 노력할게요!
+mobile_disclaimer_ok_button=이해했어요
+
+[osu.Game.Resources.Localisation.Catch.Action]
+move_left=왼쪽 이동
+move_right=오른쪽 이동
+dash=대시 발동
+
+[osu.Game.Resources.Localisation.Catch.CatchEditor]
+fruit_tool=과일
+juice_stream_tool=쥬스 스트림
+banana_shower_tool=바나나 샤워
+
+[osu.Game.Resources.Localisation.Catch.CatchRuleset]
+circle_size_description=과일의 크기에 영향을 줍니다.
+fruit_radius=과일 크기
+approach_rate_description=화면에서 과일이 얼마나 일찍 나타나기 시작하는지에 영향을 줍니다.
+fade_in_time=페이드 인 시간
+
+[osu.Game.Resources.Localisation.Chat]
+header_title=채팅
+header_description=실시간 대화에 참여해 보세요
+mention_user=언급
+in_game_input_placeholder=채팅하려면 {0}을(를) 누르세요...
+report_confirmation=채팅 모더레이터들에게 알림이 전달되었어요. 도와주셔서 고마워요.
+report_confirmation_pm=채팅 모더레이터들에게 알림이 전달되었어요. 비공개 메시지를 신고하셨기 때문에, 개인정보 보호를 위해 기록을 확인할 수 없어요. 가능한 한 많은 세부 정보를 포함해 주세요.\n필요하다면 더 자세한 내용을 담은 두 번째 신고서를 제출할 수 있으며, 사용자가 심각하게 불쾌감을 준다면 g0v0!에 연락해 주세요.\n사용자 프로필의 차단 버튼을 클릭하거나 채팅에서 이름을 우클릭한 후 '차단'을 선택해 차단할 수도 있어요.
+
+[osu.Game.Resources.Localisation.Collections]
+manage_collections_title=모음집 관리
+collection=모음집
+all_beatmaps=전체 비트맵
+manage_collections=모음집 관리...
+create_new=새로운 모음집 만들기
+remove_selected_beatmap=선택한 비트맵을 삭제
+add_selected_beatmap=선택한 비트맵을 추가
+
+[osu.Game.Resources.Localisation.Common]
+back=뒤로
+next=다음
+finish=완료
+enabled=켜짐
+disabled=꺼짐
+default=기본값
+rename=이름 변경
+export=내보내기
+width=가로
+height=세로
+download=다운로드
+downloading=다운로드 중...
+importing=가져오는 중...
+deselect_all=전체 선택 해제
+select_all=전체 선택
+beatmaps=비트맵
+scores=점수
+skins=스킨
+collections=모음집
+mod_presets=모드 프리셋
+name=이름
+description=설명
+menu_bar_file=파일
+menu_bar_edit=편집
+menu_bar_view=보기
+undo=실행 취소
+redo=다시 실행
+cut=잘라내기
+copy=복사
+paste=붙여넣기
+clone=복제
+exit=종료
+caps_lock=Caps Lock
+caps_lock_is_active=Caps Lock 활성화됨
+revert_to_default=기본값으로 복구
+general=일반
+open_link=열기
+copy_link=링크 복사
+manage=관리...
+details=자세히 보기...
+mapper=매퍼
+delete_with_confrmation=삭제...
+go_to_beatmap=비트맵으로 가기
+view_in_browser=브라우저에서 열기
+create_copy=복사본 만들기
+items_count={0}개|{0}개
+beatmaps_count={0}개의 비트맵|{0}개의 비트맵
+
+[osu.Game.Resources.Localisation.ContextMenu]
+view_profile=프로필 보기
+view_beatmap=비트맵 보기
+invite_player=초대
+spectate_player=관전하기
+duel_player=1:1 대결
+confirm_block_user={0} 사용자를 차단할까요?
+confirm_unblock_user={0} 사용자의 차단을 해제할까요?
+
+[osu.Game.Resources.Localisation.DailyChallenge]
+todays_daily_challenge_has_concluded=오늘의 일일 도전이 완료되었습니다. – 플레이해 주셔서 감사합니다!\n\n내일의 일일 도전은 현재 준비 중으로, 후에 나타날 예정입니다.
+todays_daily_challenge_is_now=오늘의 일일 도전이 나타났습니다! 여기를 클릭하여 플레이할 수 있습니다.
+todays_challenge=오늘의 도전
+difficulty_info=난이도: {0}
+section_time_remaining=남은 시간
+section_score_breakdown=상세 점수
+section_total_passes=총 통과 횟수
+section_cumulative_score=총 누적 점수
+section_events=이벤트
+you=나
+score_breakdown_bar_tooltip={1:N0} - {2:N0} 범위 내에서 {0:N0} 통과
+
+[osu.Game.Resources.Localisation.DailyChallengeStatsDisplay]
+unit_day={0}일
+unit_week={0}주
+
+[osu.Game.Resources.Localisation.DebugSettings]
+import_files=파일 가져오기
+import_selected_file=선택한 파일 가져오기
+import_all_files_from_directory=선택한 경로에서 모든 파일 가져오기
+import_all_files_from_directory_tooltip=선택한 경로에서 모든 g0v0! 파일 가져오기
+select_file=파일 선택
+run_latency_certifier=지연율 검증 실행하기
+
+[osu.Game.Resources.Localisation.DefaultRankDisplay]
+play_samples_on_rank_change=순위 변동 시 샘플을 재생
+
+[osu.Game.Resources.Localisation.DeleteConfirmationContent]
+beatmaps=정말 모든 비트맵을 삭제하시겠어요?
+beatmap_videos=정말 모든 비트맵 영상을 삭제할까요? 신중하게 결정하세요!
+offsets=정말 모든 비트맵 단독 오프셋들을 초기화하시겠어요? 신중하게 결정하세요!
+skins=정말 모든 스킨들을 삭제하시겠어요? 신중하게 결정하세요!
+collections=정말로 모든 모음집을 삭제할까요? 이 작업은 되돌릴 수 없어요!
+scores=정말 모든 점수 기록들을 삭제할까요? 신중하게 결정하세요!
+mod_presets=정말 모든 모드 프리셋을 삭제할까요?
+
+[osu.Game.Resources.Localisation.Dialog]
+header_text=주의
+deletion_header_text=다음 항목들을 삭제할게요:
+confirm=네. 결심했어요.
+cancel=안 돼요! 당장 멈춰요
+stable_directory_location_header_text=stable 설치 경로를 찾을 수 없어요.
+stable_directory_location_body_text=기존 설치 경로를 찾을 수 없어요. 어디 있는지 알고 계신다면 직접 지정해 주실 수 있어요.
+stable_directory_location_ok_button=그럼요! 어딨는지 알고 있어요!
+stable_directory_location_cancel_button=stable이 설치되어 있지 않아요.
+beatmap_clear_scores_body_text={0} 에 저장된 모든 로컬 점수
+close_playlist_header_text=다음의 플레이리스트를 닫을게요:
+confirm_abort_match_header_text=정말 매치에서 떠나시겠어요?
+confirm_exit_header_text=정말 g0v0!를 종료하시겠어요?
+confirm_exit_body_text=돌아갈 수 있는 마지막 기회예요
+confirm_exit_body_text_ongoing_operations=계속 진행하실 경우 현재 진행 중인 백그라운드 작업들이 중단돼요:\n\n{0}
+confirm_exit_body_text_other_ongoing_operations=계속 진행하실 경우 현재 진행 중인 백그라운드 작업들이 중단돼요:\n\n{0}\n\n와 {1} 개의 다른 작업(들).
+confirm_exit_ok_button=나갈래요!
+confirm_exit_cancel_button=조금만 더 할래요...
+confirm_discard_changes_header_text=정말로 돌아가시겠어요?
+confirm_discard_changes_body_text=모든 저장되지 않은 변경 사항들은 반려돼요
+confirm_discard_changes_cancel_button=아니요 의도했던 게 아니예요
+external_link_body_text=다음의 링크를 웹 브라우저에서 열까요?\n\n{0}
+external_link_ok_button=웹 브라우저에서 열기
+delete_comment_body_text=정말 게시하셨던 댓글을 삭제할까요?
+confirm_exit_multiplayer_match_body_text=정말 본 멀티플레이어 매치를 그만 두시겠어요?
+
+[osu.Game.Resources.Localisation.DrawableRoomPlaylistItem]
+completed_tooltip=이 비트맵은 이미 플레이를 완료하셨어요
+
+[osu.Game.Resources.Localisation.Editor]
+beatmap_editor=비트맵 편집기
+waveform_opacity=오디오 파형 불투명도
+show_storyboard=스토리보드 표시
+show_hit_markers=히트 마커 표시
+auto_seek_on_placement=오브젝트 배치 후 자동으로 해당 구간으로 이동
+timing=타이밍
+set_preview_point_to_current=현재 지점으로 미리보기 맞추기
+snap_all_notes_to_current_snap_divisor=모든 노트를 현재 스냅 단위에 맞추기
+adjust_existing_objects_on_timing_changes=타이밍 변경 시에 이미 배치된 오브젝트들을 옮기기
+export_for_editing=편집용 (.olz)
+export_for_compatibility=호환용 (.osz)
+export_guest_difficulty=게스트 난이도 (.osu)
+create_new_difficulty=새 난이도 만들기
+change_difficulty=난이도 변경
+delete_difficulty=난이도 삭제
+edit_externally=외부에서 편집
+submit_beatmap=비트맵 제출
+setup_screen=일반 설정
+compose_screen=채보
+design_screen=디자인
+timing_screen=타이밍
+verify_screen=무결성 증명
+playback_speed=재생 속도
+test_beatmap=테스트!
+rotation_unsnapped={0:0.0}°
+rotation_snapped={0:0}° (스냅)
+limit_placement_to_current_time=현재 시점으로 배치 제한
+contract_sidebars=호버하지 않을 때에는 사이드바 축소
+must_be_in_editor_to_handle_links=편집기 링크를 다루려면 우선 편집 모드에 진입해야 합니다
+failed_to_parse_edtior_link=에디터 링크 파싱에 실패했습니다
+timeline=타임라인
+timeline_show_timing_changes=타이밍 변경 표시
+Finish editing and import changes=편집을 마무리하고 변경 사항을 불러오기
+timeline_show_breaks=\u0020휴식 시간 표시
+timeline_show_ticks=눈금자 표시
+bookmarks=북마크
+add_bookmark=북마크 추가
+remove_closest_bookmark=가장 가까운 북마크 제거
+seek_to_previous_bookmark=이전 북마크 지점으로 이동
+seek_to_next_bookmark=다음 북마크 지점으로 이동
+reset_bookmarks...=북마크 초기화...
+open_info_page=비트맵 정보 페이지 열기
+open_discussion_page=비트맵 토론 페이지 열기
+check_current_difficulty=현재 난이도
+check_entire_beatmap_set=전체 비트맵 세트
+ruleset_not_support_saving=죄송하지만, 본 룰셋이 적용된 상태에서의 저장은 아직 불가능해요!
+export_failed=내보내기 실패!
+import_failed=가져오기 실패!
+open_folder=폴더 열기
+external_edit_cleaning_up=정리 중...
+external_edit_exporting=편집용으로 내보내기...
+beatmap_mounted_externally=비트맵이 외부에서 마운트 됨
+external_edit_mounted_explanation=내보낸 폴더에서 변경한 내용은 파일 추가, 수정, 삭제를 포함하여 모두 게임에 반영됩니다.
+new_combo=새 콤보
+bank=뱅크
+normal_bank=기본 뱅크
+addition_bank=추가 뱅크
+sample_volume=음량
+sample=샘플
+sample_set=샘플 셋
+select_tool=선택
+synchronise=동기화...
+seek_backwards=뒤로 이동
+seek_forwards=앞으로 이동
+seek_to_previous_timing_point=이전 타이밍 포인트로 이동
+seek_to_next_timing_point=다음 타이밍 포인트로 이동
+seek_to_start=첫 오브젝트 / 트랙 시작으로 이동
+play_from_start=트랙 시작부터 재생
+toggle_pause=일시 정지 전환
+seek_to_end=마지막 오브젝트 / 트랙 끝으로 이동
+toggle_new_combo=새 콤보 모드 전환
+toggle_whistle_sound=휘슬 사운드 모드 전환
+toggle_finish_sound=피니시 사운드 모드 전환
+toggle_clap_sound=클랩 사운드 모드 전환
+toggle_normal_auto_bank=일반 샘플 뱅크를 자동으로 설정
+toggle_normal_normal_bank=일반 샘플 뱅크를 일반으로 설정
+toggle_normal_soft_bank=일반 샘플 뱅크를 Soft로 설정
+toggle_normal_drum_bank=일반 샘플 뱅크를 Drum으로 설정
+toggle_addition_auto_bank=추가 샘플 뱅크를 자동으로 설정
+toggle_addition_normal_bank=추가 샘플 뱅크를 일반으로 설정
+toggle_addition_soft_bank=추가 샘플 뱅크를 Soft로 설정
+toggle_addition_drum_bank=추가 샘플 뱅크를 Drum으로 설정
+toggle_distance_snap=거리 스냅 그리드 전환
+
+[osu.Game.Resources.Localisation.EditorDialogs]
+new_difficulty_dialog_header=빈 난이도를 만들까요?
+create_new=네, 처음부터 만들래요!
+create_copy=아니요, 이 난이도와 동일한 복사본을 만들어주세요
+keep_editing=마음이 바뀌었어요, 이 난이도를 계속 수정할게요
+save_dialog_header=변경사항을 저장할까요?
+save=내 걸작을 저장해 주세요!
+forget_all_changes=모든 변경 내용을 잊어줘요
+continue_editing=앗, 계속 수정할게요
+editor_reload_dialog_header=이 변경 사항을 적용하려면 에디터를 다시 로드해야 합니다. 비트맵은 저장됩니다.
+discard_unsaved_changes_dialog_header=저장하지 않은 모든 변경 사항을 취소할까요? 이 작업은 되돌릴 수 없어요.
+save_required_dialog_header=본 작업을 계속하기 위해 비트맵을 저장할게요.
+sounds_good=좋아요, 해볼까요!
+delete_difficulty_details={1} 개의 오브젝트들이 포함된 "{0}" 난이도
+sync_metadata_confirmation_body=본 작업은 모든 난이도의 아티스트명, 제목, 출처, 그리고 태그를 덮어씌웁니다. 취소는 불가능해요.
+all_bookmarks=모든 북마크
+snap_all_notes_confirmation_header=모든 노트를 현재 스냅 단위에 맞출까요?
+snap_all_notes_confirmation_body=이 난이도의 모든 히트 오브젝트가 현재 스냅 단위에서 가장 가까운 틱으로 이동합니다. 슬라이더와 홀드 노트의 길이가 변경될 수 있습니다. 이 작업은 에디터 기록에서 되돌릴 수 있습니다.
+sync_timing_confirmation_header=타이밍 속성을 동기화할까요?
+sync_timing_confirmation_body=이 난이도의 타이밍 속성 중 다른 모든 난이도에 동기화할 항목을 선택하세요. 이 작업은 되돌릴 수 없습니다.
+sync_timing_option_bookmarks=북마크
+sync_timing_option_preview_point=미리보기 지점
+
+[osu.Game.Resources.Localisation.EditorSetup]
+beatmap_setup=비트맵 설정
+beatmap_setup_description=비트맵의 일반 설정을 변경합니다
+colours_header=색상
+accent_colours_in_beatmap_background=비트맵 배경에서 강조 색상 추출:
+hit_circle_slider_combos=히트 서클 / 슬라이더 콤보
+design_header=디자인
+enable_countdown=카운트다운 활성화
+countdown_description=활성화되어 있으면, "준비됐나요? 3, 2, 1, 시작!"이라는 카운트다운이 비트맵 시작 지점에 삽입됩니다. 이미 카운트다운을 표시할 충분한 시간이 있다고 가정하니 시간이 충분히 있는지 확인하세요.
+countdown_speed=카운트다운 속도
+countdown_offset_description=만약 카운트다운 박자가 어긋날 때는 이 옵션을 사용하여 한 박자 이상 빠르게 나타나게 할 수 있습니다.
+countdown_offset=카운트다운 오프셋
+widescreen_support=와이드스크린 지원
+widescreen_support_description=스토리보드를 4:3 비율에 한정시키지 않고 전체 화면을 쓸 수 있도록 허용합니다.
+epilepsy_warning=광과민성 증후군 경고
+epilepsy_warning_description=색이 빠르게 깜빡이는 스토리보드나 영상을 포함하고 있다면 켜두는 것을 권장합니다.
+letterbox_during_breaks=휴식 시간 도중에 레터박스 표시
+letterbox_during_breaks_description=휴식 시간 도중에 영화 같은 느낌을 주는 수직 레터박스를 추가합니다.
+samples_match_playback_rate=샘플을 재생 속도에 맞추기
+samples_match_playback_rate_description=활성화되어 있을 경우, 속도를 변경하는 모드가 켜져 있을 때 모든 샘플의 속도를 그에 맞춰 가감속합니다.
+circle_size_description=모든 히트 오브젝트의 크기
+drain_rate_description=플레이 가능 시간 도중에 스스로 체력이 감소하는 비율
+approach_rate_description=오브젝트가 플레이어에게 나타나는 속도
+overall_difficulty_description=히트 판정과 특별한 오브젝트 (스피너 등)의 난이도
+tick_rate=Tick Rate
+tick_rate_description=긴 히트 오브젝트에 생성되는 "틱"의 개수를 지정합니다. 1 Tick Rate는 박자당 1개의 틱이 생성되고, 2로 설정하면 박자당 2개의 틱이 생성되는 식입니다.
+base_velocity=기본 속도
+base_velocity_description=비트맵의 기본 속도입니다. 몇몇 룰셋에서 슬라이더 속도, 스크롤 속도와 같은 것들에 영향을 줍니다.
+metadata_header=메타데이터
+romanised_artist=로마자로 적은 아티스트
+romanised_title=로마자로 적은 제목
+creator=제작자
+source=원작
+difficulty_name=난이도 이름
+resources_header=리소스
+audio_track=오디오 트랙
+video=동영상
+video_hint=설정한 경우 정적 배경을 대신하여 동영상을 표시합니다. 비트맵 다운로드는 동영상 포함 및 미포함 버전 모두 제공되므로, 동영상을 추가한다면 이에 맞는 배경 이미지도 함께 설정해야 합니다.
+custom_sample_sets=사용자 지정 샘플 세트
+click_to_select_track=클릭하여 트랙을 고릅니다
+click_to_select_video=클릭하여 영상을 고릅니다
+click_to_select_background=클릭하여 배경 이미지를 고릅니다
+application_scope_selection_title=이 변경 사항을 모든 난이도에 적용할까요?
+apply_to_all_difficulties=모든 난이도에 적용
+apply_to_this_difficulty=이 난이도에만 적용
+sync_metadata_with_all_difficulties=모든 난이도의 메타데이터를 동기화
+sync_metadata_with_all_difficulties_tooltip=모든 난이도의 아티스트명, 제목, 출처, 그리고 태그를 복사합니다.
+ruleset=룰셋 ({0})
+combo_colour_prefix=콤보
+artist=아티스트
+title=제목
+difficulty_header=난이도
+drag_to_set_background=여기로 이미지를 끌어다 두어 비트맵 배경을 설정할 수 있어요!
+drag_to_set_video=여기에 영상을 드래그하여 비트맵 동영상을 설정하세요!
+
+[osu.Game.Resources.Localisation.FirstRunSetupBeatmapScreen]
+header=비트맵 받기
+description="비트맵"이란 플레이 가능한 난이도의 집합을 부르는 명칭이예요. g0v0! 자체에는 선탑재된 비트맵이 없어요. 이 단계는 여러분이 비트맵 모음집을 만들어가는데 도움을 준답니다.
+bundled_description=처음 시작하시는 분들을 위해, 몇 개의 추천 비트맵들을 준비했답니다.
+bundled_button=추천 비트맵 다운로드
+downloading_in_background=백그라운드에서 비트맵을 다운로드하고 있어요. 설정하시는 동안 잘 받아 둘게요!
+obtain_more_beatmaps=언제든 "탐색" 버튼을 눌러 더 많은 비트맵을 얻으실 수 있어요.
+currently_loaded_beatmaps=현재 {0} 개의 비트맵이 저장되어 있어요!
+
+[osu.Game.Resources.Localisation.FirstRunSetupOverlay]
+get_started=시작하기
+click_to_resume_first_run_setup_at_any_point=언제든지 여기를 눌러 초기 설정을 계속할 수 있어요.
+first_run_setup_title=초기 설정
+first_run_setup_description=나에게 맞는 g0v0! 맞춤 설정
+welcome_title=반가워요!
+welcome_description=초기 설정 가이드입니다!\n\ng0v0!는 다양한 설정 사항들이 있는 게임이니, 곧바로 설정 창으로 뛰어들기엔 가끔은 버거울 수 있겠네요. 이 가이드가 여러분의 만족스러운 게임 플레이 경험을 위해 중요한 설정을 신속하고 간편하게 하실 수 있도록 도와드릴게요!
+ui_scale_description=여러분이 원하시는 대로 g0v0!의 사용자 인터페이스 크기를 조정해 보세요.
+behaviour=동작
+behaviour_description=게임 경험을 향상시키고 더 많은 분들께서 접근하기 어렵지 않도록 하는 것을 목표로, 게임 동작에 있어서 몇 가지의 새로운 기본값을 적용했답니다.\n\n새로운 기본값 적용을 추천드리긴 하지만, 만약 이전의 g0v0!와 비슷한 느낌을 받아보고 싶으시다면, 클래식 기본값도 손쉽게 적용해보실 수 있어요.
+new_defaults=새로운 기본값
+classic_defaults=클래식 기본값
+
+[osu.Game.Resources.Localisation.GameplayMenuOverlay]
+continue=계속하기
+retry=다시 시도
+quit=나가기
+failed_header=실패
+paused_header=일시 정지됨
+retry_count=재시도 횟수:\u0020
+song_progress=곡 진행도:\u0020
+
+[osu.Game.Resources.Localisation.GameplaySettings]
+gameplay_section_header=게임 플레이
+beatmap_header=비트맵
+audio=오디오
+h_u_d=HUD
+input=입력
+background=배경
+dim=배경의 어두운 정도
+blur=배경 흐림
+lighten_during_breaks=휴식 시간에 플레이 영역 밝히기
+hud_visibility_mode=HUD 오버레이 표시 모드
+show_health_display_when_cant_fail=실패할 수 없을 때에도 체력 표시
+show_replay_settings_overlay=리플레이 설정 오버레이 표시
+fade_playfield_when_health_low=체력이 낮을 때 플레이 영역을 점차 빨간색으로 채우기
+star_fountains=별 분수 효과
+key_overlay=항상 키 오버레이 표시
+gameplay_leaderboard=항상 게임 플레이 리더보드 표시
+always_show_hold_for_menu_button=항상 길게 눌러 메뉴 보기 버튼 표시
+require_holding_key_to_pause_gameplay=키를 길게 눌러 게임 플레이 일시 정지
+always_play_first_combo_break=항상 첫 번째로 깨지는 콤보 소리 재생
+score_display_mode=점수 표시 모드
+disable_win_key=게임 플레이 도중에는 Windows 키 비활성화
+mods_header=모드
+increase_first_object_visibility=시야를 방해하는 모드가 켜져 있는 경우 첫 번째 개체의 가시성 증가
+hide_during_gameplay=게임 플레이 시 숨기기
+always_show_hud=항상
+never_show_hud=사용 안함
+standardised_score_display=표준화
+classic_score_display=클래식
+
+[osu.Game.Resources.Localisation.GeneralSettings]
+language_header=언어
+language_dropdown=언어
+prefer_original=원본 언어로 비트맵 메타데이터 표시
+prefer_24_hour_time_display=24시간제로 표시
+installation_header=설치
+quick_actions_header=빠른 작업
+update_header=업데이트
+release_stream=업데이트 흐름
+check_update=업데이트 확인
+checking_for_updates=업데이트 확인 중
+open_osu_folder=g0v0! 폴더 열기
+export_logs=로그 내보내기
+change_folder_location=폴더 위치 변경...
+change_folder_location_tooltip=현재 데이터를 새 폴더로 이동하거나, g0v0!가 기존 위치에 백업된 데이터를 사용하도록 지정합니다.
+run_setup_wizard=설정 마법사 실행
+report_issue=문제 제보하기
+report_issue_tooltip=게임에서 발생한 문제를 개발자에게 제보하실 수 있어요.
+change_release_stream_package_warning=패키지 관리자 / 제공자를 이용해서 다른 업데이트 흐름을 확인해 보세요.
+change_release_stream_confirmation=불안정할 수도 있는 버전의 게임을 구동할까요?
+change_release_stream_confirmation_info=게임 시작에 문제가 있는 경우, 대부분의 경우에는 공식 사이트에서 제공하는 설치 파일을 통해 복구가 가능하답니다.
+release_stream_non_stable_upgrade_information=stable이 아닌 업데이트 흐름을 사용하더라도, 더 최신의 stable 버전이 있으면 게임이 해당 버전으로 업데이트될 수 있습니다.
+running_latest_release=현재 최신 버전을 실행 중이에요. ({0})
+
+[osu.Game.Resources.Localisation.GlobalActionKeyBinding]
+toggle_chat=채팅 오버레이 켬/끔
+toggle_social=소셜 오버레이 켬/끔
+reset_input_settings=입력 설정을 초기화
+toggle_toolbar=툴바 켬/끔
+toggle_settings=설정 켬/끔
+toggle_beatmap_listing=비트맵 목록 켬/끔
+increase_volume=음량 높임
+decrease_volume=음량 낮춤
+toggle_mute=음소거 켬/끔
+skip_cutscene=컷씬 건너뛰기
+quick_retry=빠른 재시도 (꾹 누르기)
+take_screenshot=스크린샷 촬영
+take_and_upload_screenshot=스크린샷 캡처 및 업로드
+toggle_gameplay_mouse_buttons=플레이 중 마우스 버튼 켬/끔
+back=뒤로
+increase_scroll_speed=스크롤 속도 높임
+decrease_scroll_speed=스크롤 속도 낮춤
+select=선택
+quick_exit=빠르게 종료 (꾹 누르기)
+music_next=다음 트랙
+music_prev=이전 트랙
+music_play=재생 / 일시 정지
+toggle_now_playing=현재 재생 중 오버레이 켬/끔
+select_previous=이전 항목
+select_next=다음 항목
+activate_previous_set=이전 설정을 활성화
+activate_next_set=다음 설정을 활성화
+expand_previous_group=이전 그룹을 확장
+expand_next_group=다음 그룹을 확장
+toggle_current_group=현재 그룹을 확장 또는 축소
+home=메인
+toggle_notifications=알림 켬/끔
+toggle_profile=프로필 켬/끔
+pause_gameplay=게임 플레이 일시 정지 / 재개
+editor_setup_mode=일반 설정 모드
+editor_compose_mode=채보 모드
+editor_design_mode=디자인 모드
+editor_timing_mode=타이밍 모드
+editor_tap_for_bpm=BPM 측정 버튼
+editor_clone_selection=선택 영역 복제
+editor_cycle_grid_spacing=그리드 간격 순환
+editor_cycle_grid_type=그리드 종류 순환
+editor_test_gameplay=게임 플레이 시험
+hold_for_hud=꾹 눌러서 HUD 표시
+random_skin=무작위 스킨
+previous_skin=이전 스킨
+next_skin=다음 스킨
+toggle_pause_replay=다시 보기 일시 정지 / 재생
+toggle_in_game_interface=게임 내 인터페이스 켬/끔
+toggle_in_game_leaderboard=게임 내 리더보드 켬/끔
+toggle_mod_selection=모드 선택 켬/끔
+deselect_all_mods=모드 일괄 선택 해제
+select_next_random=무작위
+select_previous_random=뒤로 감기
+toggle_beatmap_options=비트맵 옵션
+editor_verify_mode=증명 모드
+editor_nudge_left=왼쪽으로 선택 항목 살짝 밀기
+editor_nudge_right=왼쪽으로 선택 항목 살짝 밀기
+editor_flip_horizontally=선택 항목을 좌우로 뒤집기
+editor_flip_vertically=선택 항목을 위아래로 뒤집기
+editor_increase_distance_spacing=거리 간격 늘리기
+editor_decrease_distance_spacing=거리 간격 줄이기
+editor_cycle_previous_beat_snap_divisor=이전의 비트 스냅 나누기 순환
+editor_cycle_next_snap_divisor=다음 비트 스냅 나누기 순환
+toggle_skin_editor=스킨 편집기 켬/끔
+toggle_fps_counter=FPS 카운터 켬/끔
+previous_volume_meter=이전 볼륨 미터기
+next_volume_meter=이전 볼륨 미터기
+seek_replay_forward=리플레이 빨리감기
+seek_replay_backward=리플레이 되감기
+step_replay_forward=한 프레임 앞으로 리플레이 이동
+step_replay_backward=한 프레임 뒤로 리플레이 이동
+fast_forward_replay=리플레이 빨리 감기
+toggle_chat_focus=채팅 포커스 켬/끔
+toggle_replay_settings=리플레이 설정 켬/끔
+save_replay=리플레이 저장
+export_replay=리플레이 내보내기
+increase_offset=오프셋 증가
+decrease_offset=오프셋 감소
+editor_toggle_rotate_control=회전 제어 켬/끔
+editor_toggle_scale_control=크기 제어 켬/끔
+editor_test_play_toggle_autoplay=자동재생 켬/끔
+editor_test_play_toggle_quick_pause=빠른 일시정지 켬/끔
+editor_test_play_quick_exit_to_initial_time=초기 시간으로 빠르게 종료
+editor_test_play_quick_exit_to_current_time=현재 시간으로 빠르게 종료
+increase_mod_speed=모드 속도 높이기
+decrease_mod_speed=모드 속도 줄이기
+editor_seek_to_previous_hit_object=이전 히트 오브젝트로 이동
+editor_seek_to_next_hit_object=다음 히트 오브젝트로 이동
+editor_seek_to_previous_sample_point=이전 샘플 포인트로 이동
+editor_seek_to_next_sample_point=다음 샘플 포인트로 이동
+editor_add_bookmark=북마크에 추가
+editor_remove_closest_bookmark=가장 가까운 북마크 제거
+editor_seek_to_previous_bookmark=이전 북마크 지점으로 이동
+editor_seek_to_next_bookmark=다음 북마크 지점으로 이동
+absolute_scroll_song_list=곡 목록에서 절대 스크롤
+editor_toggle_move_control=이동 제어 켬/끔
+editor_discard_unsaved_changes=저장하지 않은 변경 사항 삭제
+
+[osu.Game.Resources.Localisation.GraphicsSettings]
+graphics_section_header=그래픽
+renderer_header=렌더러
+renderer=렌더러
+frame_limiter=프레임 제한
+threading_mode=스레드 모드
+show_fps=FPS 표시
+layout_header=레이아웃
+screen_mode=화면 모드
+resolution=해상도
+display=디스플레이
+ui_scaling=UI 크기 조정
+screen_scaling=화면 크기 조정
+horizontal_position=수평 위치
+vertical_position=수직 위치
+horizontal_scale=수평 비율
+vertical_scale=수직 비율
+not_fullscreen_note=전체 화면 설정이 아닌 상태로 구동 시 입력 지연 시간이 증가할 수 있어요!
+detail_settings_header=세부 설정
+storyboard_video=스토리보드 / 영상
+combo_colour_normalisation=콤보 색상 표준화
+hit_lighting=히트 라이트닝
+screenshots=스크린샷
+screenshot_format=스크린샷 형식
+show_cursor_in_screenshots=스크린샷에 메뉴 커서 표시
+video_header=비디오
+use_hardware_acceleration=하드웨어 가속 사용
+jpg_web_friendly=JPG (웹 친화적)
+png_lossless=PNG (무손실)
+change_renderer_configuration=렌더러를 바꾸기 위해 게임이 종료됩니다. 게임을 다시 실행해 주세요.
+minimise_on_focus_loss=다른 앱으로 전환할 때 g0v0! 창을 최소화하기
+shrink_game_to_safe_area=전면 노치 카메라를 피해 게임 화면 옮기기
+
+[osu.Game.Resources.Localisation.HUD.AimErrorMeterStrings]
+hit_marker_size=히트 마커 크기
+hit_marker_size_description=매 히트마다 나타나는 마커의 크기를 조정할 수 있어요.
+hit_marker_style=히트 마커 스타일
+hit_marker_style_description=히트 마커의 시각적 스타일을 정할 수 있어요.
+average_marker_size=평균 위치 마커 크기
+average_marker_size_description=평균 히트 위치를 보여주는 마커의 크기를 정할 수 있어요.
+average_marker_style=평균 위치 마커 스타일
+average_marker_style_description=평균 위치 마커의 시각적 스타일을 정할 수 있어요.
+position_style=위치 표시 스타일
+position_style_description=미터에 표시되는 위치들을 절댓값(화면에 표시되는 대로) 또는 정규값(이전 오브젝트로부터의 이동 방향의 상대값)으로 표시할지 정할 수 있어요.
+absolute=절댓값
+normalised=정규값
+
+[osu.Game.Resources.Localisation.HUD.BarHitErrorMeter]
+judgement_line_thickness=판정 선 굵기
+judgement_line_thickness_description=개별 선의 굵기를 정합니다.
+colour_bar_visibility=색상 바 보이기
+show_moving_average=이동 평균 화살표 표시
+show_moving_average_description=오류의 평균치를 표시하는 막대 아래에서 화살표가 움직여야 하는지에 대한 여부를 정할 수 있어요.
+centre_marker_style=중앙 표시기 모양
+centre_marker_style_description=화면의 중앙을 구별하는 방법을 정해 보세요
+centre_marker_styles_none=없음
+centre_marker_styles_circle=동그라미
+centre_marker_styles_line=선
+label_style=라벨 형식
+label_style_description=가장 이른/늦은 시점 표시 방법을 정해 보세요
+label_styles_none=없음
+label_styles_icons=아이콘
+label_styles_text=텍스트
+
+[osu.Game.Resources.Localisation.HUD.ColourHitError]
+judgement_count=판정 개수
+judgement_count_description=표시할 판정의 수
+judgement_spacing=판정 간격
+judgement_spacing_description=표시할 각 판정 사이의 거리
+judgement_shape=판정 모양
+judgement_shape_description=표시되는 각 판정의 모양
+shape_style_cricle=동그라미
+shape_style_square=네모
+
+[osu.Game.Resources.Localisation.HUD.GameplayAccuracyCounter]
+accuracy_display=정확도 표시 모드
+accuracy_display_description=어떤 정확도 모드를 표시할지 정할 수 있어요.
+accuracy_display_mode_standard=표준
+accuracy_display_mode_max=달성 가능한 최대치
+accuracy_display_mode_min=달성 가능한 최소치
+
+[osu.Game.Resources.Localisation.HUD.JudgementCounterDisplay]
+judgement_display_mode=표시 모드
+flow_direction=반대 방향
+show_judgement_names=판정 이름 표시
+show_max_judgement=최대 판정 표시
+judgement_display_mode_simple=간단히
+judgement_display_mode_misses_only=미스 횟수만
+judgement_display_mode_normal=보통
+judgement_display_mode_all=모두
+
+[osu.Game.Resources.Localisation.HUD.SongProgress]
+show_graph=난이도 그래프 표시
+show_graph_description=비트맵 전반의 난이도 그래프 표시 여부
+show_time=시간 표시
+show_time_description=경과한 시간과 남은 시간 표시 여부
+
+[osu.Game.Resources.Localisation.HUD.SpectatorList]
+spectator_count=관전 ({0})
+
+[osu.Game.Resources.Localisation.InputSettings]
+input_section_header=입력
+device=장치: {0}
+global_key_binding_header=전역
+overlays_section=오버레이
+song_select_section=노래 선택
+replay_section=리플레이
+audio_section=오디오
+editor_section=에디터
+editor_test_play_section=에디터: 시험 플레이
+reset_section_button=이 구역의 모든 키 할당 초기화
+key_binding_panel_header=키 설정
+key_binding_panel_description=원하는 대로 키를 바꿔보세요!
+key_binding_conflict_detected=선택하신 키 할당이 다른 할당과 겹칩니다.
+keep_existing_binding=기존 값 유지
+apply_new_binding=새로운 값 적용
+action_has_no_key_binding=(없음)
+press_akey_combination_to=단축키로 설정할 키 조합을 누르세요...
+clear_binding_button=할당 키 제거
+
+[osu.Game.Resources.Localisation.JoystickSettings]
+joystick_gamepad=조이스틱 / 게임 패드
+deadzone_threshold=데드존
+
+[osu.Game.Resources.Localisation.LayoutSettings]
+checking_for_fullscreen_capabilities=전체 화면 전환이 가능한지 확인하고 있습니다...
+osu_is_running_exclusive_fullscreen=g0v0!가 전체 화면으로 실행 중, 저지연 입출력을 만끽해 보세요!
+unable_to_run_exclusive_fullscreen=전체 화면으로 전환할 수 없었어요. 입출력 지연이 예상됩니다.
+fullscreen_macos_note=macOS에서 전체 화면 설정을 이용할 경우에는 메뉴 바와 Spaces의 동작이 되지 않으며, 시스템 알림을 받을 경우에는 아예 멈춰버릴 수도 있어요. 창 모드(테두리 없음)를 사용하시길 추천드려요.
+scale_everything_excluding_overlays=오버레이 제외
+scale_everything=전체
+scale_gameplay=게임 플레이
+scaling_off=끄기
+
+[osu.Game.Resources.Localisation.Leaderboard]
+couldnt_fetch_scores=점수를 불러올 수 없어요!
+please_select_a_beatmap=비트맵을 골라주세요!
+leaderboards_are_not_available_for_this_ruleset=이 룰셋은 리더보드를 지원하지 않아요!
+leaderboards_are_not_available_for_this_beatmap=이 비트맵은 리더보드를 지원하지 않아요!
+no_records_yet=기록이 없어요!
+please_sign_in_to_view_online_leaderboards=온라인 리더보드를 보려면 로그인하세요!
+no_team=팀원이 아닙니다. 팀에 참가해 보세요!
+
+[osu.Game.Resources.Localisation.LoginPanel]
+do_not_disturb=방해 금지 모드
+appear_offline=오프라인으로 표시
+signed_in=로그인 완료
+sign_out=로그아웃
+account=계정
+remember_username=로그인 정보를 기억
+stay_signed_in=로그인 상태를 유지
+register=가입
+code_sent=확인 코드를 이메일로 발신했어요. 코드를 입력해 주세요.
+enter_code=코드 입력
+
+[osu.Game.Resources.Localisation.LoungeSubScreen]
+room_filter_privacy_setting=공개 상태 설정
+room_filter_in_progress=진행 중인 방 표시
+room_filter_in_progress_description=멀티플레이 방이 진행 중이어도 참가할 수 있으며, 관전하거나 다음 라운드가 시작될 때까지 기다릴 수 있습니다.
+room_filter_full_rooms=전체 방 표시
+room_filter_full_rooms_description=일부 방은 방장이 최대 참가 인원을 제한해 두었을 수 있습니다.
+playlist_filter_category=카테고리
+room_filter_state=상태
+
+[osu.Game.Resources.Localisation.MaintenanceSettings]
+maintenance_section_header=관리
+select_directory=디렉토리 선택
+migration_in_progress=이전 작업 진행 중
+migration_description=이 작업은 저장 공간의 속도에 따라 수분이 걸릴 수 있습니다.
+prohibited_interact_during_migration=게임 조작을 잠시 멈춰주세요!
+select_new_location=새로운 경로를 선택해 주세요
+target_directory_already_installed_osu=이 위치에 이미 g0v0! 설치 파일이 존재하는 것으로 보이네요. 이 데이터를 대신 사용해볼까요?
+delete_all_beatmaps=모든 비트맵을 삭제
+delete_all_beatmap_videos=모든 비트맵 비디오 삭제
+reset_all_offsets=모든 비트맵 오프셋을 초기화
+delete_all_scores=모든 점수 삭제
+delete_all_skins=모든 스킨 삭제
+delete_all_collections=모든 모음집 삭제
+restore_all_hidden_difficulties=숨겨진 모든 난이도 복구
+restore_all_recently_deleted_beatmaps=최근에 삭제된 모든 비트맵을 복구
+delete_all_mod_presets=모든 모드 프리셋을 삭제
+restore_all_recently_deleted_mod_presets=최근에 삭제된 모든 모드 프리셋을 복구
+deleted_all_collections=모든 모음집을 삭제했어요!
+no_collections_found_to_delete=지울 모음집이 없어요!
+deleted_all_mod_presets=모든 모드 프리셋을 삭제했어요!
+no_mod_presets_found_to_delete=지울 모드 프리셋이 없어요!
+restored_all_deleted_mod_presets=삭제된 모든 모드 프리셋을 복구했어요!
+no_mod_presets_found_to_restore=저장할 모드 프리셋이 없어요!
+stable_directory_select_header=stable 설치 위치를 선택해 주세요
+all_offsets_reset=모든 오프셋이 초기화되었어요!
+no_videos_found_to_delete=지울 비디오가 없어요!
+
+[osu.Game.Resources.Localisation.Mania.Action]
+key={0}키
+
+[osu.Game.Resources.Localisation.Mania.ManiaEditor]
+note_tool=노트
+hold_note_tool=홀드 노트
+
+[osu.Game.Resources.Localisation.Mania.ManiaRuleset]
+key_count_description=플레이 영역의 키 열 개수에 영향을 줍니다.\n
+accuracy_description=노트의 판정 타이밍에 영향을 줍니다.
+variant_description=키
+
+[osu.Game.Resources.Localisation.MenuTip]
+toggle_toolbar_shortcut=어디서든 Ctrl-T를 누르면 툴바를 켜거나 끌 수 있답니다!
+game_settings_shortcut=어디서든 Ctrl-O를 누르면 설정 창을 열 수 있답니다!
+dynamic_settings=모든 설정들은 동적이며 실시간으로 적용된답니다. 자동 플레이 중에 스킨을 전환해 보세요!
+new_features_are_coming_online=매 업데이트 때마다 새로운 기능이 추가된답니다. 항상 최신 상태를 유지해 주세요!
+ui_scaling_settings=사용자 인터페이스가 너무 크거나 작다면, 설정 창에서 UI 크기를 조정하실 수 있어요!
+screen_scaling_settings=게임 플레이 또는 사용자 인터페이스 영역의 크기를 조절하고 싶으시다면,  전체 화면 모드에도 적용되는 "화면 크기 조정" 모드를 활용해 보세요!
+free_osu_direct="direct"가 이제 웹사이트처럼 모든 사용자 여러분이 이용할 수 있게 되었습니다. Ctrl-B를 누르면 어디서든 띄울 수 있어요!
+replay_seeking=화면의 하단에 위치한 진행 바를 끌거나 좌우 방향 키를 누르면 리플레이 탐색이 가능해요!
+try_new_mods=모드 선택 창을 오른쪽으로 끌면 재미있는 모드들을 발견하실 수 있을 거예요!
+embedded_web_content=게임 내의 툴바에 있는 아이콘을 누르면 기본적으로 대부분의 웹사이트 컨텐츠(프로필, 랭킹 등)를 이용할 수 있어요!
+beatmap_right_click=비트맵에 대한 자세한 정보를 보거나, 비트맵을 숨기거나 삭제하려면, 곡 선택 창의 곡 패널에 커서를 둔 후 우클릭을 하시면 돼요!
+discover_playlists="플레이리스트" 시스템을 활용하시면, 사용자 여러분이 직접 영구적인 리더보드를 취향에 맞게 만들 수 있답니다!
+toggle_advanced_fps_counter=Ctrl-F11 버튼을 누르면 프레임 / 스레드 상세 통계를 켜거나 끌 수 있어요!
+replay_pausing=게임 도중 스페이스 버튼을 누르면 일시 정지를 할 수 있어요!
+configurable_hotkeys=대부분의 단축키는 직접 수정 가능하면서도 어떤 다른 버튼으로 변경도 가능하답니다. 입력 설정 란의 키 할당 패널을 확인해 보세요!
+skin_editor=스킨 레이아웃 편집기를 활용하시면 게임 플레이 HUD를 변경하실 수 있답니다. 어디서든 Ctrl-Shift-S를 누르면 가능!
+mod_presets=여러분이 좋아하는 모드를 더 쉽게 켜고 끄고 싶으시다면, 모드 프리셋을 만들어 활용해 보세요!
+mod_customisation_settings=많은 모드들이 기능을 크게 변화시키는 맞춤 설정을 지원한답니다. 모드 설정 화면에서 "맞춤 설정" 버튼을 누르면 설정 확인이 가능해요!
+random_skin_shortcut=Ctrl-Shift-R 키를 누르면 무작위 스킨으로 전환이 가능해요!
+toggle_replay_settings_shortcut=리플레이를 보는 중에, Ctrl-H를 누르면 리플레이 설정을 보거나 숨길 수 있어요!
+copy_mods_from_score=리더보드에 기록된 점수를 우클릭하면 손쉽게 모드를 복사할 수 있어요!
+autoplay_beatmap_shortcut=곡 선택 후 Ctrl-Enter 버튼을 누르면 자동 재생 모드로 시작돼요!
+multithreading_support=멀티스레드 지원 덕분에 낮은 "FPS"에서도 입력과 판정이 정확하게 이뤄지게 되었어요!
+temporary_delete_operations=모든 삭제 작업은 종료 전까지는 이뤄지지 않아요. 잘못 삭제한 파일들은 유지 및 보수 설정에서 복구가 가능하답니다!
+global_statistics_shortcut=Ctrl-F2 키를 눌러 성능 카운터와 자세한 성능 로그를 활성화해 보세요!
+peek_hud_when_hidden=게임 플레이 HUD가 숨겨져 있을 때에는, Ctrl 키를 눌러서 잠시 HUD를 볼 수 있답니다!
+drag_and_drop_image_in_skin_editor=스킨 에디터에 이미지를 끌어다 놓으면 빠르게 불러올 수 있어요!
+right_mouse_absolute_scroll=비트맵 목록의 왼쪽 근처에서 오른쪽 마우스 버튼을 꾹 누른 상태로 움직이면 커서의 위치에 기반한 빠른 스크롤이 가능해요!
+shift_click_in_beatmap_overlay=비트맵 목록 오버레이의 비트맵 패널을 Shift-클릭하시면 곡 목록에서 빠르게 비트맵을 다운로드받거나 볼 수 있답니다!
+menu_tip_title=알아두면 좋은 팁:
+
+[osu.Game.Resources.Localisation.ModSelectOverlay]
+mod_select_title=모드 선택
+mods={0} 모드
+all_mods=모든 모드
+mod_select_description=모드 적용은 다양한 게임 플레이를 제공해요. 몇몇은 랭크된 맵 플레이 시 점수에 영향을 주기도 한답니다. 그 외에는 그냥 즐기는 용으로 사용해 보세요.
+mod_customisation=모드 맞춤 설정
+personal_presets=개인 프리셋
+add_preset=프리셋 추가
+use_current_mods=현재 모드 사용
+tab_to_search=여기를 눌러 검색...
+score_multiplier=점수 배율
+ranked=랭크됨
+ranked_explanation=활성된 모드로 pp를 획득할 수 있어요.
+unranked=랭크되지 않음
+unranked_explanation=활성된 모드로 인해 pp를 획득할 수 없어요.
+customisation_panel_header=맞춤 설정
+customisation_panel_disabled_reason=맞춤 설정을 지원하는 모드를 선택하지 않으셨어요.
+
+[osu.Game.Resources.Localisation.MouseSettings]
+mouse=마우스
+not_applicable_full_screen=전체 화면 모드에서는 적용되지 않아요
+high_precision_mouse=고정밀 마우스
+high_precision_mouse_tooltip=시스템 마우스 가속을 건너뛰려고 시도합니다. Windows에서는 "Raw Input"으로 알려진 것과 같습니다.
+confine_mouse_mode=마우스 커서를 창에서만 움직일 수 있도록 제한
+disable_mouse_wheel_volume_adjust=게임 플레이 중에는 마우스 휠로 볼륨 조절 차단
+disable_mouse_wheel_volume_adjust_tooltip="Alt" 키를 누른 상태라면 마우스 휠로 볼륨 조절이 가능해요
+disable_clicks=게임 플레이 중에는 마우스 클릭 입력 차단
+enable_high_precision_for_sensitivity_adjust=마우스 감도를 조절하려면 우선 고정밀 마우스를 활성화해야 해요
+cursor_sensitivity=커서 감도
+high_precision_platform_warning=이 설정은 현재 사용 중이신 플랫폼에서 문제가 발생하는 것으로 알려져 있어요. 만약 문제가 발생했다면, 당분간은 외부적으로 감도를 조절하신 후 본 설정은 비활성화된 상태로 유지해 주세요.
+always_confine=항상
+confine_during_gameplay=게임 플레이 중에만
+never_confine=사용 안 함
+cursor_sensitivity_for_tablets_elsewhere=펜 타블렛의 감도 변경을 원하시나요? 펜 감도를 대신 찾아보세요.
+
+[osu.Game.Resources.Localisation.MultiplayerMatchStrings]
+stop_countdown=카운트다운 중지
+countdown_settings=카운트다운 설정
+start_match_width_countdown={0}초 안에 매치 시작
+required_mods_button_tooltip=모든 플레이어들에게 적용될 모드를 결정해 주세요.
+free_mods_button_tooltip=선택된 목록 내에서 플레이어들이 각자 선호하는 모드를 선택할 수 있어요.
+freestyle_button_tooltip=모든 플레이어들이 각자 원하는 난이도, 룰셋과 모드를 설정할 수 있어요.
+searching_for_opponents=상대를 찾는 중...
+match_is_ready=매칭 완료! 클릭하시면 참여할 수 있어요.
+empty_slot=(빈 자리)
+move_to_slot=자리로 이동
+give_host=호스트 넘기기
+kick=내보내기
+
+[osu.Game.Resources.Localisation.MultiplayerTeamResultsScreen]
+team_wins=팀 {0} 승리!
+the_teams_are_tied=비겼어요!
+
+[osu.Game.Resources.Localisation.NamedOverlayComponent]
+beatmap_listing_description=새로운 비트맵을 탐색해 보세요
+changelog_description=g0v0! 생태계 내에서 최근 어떤 개발이 이뤄지고 있는지 살펴보세요
+dashboard_description=친구 목록 확인 및 다른 플레이어들의 플레이를 관전해 보세요
+rankings_description=이 구역의 짱은 누구일까요?
+news_description=최신 커뮤니티 소식을 확인해 보세요
+wiki_description=지식의 장
+
+[osu.Game.Resources.Localisation.Notifications]
+header_title=알림
+header_description=항상 기다리고 있답니다
+running_tasks=진행 중인 작업
+clear_all=모두 삭제
+battery_low=배터리가 거의 다 됐어요! 게임 플레이가 중단되지 않도록 기기를 충전기에 연결해 주세요.
+game_volume_too_low=아무 것도 들리지 않을 정도로 게임 소리가 너무 작아요! 여기를 누르시면 복구하실 수 있어요.
+no_autoplay_mod=지금의 룰셋으로는 자동 플레이 모드 사용이 불가능해요!
+audio_playback_issue=현재 g0v0!가 소리를 제대로 재생하지 못하는 것으로 보여요.\n\n동작하는 오디오 장치로 바꿔 설정해 주세요.
+score_overlay_disabled=점수 오버레이가 비활성 상태예요. {0} 를 누르면 다시 활성화시킬 수 있어요.
+unsupported_or_dangerous_url_protocol=웹 주소 {0} 는 지원되지 않거나 위험한 접속으로 보이므로 열지 않을게요.
+subsequent_messages_logged=이후의 메시지들이 로그 완료되었어요. 여기를 눌러 로그 파일을 확인하실 수 있어요.
+tablet_support_disabled_due_to_error=타블렛 연결이 오류로 인해 중단되었어요: "{0}"
+encountered_tablet_warning=타블렛 경고 확인, 연결하신 태블릿이 정상적으로 동작하지 않을 수 있어요. 여기를 눌러 지원하는 태블릿의 목록을 확인하실 수 있어요.
+unsupported_link_type=아직 본 링크의 형식은 지원되지 않아요!
+invited_you_to_the_multiplayer={0} 님이 사용자를 멀티플레이 매치 "{1}" 에 초대하셨어요! 여기를 눌러 참가해 보세요.
+missing_beatmap_for_replay=본 리플레이 재생에 필요한 비트맵을 찾지 못했어요.
+downloading_beatmap_for_replay=본 리플레이에 필요한 비트맵을 다운로드하고 있어요...
+mismatching_beatmap_for_replay=본 리플레이에 필요한 비트맵의 파일이 아무래도 아닌 것 같아요. 업데이트를 하거나 재다운로드를 받아야 할 수도 있어요.
+game_version_after_update=현재 g0v0! {0} 을 구동 중입니다.\n여기를 누르시면 변경 사항을 확인하실 수 있어요!
+update_ready_to_install=업데이트 준비가 완료됐어요. 여기를 누르시면 지금 재시작하실 수 있어요!
+not_official_build=g0v0!의 공식 빌드가 아닙니다. 점수는 등록되지 않으며 이외의 온라인 기능 또한 제대로 동작하지 않을 수 있음을 참고해 주세요.
+downloading_update=업데이트 다운로드 중...
+multiplayer_room_ended=이 멀티플레이어 방은 종료됐어요. 여기를 클릭하시면 멀티플레이 결과를 확인하실 수 있습니다.
+mention=언급
+mention_details={1} 안의 {0}
+friend_online=온라인: {0}
+friend_offline=오프라인: {0}
+api_connection_interrupted=온라인 서비스에 대한 연결이 중단되었어요. g0v0!의 기능이 일부 제한돼요.
+another_device_disconnect=다른 기기에서 로그인되어 현재 기기에서 로그아웃되었어요.
+account_change_disconnect=계정 설정에 변경이 있어 로그아웃되었어요. 다시 로그인해 주세요.
+downloading={0} 다운로드 중...
+collections_import_initialising=컬렉션 가져오기 초기화 중...
+reading_collections=컬렉션 읽는 중...
+collections_import_progress=컬렉션 {0}개 가져오기 완료
+collections_import_progress_total=컬렉션 {1}개 중 {0}개 가져오기 완료
+error_automatically_reported=이 오류는 자동으로 개발팀에게 보고되었어요.
+update_available=g0v0!의 최신 버전이 나왔어요 ({0} → {1}).
+update_available_manual_install=새 버전을 다운로드하려면 여기를 클릭하세요. 새 버전은 기존 버전 위에 설치할 수 있어요.
+update_available_package_managed=패키지 매니저 혹은 다른 설치기를 통해 g0v0!를 최신 버전으로 업데이트해주세요!
+action_interrupted_by_dialog=대화 상자가 표시되어 작업이 중단되었어요.
+file_export_ongoing={0}를 내보내는 중...
+file_export_finished={0}를 내보냈어요! 여기를 눌러 확인하실 수 있어요.
+logs_export_ongoing=로그를 내보내는 중...
+logs_export_finished=로그를 내보냈어요! 여기를 눌러 확인하실 수 있어요.
+elevated_privileges=g0v0!를 {0}로 실행하는 것은 성능을 향상하지 않을뿐더러 여러 통합 기능과 보안에 문제가 발생할 수 있습니다. 게임을 일반 권한으로 실행해 주세요.
+macos_app_location=macOS에서는, /Applications 또는 {0}/Applications 이외의 경로에 g0v0!를 설치하실 경우 게임 업데이트에 문제가 발생할 수 있어요. 게임 설치본을 이들 중 한 곳으로 옮겨 주세요.
+screenshot_saved=스크린샷 {0}가 저장되었어요!
+uploading_screenshot=스크린샷 업로드 중...
+screenshot_upload_success=스크린샷 업로드했어요! 링크가 클립보드에 복사되었어요.
+screenshot_upload_failure=스크린샷을 업로드 하는 데 실패했어요.
+screenshot_too_many_uploads=스크린샷을 너무 빨리 업로드하려고 합니다!
+multiplayer_server_shutting_down_immediately=멀티플레이 서버가 곧 다시 돌아올 거에요...
+multiplayer_server_shutting_down_remaining=멀티플레이 서버가 {0} 후에 다시 시작되요.
+collection_created=비트맵 {1}개가 들어 있는 새로운 모음집 "{0}" 을 만들었어요.
+collection_beatmaps_added={0}개의 비트맵을 "{1}" 모음집에 추가했어요.
+
+[osu.Game.Resources.Localisation.NowPlaying]
+header_title=지금 재생 중
+header_description=재생 중인 트랙을 관리할 수 있어요
+
+[osu.Game.Resources.Localisation.OnlinePlay]
+supporter_only_duration_notice=플레이리스트의 총 재생 길이가 2주일 이상일 경우 supporter 태그가 필요해요.
+cant_invite_this_user_as=사용자가 차단하였거나 상대방이 사용자를 차단하였으므로 초대하실 수 없어요.
+cant_invite_this_user_as1=상대방이 친구가 아닌 사용자와의 소통을 허용하지 않았으므로 초대하실 수 없어요.
+footer_button_playlist_add=플레이리스트에 추가
+footer_button_freemods=자유 모드
+footer_button_freestyle=프리스타일
+playlist_tray_description=이전 화면에서 항목 관리
+multiplayer_beatmap_queue=비트맵 대기열
+playlist_progress=진행 상황
+playlist_leaderboard=리더보드
+difficulty=난이도
+chat=채팅
+close_playlist=재생 목록 닫기
+
+[osu.Game.Resources.Localisation.OnlineSettings]
+online_section_header=온라인
+alerts_and_privacy_header=알림 및 프라이버시
+notify_on_mentioned=누군가가 나의 이름을 언급했을 때 알림을 표시
+notify_on_private_message=개인 메시지를 받았을 때 알림을 표시
+notify_on_friend_presence_change=친구의 상태가 바뀌면 알림 팝업을 표시
+notify_on_friend_presence_change_tooltip=친구가 온/오프라인 상태가 될 때 알려드려요.
+integrations_header=통합
+discord_rich_presence=Discord 프로필 정보
+content_and_downloads=외부 콘텐츠 및 다운로드
+external_link_warning=외부 링크를 열 때 경고하기
+prefer_no_video=영상이 없는 비트맵 다운로드 선호
+automatically_download_missing_beatmaps=누락된 비트맵을 자동으로 다운로드
+show_explicit_content=검색 결과에 노골적인 컨텐츠를 표시
+hide_identifiable_information=특정할 수 있는 정보 숨기기
+discord_presence_full=전체
+discord_presence_off=끄기
+hide_country_flags=국기 숨기기
+
+[osu.Game.Resources.Localisation.Osu.Action]
+left_button=왼쪽 버튼
+right_button=오른쪽 버튼
+smoke=연막
+
+[osu.Game.Resources.Localisation.Osu.OsuEditor]
+hit_circle_tool=히트 서클
+slider_tool=슬라이더
+spinner_tool=스피너
+grid_from_points_tool=그리드
+toggle_grid_snap=위치 스냅 그리드 전환
+
+[osu.Game.Resources.Localisation.Osu.OsuEditorSetupStrings]
+stack_leniency=스택 허용 범위
+stack_leniency_description=플레이 모드에서 g0v0!는 같은 위치에 나타나는 노트를 자동으로 겹쳐 쌓습니다. 이 값을 높일수록 시간 간격이 더 큰 노트까지 스택될 가능성이 높아집니다.
+
+[osu.Game.Resources.Localisation.Osu.OsuRuleset]
+circle_size_description=히트 서클과 슬라이더의 크기에 영향을 줍니다.
+hit_circle_radius=히트 서클 범위
+approach_rate_description=오브젝트가 히트 시점보다 얼마나 일찍 화면에 나타나는지에 영향을 줍니다.
+approach_time=어프로치 시간
+accuracy_description=히트 서클의 판정 타이밍과 스피너의 요구 회전 속도에 영향을 줍니다.
+rpm_required_to_clear_spinners=스피너 클리어를 위해 필요한 RPM
+rpm_required_to_get_full_spinner_bonus=스피너 보너스를 전부 받기 위해 필요한 RPM
+
+[osu.Game.Resources.Localisation.PenSettings]
+tablet_external=타블렛 (외부)
+pen_sensitivity=펜 감도
+
+[osu.Game.Resources.Localisation.PlaybackSettings]
+step_backward_frame=한 프레임 뒤로 이동
+step_forward_frame=한 프레임 앞으로 이동
+seek_backward_seconds={0}초 되감기
+seek_forward_seconds={0}초 빨리감기
+playback_speed=재생 속도
+show_click_markers=클릭 마커 표시
+show_frame_markers=프레임 마커 표시
+show_cursor_path=커서 경로 표시
+hide_gameplay_cursor=게임 플레이 커서 숨기기
+display_length=표시 길이
+playback_title=재생
+visual_settings_title=화면 설정
+audio_settings_title=소리 설정
+input_settings_title=입력 설정
+analysis_settings_title=분석 설정
+
+[osu.Game.Resources.Localisation.PlayerLoader]
+epilepsy_warning_title=이 비트맵에는 빠르게 깜빡이는 장면이 포함되어 있어요
+epilepsy_warning_content=광과민성 발작이 있으실 경우 반드시 주의해 주세요.
+loved_beatmap_disclaimer_title=이 비트맵은 loved 상태입니다.
+loved_beatmap_disclaimer_content=pp를 획득할 수 없어요.\n리더보드가 초기화될 수 있어요.
+qualified_beatmap_disclaimer_title=이 비트맵은 qualified 상태입니다
+qualified_beatmap_disclaimer_content=pp를 획득할 수 없어요.\n이 비트맵이 랭크 된 상태가 되면 리더보드가 초기화돼요.
+loading_paused=로딩 일시중지됨...
+
+[osu.Game.Resources.Localisation.PopupDialog]
+update_locally_modified_text=정말로 이 비트맵을 업데이트하시겠어요?
+update_locally_modified_description=계속하시면 로컬에서 작업하신 기존 비트맵 작업물이 모두 유실됩니다.
+
+[osu.Game.Resources.Localisation.RankingStatisticsStrings]
+average_hit_error_title=평균 히트 오류
+unstable_rate_title=불안정률
+early={0:N2} ms 빠름
+late={0:N2} ms 늦음
+not_available=(사용 불가)
+classic_scoring_always_used=이 통계에서는 항상 클래식 점수 표시 모드가 사용돼요.
+
+[osu.Game.Resources.Localisation.ReplayFailIndicator]
+replay_failed=리플레이 실패
+go_to_results=결과 보기
+
+[osu.Game.Resources.Localisation.ResultsScreen]
+no_pp_for_unranked_beatmaps=비트맵이 랭크된 상태가 아니므로 pp를 획득하지 못했어요.
+no_pp_for_unranked_mods=랭크되지 않음 모드를 사용하셨으므로 pp를 획득하지 못했어요.
+no_pp_for_failed_scores=실패한 점수에는 실력 점수가 부여되지 않아요.
+
+[osu.Game.Resources.Localisation.RoomStatusPill]
+ended=종료
+playing=플레이 중
+open_private=열림 (비공개)
+open=열림
+
+[osu.Game.Resources.Localisation.RulesetSettings]
+rulesets=룰셋
+snaking_in_sliders=움직여 들어오는 슬라이더
+snaking_out_sliders=움직여 나가는 슬라이더
+cursor_trail=커서 자국
+cursor_ripples=커서 물결
+playfield_border_style=플레이 영역의 테두리 형식
+no_borders=없음
+corner_borders=모서리
+full_borders=전체
+scrolling_direction=스크롤 방향
+scrolling_up=위
+scrolling_down=아래
+scroll_speed=스크롤 속도
+Timing_based_colouring=타이밍에 따른 노트 색상 표시
+rate_adjusted_hit_animation=속도 조정된 히트 애니메이션
+rate_adjusted_hit_animation_tooltip=모드를 통해 비트맵 속도가 조정되면 히트 애니메이션이 더 빠르거나 느리게 재생돼요.
+hit_animations=히트 애니메이션
+hit_animations_taiko_tooltip=활성화하면 타격한 노트가 화면 밖으로 날아갑니다. 비활성화하면 즉시 사라집니다.
+hit_animations_osu_tooltip=활성화하면 히트 서클을 타격했을 때 애니메이션이 재생됩니다. 비활성화하면 거의 즉시 사라집니다.
+ruleset={0}ms (속도 {1})
+touch_control_scheme=터치 컨트롤 방식
+mobile_layout=모바일 레이아웃
+portrait=세로
+landscape=가로
+landscape_expanded_columns=가로 (열 확장)
+touch_overlay=터치 오버레이
+
+[osu.Game.Resources.Localisation.ScreenImportFromStable]
+header=가져오기
+description=만약 이전 버전의 g0v0!가 있으시다면, 저장되어 있던 컨텐츠를 선택적으로 들여올 수 있어요. 어떤 방식으로든 설치 파일에는 절대 영향을 주지 않음을 참고해 주세요.
+import_button=이전 버전에서 콘텐츠 가져오기
+import_in_progress=가져오는 작업이 백그라운드에서 진행되고 있어요. 알림 창에서 진행 상황을 확인하세요!
+calculating=계산 중...
+data_migration_no_extra_space=데이터 이전은 "하드 링크"를 사용합니다. 추가 저장 공간을 차지하지 않으며, 어느 지점의 데이터 폴더를 지우더라도 다른 설치본에 영향을 미치지 않아요.
+learn_about_hard_links="하드 링크"가 동작하는 방식에 대하여 알아보기
+lightweight_linking_not_supported=아직 사용 중이신 운영체제에서 파일의 경량 링크를 지원하지 않는 이유로, 가져오는 중에 모든 파일의 복사본이 만들어집니다.
+second_copy_will_be_made_windows=가져오는 중에 두 번째 사본이 만들어집니다. 이를 피하려면 g0v0 데이터 폴더가 이전 g0v0! 설치본의 폴더와 같은 드라이브 상에 위치해야 합니다. (그리고 파일 시스템은 NTFS여야 합니다).
+second_copy_will_be_made_other_platforms=가져오는 중에 두 번째 사본이 만들어집니다. 이를 피하려면 g0v0 데이터 폴더가 이전 g0v0! 설치본의 폴더와 같은 드라이브 상에 위치해야 합니다. (그리고 파일 시스템이 하드 링크를 지원해야 합니다).
+
+[osu.Game.Resources.Localisation.Settings]
+header_title=설정
+header_description=g0v0!의 동작 방식을 변경할 수 있어요
+copy_version=버전 복사
+
+[osu.Game.Resources.Localisation.SkinComponents.BeatmapAttributeText]
+attribute=속성
+template=템플릿\u0020
+template_description={{Label}} 과 {{Value}} 를 지원하고, {{StarRating}} 와 같은 임의 속성도 지원해요 (지원하는 값은 속성 리스트를 참고).
+max_pp=최대 PP
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableComponentStrings]
+sprite_name=스프라이트 이름
+font=글꼴
+text_element_text=텍스트
+corner_radius=모서리 곡률
+corner_radius_description=모서리 곡률의 정도를 정해 보세요.
+show_label=라벨 표시
+colour=색상
+text_colour=텍스트 색상
+text_weight=텍스트 굵기
+use_relative_size=창 크기에 맞는 사이즈 사용
+collapse_during_gameplay=게임 플레이 시 축소
+if_enabled_the_leaderboard_will=활성화 시, 게임 플레이 중에 표시되는 순위표가 더 작게 표시돼요.
+opacity=불투명도
+animation_sequence=애니메이션 시퀀스
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableModDisplay]
+show_extended_information=자세히 보기
+whether_to_show_extended_information=각 모드별로 자세한 정보를 표시할지 정할 수 있어요.
+display_direction=방향 표시하기
+expansion_mode=확장 모드
+how_the_mod_display_expands=상호작용 시 모드 창을 어떻게 확장할지 정할 수 있어요.
+expand_on_hover=호버 시에 확장하기
+always_contracted=항상 축소
+always_expanded=항상 확장
+
+[osu.Game.Resources.Localisation.SkinEditor]
+skin_editor=스킨 편집기
+components=구성 요소
+scene_library=장면 라이브러리
+song_select=노래 선택
+gameplay=게임 플레이
+settings=설정 ({0})
+currently_editing=현재 편집 중
+revert_to_default_description=레이어에 배치하신 모든 레이아웃 요소를 초기 상태로 복원합니다.
+closest=가장 가까운 대상
+anchor=기준점
+origin=원점
+reset_position=위치 초기화
+reset_rotation=회전 초기화
+reset_scale=크기 초기화
+bring_to_front=맨 앞으로 가져오기
+send_to_back=맨 뒤로 보내기
+current_working_layer=현재 작업 중인 레이어
+navigate_to_skinnable_screen=씬 라이브러리를 사용하여 스킨을 적용할 수 있는 화면으로 이동하세요.
+return_to_game=게임으로 돌아가기
+skin_mounted_externally=스킨이 외부에서 마운트 됨
+
+[osu.Game.Resources.Localisation.SkinSettings]
+skin_section_header=스킨
+current_skin=현재 스킨
+skin_name=스킨 이름
+skin_layout_editor=스킨 레이아웃 편집기
+gameplay_cursor_size=게임 플레이 커서 크기
+auto_cursor_size=비트맵에 따라서 자동으로 커서 크기를 조정
+gameplay_cursor_during_touch=터치 입력 중에도 게임 플레이 커서를 표시
+beatmap_skins=비트맵 스킨
+beatmap_colours=비트맵 색상
+beatmap_hitsounds=비트맵 히트사운드
+
+[osu.Game.Resources.Localisation.SoloSpectatorScreen]
+spectator_mode=관전자 모드
+start_watching=시청 시작
+
+[osu.Game.Resources.Localisation.SongSelect]
+mods=모드
+random=랜덤
+rewind=되감기
+options=설정
+locally_modified=로컬
+locally_modified_tooltip=로컬에서 수정됨
+status_unknown=알 수 없음
+total_plays=총 플레이 횟수
+personal_plays=개인 플레이 횟수
+circle_size=동그라미 크기
+key_count=노트 갯수
+approach_rate=어프로치 속도
+accuracy=정확도
+hit_result_window={0} 판정 범위
+hp_drain=HP 감소
+hp_drain_description=체력 감소의 강도와 미스 시 적용되는 체력 페널티에 영향을 줍니다.
+scroll_speed=스크롤 속도
+submitted=제출됨
+ranked=랭크됨
+details=상세 정보
+ranking=순위
+use_these_mods=선택한 모드들을 사용
+watch_replay=리플레이 보기
+for_all_difficulties=모든 난이도를
+for_selected_difficulty=선택된 난이도만
+update_beatmap_tooltip=비트맵을 온라인 변경 사항들로 업데이트
+mark_as_played=플레이 완료로 표시
+remove_from_played=플레이한 목록에서 제거
+clear_all_local_scores=모든 로컬 점수 지우기
+restore_all_hidden=숨긴 모든 콘텐츠를 복원
+stars={0} 성
+sort=정렬
+group=그룹
+none=안 함
+title=제목
+artist=작곡가
+author=제작자\n
+bpm=BPM
+date_submitted=제출한 날짜
+date_ranked=랭크 날짜
+date_added=추가한 날짜
+last_played=마지막 플레이 시점
+difficulty=난이도
+length=길이
+favourites=즐겨찾기
+my_maps=나의 맵
+collections=컬렉션
+rank_achieved=랭크 달성
+ranked_status=랭크 상태
+source=원작
+no_matching_beatmaps=일치하는 비트맵이 없어요
+no_matching_beatmaps_description=현재 필터 설정에 적합한 비트맵이 없어요!
+mostly_bpm=대부분 {0}
+matches_count={0:#,0}개 일치|{0:#,0}개 일치
+
+[osu.Game.Resources.Localisation.StorageErrorDialog]
+storage_error=g0v0! 저장소 오류
+location_is_not_accessible=설정된 g0v0! 데이터 경로 ("{0}")에 접근할 수 없었어요. 만약 게임 데이터를 외부 저장소에 저장하셨다면, 다시 연결 후 재시도를 부탁드릴게요.
+location_is_empty=설정된 g0v0! 데이터 경로 ("{0}")에 데이터가 존재하지 않아요. 만약 파일을 이동하셨다면, g0v0! 종료 후 파일을 다시 되돌려놓아 주세요.
+try_again=재시도
+use_default_location=재시작 전까지 기본 경로 사용
+reset_to_default_location=기본 경로로 재설정
+start_fresh=설정한 경로에서 새로 시작
+
+[osu.Game.Resources.Localisation.TabletSettings]
+tablet=타블렛
+no_tablet_detected=타블렛이 감지되지 않았어요!
+no_tablet_detected_description=타블렛이 감지되지 않는다면, [자주 묻는 질문]({0})의 해결법을 참고하세요.
+reset_to_full_area=전체 영역으로 초기화
+conform_to_current_game_aspect_ratio=현재 게임 화면 비율로 맞추기
+x_offset=X 오프셋
+y_offset=Y 오프셋
+rotation=회전
+aspect_ratio=화면 비율
+lock_aspect_ratio=화면 비율 고정
+tip_pressure_for_click=클릭 동작 필압
+
+[osu.Game.Resources.Localisation.Taiko.Action]
+left_rim=왼쪽 (테두리)
+left_centre=왼쪽 (중앙)
+right_centre=오른쪽 (중앙)
+right_rim=오른쪽 (테두리)
+
+[osu.Game.Resources.Localisation.Taiko.TaikoEditor]
+hit_tool=단타
+drum_roll_tool=연타
+swell_tool=풍선
+
+[osu.Game.Resources.Localisation.Taiko.TaikoRuleset]
+accuracy_description=단타의 판정 타이밍과 풍선의 요구 연타 속도에 영향을 줍니다.
+hits_per_second_required_to_clear_swells=풍선 클리어에 필요한 초당 히트 수
+scroll_speed_description=플레이 영역의 기본 스크롤 속도에 적용되는 배율입니다.
+
+[osu.Game.Resources.Localisation.Toast]
+no_key_bound=할당된 키 없음
+music_playback=음악 재생
+pause_track=트랙 일시 정지
+play_track=트랙 재생
+restart_track=트랙 재시작
+beatmap_saved=비트맵 저장됨
+skin_saved=스킨 저장됨
+copied_to_clipboard=클립보드에 복사되었습니다
+speed_changed=속도를 {0:N2}배로 변경
+
+[osu.Game.Resources.Localisation.Toolbar]
+attempting_to_reconnect=연결이 끊어졌어요, 다시 시도할게요...
+connecting=연결 중...
+verification_required=인증이 필요해요
+home_header_title=홈
+home_header_description=메인 메뉴로 돌아갑니다
+play_some_ruleset={0}를 즐겨요
+time_running=플레이 시간:\u0020
+
+[osu.Game.Resources.Localisation.TouchSettings]
+touch=터치
+disable_taps_during_gameplay=게임 플레이 중에는 탭 비활성화
+
+[osu.Game.Resources.Localisation.UserInterface]
+user_interface_section_header=사용자 인터페이스
+cursor_rotation=드래그할 때 커서 회전
+menu_cursor_size=메뉴 커서 크기
+show_menu_tips=메뉴 팁
+parallax=시차 효과
+hold_to_confirm_activation_time=눌러서 확인하기 작동 시간
+main_menu_header=메인 메뉴
+interface_voices=인터페이스 음성
+osu_music_theme=g0v0! 음악 테마
+intro_sequence=인트로 화면
+intro_random=무작위
+background_source=배경 이미지 소스
+seasonal_backgrounds=계절별 배경화면
+song_select_header=곡 선택
+right_mouse_scroll=마우스 오른쪽 클릭 후 드래그로 절대적인 위치로 스크롤
+show_converts=변환 결과 보이기
+show_converted_beatmaps=변환된 비트맵 표시
+stars_minimum=표시할 최소 비트맵 난이도
+stars_maximum=최대
+random_selection_algorithm=랜덤 선택 알고리즘
+mod_select_hotkey_style=모드 선택 단축키 스타일
+mod_select_text_search_starts_active=모드를 선택하면 자동으로 검색 텍스트 박스에 포커싱하기
+no_limit=제한 없음
+beatmap_with_storyboard=비트맵 (스토리보드 / 영상 포함)
+always_seasonal_backgrounds=항상
+never_seasonal_backgrounds=사용 안함
+sometimes_seasonal_backgrounds=때때로
+mods_sequential_hotkeys=순차적
+mods_classic_hotkeys=클래식
+never_repeat_random=반복하지 않음
+true_random=완전 무작위
+selected_mods=선택된 모드
+hold_for_menu=길게 눌러서 메뉴 보기
+press_for_menu=눌러서 메뉴 보기
+device=장치
+show_hidden=숨긴 파일 표시
+currently_online=현재 온라인
+user_search=사용자 검색
+
+[osu.Game.Resources.Localisation.Web.Accounts]
+notifications.title=알림
+privacy.friends_only=친구 목록에 없는 사람들이 보낸 개인 메시지를 차단
+privacy.friends_only_info=이 차단은 lazer 멀티플레이 초대와 랭크 플레이의 1:1 대결 요청에도 적용됩니다
+
+[osu.Game.Resources.Localisation.Web.Artist]
+tracklist.length=길이
+
+[osu.Game.Resources.Localisation.Web.Authorization]
+require_login=계속하려면 로그인해 주세요.
+comment.store.disabled=댓글이 비활성화되었습니다
+
+[osu.Game.Resources.Localisation.Web.Bbcode]
+bold=굵게
+help=도움말
+image=이미지
+italic=이탤릭체
+link=링크
+list=글머리 기호
+
+[osu.Game.Resources.Localisation.Web.BeatmapDiscussions]
+index.form.beatmapset_status._=비트맵 상태
+
+[osu.Game.Resources.Localisation.Web.Beatmappacks]
+show.created_by={0} 님이 제작
+
+[osu.Game.Resources.Localisation.Web.Beatmaps]
+hype.required_text=Hype: {0}/{1}
+nominations.required_text=노미네이션: {0}/{1}
+listing.search.prompt=검색어를 입력하세요...
+listing.search.not-found-quote=... 없네요, 아무것도 못 찾았습니다.
+listing.search.filters.extra=추가 기능
+listing.search.filters.general=일반
+listing.search.filters.genre=장르
+listing.search.filters.language=언어
+listing.search.filters.mode=모드
+listing.search.filters.nsfw=부적절한 맵
+listing.search.filters.played=플레이함
+listing.search.filters.rank=순위 기록됨
+listing.search.filters.status=카테고리
+listing.search.sorting.title=제목
+listing.search.sorting.artist=아티스트
+listing.search.sorting.difficulty=난이도
+listing.search.sorting.favourites=즐겨찾기
+listing.search.sorting.updated=최근 순
+listing.search.sorting.ranked=랭크된 날짜
+listing.search.sorting.rating=평가
+listing.search.sorting.plays=플레이된 횟수
+listing.search.sorting.relevance=연관성
+listing.search.sorting.nominations=추천 순
+general.converts=변환된 비트맵 포함
+general.featured_artists=공식 아티스트
+general.follows=구독한 비트맵 제작자
+general.recommended=권장 난이도
+general.spotlights=스포트라이트 비트맵
+mode.any=모두
+status.any=모두
+status.favourites=즐겨찾기
+status.graveyard=무덤에 감
+status.leaderboard=리더보드 있음
+status.loved=Loved
+status.mine=내 비트맵
+status.pending=대기 중 & 작업 중
+status.wip=제작 중
+status.qualified=Qualified
+status.ranked=Ranked
+genre.any=모두
+genre.unspecified=분류되지 않음
+genre.video-game=비디오 게임
+genre.anime=애니메이션
+genre.rock=락
+genre.pop=팝
+genre.other=기타
+genre.novelty=이색적인 장르
+genre.hip-hop=힙합
+genre.electronic=일렉트로닉
+genre.metal=메탈
+genre.classical=클래식
+genre.folk=포크
+genre.jazz=재즈
+language.any=모두
+language.english=영어
+language.chinese=중국어
+language.french=프랑스어
+language.german=독일어
+language.italian=이탈리아어
+language.japanese=일본어
+language.korean=한국어
+language.spanish=스페인어
+language.swedish=스웨덴어
+language.russian=러시아어
+language.polish=폴란드어
+language.instrumental=Instrumental
+language.other=기타
+language.unspecified=미지정
+nsfw.exclude=숨기기
+nsfw.include=표시
+played.any=모두
+played.played=플레이한 맵
+played.unplayed=플레이하지 않은 맵
+extra.video=비디오 있음
+extra.storyboard=스토리보드 있음
+rank.xh=실버 SS
+rank.sh=실버 S
+panel.playcount=플레이 횟수: {0}
+panel.favourites=즐겨찾기 수: {0}
+variant.mania.4k=4K
+variant.mania.7k=7K
+
+[osu.Game.Resources.Localisation.Web.Beatmapsets]
+availability.disabled=이 비트맵은 현재 다운로드할 수 없습니다.
+availability.parts-removed=이 비트맵의 일부가 콘텐츠 제작자 또는 제삼자 권리자의 저작권 주장으로 인해 삭제되었습니다.
+availability.more-info=더 많은 정보를 보려면 여기를 확인하세요.
+download.limit_exceeded=잠시 멈추시고, 좀 더 플레이해보세요.
+featured_artist_badge.label=공식 아티스트
+panel.download.all=다운로드
+panel.download.video=영상 포함된 것으로 받기
+panel.download.no_video=영상이 없는 것으로 받기
+nsfw_badge.label=19금
+show.details.by_artist=by {0}
+show.details.favourite=즐겨찾기
+show.details.favourite_login=로그인하여 이 비트맵을 즐겨찾기 하세요.
+show.details.mapped_by={0}님의 맵
+show.details.unfavourite=즐겨찾기 해제
+show.details.download._=다운로드
+show.details.download.no-video=영상 미포함
+show.details.download.video=영상 포함
+show.info.description=설명
+show.info.genre=장르
+show.info.language=언어
+show.info.mapper_tags=맵 제작자 태그
+show.info.nominators=노미네이터
+show.info.points-of-failure=실패 지점
+show.info.source=출처
+show.info.storyboard=이 비트맵은 스토리보드를 포함합니다.
+show.info.success-rate=클리어 비율
+show.info.user_tags=사용자 태그
+show.info.video=이 비트맵은 영상을 포함합니다.
+show.scoreboard.country=국가 순위
+show.scoreboard.friend=친구 순위
+show.scoreboard.global=전체 순위
+show.scoreboard.team=팀 순위
+show.scoreboard.headers.accuracy=정확도
+show.scoreboard.headers.combo=최대 콤보
+show.scoreboard.headers.mods=모드
+show.scoreboard.headers.player=플레이어
+show.scoreboard.headers.rank=순위
+show.scoreboard.headers.score=점수
+show.scoreboard.headers.score_total=총 점수
+show.scoreboard.headers.time=시간
+show.scoreboard.no_scores.country=아직 소속 국가에서 점수를 기록한 사람이 없습니다!
+show.scoreboard.no_scores.friend=아직 친구들 중 점수를 기록한 사람이 없습니다!
+show.scoreboard.no_scores.global=아직 기록된 점수가 없네요. 한 번 기록해보시는 건 어때요?
+show.scoreboard.no_scores.team=이 맵에서 점수를 낸 팀원이 없어요!
+show.stats.cs=Circle Size
+show.stats.cs-mania=키 개수
+show.stats.drain=HP Drain
+show.stats.accuracy=Accuracy
+show.stats.ar=Approach Rate
+show.stats.stars=Star Rating
+show.stats.total_length=길이 (소비 길이: {0})
+show.stats.bpm=BPM
+show.stats.count_circles=서클 개수
+show.stats.count_sliders=슬라이더 개수
+show.stats.offset=온라인 오프셋 {0}
+show.stats.user-rating=유저 평점
+show.stats.rating-spread=평점 분포도
+show.stats.nominations=노미네이션
+show.stats.playcount=플레이 횟수
+show.stats.favourites=즐겨찾기
+show.stats.no_favourites=아직 즐겨찾기가 없습니다
+show.status.ranked=Ranked
+show.status.approved=Approved
+show.status.loved=Loved
+show.status.qualified=퀄리파이 됨
+show.status.wip=제작 중
+show.status.pending=대기 중
+show.status.graveyard=무덤에 감
+spotlight_badge.label=스포트라이트
+
+[osu.Game.Resources.Localisation.Web.Chat]
+talking_in={0}에서 대화 중
+talking_with={0}님과 대화 중
+title_compact=채팅
+channels.list.title.announce=공지
+channels.list.title.pm=쪽지
+channels.list.title.public=채널
+channels.list.title.team=팀
+input.placeholder=메시지를 입력하세요...
+
+[osu.Game.Resources.Localisation.Web.Comments]
+deleted=삭제됨
+deleted_count={0}개의 삭제된 댓글
+pinned=고정됨
+empty=아직 댓글이 없습니다.
+load_replies=답글 불러오기
+replies_count=답글 {0}개
+title=댓글
+guest_button.new=로그인하여 댓글 달기
+guest_button.reply=로그인하여 답글 작성
+placeholder.new=새로운 댓글을 작성해 보세요
+placeholder.reply=여기에 답변을 입력하세요.
+
+[osu.Game.Resources.Localisation.Web.Common]
+saved=저장됨
+array_and.words_connector=,\u0020
+array_and.two_words_connector=\u0020그리고\u0020
+array_and.last_word_connector=, 그리고\u0020
+buttons.back_to_previous=이전 위치로 돌아가기
+buttons.back_to_top=맨 위로
+buttons.cancel=취소
+buttons.clear=비우기
+buttons.delete=삭제
+buttons.edit=수정
+buttons.post=게시하기
+buttons.reply=답변하기
+buttons.see_more=더 보기
+buttons.show_deleted=삭제된 내용 표시
+buttons.show_more=더 보기
+count.hours={0}시간
+count.minutes={0}분
+device.keyboard=키보드
+device.mouse=마우스
+device.tablet=타블렛
+device.touch=터치스크린
+input.search=검색...
+pagination.previous=이전
+pagination.next=다음
+time.days_ago={0}일 전
+time.now=지금
+
+[osu.Game.Resources.Localisation.Web.Errors]
+unknown=알 수 없는 문제가 발생했습니다.
+
+[osu.Game.Resources.Localisation.Web.Events]
+empty=최근에 눈에 띄는 활동이 없네요!
+
+[osu.Game.Resources.Localisation.Web.Follows]
+mapping.followers=매핑 구독자
+
+[osu.Game.Resources.Localisation.Web.Forum]
+subforums=서브포럼
+
+[osu.Game.Resources.Localisation.Web.Friends]
+title_compact=친구
+buttons.add=친구 추가
+buttons.disabled=친구
+buttons.remove=친구 삭제
+
+[osu.Game.Resources.Localisation.Web.GroupHistory]
+view=그룹 기록 보기
+
+[osu.Game.Resources.Localisation.Web.Home]
+search.placeholder=검색어를 입력하세요
+user.beatmaps.new=새로 랭크된 비트맵
+user.beatmaps.popular=인기 비트맵
+
+[osu.Game.Resources.Localisation.Web.Layout]
+header.beatmapsets.show=정보
+header.changelog.index=목록
+header.help.index=목록
+header.users.modding=모딩
+header.users.show=정보
+popup_login.login.forgot=계정 정보를 잊어버렸어요.
+
+[osu.Game.Resources.Localisation.Web.LegacyApiKey]
+new=새 레거시 API 키
+
+[osu.Game.Resources.Localisation.Web.LegacyIrcKey]
+new=새 레거시 IRC 비밀번호
+
+[osu.Game.Resources.Localisation.Web.Matches]
+match.score.stats.combo=콤보
+match.team_types.head_to_head=개인전
+match.team_types.team_versus=팀전
+
+[osu.Game.Resources.Localisation.Web.ModelValidation]
+invalid={0}가 올바르지 않습니다.
+user.attributes.user_email=이메일 주소
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Fulfillments]
+supporter_tag.insufficient_paid=기부금이 supporter 태그 선물에 필요한 액수보다 적어요 ({0} > {1})
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Store.Product]
+insufficient_stock=이 상품은 재고가 없어요!
+must_separate=다른 상품들과 함께 결제할 수 없는 상품입니다
+not_available=이 항목은 아직 준비 중입니다.
+too_many=이 항목은 한 번에 {0}개만 주문하실 수 있습니다.
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Token]
+invalid_scope.all_scope_no_client_credentials=* 은 클라이언트 자격 증명에 허용되지 않아요
+invalid_scope.all_scope_no_mix=* 은 다른 범위에 적합하지 않아요
+invalid_scope.client_missing_owner=본 클라이언트의 소유자가 없어요.
+invalid_scope.client_unauthorized=본 클라이언트는 승인되지 않았어요.
+invalid_scope.delegate_bot_only=클라이언트 자격 증명 위임은 챗봇에게만 허용돼요.
+invalid_scope.client_credentials_only=이 스코프는 client_credentials 토큰에만 유효합니다.
+invalid_scope.delegate_invalid_combination=지금의 범위 조합에서는 위임을 지원하지 않아요.
+invalid_scope.delegate_required=대표인 범위를 정해 주세요.
+invalid_scope.empty=범위가 없는 토큰들은 유효하지 않아요.
+invalid_scope.bot_only=본 범위는 오직 챗봇 또는 사용자 자신의 클라이언트로만 설정 가능해요.
+
+[osu.Game.Resources.Localisation.Web.News]
+index.title.info=메인 화면
+
+[osu.Game.Resources.Localisation.Web.Notifications]
+delete={0} 삭제
+loading=읽지 않은 알림 불러오는 중...
+item.channel.channel._=새 메시지
+
+[osu.Game.Resources.Localisation.Web.Oauth]
+cancel=취소
+
+[osu.Game.Resources.Localisation.Web.PageTitle]
+main.beatmapsets_controller.index=비트맵 목록
+main.beatmapsets_controller.show=비트맵 정보
+main.changelog_controller._=변경 사항
+main.home_controller.index=대시보드
+main.news_controller._=뉴스
+main.ranking_controller._=순위
+main.users_controller._=플레이어 정보
+main.wiki_controller._=위키
+
+[osu.Game.Resources.Localisation.Web.Paypal.Errors]
+instrument_declined=선택하신 결제 수단은 Paypal에서 거부되었습니다.
+invalid_resource_id=결제 정보가 없습니다.
+invalid_token=결제 완료 도중 오류가 있었어요.
+old_format=결제 링크가 만료되었으니, 다시 시도해 주세요.
+resource_not_found=결제 정보가 존재하지 않아요.
+unknown=확인 불가능한 문제로 인해, 결제가 거절되었어요.
+
+[osu.Game.Resources.Localisation.Web.Rankings]
+filter.title=보기
+kudosu.total=획득
+kudosu.available=잔여
+kudosu.used=사용
+matchmaking.plays=플레이 횟수
+matchmaking.rating=평점
+matchmaking.wins=승리
+type.country=국가별
+type.kudosu=Kudosu
+type.playlists=플레이리스트
+spotlight.end_date=마감일
+spotlight.map_count=맵 개수
+spotlight.participants=참가자
+spotlight.start_date=시작일
+stat.accuracy=정확도
+stat.active_users=유저 수
+stat.play_count=플레이 횟수
+stat.performance=퍼포먼스 점수
+stat.total_score=총 점수
+stat.ranked_score=기록된 점수
+stat.average_score=평균 점수
+stat.average_performance=평균 퍼포먼스\u0020
+
+[osu.Game.Resources.Localisation.Web.Report]
+comment.button=신고
+comment.title={0}님의 댓글을 신고하겠습니까?
+user.button=신고
+user.title={0}님을 신고하겠습니까?
+
+[osu.Game.Resources.Localisation.Web.Scores]
+show.player.by=플레이어
+status.non_best=개인 최고 점수만 pp를 얻습니다.
+status.no_pp=이 점수에는 pp가 부여되지 않습니다.
+status.processing=이 점수는 아직 계산 중이며 곧 표시될 예정입니다.
+
+[osu.Game.Resources.Localisation.Web.Sort]
+_=정렬 기준
+all=모두
+friends=친구
+last_visit=최근 활동
+new=최근
+old=과거
+rank=순위
+top=상위
+username=유저 이름
+
+[osu.Game.Resources.Localisation.Web.UserVerification]
+box.info.check_spam=아직 메일을 받지 못하셨다면, 스팸 메일함을 확인해보세요.
+box.info.recover_link=이메일 복구 과정
+box.info.reissue_link=새 코드를 발급
+box.info.logout_link=로그아웃
+box_totp.heading=인증 앱에 표시된 코드를 입력해 주세요.
+
+[osu.Game.Resources.Localisation.Web.Users]
+blocks.button.block=차단
+blocks.button.unblock=차단 해제
+card.send_message=메시지 보내기
+login.button=로그인
+login.password=Password
+login.username=아이디
+report.button_text=신고
+report.comments=추가 의견
+report.placeholder=아시는 정보를 입력해 주세요. 유용하게 쓰일 수 있습니다.
+report.reason=이유
+report.thanks=신고해 주셔서 감사합니다!
+report.actions.send=신고 보내기
+report.options.cheating=부정 행위 / 치트 사용
+report.options.inappropriate_chat=부적절한 언행
+report.options.insults=자신 / 다른 사람을 모욕 함
+report.options.multiple_accounts=다중 계정 사용
+report.options.nonsense=허튼소리
+report.options.other=기타 (아래에 입력해 주세요)
+report.options.spam=도배
+report.options.unwanted_content=부적절한 콘텐츠에 링크 걸기
+show.first_members=g0v0!의 초창기부터 함께한 유저
+show.lastvisit_online=현재 온라인
+show.previous_usernames=이전 아이디
+show.cover.to_0=커버 숨기기
+show.cover.to_1=커버 표시
+show.daily_challenge.daily_streak_best=최다 연속 진행일\n
+show.daily_challenge.daily_streak_current=현재 연속 진행일
+show.daily_challenge.playcount=참여 일수
+show.daily_challenge.title=일일 도전
+show.daily_challenge.top_10p_placements=상위 10%
+show.daily_challenge.top_50p_placements=상위 50%
+show.daily_challenge.weekly_streak_best=최다 연속 진행주
+show.daily_challenge.weekly_streak_current=현재 연속 진행주
+show.edit.default_playmode.is_default_tooltip=메인 게임 모드
+show.extra.unranked=최근 플레이가 없습니다
+show.extra.beatmaps.title=비트맵
+show.extra.beatmaps.favourite.title=즐겨찾기한 비트맵
+show.extra.beatmaps.graveyard.title=무덤에 간 비트맵
+show.extra.beatmaps.guest.title=게스트 참여 비트맵
+show.extra.beatmaps.loved.title=Loved 비트맵
+show.extra.beatmaps.nominated.title=추천된 Ranked 비트맵
+show.extra.beatmaps.pending.title=대기 중인 비트맵
+show.extra.beatmaps.ranked.title=새로 랭크된 비트맵
+show.extra.historical.title=통계
+show.extra.historical.monthly_playcounts.title=플레이 기록
+show.extra.historical.monthly_playcounts.count_label=플레이 횟수
+show.extra.historical.most_played.count=플레이 횟수
+show.extra.historical.most_played.title=가장 많이 플레이한 비트맵
+show.extra.historical.recent_plays.title=최근 플레이 (24시간)
+show.extra.historical.replays_watched_counts.title=리플레이가 재생된 횟수
+show.extra.historical.replays_watched_counts.count_label=리플레이 재생 횟수
+show.extra.kudosu.title=Kudosu!
+show.extra.kudosu.total=총 획득한 Kudosu 수
+show.extra.kudosu.entry.empty=획득한 kudosu가 없습니다!
+show.extra.me.title=me!
+show.extra.medals.title=메달
+show.extra.recent_activity.title=최근 활동
+show.extra.top_ranks.not_ranked=랭크된 비트맵만 pp를 줍니다.
+show.extra.top_ranks.pp_weight=가중치 {0}
+show.extra.top_ranks.title=랭크
+show.extra.top_ranks.best.title=최고 성과
+show.extra.top_ranks.first.title=1위 달성 맵
+show.extra.top_ranks.pinned.title=고정 점수
+show.matchmaking.title=빠른 대전
+show.rank.country_simple=국가 순위
+show.rank.global_simple=세계 순위
+show.rank.highest=최고 순위: {0}, {1}에 달성
+show.score_processing.title=새로운 별점 / PP 알고리즘이 {0}입니다.
+show.score_processing.title_link=배포 중
+show.score_processing.message=최근 점수는 유저 프로필에 즉시 반영되지 않을 수 있습니다.
+show.season_stats.division_top_percentage=상위 {0}
+show.season_stats.label=스포트라이트
+show.season_stats.total_score=총 점수
+show.solo.title=솔로 플레이
+show.stats.hit_accuracy=정확도
+show.stats.hits_per_play=플레이 당 히트 수
+show.stats.level=레벨 {0}
+show.stats.level_progress=다음 레벨까지의 진척도
+show.stats.maximum_combo=최대 콤보
+show.stats.medals=메달
+show.stats.play_count=플레이 횟수
+show.stats.play_time=총 플레이 시간
+show.stats.ranked_score=기록된 점수
+show.stats.replays_watched_by_others=리플레이가 재생된 횟수
+show.stats.total_hits=총 히트 횟수
+show.stats.total_score=총 점수
+status.all=모두
+status.online=온라인
+status.offline=오프라인
+view_mode.brick=벽돌 형식 보기
+view_mode.card=카드 형식 보기
+view_mode.list=목록으로 보기
+
+[osu.Game.Resources.Localisation.Web.Wiki]
+show.fallback_translation=요청하신 페이지는 아직 사용하시는 언어({0})로 번역되지 않았네요. 영어로 된 페이지를 보여드릴게요.
+show.incomplete_or_outdated=이 페이지의 내용은 미완성 이거나 오래된 내용입니다. 도울 여건이 되신다면, 이 글을 업데이트하는 것을 고려해 주세요!
+show.needs_cleanup_or_rewrite=이 페이지는 g0v0! 위키 표준을 따르지 않으며 정리해서 다시 쓸 필요가 있습니다. 도울 여건이 되신다면, 글 업데이트를 고려해 주세요!
+show.stub=이 문서는 완성되지 않아 도움의 손길을 기다리고 있습니다.
+show.toc=내용
+show.edit.link=GitHub에서 보기
+show.translation.outdated=이 문서는 이전 버전 기준으로 번역된 내용을 포함하고 있습니다. {0}에서 가장 정확한 최신 정보를 확인하세요 (가능하다면 번역에 동참해 주세요)!
+show.translation.default=영어 버전
+
+[osu.Game.Resources.Localisation.WindowsAssociationManager]
+osu_beatmap=g0v0! 비트맵
+osu_replay=g0v0! 리플레이
+osu_skin=g0v0! 스킨
+osu_protocol=g0v0!
+osu_multiplayer=g0v0! 멀티플레이어

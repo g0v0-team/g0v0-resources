@@ -1,0 +1,1371 @@
+# bg. Keys must exist in en.lang; the English text lives in the code.
+
+[osu.Game.Resources.Localisation.AccountCreation]
+new_player_registration=Регистрация на нов играч
+lets_get_you_started=Нека ви помогнем да започнете
+lets_create_an_account=Създаване на профил!
+multi_account_warning_help=Помощ, нямам достъп до профила ми!
+multi_account_warning_accept=Разбирам. Този профил не е за мен.
+username_description=Това е публичният ви прякор. Без ругатни или представяне за друг. Избягвайте също и лични детайли!
+email_description_1=Ще бъде използван за известия, потвърждение и в случай на забравена парола. Никога няма да пратим спам!
+email_description_2=\u0020Уверете се че е правилен!
+
+[osu.Game.Resources.Localisation.AudioSettings]
+audio_section_header=Звук
+audio_devices_header=Устройства
+volume_header=Сила на звук
+output_device=Устройство за възпроизвеждане
+positional_hitsound_audio_level=Стерео разделяне на ударните звуци
+master_volume=Основна
+master_volume_inactive=Основна (неактивен прозорец)
+effect_volume=Ефекти
+music_volume=Музика
+offset_header=Закъснение
+audio_offset=Закъснение на звук
+suggested_offset_note=Изиграйте няколко бийтмапа за да предложим закъснение!
+suggested_offset_correct=Спрямо последните {0} игри, закъснението е настроено правилно!
+suggested_offset_value_received=Според последните {0} игри, предложеното закъснение е {1} мс.
+apply_suggested_offset=Прилагане на предложено закъснение
+offset_wizard=Помощник за настройка
+
+[osu.Game.Resources.Localisation.BeatmapLeaderboardWedge]
+scope=Обхват
+local=Локален
+global=Глобален
+country=Държава
+friend=Приятели
+team=Отбор
+sort=Вид
+score=Резултат
+accuracy=Прецизност
+max_combo=Макс комбо
+misses=Пропуски
+date=Дата
+
+[osu.Game.Resources.Localisation.BeatmapOffsetControl]
+beatmap_offset=Бийтмап offset
+previous_play=Предишно изпълнение:
+previous_play_too_short_to_use_for_calibration=Предишното изпълнение е прекалено кратко да се използва за калибриране
+calibrate_using_last_play=Калибриране чрез последното изпълнение
+hit_objects_appear_later=(ударните обекти излизат по-късно)
+hit_objects_appear_earlier=(ударните обекти излизат по-рано)
+
+[osu.Game.Resources.Localisation.BeatmapOverlayStrings]
+understood=Разбирам
+
+[osu.Game.Resources.Localisation.BeatmapStatisticStrings]
+circles=Кръгове
+sliders=Слайдъри
+spinners=Спинъри
+hits=Удари
+drumrolls=Слайдъри
+swells=Спинъри
+fruits=Плодове
+juice_streams=Сок стриймове
+banana_showers=Бананопад
+notes=Ноти
+hold_notes=Задържащи се ноти
+
+[osu.Game.Resources.Localisation.BindingSettings]
+shortcut_and_gameplay_bindings=Клавишни комбинации и преки пътища
+configure=Конфигуриране
+change_bindings_button=промени своите глобални клавишни комбинации и бутони в игра
+
+[osu.Game.Resources.Localisation.BreakInfo]
+current_progress_title=Текущ напредък
+show_info_grade=Оценка
+
+[osu.Game.Resources.Localisation.ButtonSystem]
+solo=сам
+multi=мулти
+playlists=плейлисти
+play=играй
+edit=промени
+browse=разгледай
+settings=настройки
+back=назад
+exit=изход
+daily_challenge=ежедневно предизвикателство
+mobile_disclaimer_header=Няколко важни думи от Вашия екип програмисти!
+mobile_disclaimer_body=Въпреки че пуснахме g0v0! за мобилни платформи, за да увеличим максимално броя на хората, които могат да се насладят на играта, фокусът ни все още е върху PC версията.\n\nВашето изживяване няма да бъде перфектно и дори може да се стори по-слабо в сравнение с игри, които са създадени предимно за мобилни устройства.\n\nМоля, бъдете търпеливи, докато продължаваме да подобряваме играта за вас!
+
+[osu.Game.Resources.Localisation.Chat]
+header_title=чат
+header_description=участвай в дискусията на живо
+mention_user=Споменаване
+in_game_input_placeholder=натиснете enter за чат...
+
+[osu.Game.Resources.Localisation.Collections]
+manage_collections_title=Управление на колекции
+collection=Колекции
+all_beatmaps=Всички бийтмапове
+manage_collections=Управление на колекции...
+create_new=Създаване на колекция
+remove_selected_beatmap=Премахни избрания бийтмап
+add_selected_beatmap=Добави избрания бийтмап
+
+[osu.Game.Resources.Localisation.Common]
+back=Назад
+next=Напред
+finish=Край
+enabled=Включен
+disabled=Изключен
+default=По подразбиране
+rename=Преименуване
+export=Експорт
+width=Ширина
+height=Височина
+downloading=Изтегляне...
+importing=Импортиране...
+deselect_all=Премахване на избора
+select_all=Избери всички
+beatmaps=Бийтмапове
+scores=Резултати
+skins=Облици
+collections=Колекции
+mod_presets=Модови преднастройки
+name=Име
+description=Описание
+menu_bar_file=Файл
+menu_bar_edit=Промяна
+menu_bar_view=Преглед
+undo=Отмяна
+redo=Връщане
+cut=Изрязване
+copy=Копиране
+paste=Поставяне
+clone=Клониране
+exit=Изход
+caps_lock_is_active=Caps lock е включен
+revert_to_default=Връщане към подразбиране
+general=Общи
+copy_link=Копирай връзката
+manage=Управление...
+details=Подробности...
+
+[osu.Game.Resources.Localisation.ContextMenu]
+view_profile=разглеждане на профил
+view_beatmap=разглеждане на бийтмап
+invite_player=покани играч
+spectate_player=Наблюдаване
+confirm_block_user=Сигурни ли сте, че искате да блокирате {0}?
+confirm_unblock_user=Сигурни ли сте, че искате да отблокирате {0}?
+
+[osu.Game.Resources.Localisation.DailyChallenge]
+todays_daily_challenge_has_concluded=Ежедневното предизвикателство беше преодоляно - благодарим за участието!\n\nСледващото предизвикателство се подготвя и скоро ще е налично.
+todays_daily_challenge_is_now=Ежедневното предизвикателство е тук! Кликнете за отваряне.
+
+[osu.Game.Resources.Localisation.DailyChallengeStatsDisplay]
+unit_day={0}д
+unit_week={0}с
+
+[osu.Game.Resources.Localisation.DebugSettings]
+import_files=Импорт на файлове
+run_latency_certifier=Пускане на сертификатор за закъснение
+
+[osu.Game.Resources.Localisation.DefaultRankDisplay]
+play_samples_on_rank_change=Звуков ефект при смяна на ранк
+
+[osu.Game.Resources.Localisation.DeleteConfirmationContent]
+beatmaps=Искате ли да изтриете всички бийтмапове?
+beatmap_videos=Искате ли да изтриете всички бийтмап видеоклипове? Не може да бъде отменено!
+offsets=Искате ли да занулите локалните офсети? Не може да бъде отменено!
+skins=Искате ли да изтриете всички облици? Не може да бъде отменено!
+collections=Искате ли да изтриете всички колекции? Не може да бъде отменено!
+scores=Искате ли да изтриете всички резултати? Не може да бъде отменено!
+mod_presets=Искате ли да изтриете всички модови предстройки?
+
+[osu.Game.Resources.Localisation.Dialog]
+header_text=Предупреждение
+deletion_header_text=Искате ли да изтриете следните:
+confirm=Да. Продължавам.
+cancel=Не! Отмяна на мисията
+
+[osu.Game.Resources.Localisation.DrawableRoomPlaylistItem]
+completed_tooltip=Вие завършихте този бийтмап
+
+[osu.Game.Resources.Localisation.Editor]
+beatmap_editor=Бийтмап редактор
+waveform_opacity=Прозрачност на вълната
+show_hit_markers=Видими точки на ударите
+auto_seek_on_placement=Превърти след поставяне на обекти
+timing=Време
+set_preview_point_to_current=Точка за преглед към текущия момент
+export_for_editing=За редактиране (.olz)
+export_for_compatibility=За съвместимост (.osz)
+create_new_difficulty=Нова трудност
+change_difficulty=Промяна на трудност
+delete_difficulty=Изтриване на трудност
+setup_screen=настройки
+compose_screen=композитор
+design_screen=дизайн
+timing_screen=синхрон
+verify_screen=оценка
+playback_speed=Скорост на плеъра
+test_beatmap=Тест!
+rotation_unsnapped={0:0}°
+rotation_snapped={0:0}° (закрепен)
+must_be_in_editor_to_handle_links=Трябва да сте в редактор за да използвате редакторски връзки
+failed_to_parse_edtior_link=Неуспешна обработка на редакторска връзка
+timeline=Хронология
+timeline_show_timing_changes=Покажи промени в синхрона
+timeline_show_ticks=Покажи тактове
+
+[osu.Game.Resources.Localisation.EditorDialogs]
+new_difficulty_dialog_header=Искате ли да създадете празна трудност?
+create_new=Естествено, да започнем от нулата!
+create_copy=Не, да се създаде копие от настоящата трудност
+keep_editing=Промених мнението си, ще продължа редакцията на тази трудност
+save_dialog_header=Искате ли да запазите промените?
+save=Запазване на шедьовъра ми!
+forget_all_changes=Забравяне на всички промени
+continue_editing=Оопс, продължаване на редакцията
+editor_reload_dialog_header=Редакторът трябва да бъде презареден за потвърждение на промените. Бийтмапът ще бъде запазен.
+discard_unsaved_changes_dialog_header=Отхвърляне на всички незапазени промени? Това е необратимо.
+
+[osu.Game.Resources.Localisation.EditorSetup]
+beatmap_setup=Настройки на бийтмапа
+beatmap_setup_description=промяна на основните бийтмап настройки
+colours_header=Цветове
+hit_circle_slider_combos=Ударни кръгове /  Плъзгащи комбинации
+design_header=Дизайн
+enable_countdown=Включено отброяване
+countdown_description=Ако е включено, известитето "Are you ready? 3, 2, 1, GO!" ще бъде добавено към началото на бийтмапа, приемайки че е оставено достатъчно стартово време.
+countdown_speed=Скорост на отброяване
+countdown_offset_description=Ако отброяващите звуци на съвпадат, използвайте това за да ги нагласите по-рано.
+countdown_offset=Офсет на отброяване
+widescreen_support=Широкоекранна поддръжка
+widescreen_support_description=Позволява на анимациите да използват целия екран, вместо да бъдат конфигурирани към 4:3 размер.
+epilepsy_warning=Предупреждение за епилепсия
+epilepsy_warning_description=Препоръчително е при анимации и видео съдържащи често премигващи цветове и сцени.
+letterbox_during_breaks=Letterbox ефект през почивките
+letterbox_during_breaks_description=Добавя хоризонтални линии отгоре и долу за кинематографичен вид по време на почивките.
+samples_match_playback_rate=Шаблоните да съвпадат със скоростта на възпроизвеждане
+samples_match_playback_rate_description=Всички шаблони ще се забавят или избързват при включване на променящ скоростта мод.
+circle_size_description=Големината за всички ударни обекти
+drain_rate_description=Стойност за пасивната загуба на живот по време на игра
+approach_rate_description=Скоростта с която обектите се представят на играча
+overall_difficulty_description=Строгост за ударния прозорец и трудност на специалните обекти (въртележки)
+tick_rate=Тикова скорост
+tick_rate_description=Определя колко "тика" да се произвеждат в рамките на продължителен ударен обект. Тикова скорост от 1 ще произвежда тик на всеки бийт, 2 ще произвежда два тика на всеки бийт, и т.н.
+base_velocity=Базова скорост
+base_velocity_description=Базовата скорост на бийтмап засяга неща като скорост на плъзгачите и скрола при някои зададени правила.
+metadata_header=Метаданни
+romanised_artist=Изпълнител на латински
+romanised_title=Заглавие на латински
+creator=Създател
+source=Източник
+difficulty_name=Име на трудност
+resources_header=Ресурси
+audio_track=Аудио запис
+click_to_select_track=Кликнете за избор на запис
+click_to_select_background=Кликнете за избор на заден фон
+application_scope_selection_title=Да се приложат ли промените към всички трудности?
+apply_to_all_difficulties=Приложи за всички трудности
+apply_to_this_difficulty=Приложи само за тази трудност
+ruleset=Правила ({0})
+combo_colour_prefix=Комбо
+artist=Изпълнител
+title=Заглавие
+difficulty_header=Трудност
+drag_to_set_background=Провлачете снимка тук, за задаване на фон!
+
+[osu.Game.Resources.Localisation.FirstRunSetupBeatmapScreen]
+header=Получаване на бийтмапове
+description="Бийтмапове" наричаме песните за игра. Играта g0v0! се инсталира без предварително заредени бийтмапове. Тази стъпка ще ви помогне да започнете своята колекция от различни нива на трудност.
+bundled_description=За започване, можем да ви препоръчаме някои бийтмапове.
+bundled_button=Изтегляне на препоръчани бийтмапове
+downloading_in_background=Бийтмаповете ще се изтеглят на заден план. Може да продължите с настройките по време на изтеглянето!
+obtain_more_beatmaps=Също така, може да получите още бийтмапове чрез бутона "разгледай" в началното меню.
+currently_loaded_beatmaps=В момента имате {0} бийтмап(а)!
+
+[osu.Game.Resources.Localisation.FirstRunSetupOverlay]
+get_started=Да започнем
+click_to_resume_first_run_setup_at_any_point=Кликнете за довършване на първоначалната настройка
+first_run_setup_title=Първоначална настройка
+first_run_setup_description=Настройте g0v0! по ваш вкус
+welcome_title=Добре дошли
+welcome_description=Приветстваме ви в съветника за първоначална настройка!\n\ng0v0! е игра с големи възможности за настройка, и впускането директно в настройките може да бъде претоварващо. Този съветник ще помогне да направите важните избори сега, за да подсигури страхотно първо изживяване!
+ui_scale_description=Големината на интерфейса в g0v0! може да бъде настроена по ваше предпочитание.
+behaviour=Поведение
+behaviour_description=Въведени са някои нови настройки за поведение на играта, с цел да се подобри изживяването и удобството за всички.\n\nПрепоръчваме да опитате новите настройки, но ако предпочитате нещата да се усещат като класическия g0v0!, лесно може да изберете класическите настройки отдолу.
+new_defaults=Нови настройки
+classic_defaults=Класически настройки
+
+[osu.Game.Resources.Localisation.GameplayMenuOverlay]
+continue=Продължаване
+retry=Повторен опит
+quit=Изход
+failed_header=провал
+paused_header=на пауза
+retry_count=Повторни опити:\u0020
+song_progress=Текущ напредък:\u0020
+
+[osu.Game.Resources.Localisation.GameplaySettings]
+gameplay_section_header=Игра
+beatmap_header=Бийтмап
+audio=Звуци
+h_u_d=HUD
+input=Въвеждане
+background=Заден фон
+dim=Затъмняване на фон
+blur=Замъгляване на фон
+lighten_during_breaks=Без затъмняване на фон през почивките
+hud_visibility_mode=Видимост на HUD слой
+show_health_display_when_cant_fail=Покажи "лента с живот" при невъзможна загуба
+show_replay_settings_overlay=Слой с настройки при повторение
+fade_playfield_when_health_low=Червено игрално поле при нисък живот
+star_fountains=Звездни фонтани
+key_overlay=Показване на слой с бутони
+gameplay_leaderboard=Винаги да се показва класирането в игра
+always_show_hold_for_menu_button=Винаги да се показва задръж за меню бутона
+require_holding_key_to_pause_gameplay=Задържане на клавиш за пауза на играта
+always_play_first_combo_break=Звуков сигнал при провалено комбо
+score_display_mode=Метод за показване на резултат
+disable_win_key=Изключване на "Windows" бутона при игра
+mods_header=Модове
+increase_first_object_visibility=Увеличена видимост на първия обект, когато е включен мод ограничаващ видимостта
+hide_during_gameplay=Скрит по време на игра
+always_show_hud=Винаги
+never_show_hud=Никога
+standardised_score_display=Стандартизиран
+classic_score_display=Класически
+
+[osu.Game.Resources.Localisation.GeneralSettings]
+language_header=Език
+language_dropdown=Език на показване
+prefer_original=Предпочитам метаданните да се показват на оригиналния им език
+prefer_24_hour_time_display=Предпочитам 24 часов формат
+update_header=Актуализации
+release_stream=Версия на програма
+check_update=Проверка за актуализация
+checking_for_updates=Проверявам за актуализации
+open_osu_folder=Отваряне на g0v0! папка
+export_logs=Експорт на дневник
+change_folder_location=Промени местоположението на папката...
+run_setup_wizard=Стартиране на съветник за настройка
+change_release_stream_package_warning=Проверете вашия пакетен доставчик за други издания.
+change_release_stream_confirmation=Сигурни ли сте че искате потенциално нестабилна версия на играта?
+change_release_stream_confirmation_info=При затруднения може да изтеглите инсталиращата програма от официалния сайт, за възстановяване.
+running_latest_release=Използвате най-новото издание ({0})
+
+[osu.Game.Resources.Localisation.GlobalActionKeyBinding]
+toggle_chat=Покажи чат
+toggle_social=Покажи приятели и играчи
+reset_input_settings=Възстанови входящи устройства
+toggle_toolbar=Покажи лента с инструменти
+toggle_settings=Покажи настройки
+toggle_beatmap_listing=Покажи списък с бийтмапове
+increase_volume=Увеличаване на звук
+decrease_volume=Намаляване на звук
+toggle_mute=Заглуши изпълняваната песен
+skip_cutscene=Пропусни начална сцена
+quick_retry=Започни отначало (задръж)
+take_screenshot=Направи екранна снимка
+toggle_gameplay_mouse_buttons=Включи/Изключи бутони на мишка
+back=Назад
+increase_scroll_speed=Увеличи бързина на скрол
+decrease_scroll_speed=Намали бързина на скрол
+select=Избор
+quick_exit=Бърз изход (задръж)
+music_next=Следваща песен
+music_prev=Предишна песен
+music_play=Пусни / Пауза
+toggle_now_playing=Покажи какво се изпълнява сега
+select_previous=Предишно ниво
+select_next=Следващо ниво
+home=Начало
+toggle_notifications=Покажи известия
+toggle_profile=Покажи профил
+pause_gameplay=Пауза / Продължаване
+editor_setup_mode=Раздел настройка
+editor_compose_mode=Раздел композиране
+editor_design_mode=Раздел дизайн
+editor_timing_mode=Раздел времена
+editor_tap_for_bpm=Докоснете за BPM
+editor_clone_selection=Клонирай избраното
+editor_test_gameplay=Тест на геймплея
+hold_for_hud=Задръж за HUD
+random_skin=Произволен облик
+toggle_pause_replay=Пауза/Продължи повторението
+toggle_in_game_interface=Покажи интерфейс в игра
+toggle_in_game_leaderboard=Покажи класиране в игра
+toggle_mod_selection=Избор на мод
+deselect_all_mods=Отмяна на всички модове
+select_next_random=Произволен бийтмап
+select_previous_random=Предишен бийтмап
+toggle_beatmap_options=Опции за бийтмап
+editor_verify_mode=Раздел проверка
+editor_nudge_left=Премести избраното наляво
+editor_nudge_right=Премести избраното надясно
+editor_flip_horizontally=Обърни избраното хоризонтално
+editor_flip_vertically=Обърни избраното вертикално
+editor_increase_distance_spacing=Увеличение на разстояние
+editor_decrease_distance_spacing=Намаляне на разстояние
+editor_cycle_previous_beat_snap_divisor=Предишен beat snap делител
+editor_cycle_next_snap_divisor=Следващ beat snap делител
+toggle_skin_editor=Покажи редактор на облик
+toggle_fps_counter=Покажи FPS брояч
+previous_volume_meter=Предишен звуков плъзгач
+next_volume_meter=Следващ звуков плъзгач
+seek_replay_forward=Превърти повторението напред
+seek_replay_backward=Превърти повторението назад
+step_replay_forward=Превъртане с кадър напред
+step_replay_backward=Връщане с кадър назад
+toggle_chat_focus=Пиши в чат
+toggle_replay_settings=Настройки при повторение
+save_replay=Запазвавне на повторение
+export_replay=Експорт на повторение
+increase_offset=Увеличи офсета
+decrease_offset=Намали офсета
+editor_toggle_rotate_control=Покажи контроли за завъртане
+editor_toggle_scale_control=Покажи контрол на мащаба
+increase_mod_speed=Увеличи скоростта на мод
+decrease_mod_speed=Намали скоростта на мод
+
+[osu.Game.Resources.Localisation.GraphicsSettings]
+graphics_section_header=Изображение
+renderer_header=Визуализиране
+renderer=Визуализатор
+frame_limiter=Лимит на кадри
+threading_mode=Режим на процесор
+show_fps=Показване на FPS
+layout_header=Оформление
+screen_mode=Режим на екран
+resolution=Резолюция
+display=Монитор
+ui_scaling=Мащаб на интерфейс
+screen_scaling=Мащаб на екран
+horizontal_position=Хоризонтална позиция
+vertical_position=Вертикална позиция
+horizontal_scale=Хоризонтален мащаб
+vertical_scale=Вертикален мащаб
+not_fullscreen_note=Когато не се използва пълен екран закъснението се увеличава!
+detail_settings_header=Детайли
+storyboard_video=Анимирана история / Видео
+combo_colour_normalisation=Нормализатор на комбо цветове
+hit_lighting=Ударно осветление
+screenshots=Екранни снимки
+screenshot_format=Формат на снимка
+show_cursor_in_screenshots=Показване на курсора в снимките
+video_header=Видео
+use_hardware_acceleration=Използване на хардуерно ускорение
+jpg_web_friendly=JPG (уеб-приятелски)
+png_lossless=PNG (без загуби)
+change_renderer_configuration=За да бъде променен визуализаторът, играта трябва да се затвори. Моля пуснете я отново.
+minimise_on_focus_loss=Скриване на g0v0! при превключване в друго приложение
+shrink_game_to_safe_area=Свиване на прозореца за избягване на камери и прорези в екрана
+
+[osu.Game.Resources.Localisation.HUD.BarHitErrorMeter]
+judgement_line_thickness=Дебелина на линия за успех
+judgement_line_thickness_description=Колко дебели да са индивидуалните линии.
+colour_bar_visibility=Покажи цветни ленти
+show_moving_average=Покажи пълзяща средна стрелка
+show_moving_average_description=Показва пълзяща стрелка под лентата, при грешки в изпълнението.
+centre_marker_style=Стил на централния маркер
+centre_marker_style_description=Как е означен центъра на дисплея
+centre_marker_styles_none=Без
+centre_marker_styles_circle=Кръг
+centre_marker_styles_line=Линия
+label_style=Стил на етикета
+label_style_description=Как се означават ранни/късни крайности
+label_styles_none=Без
+label_styles_icons=Икони
+label_styles_text=Текст
+
+[osu.Game.Resources.Localisation.HUD.ColourHitError]
+judgement_count=Брояч на успеха
+judgement_count_description=Броят на показани успехи
+judgement_spacing=Отстояние на успеха
+judgement_spacing_description=Разстоянието между всеки показан успех
+judgement_shape=Форма на успеха
+judgement_shape_description=Формата на всеки показан успех
+shape_style_cricle=Кръг
+shape_style_square=Квадрат
+
+[osu.Game.Resources.Localisation.HUD.GameplayAccuracyCounter]
+accuracy_display=Дисплей за точност
+accuracy_display_description=Как да се показва дисплея за точност.
+accuracy_display_mode_standard=Стандартен
+accuracy_display_mode_max=Максимално постижим
+accuracy_display_mode_min=Минимално постижим
+
+[osu.Game.Resources.Localisation.HUD.JudgementCounterDisplay]
+judgement_display_mode=Вид на дисплея
+flow_direction=Посока на броячите
+show_judgement_names=Имена за успеха
+show_max_judgement=Максимален успех
+judgement_display_mode_simple=Изчистен
+judgement_display_mode_normal=Нормален
+judgement_display_mode_all=Всичко
+
+[osu.Game.Resources.Localisation.HUD.SongProgress]
+show_graph=Графика с трудност
+show_graph_description=Изобразява графика, показваща трудността за всеки един момент на бийтмапа
+show_time=Покажи време
+show_time_description=Дали изминалото и оставащо време да бъдат показани
+
+[osu.Game.Resources.Localisation.HUD.SpectatorList]
+spectator_count=Зрители ({0})
+
+[osu.Game.Resources.Localisation.InputSettings]
+input_section_header=Контрол
+global_key_binding_header=Глобални
+overlays_section=Слоеве
+song_select_section=Избор на песни
+replay_section=Повторение
+audio_section=Звук
+editor_section=Редактор
+editor_test_play_section=Редактор: Тестова игра
+reset_section_button=Възстанови всички в раздела
+key_binding_panel_header=клавишни комбинации
+key_binding_panel_description=Конфигурирай своите бутони!
+key_binding_conflict_detected=Комбинацията която избрахте се използва за друга функция.
+keep_existing_binding=Върни
+apply_new_binding=Запази
+action_has_no_key_binding=(няма)
+
+[osu.Game.Resources.Localisation.JoystickSettings]
+joystick_gamepad=Джойстик / Геймпад
+deadzone_threshold=Неработеща зона
+
+[osu.Game.Resources.Localisation.LayoutSettings]
+checking_for_fullscreen_capabilities=Проверяват се възможностите за цял екран...
+osu_is_running_exclusive_fullscreen=g0v0! работи на цял екран, гарантирано е ниско закъснение!
+unable_to_run_exclusive_fullscreen=Изпълнението на цял екран не е възможно. Може да изпитате някои забавяния.
+fullscreen_macos_note=Режимът на цял екран при macOS ще ограничи изпозването на лента с меню и работните пространства, това може да доведе до замръзване при системно съобщение. Препоръчително е да се използва "borderless".
+scale_everything_excluding_overlays=Всичко без слоевете
+scale_everything=Всичко
+scale_gameplay=В игра
+scaling_off=Изключен
+
+[osu.Game.Resources.Localisation.Leaderboard]
+couldnt_fetch_scores=Не успя да се извлече резултатът!
+please_select_a_beatmap=Моля изберете бийтмап!
+leaderboards_are_not_available_for_this_ruleset=Класирането не е възможно за този пакет!
+leaderboards_are_not_available_for_this_beatmap=Класирането не е възможно за този бийтмап!
+no_records_yet=Все още няма записи!
+please_sign_in_to_view_online_leaderboards=Моля влезте, за разглеждане на класациите!
+no_team=Не сте част от отбор. Може би бихте искали да влезете в един!
+
+[osu.Game.Resources.Localisation.LoginPanel]
+do_not_disturb=Не безпокойте
+appear_offline=Офлайн
+signed_in=Влезнал
+sign_out=Излизане
+account=Профил
+remember_username=Запомняне на името
+stay_signed_in=Остани влезнал
+register=Регистриране
+
+[osu.Game.Resources.Localisation.MaintenanceSettings]
+maintenance_section_header=Поддръжка
+select_directory=Избери директория
+migration_in_progress=Извършва се мигриране
+migration_description=Това ще отнеме няколко минути в зависимост от скоростта на вашия диск.
+prohibited_interact_during_migration=Молим да избягвате взаимодействие с играта!
+select_new_location=Изберете ново местоположение
+target_directory_already_installed_osu=Избраното местоположение съдържа g0v0! инсталация. Да бъде ли заменена с тази?
+delete_all_beatmaps=Изтриване на ВСИЧКИ бийтмапове
+delete_all_beatmap_videos=Изтриване на ВСИЧКИ бийтмап видеоклипове
+reset_all_offsets=Зануляване на ВСИЧКИ бийтмап офсети
+delete_all_scores=Изтриване на ВСИЧКИ резултати
+delete_all_skins=Изтриване на ВСИЧКИ облици
+delete_all_collections=Изтриване на ВСИЧКИ колекции
+restore_all_hidden_difficulties=Възстанови всички скрити трудности
+restore_all_recently_deleted_beatmaps=Възстанови всички наскоро изтрити бийтмапове
+delete_all_mod_presets=Изтриване на ВСИЧКИ модови преднастойки
+restore_all_recently_deleted_mod_presets=Възстанови наскоро изтритите модови предстройки
+deleted_all_collections=Изтриване на всички колекции!
+no_collections_found_to_delete=Не са намерени колекции за изтриване!
+deleted_all_mod_presets=Изтриване на всички модови предстойки!
+no_mod_presets_found_to_delete=Не са намерени модови предстройки за изтриване!
+restored_all_deleted_mod_presets=Възстанови наскоро изтритите модови предстройки!
+no_mod_presets_found_to_restore=Не са намерени модови предстройки за възстановяване!
+stable_directory_select_header=Изберете местоположението на вашия stable клиент
+
+[osu.Game.Resources.Localisation.ModSelectOverlay]
+mod_select_title=Избор на мод
+mods={0} модове
+mod_select_description=Модовете предоставят различна възможност за удоволствие от играта. Някои имат въздействие върху резултата в игра и класиране. Други са само за забавление.
+mod_customisation=Персонализиране на мод
+personal_presets=Лични предстройки
+add_preset=Добавяне на предстройка
+use_current_mods=Използвай текущите модове
+tab_to_search='tab' за търсене...
+score_multiplier=Множител на резултат
+ranked=Класиран
+ranked_explanation=Точки за представяне ще бъдат получавани за избраните модове.
+unranked=Некласиран
+unranked_explanation=Няма да бъдат предоставени точки за представяне заради избрани модове.
+customisation_panel_header=Персонализиране
+customisation_panel_disabled_reason=Не е избран мод с възможност за персонализиране.
+
+[osu.Game.Resources.Localisation.MouseSettings]
+mouse=Мишка
+not_applicable_full_screen=Не се прилага при режим на цял екран
+high_precision_mouse=Мишка с висока точност
+high_precision_mouse_tooltip=Заобикаля ускорението на мишка от страна на операционната система. При Windows това е равностойно на т.нар. "Raw Input".
+confine_mouse_mode=Ограничаване на курсора в прозореца
+disable_mouse_wheel_volume_adjust=Изключен скрол, регулиращ силата на звук, по време на игра
+disable_mouse_wheel_volume_adjust_tooltip=Силата на звука все още ще може да бъде настроена чрез задържане на "Alt" и завъртане на скрола
+disable_clicks=Изключи кликовете при игра
+enable_high_precision_for_sensitivity_adjust=Включи "Мишка с висока точност" за настройка на чувствителност
+cursor_sensitivity=Чувствителност на курсора
+high_precision_platform_warning=Тази настройка има известни затруднения с вашата платформа. При проблем, препоръчваме да я изключите временно и настроите чувствителност от другаде.
+always_confine=Винаги
+confine_during_gameplay=По време на игра
+never_confine=Никога
+
+[osu.Game.Resources.Localisation.MultiplayerMatchStrings]
+stop_countdown=Спри отброяване
+countdown_settings=Отброяване
+start_match_width_countdown=Старт след {0}
+required_mods_button_tooltip=Модове с които всички играчи ще играят.
+free_mods_button_tooltip=Всеки може да избере мод от избран списък.
+freestyle_button_tooltip=Всеки може да избере своя трудност, правила и модове.
+
+[osu.Game.Resources.Localisation.MultiplayerTeamResultsScreen]
+team_wins=Отбор {0} победи!
+the_teams_are_tied=Отборите са равни!
+
+[osu.Game.Resources.Localisation.NamedOverlayComponent]
+beatmap_listing_description=разгледай за нови бийтмапове
+changelog_description=проследи последните промени в света на g0v0!
+dashboard_description=виж информация за приятели и играчи
+rankings_description=открий кой е най-добър в момента
+news_description=разбери какво се случва в общността
+wiki_description=полезна информация
+
+[osu.Game.Resources.Localisation.Notifications]
+header_title=известия
+header_description=очаквате ли? ;D
+running_tasks=Работещи Задачи
+clear_all=Изчистване
+battery_low=Ниско ниво на батерия! Заредете устройството за да предотвратите прекъсвания.
+game_volume_too_low=Силата на звук е прекалено ниска! Кликнете тук за увеличаване.
+no_autoplay_mod=Текущите правила нямат наличен автоплей мод!
+audio_playback_issue=g0v0! изглежда че не може да възпроизвежда звук.\\n\\nПроменете устройството за възпроизвеждане с работеща настройка.
+score_overlay_disabled=Слоят с резултите в момента е скрит. Може да го активирате с {0}.
+unsupported_or_dangerous_url_protocol=Адресът {0} е с неподдържан или опасен протокол и няма да бъде отворен.
+subsequent_messages_logged=Бяха записани множество събития. Кликнете за преглед на лог файловете.
+tablet_support_disabled_due_to_error=Беше изключена поддръжката на таблет заради грешка: "{0}"
+encountered_tablet_warning=Получихме предупреждение от таблета, че може да не функционира правилно. Кликнете тук за списъка с поддържани таблети.
+unsupported_link_type=Този вид връзки не се поддържат!
+invited_you_to_the_multiplayer={0} те покани в мултиплейър игра "{1}"! Кликни за присъединяване.
+missing_beatmap_for_replay=Нямате бийтмапа за това повторение.
+downloading_beatmap_for_replay=Изтегля се липсващият бийтмап за повторението...
+mismatching_beatmap_for_replay=Локалното копие на бийтмапа за повторението, изглежда че е различно от очакваното. Актуализирайте или го изтеглете отново.
+game_version_after_update=Сега използвате g0v0! {0}.\nКликнете за повече информация!
+update_ready_to_install=Актуализацията е в готовност за инсталиране. Кликнете за рестарт!
+not_official_build=Това не е официалната версия на играта. Резултатите няма да бъдат изпращани, а останалите онлайн услуги няма да работят правилно.
+downloading_update=Изтегляне на актуализация...
+multiplayer_room_ended=Това събитие приключи. Кликнете за преглед на разултатите.
+mention=Споменаване
+
+[osu.Game.Resources.Localisation.NowPlaying]
+header_title=сега се изпълнява
+header_description=управлявай възпроизвежданата песен
+
+[osu.Game.Resources.Localisation.OnlinePlay]
+supporter_only_duration_notice=Плейлист с продължителност над 2 седмици изисква активен supporter.
+cant_invite_this_user_as=Не може да поканите този играч, тъй като сте го блокирали или сте блокирани от него.
+cant_invite_this_user_as1=Не може да поканите този играч, тъй като се е отказал от неприятелските комуникации.
+
+[osu.Game.Resources.Localisation.OnlineSettings]
+online_section_header=Онлайн
+alerts_and_privacy_header=Известия и Поверителност
+notify_on_mentioned=Известие при споменаване на името ми
+notify_on_private_message=Известие при получаване на съобщение
+notify_on_friend_presence_change=Показване на известие, когато приятели са вече на линия
+notify_on_friend_presence_change_tooltip=Известията ще се показват когато приятели станат на линия/офлайн.
+integrations_header=Интегриране с
+discord_rich_presence=Discord Rich Presence
+external_link_warning=Предупреждение при отваряне на връзка
+prefer_no_video=Предпочитам изтегляния без видео
+automatically_download_missing_beatmaps=Автоматично изтегляне на липсващи бийтмапове
+show_explicit_content=Explicit съдържание в резултатите
+hide_identifiable_information=Без информация за идентичност
+discord_presence_full=Пълно
+discord_presence_off=Изключено
+hide_country_flags=Скрий знамената на държавите
+
+[osu.Game.Resources.Localisation.PlaybackSettings]
+step_backward_frame=Връщане с кадър назад
+step_forward_frame=Превъртане с кадър напред
+seek_backward_seconds=Връщане с {0} сек. назад
+seek_forward_seconds=Превъртане с {0} сек. напред
+
+[osu.Game.Resources.Localisation.PlayerLoader]
+epilepsy_warning_title=Бийтмапът съдържа сцени с бързо премигващи цветове
+epilepsy_warning_content=Вземете това под внимание ако страдате от епилепсия.
+loved_beatmap_disclaimer_title=Този бийтмап е обичан
+loved_beatmap_disclaimer_content=Точки за представяне няма да бъдат предоставени.\nРезултатите може да бъдат нулирани от създателя на бийтмапа.
+qualified_beatmap_disclaimer_title=Този бийтмап е квалифциран
+qualified_beatmap_disclaimer_content=Точки за представяне няма да бъдат предоставени.\nРезултатите ще бъдат нулирани когато бийтмапът бъде класиран.
+
+[osu.Game.Resources.Localisation.PopupDialog]
+update_locally_modified_text=Наистина ли искате да обновите този бийтмап?
+update_locally_modified_description=Това ще отмени всички предишни промени които сте направили.
+
+[osu.Game.Resources.Localisation.ResultsScreen]
+no_pp_for_unranked_beatmaps=Точки за представяне нe са предоставени за този резултат, защото бийтмапът не е класиран.
+no_pp_for_unranked_mods=Точки за представяне нe са предоставени за този резултат заради некласирани модове.
+no_pp_for_failed_scores=Точки за представяне не се предоставят при неуспешни резултати.
+
+[osu.Game.Resources.Localisation.RoomStatusPill]
+ended=Приключи
+playing=Играе се
+open_private=Отворен (частен)
+open=Отворен
+
+[osu.Game.Resources.Localisation.RulesetSettings]
+rulesets=Правила
+snaking_in_sliders=Изчезващи навън плъзгачи
+snaking_out_sliders=Изчезващи навътре плъзгачи
+cursor_trail=Следа на курсор
+cursor_ripples=Подскачане на курсор
+playfield_border_style=Граница на игралното поле
+no_borders=Няма
+corner_borders=В ъглите
+full_borders=Навсякъде
+scrolling_direction=Посока на превъртане
+scrolling_up=Горе
+scrolling_down=Долу
+scroll_speed=Скорост на превъртане
+Timing_based_colouring=Времево-базирано оцветяване на ноти
+ruleset={0}мс (скорост {1})
+touch_control_scheme=Контрол на сензорен екран
+
+[osu.Game.Resources.Localisation.ScreenImportFromStable]
+header=Пренасяне
+description=Ако имате инсталирана версия на g0v0!, може да прехвърлите съдържанието от него. Това няма да засегне съществуващите файлове по никакъв начин.
+import_button=Вмъкване на съдържание от предишната версия
+import_in_progress=Прехвърлянето ще продължи на заден план. Наблюдавайте напредъка в лентата с известия!
+calculating=изчисляване...
+data_migration_no_extra_space=Пренасянето на данни ще използва "твърди връзки". Няма да се заема допълнително място от паметта, и може да изтриете папките с данни по всяко време без да засегнете другата инсталация.
+learn_about_hard_links=Научете повече как "твърди връзки" работят
+lightweight_linking_not_supported=Олекотените връзки към файлове не се поддържат от операционната ви система, ще бъде направено копие на всички файлове.
+second_copy_will_be_made_windows=Второ копие на всички файлове ще бъде направено по време на пренасянето. За да избегнете това се уверете, че папката с данни на g0v0 се намира в същото устройство за съхранение, където е предишната g0v0! инсталация (и файловата система е NTFS).
+second_copy_will_be_made_other_platforms=Второ копие на всички файлове ще бъде направено по време на пренасянето. За да избегнете това се уверете, че папката с данни на g0v0 се намира в същото устройство за съхранение, където е предишната g0v0! инсталация (и файловата система поддържа твърди връзки).
+
+[osu.Game.Resources.Localisation.Settings]
+header_title=настройки
+header_description=промени поведението на g0v0!
+
+[osu.Game.Resources.Localisation.SkinComponents.BeatmapAttributeText]
+attribute=Атрибут
+template=Шаблон
+template_description=Поддържа {{Label}} и {{Value}}, но може да съдържа произволни атрибути като {{StarRating}} (вижте списъка с поддържани стойности).
+max_pp=Макс PP
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableComponentStrings]
+sprite_name=Име на спрайт
+font=Шрифт
+text_element_text=Текст
+corner_radius=Радиус на ъгъл
+corner_radius_description=Колко заоблени да са ъглите.
+show_label=Покажи етикет
+colour=Цвят
+text_colour=Цвят на текст
+use_relative_size=Използване на относителен размер
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableModDisplay]
+show_extended_information=Още информация
+whether_to_show_extended_information=Да се показва допълнително информация за всеки мод.
+display_direction=Посока на показ
+expansion_mode=Режим на разширение
+how_the_mod_display_expands=Как да реагира дисплея за модове при взаимодействие.
+expand_on_hover=Разшири при посочване
+always_contracted=Винаги съкратен
+always_expanded=Винаги разширен
+
+[osu.Game.Resources.Localisation.SkinEditor]
+skin_editor=Редактор на облици
+components=Съставни части
+scene_library=Сцени
+song_select=Избор на песен
+gameplay=Игра
+settings=Настройка ({0})
+currently_editing=Сега редактирате
+revert_to_default_description=Оформлението за слоевете в текущия екран ще бъде върнато по подразбиране.
+closest=Най-близък
+anchor=Котва
+origin=Произход
+reset_position=Нулиране на местоположение
+reset_rotation=Нулиране на завъртането
+reset_scale=Нулиране на размер
+bring_to_front=Премести най-отпред
+send_to_back=Премести най-отзад
+current_working_layer=Работен слой\u0020
+
+[osu.Game.Resources.Localisation.SkinSettings]
+skin_section_header=Облик
+current_skin=Текущ облик
+skin_layout_editor=Редактиране на облик
+gameplay_cursor_size=Размер на курсора в игра
+auto_cursor_size=Нагласи размера на курсор спрямо бийтмап
+gameplay_cursor_during_touch=Показване на курсор при сензорен екран
+beatmap_skins=Облик от бийтмап
+beatmap_colours=Цветове от бийтмап
+beatmap_hitsounds=Ударни ефекти от бийтмап
+
+[osu.Game.Resources.Localisation.SongSelect]
+locally_modified=Локален
+locally_modified_tooltip=Локално модифициран
+for_all_difficulties=За всички трудности
+for_selected_difficulty=За избрани трудности
+mark_as_played=Отбелязване като изигран
+clear_all_local_scores=Изчистване на локалните резултати
+
+[osu.Game.Resources.Localisation.StorageErrorDialog]
+storage_error=g0v0! грешка в съхранението
+location_is_not_accessible=Посоченото местоположение ("{0}") не е достъпно. Ако използвате външно устройство, свържете го наново и опитайте пак.
+location_is_empty=Посоченото местоположение ("{0}") е празно. Ако сте преместили файловете, затворете g0v0! и ги върнете обратно.
+try_again=Опитайте отново
+use_default_location=Използвай оригналното местоположение до рестарт
+reset_to_default_location=Възстановяване на оригиналното местоположение
+start_fresh=Започнете начисто в определено местоположение
+
+[osu.Game.Resources.Localisation.TabletSettings]
+tablet=Таблет
+no_tablet_detected=Не е намерен таблет!
+no_tablet_detected_description=Ако таблетът ви не е намерен, прочетете [това ръководство]({0}) за отстраняване на неизправности.
+reset_to_full_area=Нулиране
+conform_to_current_game_aspect_ratio=Нагласяне към съотношението на играта
+x_offset=X Offset
+y_offset=Y Offset
+rotation=Завъртане
+aspect_ratio=Съотношение
+lock_aspect_ratio=Заключи съотношение
+tip_pressure_for_click=Сила на натиска за клик
+
+[osu.Game.Resources.Localisation.Toast]
+no_key_bound=няма комбинация
+music_playback=Възпроизвеждане на музика
+pause_track=Пауза
+play_track=Изпълнение
+restart_track=Възобновяване
+beatmap_saved=Бийтмапът е запазен
+skin_saved=Обликът е запазен
+copied_to_clipboard=Копиранo в клипборд
+speed_changed=Скоростта е променена на {0:N2}x
+
+[osu.Game.Resources.Localisation.Toolbar]
+attempting_to_reconnect=Връзката е прекъсната, опитваме повторно свързване...
+connecting=Свързване...
+verification_required=Изисква се потвърждение
+home_header_title=начало
+home_header_description=връщане към главното меню
+play_some_ruleset=играй {0}
+time_running=времетраене
+
+[osu.Game.Resources.Localisation.TouchSettings]
+touch=Сензорен екран
+disable_taps_during_gameplay=Изключи докосванията при игра
+
+[osu.Game.Resources.Localisation.UserInterface]
+user_interface_section_header=Интерфейс
+cursor_rotation=Завъртане на курсора при влачене
+menu_cursor_size=Размер на курсора в меню
+show_menu_tips=Меню съвети
+parallax=Паралакс
+hold_to_confirm_activation_time="Задръж-за-потвърждение" закъснение
+main_menu_header=Главно меню
+interface_voices=Глас на интерфейс
+osu_music_theme=g0v0! начална мелодия
+intro_sequence=Ред на посрещането
+background_source=Източник на фон
+seasonal_backgrounds=Променящ се фон
+song_select_header=Избор на песни
+right_mouse_scroll=Влачене с десен бутон за бърз скрол
+show_converts=Конвертирани
+show_converted_beatmaps=Показване на конвертирани бийтмапове
+stars_minimum=Показване на бийтмапове от
+stars_maximum=до
+random_selection_algorithm=Алгоритъм за случаен избор
+mod_select_hotkey_style=Стил на бутона за избор на мод
+mod_select_text_search_starts_active=Автоматичен фокус върху търсене при избор на мод
+no_limit=без ограничение
+beatmap_with_storyboard=Бийтмап (с анимация / видео)
+always_seasonal_backgrounds=Винаги
+never_seasonal_backgrounds=Никога
+sometimes_seasonal_backgrounds=Понякога
+mods_sequential_hotkeys=Последователен
+mods_classic_hotkeys=Класически
+never_repeat_random=Без повтаряне
+true_random=Напълно произволно
+selected_mods=Избрани модове
+
+[osu.Game.Resources.Localisation.Web.Accounts]
+notifications.title=Известия
+privacy.friends_only=блокиране на лични съобщения от хора, които не са ми приятели
+
+[osu.Game.Resources.Localisation.Web.Artist]
+tracklist.length=време
+
+[osu.Game.Resources.Localisation.Web.Authorization]
+require_login=Моля, влезте в профила си, за да продължите.
+comment.store.disabled=Коментарите са изключени
+
+[osu.Game.Resources.Localisation.Web.Bbcode]
+bold=Удебелен
+help=Помощ
+image=Изображение
+italic=Курсив
+link=Връзка
+list=Списък
+
+[osu.Game.Resources.Localisation.Web.BeatmapDiscussions]
+index.form.beatmapset_status._=Статус на бийтмап
+
+[osu.Game.Resources.Localisation.Web.Beatmappacks]
+show.created_by=от {0}
+
+[osu.Game.Resources.Localisation.Web.Beatmaps]
+hype.required_text=Надъхване: {0}/{1}
+nominations.required_text=Номинации: {0}/{1}
+listing.search.prompt=въведете ключови думи...
+listing.search.not-found-quote=... не, нищо не е намерено.
+listing.search.filters.extra=Екстри
+listing.search.filters.general=Общи
+listing.search.filters.genre=Жанр
+listing.search.filters.language=Език
+listing.search.filters.mode=Игра
+listing.search.filters.nsfw=Explicit съдържание
+listing.search.filters.played=Изигран
+listing.search.filters.rank=Постигнат ранг
+listing.search.filters.status=Категоря
+listing.search.sorting.title=Заглавие
+listing.search.sorting.artist=Изпълнител
+listing.search.sorting.difficulty=Трудност
+listing.search.sorting.favourites=Любими
+listing.search.sorting.updated=Обновен
+listing.search.sorting.ranked=Класиран
+listing.search.sorting.rating=Рейтинг
+listing.search.sorting.plays=Изигран
+listing.search.sorting.relevance=Уместност
+listing.search.sorting.nominations=Номинации
+general.converts=Включи конвертирани бийтмапове
+general.featured_artists=Представени автори
+general.follows=Абонирани създатели
+general.recommended=Препоръчана трудност
+general.spotlights=Под прожекторите
+mode.any=Всяка
+status.any=Всяка
+status.favourites=Любими
+status.graveyard=Гробище
+status.leaderboard=Има таблица с класации
+status.loved=Обичан
+status.mine=Мои бийтмапове
+status.pending=Изчаква одобрение или недовършен
+status.wip=В прогрес
+status.qualified=Квалифициран
+status.ranked=Класиран
+genre.any=Всеки
+genre.unspecified=Неопределен
+genre.video-game=Видеоигра
+genre.anime=Аниме
+genre.rock=Рок
+genre.pop=Поп
+genre.other=Друг
+genre.novelty=Новела
+genre.hip-hop=Хип-Хоп
+genre.electronic=Електронна
+genre.metal=Метъл
+genre.classical=Класическа
+genre.folk=Фолк
+genre.jazz=Джаз
+language.any=Всеки
+language.english=Английски
+language.chinese=Китайски
+language.french=Френски
+language.german=Немски
+language.italian=Италиански
+language.japanese=Японски
+language.korean=Корейски
+language.spanish=Испански
+language.swedish=Шведски
+language.russian=Руски
+language.polish=Полски
+language.instrumental=Инструментал
+language.other=Друг
+language.unspecified=Неопределен
+nsfw.exclude=Скрито
+nsfw.include=Видимо
+played.any=Всички
+played.played=Изигран
+played.unplayed=Неизигран
+extra.video=Видео
+extra.storyboard=Анимирана история
+rank.xh=Сребърен SS
+rank.sh=Сребърен S
+panel.playcount=Изигран: {0}
+panel.favourites=Любими: {0}
+variant.mania.4k=4K
+variant.mania.7k=7K
+
+[osu.Game.Resources.Localisation.Web.Beatmapsets]
+availability.disabled=Този бийтмап в момента не може да бъде изтеглен.
+availability.parts-removed=Части от този бийтмап са премахнати по заявка на създателя или притежател на авторски права.
+availability.more-info=Кликни тук, за повече информация.
+download.limit_exceeded=Забави малко, играй повече.
+featured_artist_badge.label=Представени автори
+panel.download.all=изтегляне
+panel.download.video=изтегляне с видео
+panel.download.no_video=изтегляне без видео
+nsfw_badge.label=Explicit
+show.details.by_artist=- {0}
+show.details.favourite=добавяне в Любими
+show.details.favourite_login=Влез, за добавяне в любими
+show.details.mapped_by=създаден от {0}
+show.details.unfavourite=премахване от Любими
+show.details.download._=Изтегляне
+show.details.download.no-video=без видео
+show.details.download.video=с видео
+show.info.description=Описание
+show.info.genre=Жанр
+show.info.language=Език
+show.info.mapper_tags=Тагове от автора
+show.info.nominators=Номинатори
+show.info.points-of-failure=Връхни точки на провал
+show.info.source=Източник
+show.info.storyboard=Този бийтмап съдържа анимирана история
+show.info.success-rate=Степен на успех (%)
+show.info.user_tags=Тагове от потребители
+show.info.video=Този бийтмап съдържа видео
+show.scoreboard.country=Държавно класиране
+show.scoreboard.friend=Приятелско класиране
+show.scoreboard.global=Глобално класиране
+show.scoreboard.team=Класация на отбора
+show.scoreboard.headers.accuracy=Прецизност
+show.scoreboard.headers.combo=Макс комбо
+show.scoreboard.headers.mods=Модове
+show.scoreboard.headers.player=Играч
+show.scoreboard.headers.rank=Ранг
+show.scoreboard.headers.score=Точки
+show.scoreboard.headers.score_total=Общ брой точки
+show.scoreboard.headers.time=Преди
+show.scoreboard.no_scores.country=Няма никой от твоята държава в тази класация!
+show.scoreboard.no_scores.friend=Няма никой от приятелите ти в тази класация!
+show.scoreboard.no_scores.global=Няма никой в класацията. Защо не опитате да се класирате?
+show.scoreboard.no_scores.team=Никой от вашия отбор не е играл това преди!
+show.stats.cs=Големина на кръгове
+show.stats.cs-mania=Брой клавиши
+show.stats.drain=Загуба на живот
+show.stats.accuracy=Прецизност
+show.stats.ar=Скорост на достигане
+show.stats.stars=Звездна трудност
+show.stats.total_length=Продължителност (на изтощаване: {0})
+show.stats.bpm=BPM
+show.stats.count_circles=Брой кръгове
+show.stats.count_sliders=Брой плъзгачи
+show.stats.offset=Онлайн offset {0}
+show.stats.user-rating=Потребителски рейтинг
+show.stats.rating-spread=Разпределение на рейтинг
+show.stats.nominations=Номинации
+show.stats.playcount=Изигран
+show.stats.favourites=Любими
+show.stats.no_favourites=Нямате любими все още
+show.status.ranked=Класиран
+show.status.approved=Одобрен
+show.status.loved=Обичан
+show.status.qualified=Квалифициран
+show.status.wip=в прогрес
+show.status.pending=Изчакващ
+show.status.graveyard=Гробище
+spotlight_badge.label=Препоръчан
+
+[osu.Game.Resources.Localisation.Web.Chat]
+talking_in=разговаряте в {0}
+talking_with=разговаряте с {0}
+title_compact=чат
+channels.list.title.announce=Известия
+channels.list.title.pm=Лични съобщения
+channels.list.title.public=Канали
+channels.list.title.team=Отбор
+input.placeholder=напиши своето съобщение...
+
+[osu.Game.Resources.Localisation.Web.Comments]
+deleted=изтрито
+deleted_count={0} изтрит коментар|{0} изтрити коментара
+pinned=закачено
+empty=Все още няма коментари.
+load_replies=зареждане на отговори
+replies_count={0} отговор|{0} отговора
+title=Коментари
+guest_button.new=Влез, за да коментирате
+guest_button.reply=Влез, за да отговорите
+placeholder.new=Въведете вашия коментар тук
+placeholder.reply=Въведете вашия отговор тук
+
+[osu.Game.Resources.Localisation.Web.Common]
+saved=Запазено
+array_and.words_connector=,\u0020
+array_and.two_words_connector=\u0020и\u0020
+array_and.last_word_connector=, и\u0020
+buttons.back_to_previous=Връщане към предишния изглед
+buttons.back_to_top=Обратно към началото
+buttons.cancel=Отмяна
+buttons.clear=Изчисти
+buttons.delete=Изтриване
+buttons.edit=Промяна
+buttons.post=Публикуване
+buttons.reply=Отговор
+buttons.see_more=виж още
+buttons.show_deleted=Показване на изтрити
+buttons.show_more=покажи още
+count.hours={0} ч|{0} ч
+count.minutes={0} минута|{0} минути
+device.keyboard=Клавиатура
+device.mouse=Мишка
+device.tablet=Таблет
+device.touch=Сензорен екран
+input.search=търсене...
+pagination.previous=предишна
+pagination.next=следваща
+time.days_ago=преди {0} ден|преди {0} дни
+time.now=сега
+
+[osu.Game.Resources.Localisation.Web.Errors]
+unknown=Изникна необичайна грешка.
+
+[osu.Game.Resources.Localisation.Web.Events]
+empty=Този потребител не е направил нищо забележително наскоро!
+
+[osu.Game.Resources.Localisation.Web.Follows]
+mapping.followers=абонирани създатели
+
+[osu.Game.Resources.Localisation.Web.Forum]
+subforums=Подфоруми
+
+[osu.Game.Resources.Localisation.Web.Friends]
+title_compact=приятели
+buttons.add=добави приятел
+buttons.disabled=приятели
+buttons.remove=премахни приятел
+
+[osu.Game.Resources.Localisation.Web.Home]
+search.placeholder=пишете тук за търсене
+user.beatmaps.new=Наскоро класирани бийтмапове
+user.beatmaps.popular=Популярни бийтмапове
+
+[osu.Game.Resources.Localisation.Web.Layout]
+header.beatmapsets.show=инфо
+header.changelog.index=списък
+header.help.index=g0v0! wiki
+header.users.modding=редакции
+header.users.show=инфо
+popup_login.login.forgot=Забравих си данните
+
+[osu.Game.Resources.Localisation.Web.LegacyApiKey]
+new=Нов наследен API ключ
+
+[osu.Game.Resources.Localisation.Web.LegacyIrcKey]
+new=Нова наследена IRC парола
+
+[osu.Game.Resources.Localisation.Web.Matches]
+match.score.stats.combo=Комбо
+match.team_types.head_to_head=Всеки за себе си
+match.team_types.team_versus=По отбори
+
+[osu.Game.Resources.Localisation.Web.ModelValidation]
+invalid=Зададен е невалиден {0}.
+user.attributes.user_email=Имейл адрес
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Fulfillments]
+supporter_tag.insufficient_paid=Дарението е по-малко от препоръчителното за supporter статус ({0} > {1})
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Store.Product]
+insufficient_stock=Няма достатъчно останали бройки от този артикул!
+must_separate=Този артикул трябва да бъде платен отделно от другите продукти
+not_available=Артикулът не е наличен.
+too_many=Може да поръчате само {0} от този артикул.
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Token]
+invalid_scope.delegate_required=изисква се обхват на делегат.
+invalid_scope.empty=Токените без обхвати са невалидни.
+invalid_scope.bot_only=Този обхват е достъпен само за чат ботове или ваши собствени клиенти.
+
+[osu.Game.Resources.Localisation.Web.News]
+index.title.info=главна страница
+
+[osu.Game.Resources.Localisation.Web.Notifications]
+delete=Изтрий {0}
+loading=Зареждане на непрочетени известия...
+item.channel.channel._=Ново съобщение
+
+[osu.Game.Resources.Localisation.Web.Oauth]
+cancel=Отмени
+
+[osu.Game.Resources.Localisation.Web.PageTitle]
+main.beatmapsets_controller.index=списък с бийтмапове
+main.beatmapsets_controller.show=бийтмап инфо
+main.changelog_controller._=списък с промени
+main.home_controller.index=главно табло
+main.news_controller._=новини
+main.ranking_controller._=класации
+main.users_controller._=инфо за играч
+main.wiki_controller._=wiki
+
+[osu.Game.Resources.Localisation.Web.Paypal.Errors]
+instrument_declined=Избраният метод за плащане беше отхвърлен от PayPal.
+invalid_resource_id=Информацията за плащане не е валидна.
+invalid_token=Получи се грешка при завършване на плащането.
+old_format=Връзката за плащане изтече, моля опитайте отново.
+resource_not_found=Информацията за плащане не е намерена.
+unknown=Заплащането беше отхвърлено, не сме сигурни защо.
+
+[osu.Game.Resources.Localisation.Web.Rankings]
+filter.title=Покажи
+kudosu.total=Спечелени
+kudosu.available=Налични
+kudosu.used=Похарчени
+type.country=държава
+type.kudosu=kudosu
+spotlight.end_date=Крайна дата
+spotlight.map_count=Бийтмапове
+spotlight.participants=Участници
+spotlight.start_date=Начална дата
+stat.accuracy=Прецизност
+stat.active_users=Активни потребители
+stat.play_count=Брой игри
+stat.performance=Представяне
+stat.total_score=Резултат
+stat.ranked_score=Класиран резултат
+stat.average_score=Ср. резултат
+stat.average_performance=Ср. представяне
+
+[osu.Game.Resources.Localisation.Web.Report]
+comment.button=Докладване
+comment.title=Докладвате коментара на {0}?
+user.button=Докладване
+user.title=Докладване на {0}?
+
+[osu.Game.Resources.Localisation.Web.Scores]
+show.player.by=Изигран от
+status.non_best=Само най-добрите лични постижения дават pp
+status.no_pp=pp не са получени от резултата
+status.processing=Резултатът все още се пресмята и ще бъде показан скоро
+
+[osu.Game.Resources.Localisation.Web.Sort]
+_=Подреждане по
+all=Всички
+friends=Приятели
+last_visit=Наскоро активни
+new=Скорошни
+old=Стари
+rank=Ранг
+top=Водещи
+username=Потребителско име
+
+[osu.Game.Resources.Localisation.Web.UserVerification]
+box.info.check_spam=Моля, проверете папка 'спам' ако не откривате писмото.
+box.info.recover_link=процедурата за възстановяване на имейл
+box.info.reissue_link=да поискате нов код
+box.info.logout_link=излезете
+
+[osu.Game.Resources.Localisation.Web.Users]
+blocks.button.block=Блокиране
+blocks.button.unblock=Отблокиране
+card.send_message=изпрати съобщение
+login.button=Влизане
+login.password=Парола
+login.username=Потребителско име
+report.button_text=Докладване
+report.comments=Допълнителни коментари
+report.placeholder=Моля, предоставете всякаква информация, която смятате че ще бъде полезна.
+report.reason=Причина
+report.thanks=Благодаря за доклада ви!
+report.actions.send=Изпращане на доклад
+report.options.cheating=Нечестна игра / Измама
+report.options.inappropriate_chat=Неприлично поведение в чат
+report.options.insults=Обижда мен / друг
+report.options.multiple_accounts=Използва няколко профила
+report.options.nonsense=Безсмислици
+report.options.other=Друго (посочете по-долу)
+report.options.spam=Спам
+report.options.unwanted_content=Изпраща неприлично съдържание
+show.first_members=Тук от началото
+show.lastvisit_online=В момента онлайн
+show.previous_usernames=някога известен като
+show.cover.to_0=скриване на корицата
+show.cover.to_1=показване на корицата
+show.daily_challenge.daily_streak_best=Най-добра ежедневна серия\u0020
+show.daily_challenge.daily_streak_current=Сегашна ежедневна серия\u0020
+show.daily_challenge.playcount=Общо участия
+show.daily_challenge.title=Дневно\\nПредизвикателство
+show.daily_challenge.top_10p_placements=Топ 10% резултати\u0020
+show.daily_challenge.top_50p_placements=Топ 50% резултати
+show.daily_challenge.weekly_streak_best=Най-добра седмична поредица
+show.daily_challenge.weekly_streak_current=Текуща седмична поредица
+show.edit.default_playmode.is_default_tooltip=стандартен режим на игра
+show.extra.unranked=Няма скорошни данни
+show.extra.beatmaps.title=Бийтмапове
+show.extra.beatmaps.favourite.title=Любими бийтмапове
+show.extra.beatmaps.graveyard.title=Изоставени бийтмапове
+show.extra.beatmaps.guest.title=Предложени трудности към бийтмапове
+show.extra.beatmaps.loved.title=Обичани бийтмапове
+show.extra.beatmaps.nominated.title=Номинирани бийтмапове с класация
+show.extra.beatmaps.pending.title=Чакащи класиране бийтмапове
+show.extra.beatmaps.ranked.title=Класирани и одобрени бийтмапове
+show.extra.historical.title=Хронология
+show.extra.historical.monthly_playcounts.title=Историята на игра
+show.extra.historical.monthly_playcounts.count_label=Игри
+show.extra.historical.most_played.count=пъти изигран
+show.extra.historical.most_played.title=Най-играните бийтмапове
+show.extra.historical.recent_plays.title=Скорошна активност (24 часа)
+show.extra.historical.replays_watched_counts.title=История на гледани повторения от останалите
+show.extra.historical.replays_watched_counts.count_label=Гледани повторения
+show.extra.kudosu.title=Kudosu!
+show.extra.kudosu.total=Общо получено Kudosu
+show.extra.kudosu.entry.empty=Този потребител все още няма kudosu!
+show.extra.me.title=за мен!
+show.extra.medals.title=Медали
+show.extra.recent_activity.title=Скорошна активност
+show.extra.top_ranks.not_ranked=Само класирани бийтмапове дават pp точки
+show.extra.top_ranks.pp_weight=с тежест {0}
+show.extra.top_ranks.title=Класации
+show.extra.top_ranks.best.title=Най-добри резултати
+show.extra.top_ranks.first.title=Класации на първо място
+show.extra.top_ranks.pinned.title=Закачени резултати
+show.rank.country_simple=Държавно класиране
+show.rank.global_simple=Глобално класиране
+show.rank.highest=Най-висок ранг: {0} на {1}
+show.season_stats.division_top_percentage=Топ {0}
+show.season_stats.total_score=Общ резултат
+show.stats.hit_accuracy=Прецизност на ударите
+show.stats.hits_per_play=Удари при игра
+show.stats.level=Ниво {0}
+show.stats.level_progress=Прогрес до следващо ниво
+show.stats.maximum_combo=Максимално комбо
+show.stats.medals=Медали
+show.stats.play_count=Брой игри
+show.stats.play_time=Общо играно време
+show.stats.ranked_score=Общ класиран резултат
+show.stats.replays_watched_by_others=Гледани повторения от останалите
+show.stats.total_hits=Общ брой попадения
+show.stats.total_score=Общ брой точки
+status.all=Всички
+status.online=Онлайн
+status.offline=Офлайн
+view_mode.brick=Блоков изглед
+view_mode.card=Картов изглед
+view_mode.list=Списъчен изглед
+
+[osu.Game.Resources.Localisation.Web.Wiki]
+show.fallback_translation=Страницата все още не е преведена на избрания език ({0}). Ще бъде показана на английски език.
+show.incomplete_or_outdated=Съдържанието на тази страница е непълно или неактуално. Ако имате възможност да окажете съдействие, то актуализирането на тази статия би ни помогнало!
+show.needs_cleanup_or_rewrite=Тази страница не отговаря на нашите стандарти за g0v0! wiki и е необходима преработка или изтриване. Ако имате възможност да окажете съдействие, то актуализирането на тази статия би ни помогнало!
+show.stub=Този артикул е непълен и очаква някой да го разшири.
+show.toc=Съдържание
+show.edit.link=Покажи в GitHub
+show.translation.outdated=Тази страница съдържа стар превод на оригиналното съдържание. Моля проверете {0} за допълнителна информация (и си помислете за актуализиране на превода, ако желаете да помогнете)!
+show.translation.default=версията на английски език
+
+[osu.Game.Resources.Localisation.WindowsAssociationManager]
+osu_beatmap=g0v0! Бийтмап
+osu_replay=g0v0! Повторение
+osu_skin=g0v0! Облик
+osu_protocol=g0v0!
+osu_multiplayer=g0v0! Мултиплейър

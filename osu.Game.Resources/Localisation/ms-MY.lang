@@ -1,0 +1,1507 @@
+# ms-MY. Keys must exist in en.lang; the English text lives in the code.
+
+[osu.Game.Resources.Localisation.AccountCreation]
+new_player_registration=Pendaftaran pemain baru
+lets_get_you_started=Mari kita mula
+lets_create_an_account=Mari cipta akaun!
+multi_account_warning_help=Tolong, saya tidak boleh mencapai akaun saya!
+multi_account_warning_accept=Saya faham. Akaun ini bukan untuk saya.
+username_description=Ini adalah perawakan awam anda. Dilarang berkata kasar dan menyamar. Elak pendedahan butiran peribadi diri anda juga!
+email_description_1=Akan digunakan untuk pemberitahuan, pengesahan akaun dan sekiranya anda lupa kata laluan. Jangan risau dengan spam langsung.
+email_description_2=Pastikan alamat anda tepat!
+
+[osu.Game.Resources.Localisation.AudioSettings]
+audio_section_header=Audio
+audio_devices_header=Peranti
+volume_header=Kelantangan
+output_device=Peranti keluaran
+positional_hitsound_audio_level=Pemisahan stereo bunyi pukulan
+master_volume=Utama
+master_volume_inactive=Utama (tetingkap lengai)
+effect_volume=Kesan
+music_volume=Muzik
+offset_header=Pelarasan Imbangan
+audio_offset=Imbangan audio
+suggested_offset_note=Main beberapa peta rentak untuk menerima sebuah saranan imbangan!
+suggested_offset_correct=Berpangkalkan {0} mainan terkini, imbangan anda ditetapkan dengan betul!
+suggested_offset_value_received=Berpangkalkan {0} mainan terkini, saranan imbangan adalah {1} ms.
+apply_suggested_offset=Terap saranan imbangan
+offset_wizard=Bestari imbangan
+adjust_beatmap_offset_automatically=Laras imbangan peta rentak secara automatik
+adjust_beatmap_offset_automatically_tooltip=Sekiranya diupayakan, saranan imbangan mainan terkini diterapkan secara automatik.
+legacy_audio_label=Gunakan mod audio legasi
+legacy_audio_tooltip=Gunakan ini jika anda mengalami masalah audio. Ambil perhatian bahawa latensi audio akan menjadi lebih tinggi apabila ini dihidupkan.
+
+[osu.Game.Resources.Localisation.BeatmapLeaderboardWedge]
+scope=Lingkungan
+local=Setempat
+global=Sejagat
+country=Kebangsaan
+friend=Kawan
+team=Pasukan
+sort=Susun
+score=Markah
+accuracy=Kejituan
+max_combo=Gabungan Maks
+misses=Terlepas
+date=Tarikh
+
+[osu.Game.Resources.Localisation.BeatmapOffsetControl]
+beatmap_offset=Imbangan audio (peta rentak ini)
+previous_play=Permainan sebelumnya:
+previous_play_too_short_to_use_for_calibration=Tempoh permainan sebelumnya terlalu pendek untuk penentukuran
+calibrate_using_last_play=Tentukur peta rentak
+hit_objects_appear_later=(objek pukul muncul lebih lewat)
+hit_objects_appear_earlier=(objek pukul muncul lebih awal)
+
+[osu.Game.Resources.Localisation.BeatmapOverlayStrings]
+understood=Saya faham
+
+[osu.Game.Resources.Localisation.BeatmapStatisticStrings]
+circles=Bulatan
+sliders=Gelangsar
+spinners=Pemutar
+hits=Pukulan
+drumrolls=Titiran gendang
+swells=Kembung
+fruits=Buah
+juice_streams=Aliran Jus
+banana_showers=Hujan Pisang
+notes=Nada
+hold_notes=Tahan Nada
+
+[osu.Game.Resources.Localisation.BeatmapSubmission]
+beatmap_submission_title=Penyerahan peta rentak
+beatmap_submission_description=Kongsi peta rentak anda dengan dunia!
+content_permissions=Izin kandungan
+content_permissions_acknowledgement=Saya faham
+frequently_asked_questions=Soalan lazim
+submission_settings=Tetapan penyerahan
+confirm_submission=Serah peta rentak!
+exporting=Mengeksport peta rentak untuk keserasian...
+preparing=Menyiapkan untuk dimuat naik...
+uploading=Memuat naik kandungan peta rentak...
+finishing=Menghabiskan...
+content_permissions_disclaimer=Sebelum anda meneruskan, mohon semak sekiranya kandungan yang anda memuat naik telah diizinkan untuk muat naik. Sila faham bahawa anda bertanggungjawab atas kandungan yang anda memuat naik ke pelantar. Sekiranya ragu, anda patut meminta izin dari pencipta sebelum memuat naik!
+check_content_usage_guidelines=Semak garis panduan penggunaan kandungan untuk maklumat lanjut
+beatmap_ranking_criteria=Ukur tara penarafan Berpangkat peta rentak
+beatmap_ranking_criteria_description=Anda tidak pasti jika memenuhi garis panduan? Semak senarai dan percepatkan proses penarafan Berpangkat!
+submission_process=Proses penyerahan
+submission_process_description=Tidak pasti tentang proses penyerahan? Lihat masukan wiki yang berkaitan!
+mapping_help_forum=Forum bantuan pemetaan
+mapping_help_forum_description=Ada soalan tentang pemetaan dan penyerahan? Tanyalah di forum!
+modding_queues_forum=Forum giliran penyelarasan
+modding_queues_forum_description=Sukar mendapat maklum balas? Apa kata anda tanya dalam giliran penyelarasan!
+beatmap_submission_target_caption=Di manakah anda ingin menghantar peta rentak anda?
+beatmap_submission_target_wip=Kerja Sedang Berjalan / Bantuan (tidak lengkap, tidak sedia untuk berpangkat)
+beatmap_submission_target_pending=Tergantung (lengkap, sedia untuk berpangkat)
+notify_for_discussion_replies=Terima pemberitahuan untuk balasan perbincangan
+load_in_browser_after_submission=Muatkan dalam pelayar setelah penyerahan
+legacy_export_disclaimer=Catatan: Untuk membolehkan pengguna semua versi g0v0! menikmati peta rentak anda, peta rentak tersebut akan dieksport dalam format yang serasi ke bawah. Walaupun kami telah berusaha untuk memastikan proses ini mengekalkan peta rentak ini dalam bentuk asal, sebahagian data yang berkaitan dengan ciri yang  tidak disokong oleh versi-versi sebelumnya g0v0! mungkin akan hilang.
+empty_beatmaps_cannot_be_submitted=Peta rentak kosong tidak boleh diserah.
+update_beatmap=Kemas kini peta rentak!
+upload_new_beatmap=Muat naik peta rentak BAHARU!
+
+[osu.Game.Resources.Localisation.BindingSettings]
+shortcut_and_gameplay_bindings=Pintasan dan ikatan permainan
+configure=Tatarajah
+change_bindings_button=ubah kekunci pintas sejagat dan ikatan permainan
+
+[osu.Game.Resources.Localisation.ButtonSystem]
+solo=solo
+multi=ramai
+playlists=senarai main
+play=main
+edit=sunting
+browse=layari
+settings=tetapan
+back=kembali
+exit=keluar
+daily_challenge=cabaran harian
+mobile_disclaimer_header=Sepatah dua kata dari pasukan pembangun!
+mobile_disclaimer_body=Walaupun kami telah edarkan g0v0! pada pelantar bimbit untuk memaksimumkan jumlah orang yang dapat menikmati mainan kami, tumpuan kami masih pada versi PC.\n\nPengalaman anda tidak akan sempurna malah mungkin kurang memuaskan berbanding mainan yang dicipta mendahulukan peranti bimbit.\n\nMohon bersabar, kami akan terus memperbaik mainan ini untuk anda!
+
+[osu.Game.Resources.Localisation.Chat]
+header_title=bualan
+header_description=ikuti perbualan yang sedang berlangsung
+mention_user=Sebut
+in_game_input_placeholder=tekan "enter" untuk berbual...
+
+[osu.Game.Resources.Localisation.Collections]
+manage_collections_title=Urus Koleksi
+collection=Koleksi
+all_beatmaps=Semua peta rentak
+manage_collections=Urus koleksi...
+create_new=Cipta koleksi baharu
+remove_selected_beatmap=Padam peta rentak pilihan
+add_selected_beatmap=Tambah peta rentak pilihan
+
+[osu.Game.Resources.Localisation.Common]
+back=Kembali
+next=Seterusnya
+finish=Selesai
+enabled=Diupayakan
+disabled=Dilumpuhkan
+default=Asal
+rename=Nama semula
+export=Eksport
+width=Lebar
+height=Tinggi
+downloading=Memuat turun...
+importing=Mengimport...
+deselect_all=Nyahpilih Semua
+select_all=Pilih Semua
+beatmaps=Peta rentak
+scores=Markah
+skins=Rupa
+collections=Koleksi
+mod_presets=Pratata penyesuai
+name=Nama
+description=Perihal
+menu_bar_file=Fail
+menu_bar_edit=Sunting
+menu_bar_view=Lihat
+undo=Buat asal
+redo=Buat semula
+cut=Potong
+copy=Salin
+paste=Tampal
+clone=Klon
+exit=Keluar
+caps_lock_is_active=Caps lock aktif
+revert_to_default=Kembali ke asal
+general=Umum
+copy_link=Salin pautan
+
+[osu.Game.Resources.Localisation.ContextMenu]
+view_profile=Lihat profil
+view_beatmap=Lihat peta rentak
+invite_player=Jemput ke bilik
+spectate_player=Tonton
+confirm_block_user=Adakah anda pasti anda ingin menyekat {0}?
+confirm_unblock_user=Adakah anda pasti ingin menyahsekat {0}?
+
+[osu.Game.Resources.Localisation.DailyChallenge]
+todays_daily_challenge_has_concluded=Cabaran harian hari ini telah tamat – terima kasih kerana bermain!\n\nCabaran esok kini sedang disiapkan dan akan muncul sebentar lagi.
+todays_daily_challenge_is_now=Cabaran harian hari ini kini sedang berlangsung! Klik di sini untuk main.
+
+[osu.Game.Resources.Localisation.DailyChallengeStatsDisplay]
+unit_day={0} hr
+unit_week={0} mg
+
+[osu.Game.Resources.Localisation.DebugSettings]
+import_files=Import fail
+import_selected_file=Import fail yang dipilih
+import_all_files_from_directory=Import semua fail dari direktori
+import_all_files_from_directory_tooltip=Mengimport semua fail g0v0! daripada direktori yang dipilih
+select_file=Pilih fail
+run_latency_certifier=Jalankan pensijil pendaman
+
+[osu.Game.Resources.Localisation.DefaultRankDisplay]
+play_samples_on_rank_change=Putar sampel pada perubahan gred
+
+[osu.Game.Resources.Localisation.DeleteConfirmationContent]
+beatmaps=Adakah anda pasti ingin padam semua peta rentak?
+beatmap_videos=Adakah anda pasti ingin memadam semua video peta rentak? Perkara ini tidak boleh dibuat asal!
+offsets=Adakah anda pasti ingin menetap semula semua imbangan peta rentak setempat? Perkara ini tidak boleh dibuat asal!
+skins=Adakah anda pasti ingin padam semua rupa? Perkara ini tidak boleh dibuat asal!
+collections=Adakah anda pasti ingin padam semua koleksi? Perkara ini tidak boleh dibuat asal!
+scores=Adakah anda pasti ingin memadam semua markah? Perkara ini tidak boleh dibuat asal!
+mod_presets=Adakah anda pasti ingin padam semua pratata penyesuai?
+
+[osu.Game.Resources.Localisation.Dialog]
+header_text=Amaran
+deletion_header_text=Adakah anda pasti ingin padam yang berikut:
+confirm=Ya. Lakukan.
+cancel=Tak! Batalkan
+
+[osu.Game.Resources.Localisation.DrawableRoomPlaylistItem]
+completed_tooltip=Anda telah melengkapi peta rentak ini
+
+[osu.Game.Resources.Localisation.Editor]
+beatmap_editor=Sunting peta rentak
+waveform_opacity=Kelegapan bentuk gelombang
+show_hit_markers=Tunjuk penanda pukulan
+auto_seek_on_placement=Jangkau secara automatik setelah meletakkan objek
+timing=Pemasaan
+set_preview_point_to_current=Tetapkan titik pratonton ke masa ini
+adjust_existing_objects_on_timing_changes=Gerakkan objek yang sudah diletakkan ketika mengubah pemasaan
+export_for_editing=Untuk penyuntingan (.olz)
+export_for_compatibility=Untuk keserasian (.osz)
+create_new_difficulty=Cipta kesukaran baru
+change_difficulty=Ubah kesukaran
+delete_difficulty=Padam kesukaran
+edit_externally=Sunting di luar
+submit_beatmap=Serah peta rentak
+setup_screen=persediaan
+compose_screen=gubah
+design_screen=reka bentuk
+timing_screen=pemasaan
+verify_screen=sahkan
+playback_speed=Kelajuan putar semula
+test_beatmap=Uji!
+rotation_unsnapped={0:0}°
+rotation_snapped={0:0}° (terlekat)
+contract_sidebars=Kecut palang sisi ketika tidak dilayang
+must_be_in_editor_to_handle_links=Mesti berada dalam mod sunting untuk menangani pautan penyunting
+failed_to_parse_edtior_link=Gagal menghuraikan pautan penyunting
+timeline=Garis masa
+timeline_show_timing_changes=Tunjuk perubahan pemasaan
+Finish editing and import changes=Selesaikan penyuntingan dan import perubahan
+timeline_show_breaks=Tunjuk rehat
+timeline_show_ticks=Tunjuk tanda
+bookmarks=Penanda
+add_bookmark=Tambah penanda
+remove_closest_bookmark=Padam penanda terdekat
+seek_to_previous_bookmark=Jangkau ke penanda sebelumnya
+seek_to_next_bookmark=Jangkau ke penanda seterusnya
+open_info_page=Buka halaman maklumat peta rentak
+open_discussion_page=Buka halaman perbincangan peta rentak
+check_current_difficulty=Kesukaran semasa
+check_entire_beatmap_set=Seluruh perenggu peta rentak
+
+[osu.Game.Resources.Localisation.EditorDialogs]
+new_difficulty_dialog_header=Adakah anda ingin mencipta kesukaran kosong?
+create_new=Ya, mari mula dari awal!
+create_copy=Tak, cipta salinan tepat untuk kesukaran ini
+keep_editing=Saya ubah fikiran, saya ingin kekal menyunting kesukaran ini
+save_dialog_header=Adakah anda mahu menyimpan perubahan anda?
+save=Simpan karya agung saya!
+forget_all_changes=Lupakan semua perubahan
+continue_editing=Alamak, teruskan menyunting
+editor_reload_dialog_header=Penyunting mesti dimuat semula untuk terapkan perubahan. Peta rentak ini akan disimpan.
+discard_unsaved_changes_dialog_header=Hilangkan semua perubahan yang tidak disimpan? Perkara ini tidak boleh dibuat asal.
+
+[osu.Game.Resources.Localisation.EditorSetup]
+beatmap_setup=Persediaan Peta Rentak
+beatmap_setup_description=ubah tetapan umum peta rentak anda
+colours_header=Warna
+hit_circle_slider_combos=Gabungan Bulatan Pukulan / Gelangsar
+design_header=Reka Bentuk
+enable_countdown=Upayakan hitung undur
+countdown_description=Sekiranya diupayakan, hitung undur "Are you ready? 3, 2, 1, GO!" akan disisipkan pada permulaan peta rentak jika masa mencukupi.
+countdown_speed=Kelajuan hitung undur
+countdown_offset_description=Sekiranya hitung undur kedengaran luar rentak, gunakan pilihan ini untuk membuat hitung undur muncul satu rentak awal atau lebih.
+countdown_offset=Imbangan hitung undur
+widescreen_support=Sokongan layar lebar
+widescreen_support_description=Benarkan papan cerita untuk menggunakan ruang layar penuh berbanding dibatasi kawasan 4:3.
+epilepsy_warning=Amaran epilepsi
+epilepsy_warning_description=Disarankan sekiranya papan cerita atau video mengandungi adegan berwarna yang berkelip pantas.
+letterbox_during_breaks=Pemetisuratan semasa rehat
+letterbox_during_breaks_description=Menambahkan pemetisuratan melintang untuk memberi tampak wayang semasa rehat.
+samples_match_playback_rate=Sepadankan sampel dengan kadar putar semula
+samples_match_playback_rate_description=Sekiranya diupayakan, semua sampel akan dilajukan atau diperlahankan apabila penyesuai perubahan kadar diaktifkan.
+circle_size_description=Ukuran semua objek pukulan
+drain_rate_description=Kadar saliran nyawa lengai sepanjang masa permainan
+approach_rate_description=Kelajuan penampilan objek kepada pemain
+overall_difficulty_description=Keketatan tempoh pukulan dan kesukaran objek khas (cth. pemutar)
+tick_rate=Kadar Tanda
+tick_rate_description=Menentukan jumlah tanda yang dijana dalam objek pukulan panjang. Kadar tanda berjumlah 1 akan menjana tanda pada setiap rentak, 2 akan menjadi dua kali setiap rentak, dsb.
+base_velocity=Halaju Pangkal
+base_velocity_description=Halaju pangkal peta rentak yang mempengaruhi hal seperti halaju gelangsar dan kelajuan tatal dalam sebahagian cara main.
+metadata_header=Metadata
+romanised_artist=Perumian Nama Artis
+romanised_title=Perumian Judul
+creator=Pencipta
+source=Sumber
+difficulty_name=Nama Kesukaran
+resources_header=Sumber
+audio_track=Runut Audio
+click_to_select_track=Klik untuk memilih runut
+click_to_select_background=Klik untuk memilih gambar latar
+application_scope_selection_title=Terap perubahan ini pada semua kesukaran?
+apply_to_all_difficulties=Terap pada semua kesukaran
+apply_to_this_difficulty=Hanya terap pada kesukaran ini
+ruleset=Cara main ({0})
+combo_colour_prefix=Gabungan
+artist=Artis
+title=Judul
+difficulty_header=Kesukaran
+drag_to_set_background=Tarik gambar ke sini untuk tetapkan latar!
+
+[osu.Game.Resources.Localisation.FirstRunSetupBeatmapScreen]
+header=Memperoleh Peta Rentak
+description="Peta-peta rentak" ialah panggilan untuk peranggu tahap permainan. g0v0! tidak dipramuat dengan peta rentak. Langkah ini akan membantu anda memulakan koleksi peta rentak anda.
+bundled_description=Untuk bermula, kami mempunyai beberapa peta rentak saranan.
+bundled_button=Dapatkan peta rentak saranan
+downloading_in_background=Peta rentak akan dimuat turun di latar. Sambil itu, anda boleh meneruskan persediaan anda!
+obtain_more_beatmaps=Anda juga boleh memperoleh lebih banyak peta rentak dari butang "layari" menu utama pada bila-bila masa.
+currently_loaded_beatmaps=Anda kini mempunyai {0} peta rentak yang dimuat!
+
+[osu.Game.Resources.Localisation.FirstRunSetupOverlay]
+get_started=Mula
+click_to_resume_first_run_setup_at_any_point=Tekan untuk menyambung semula persediaan jalanan pertama pada bila-bila masa
+first_run_setup_title=Persediaan jalanan pertama
+first_run_setup_description=Sediakan g0v0! sesuai dengan anda
+welcome_title=Selamat Datang
+welcome_description=Selamat datang ke panduan persediaan jalanan pertama!\n\ng0v0! ialah mainan yang amat mudah ditatarajah. Anda mungkin anda keliru jika terus ke tetapan. Panduan ini akan membantu anda mengurus pilihan penting dahulu untuk memastikan pengalaman pertama yang disukai!
+ui_scale_description=Ukuran antara muka pengguna g0v0! boleh dilaraskan sesuka anda.
+behaviour=Perilaku
+behaviour_description=Beberapa asal baharu untuk perilaku mainan telah dilaksanakan dengan tujuan memperbaik pengalaman mainan dan ketercapaian untuk semua.\n\nKami sarankan anda mencuba asal-asal baharu ini tetapi sekiranya anda lebih suka rasa klasik g0v0!, anda boleh terapkan asal-asal munasabah di bawah.
+new_defaults=Asal baharu
+classic_defaults=Asal klasik
+
+[osu.Game.Resources.Localisation.GameplayMenuOverlay]
+continue=Teruskan
+retry=Cuba Lagi
+quit=Keluar
+failed_header=gagal
+paused_header=jeda
+retry_count=Jumlah cubaan lagi:\u0020
+song_progress=Kemajuan lagu:\u0020
+
+[osu.Game.Resources.Localisation.GameplaySettings]
+gameplay_section_header=Permainan
+beatmap_header=Peta rentak
+audio=Audio
+h_u_d=Papar pandu
+input=Masukan
+background=Latar
+dim=Kemalapan latar
+blur=Kekaburan latar
+lighten_during_breaks=Terangkan medan main semasa rehat
+hud_visibility_mode=Mod ketampakan tindanan papar pandu
+show_health_display_when_cant_fail=Tunjuk paparan nyawa walaupun tidak boleh gagal
+show_replay_settings_overlay=Tunjuk tindanan tetapan ulangan
+fade_playfield_when_health_low=Pudarkan medan main ke merah ketika nyawa rendah
+star_fountains=Pancuran bintang
+key_overlay=Selalu tunjuk tindanan kekunci
+gameplay_leaderboard=Selalu tunjuk papan pendahulu permainan
+always_show_hold_for_menu_button=Selalu tunjuk butang tahan untuk menu
+require_holding_key_to_pause_gameplay=Perlukan tahan kekunci untuk jedakan permainan
+always_play_first_combo_break=Selalu mainkan bunyi pemecahan gabungan pertama
+score_display_mode=Mod paparan markah
+disable_win_key=Lumpuhkan kekunci Windows semasa permainan
+mods_header=Penyesuai
+increase_first_object_visibility=Tingkatkan ketampakan objek pertama ketika penyesuai gangguan visual diupayakan
+hide_during_gameplay=Sorok semasa permainan
+always_show_hud=Selalu
+never_show_hud=Jangan
+standardised_score_display=Piawai
+classic_score_display=Klasik
+
+[osu.Game.Resources.Localisation.GeneralSettings]
+language_header=Bahasa
+language_dropdown=Bahasa
+prefer_original=Utamakan metadata dalam bahasa asal
+prefer_24_hour_time_display=Utamakan paparan masa 24-jam
+update_header=Pengemaskinian
+release_stream=Saluran edaran
+check_update=Semak untuk pengemaskinian
+checking_for_updates=Menyemak untuk pengemaskinian
+open_osu_folder=Buka folder g0v0!
+export_logs=Eksport log
+change_folder_location=Ubah tempat folder...
+run_setup_wizard=Jalankan bestari persediaan
+change_release_stream_package_warning=Semak dengan pengurus/pembekal pakej anda untuk saluran edaran lain.
+change_release_stream_confirmation=Adakah anda pasti ingin jalankan versi mainan yang mungkin tidak mantap?
+change_release_stream_confirmation_info=Sekiranya anda menghadapi isu ketika memulakan mainan, anda lazimnya boleh menjalankan pemasang dari laman rasmi untuk pemulihan.
+running_latest_release=Anda sedang menjalankan edaran terkini ({0})
+
+[osu.Game.Resources.Localisation.GlobalActionKeyBinding]
+toggle_chat=Togol tindanan bualan
+toggle_social=Togol tindanan sosial
+reset_input_settings=Tetap semula tetapan masukan
+toggle_toolbar=Togol palang alat
+toggle_settings=Togol tetapan
+toggle_beatmap_listing=Togol senarai peta rentak
+increase_volume=Lantangkan
+decrease_volume=Redupkan
+toggle_mute=Togol redam
+skip_cutscene=Langkau adegan "cut"
+quick_retry=Pintasan cuba lagi (tahan)
+take_screenshot=Tangkap layar
+toggle_gameplay_mouse_buttons=Togol butang tetikus permainan
+back=Kembali
+increase_scroll_speed=Lajukan penatalan
+decrease_scroll_speed=Perlahankan penatalan
+select=Pilih
+quick_exit=Pintasan keluar (tahan)
+music_next=Runut seterusnya
+music_prev=Runut sebelumnya
+music_play=Main / jeda
+toggle_now_playing=Togol tindanan diputar kini
+select_previous=Pilihan sebelumnya
+select_next=Pilihan berikutnya
+activate_previous_set=Giatkan set sebelumnya
+activate_next_set=Giatkan set seterusnya
+expand_previous_group=Kembangkan kumpulan sebelumnya
+expand_next_group=Kembangkan kumpulan seterusnya
+toggle_current_group=Togol pengembangan kumpulan semasa
+home=Menu Utama
+toggle_notifications=Togol pemberitahuan
+toggle_profile=Togol profil
+pause_gameplay=Jeda / sambung permainan
+editor_setup_mode=Mod persediaan
+editor_compose_mode=Mod gubah
+editor_design_mode=Mod reka bentuk
+editor_timing_mode=Mod pemasaan
+editor_tap_for_bpm=Ketik untuk BPM
+editor_clone_selection=Pemilih klon
+editor_cycle_grid_spacing=Kitarkan jarak grid
+editor_cycle_grid_type=Kitarkan jenis grid
+editor_test_gameplay=Uji permainan
+hold_for_hud=Tahan untuk papar pandu
+random_skin=Rupa rawak
+toggle_pause_replay=Jeda / sambung ulangan
+toggle_in_game_interface=Togol antara muka dalam mainan
+toggle_in_game_leaderboard=Togol papan pendahulu dalam mainan
+toggle_mod_selection=Buka/tutup tempat pemilihan mod
+deselect_all_mods=Nyahpilih semua mod
+select_next_random=Rawak
+select_previous_random=Mandir
+toggle_beatmap_options=Pilihan Peta Rentak
+editor_verify_mode=Mod pengesahan
+editor_nudge_left=Alih pilihan ke kiri
+editor_nudge_right=Alih pilihan ke kanan
+editor_flip_horizontally=Terbalikkan pilihan secara melintang
+editor_flip_vertically=Terbalikkan pilihan secara menegak
+editor_increase_distance_spacing=Tingkatkan jarak
+editor_decrease_distance_spacing=Kurangkan jarak
+editor_cycle_previous_beat_snap_divisor=Kitarkan pembahagi lekat rentak sebelumnya
+editor_cycle_next_snap_divisor=Kitarkan pembahagi lekat rentak seterusnya
+toggle_skin_editor=Togol penyunting rupa
+toggle_fps_counter=Togol pengira FPS
+previous_volume_meter=Jangka lantang sebelumnya
+next_volume_meter=Jangka lantang seterusnya
+seek_replay_forward=Mara ulangan
+seek_replay_backward=Undur ulangan
+step_replay_forward=Mara ulangan sebingkai
+step_replay_backward=Undur ulangan sebingkai
+toggle_chat_focus=Togol tumpuan bualan
+toggle_replay_settings=Togol tetapan ulangan
+save_replay=Simpan ulangan
+export_replay=Eksport ulangan
+increase_offset=Tingkatkan imbangan
+decrease_offset=Kurangkan imbangan
+editor_toggle_rotate_control=Togol kawalan putaran
+editor_toggle_scale_control=Togol kawalan skala
+editor_test_play_toggle_autoplay=Togol automain
+editor_test_play_toggle_quick_pause=Togol jeda cepat
+editor_test_play_quick_exit_to_initial_time=Pintasan keluar ke masa permulaan
+editor_test_play_quick_exit_to_current_time=Pintasan keluar ke masa semasa
+increase_mod_speed=Lajukan penyesuai
+decrease_mod_speed=Perlahankan penyesuai
+editor_seek_to_previous_hit_object=Mencari objek hit sebelumnya
+editor_seek_to_next_hit_object=Mencari objek hit seterusnya
+editor_seek_to_previous_sample_point=Mencari titik sampel sebelumnya
+editor_seek_to_next_sample_point=Mencari titik sampel seterusnya
+editor_add_bookmark=Tambah tanda buku
+editor_remove_closest_bookmark=Padam penanda terdekat
+editor_seek_to_previous_bookmark=Jangkau ke penanda sebelumnya\u0020
+editor_seek_to_next_bookmark=Jangkau ke penanda seterusnya
+absolute_scroll_song_list=Tatal mutlak senarai lagu
+editor_toggle_move_control=Togol kawalan gerakan
+editor_discard_unsaved_changes=Hilangkan perubahan yang tidak disimpan
+
+[osu.Game.Resources.Localisation.GraphicsSettings]
+graphics_section_header=Grafik
+renderer_header=Pengemas gabung
+renderer=Pengemas gabung
+frame_limiter=Pengehad bingkai
+threading_mode=Mod pembenangan
+show_fps=Tunjuk FPS
+layout_header=Bentangan
+screen_mode=Mod layar
+resolution=Peleraian
+display=Paparan
+ui_scaling=Skala UI
+screen_scaling=Skala layar
+horizontal_position=Kedudukan melintang
+vertical_position=Kedudukan menegak
+horizontal_scale=Skala melintang
+vertical_scale=Skala menegak
+not_fullscreen_note=Jika jalankan tanpa mod layar penuh, pendaman masukan akan meningkat!
+detail_settings_header=Tetapan Butiran
+storyboard_video=Papan cerita / video
+combo_colour_normalisation=Penyederhanaan warna gabungan
+hit_lighting=Cahaya pukulan
+screenshots=Tangkapan layar
+screenshot_format=Format tangkapan layar
+show_cursor_in_screenshots=Tunjuk kursor menu dalam tangkapan layar
+video_header=Video
+use_hardware_acceleration=Gunakan pecutan perkakasan
+jpg_web_friendly=JPG (mesra sesawang)
+png_lossless=PNG (nirhilang)
+change_renderer_configuration=Untuk mengubah pengemas, mainan akan tutup. Sila buka sekali lagi.
+minimise_on_focus_loss=Kecilkan g0v0! ketika mengubah ke aplikasi lain
+shrink_game_to_safe_area=Susutkan mainan untuk elakkan kamera dan takik
+
+[osu.Game.Resources.Localisation.HUD.AimErrorMeterStrings]
+hit_marker_size=Ukuran penanda pukulan
+hit_marker_size_description=Kawal ukuran penanda yang dipaparkan setelah setiap pukulan.
+hit_marker_style=Gaya penanda pukulan
+hit_marker_style_description=Gaya tampak penanda pukulan.
+average_marker_size=Ukuran penanda kedudukan purata
+average_marker_size_description=Kawal ukuran penanda yang menunjukkan kedudukan pukulan purata.
+average_marker_style=Gaya penanda kedudukan purata
+average_marker_style_description=Gaya tampak penanda kedudukan purata.
+position_style=Gaya paparan kedudukan
+position_style_description=Kawal sama ada kedudukan pada jangka bersifat mutlak (seperti yang terlihat pada layar) atau tersederhana (berbanding arah gerakan dari objek sebelumnya).
+absolute=Mutlak
+normalised=Tersederhana
+
+[osu.Game.Resources.Localisation.HUD.BarHitErrorMeter]
+judgement_line_thickness=Ketebalan garis penilaian
+judgement_line_thickness_description=Ketebalan setiap garis.
+colour_bar_visibility=Tunjuk palang warna
+show_moving_average=Tunjuk anak panah purata bergerak
+show_moving_average_description=Tunjuk atau sorok anak panah bergerak di bawah palang untuk menunjukkan ralat purata.
+centre_marker_style=Gaya penanda pusat
+centre_marker_style_description=Cara menanda pusat paparan
+centre_marker_styles_none=Tiada
+centre_marker_styles_circle=Bulat
+centre_marker_styles_line=Garis
+label_style=Gaya label
+label_style_description=Gaya tunjuk hujung awal/lewat
+label_styles_none=Tiada
+label_styles_icons=Ikon
+label_styles_text=Teks
+
+[osu.Game.Resources.Localisation.HUD.ColourHitError]
+judgement_count=Jumlah penilaian
+judgement_count_description=Angka penilaian yang dipaparkan
+judgement_spacing=Jarak penilaian
+judgement_spacing_description=Jarak antara setiap penilaian yang dipaparkan
+judgement_shape=Bentuk penilaian
+judgement_shape_description=Bentuk setiap penilaian yang dipaparkan
+shape_style_cricle=Bulatan
+shape_style_square=Petak
+
+[osu.Game.Resources.Localisation.HUD.GameplayAccuracyCounter]
+accuracy_display=Mod paparan kejituan
+accuracy_display_description=Mod kejituan yang patut dipaparkan.
+accuracy_display_mode_standard=Piawai
+accuracy_display_mode_max=Tercapai maksimum
+accuracy_display_mode_min=Boleh capai minimum
+
+[osu.Game.Resources.Localisation.HUD.JudgementCounterDisplay]
+judgement_display_mode=Mod paparan
+flow_direction=Arah kiraan
+show_judgement_names=Tunjuk nama penilaian
+show_max_judgement=Tunjuk penilaian maks
+judgement_display_mode_simple=Ringkas
+judgement_display_mode_misses_only=Terlepas saja
+judgement_display_mode_normal=Sederhana
+judgement_display_mode_all=Semua
+
+[osu.Game.Resources.Localisation.HUD.SongProgress]
+show_graph=Tunjukkan graf kesukaran
+show_graph_description=Tunjuk graf yang memaparkan kesukaran sepanjang peta rentak
+show_time=Tunjuk masa
+show_time_description=Tunjuk masa yang telah lalu dan yang tinggal
+
+[osu.Game.Resources.Localisation.HUD.SpectatorList]
+spectator_count=Penonton ({0})
+
+[osu.Game.Resources.Localisation.InputSettings]
+input_section_header=Masukan
+global_key_binding_header=Sejagat
+overlays_section=Tindanan
+song_select_section=Pemilih Lagu
+replay_section=Ulangan
+audio_section=Audio
+editor_section=Penyunting
+editor_test_play_section=Penyunting: Mainan uji
+reset_section_button=Tetap semula semua ikatan dalam bahagian
+key_binding_panel_header=tatarajah kekunci
+key_binding_panel_description=Suaikan kekunci anda!
+key_binding_conflict_detected=Ikatan pilihan bercanggah dengan ikatan lain yang ada.
+keep_existing_binding=Simpan yang ada
+apply_new_binding=Terap baharu
+action_has_no_key_binding=(tiada)
+
+[osu.Game.Resources.Localisation.JoystickSettings]
+joystick_gamepad=Kayu Bedik / Pad Permainan
+deadzone_threshold=Zon mati
+
+[osu.Game.Resources.Localisation.LayoutSettings]
+checking_for_fullscreen_capabilities=Memeriksa kemampuan layar penuh...
+osu_is_running_exclusive_fullscreen=g0v0! sedang berjalan dalam mod layar penuh eksklusif yang menjamin pendaman rendah!
+unable_to_run_exclusive_fullscreen=Mod layar penuh eksklusif gagal dijalankan. Anda mungkin akan mengalami sedikit pendaman masukan.
+fullscreen_macos_note=Jika layar penuh digunakan pada macOS, ruang dan palang menu tidak akan berinteraksi dan mungkin akan menyebabkan pembekuan sekiranya dialog tatanan tertampil. Tetapan tanpa sempadan disarankan.
+scale_everything_excluding_overlays=Kecuali tindanan
+scale_everything=Semua
+scale_gameplay=Permainan
+scaling_off=Mati
+
+[osu.Game.Resources.Localisation.Leaderboard]
+couldnt_fetch_scores=Markah tidak dapat diambil!
+please_select_a_beatmap=Sila pilih satu peta rentak!
+leaderboards_are_not_available_for_this_ruleset=Papan pendahulu tidak tersedia untuk cara main ini!
+leaderboards_are_not_available_for_this_beatmap=Papan pendahulu tidak tersedia untuk peta rentak ini!
+no_records_yet=Tiada rekod lagi!
+please_sign_in_to_view_online_leaderboards=Sila daftar masuk untuk melihat papan pendahulu dalam talian!
+no_team=Anda tiada dalam mana-mana kumpulan. Apa kata anda menyertai sebuah kumpulan?
+
+[osu.Game.Resources.Localisation.LoginPanel]
+do_not_disturb=Jangan ganggu
+appear_offline=Tampak luar talian
+signed_in=Didaftar masuk
+sign_out=Daftar keluar
+account=Akaun
+remember_username=Ingat nama pengguna
+stay_signed_in=Kekal daftar masuk
+register=Daftar
+
+[osu.Game.Resources.Localisation.MaintenanceSettings]
+maintenance_section_header=Selenggara
+select_directory=Pilih direktori
+migration_in_progress=Menghijrah
+migration_description=Penghijrahan boleh mengambil masa beberapa minit bergantung kepada kelajuan cakera anda.
+prohibited_interact_during_migration=Sila elakkan daripada berinteraksi dengan g0v0!
+select_new_location=Sila pilih tempat baharu
+target_directory_already_installed_osu=Direktori sasaran nampaknya sudah mempunyai pemasangan g0v0!. Gunakan data itu?
+delete_all_beatmaps=Padamkan SEMUA peta rentak
+delete_all_beatmap_videos=Padamkan SEMUA video peta rentak
+reset_all_offsets=Tetap semula SEMUA imbangan peta rentak
+delete_all_scores=Padamkan SEMUA markah
+delete_all_skins=Padamkan SEMUA rupa
+delete_all_collections=Padamkan SEMUA koleksi
+restore_all_hidden_difficulties=Pulihkan semua kesukaran tersorok
+restore_all_recently_deleted_beatmaps=Pulihkan semua peta rentak yang terpadam
+delete_all_mod_presets=Padamkan SEMUA pratata penyesuai
+restore_all_recently_deleted_mod_presets=Pulihkan semua pratata penyesuai yang terpadam
+deleted_all_collections=Semua koleksi telah dipadam!
+no_collections_found_to_delete=Tiada koleksi ditemui untuk dipadam!
+deleted_all_mod_presets=Semua pratata penyesuai telah dipadam!
+no_mod_presets_found_to_delete=Tiada pratata penyesuai ditemui untuk dipadam!
+restored_all_deleted_mod_presets=Semua pratata penyesuai terpadam telah dipulihkan!
+no_mod_presets_found_to_restore=Tiada pratata penyesuai ditemui untuk dipulihkan!
+stable_directory_select_header=Sila pilih tempat pemasangan stable anda
+all_offsets_reset=Semua ofset telah ditetapkan semula!
+no_videos_found_to_delete=Tiada video ditemui untuk dipadam!
+
+[osu.Game.Resources.Localisation.MenuTip]
+toggle_toolbar_shortcut=Tekan Ctrl-T di mana-mana dalam mainan untuk togol palang alat!
+game_settings_shortcut=Tekan Ctrl-O di mana-mana dalam mainan untuk mencapai tetapan!
+dynamic_settings=Semua tetapan adalah dinamik dan berkesan langsung. Cuba ubah rupa sambil menonton automain!
+new_features_are_coming_online=Ciri-ciri baharu dimuat naik setiap pengemaskinian. Pastikan g0v0! selalu dikemas kini!
+ui_scaling_settings=Sekiranya UI tampak terlalu besar atau kecil untuk anda, cuba laraskan skala UI dalam tetapan!
+screen_scaling_settings=Cuba laraskan mod "Skala Layar" untuk mengubah kawasan permainan atau UI anda dalam layar penuh sekalipun!
+free_osu_direct=Dahulunya dikenali selaku "direct" kini tersedia untuk semua pengguna seperti pada laman sesawang. Anda boleh mencapainya di mana-mana menggunakan Ctrl-B!
+replay_seeking=Anda boleh menjangkau ulangan dengan menyeret palang kemajuan di bahagian bawah layar atau menggunakan kekunci anak panah kiri dan kanan!
+try_new_mods=Cuba tatal ke kanan dalam pemilih penyesuai untuk menemui pelbagai penyesuai baharu!
+embedded_web_content=Kebanyakan kandungan sesawang (profil, pangkat dsb.) tersedia secara tempatan dalam mainan dari arca pada palang bar!
+beatmap_right_click=Sorok, padam atau dapatkan butiran lanjut peta rentak dengan mengklik kanan panel peta rentak di pemilih lagu!
+discover_playlists=Lihat tatanan "senarai main" yang membenarkan pengguna mencipta papan pendahulu sendiri yang tersuai dan kekal!
+toggle_advanced_fps_counter=Togol statistik bingkai / bebenang lanjutan dengan Ctrl-F11!
+replay_pausing=Anda boleh jeda semasa ulangan dengan menekan Jarak!
+configurable_hotkeys=Kebanyakan kekunci panas dalam mainan mudah ditatarajah dan boleh diubah semahunya. Semak panel ikatan pada tetapan masukan!
+skin_editor=Papar pandu permainan anda boleh disuaikan dengan menggunakan penyunting bentangan rupa. Buka pada bila-bila masa melalui Ctrl-Shift-S!
+mod_presets=Anda boleh mencipta pratata penyesuai untuk memudahkan pentogolan gabungan penyesuai kesukaan anda!
+mod_customisation_settings=Banyak penyesuai yang mempunyai tetapan penyuaian yang mengubah fungsi dengan mendadak. Klik butang Suaikan dalam pemilih penyesuai untuk melihat tetapan!
+random_skin_shortcut=Tekan Ctrl-Shift-R untuk mengubah rupa dengan rawak!
+toggle_replay_settings_shortcut=Tekan Ctrl-H untuk mentogol tetapan ulangan sambil menonton ulangan!
+copy_mods_from_score=Anda boleh menyalin penyesuai dengan mudah dari markah pada papan pendahulu dengan mengklik kanan!
+autoplay_beatmap_shortcut=Ctrl-Enter di pemilih lagu akan memulakan peta rentak dalam mod automain!
+multithreading_support=Sokongan multipembenangan bermakna penilaian dan masukan anda akan jitu dengan "FPS" rendah sekalipun!
+temporary_delete_operations=Semua kendalian padam adalah sementara hingga keluar. Pulihkan kandungan terpadam dari tetapan penyelenggaraan!
+global_statistics_shortcut=Lihat pembilang prestasi perkakasan dan upayakan pengelogan prestasi berjela dengan Ctrl-F2!
+peek_hud_when_hidden=Ketika papar pandu permainan disorok, anda boleh tekan dan tahan Ctrl untuk melihat sementara!
+drag_and_drop_image_in_skin_editor=Tarik dan lepas gambar ke dalam penyunting rupa untuk muat masuk dengan cepat!
+right_mouse_absolute_scroll=Cuba tahan kanan tetikus pada roda peta rentak untuk tatal laju ke sebuah kedudukan mutlak!
+shift_click_in_beatmap_overlay=Klik anjak pada panel peta rentak dalam tindanan senarai peta rentak untuk muat turun secara pintas atau lihat peta rentak tersebut pada pilihan lagu!
+menu_tip_title=petua untuk anda:
+
+[osu.Game.Resources.Localisation.ModSelectOverlay]
+mod_select_title=Pemilih Penyesuai
+mods={0} penyesuai
+mod_select_description=Penyesuai menyediakan pelbagai cara untuk menikmati permainan. Ada yang mempunyai kesan pada markah yang tercapai semasa permainan berpangkat. Ada pula yang hanya untuk berseronok.
+mod_customisation=Penyuaian Penyesuai
+personal_presets=Pratataku
+add_preset=Tambah pratata
+use_current_mods=Gunakan penyesuai semasa
+tab_to_search=tab untuk cari...
+score_multiplier=Pengganda Markah
+ranked=Berpangkat
+ranked_explanation=Mata prestasi boleh diberi untuk penyesuai yang giat.
+unranked=Tanpa\npangkat
+unranked_explanation=Mata prestasi tidak akan diberi ekoran penyesuai yang giat.
+customisation_panel_header=Suaikan
+customisation_panel_disabled_reason=Tiada penyesuai dipilih yang boleh disuaikan.
+
+[osu.Game.Resources.Localisation.MouseSettings]
+mouse=Tetikus
+not_applicable_full_screen=Tidak diterapkan dalam mod layar penuh
+high_precision_mouse=Tetikus kepersisan tinggi
+high_precision_mouse_tooltip=Cubaan untuk memintas sebarang pecutan tetikus tatanan pengendalian. Pada Windows, hal ini setara dengan apa yang dahulu dikenali selaku "Masukan Kasar".
+confine_mouse_mode=Bataskan kursor tetikus ke dalam tetingkap
+disable_mouse_wheel_volume_adjust=Lumpuhkan pelarasan kelantangan dengan roda tetikus semasa permainan
+disable_mouse_wheel_volume_adjust_tooltip=Kelantangan masih boleh dilaras menggunakan roda tetikus dengan menahan "Alt"
+disable_clicks=Lumpuhkan klik semasa permainan
+enable_high_precision_for_sensitivity_adjust=Upayakan tetikus kepersisan tinggi untuk melaraskan kepekaan
+cursor_sensitivity=Kepekaan kursor
+high_precision_platform_warning=Tetapan ini mempunyai isu yang diketahui pada pelantar anda. Sekiranya anda menghadapi masalah, anda disarankan agar melaraskan kepekaan di luar dan lumpuhkan tetapan ini buat semasa.
+always_confine=Selalu
+confine_during_gameplay=Semasa Permainan
+never_confine=Jangan
+
+[osu.Game.Resources.Localisation.MultiplayerMatchStrings]
+stop_countdown=Hentikan hitung undur
+countdown_settings=Tetapan hitung undur
+start_match_width_countdown=Mula perlawanan dalam {0}
+required_mods_button_tooltip=Pilih penyesuai yang dimainkan semua pemain.
+free_mods_button_tooltip=Setiap pemain boleh memilih penyesuai kesukaan dari senarai terpilih.
+freestyle_button_tooltip=Setiap pemain boleh memilih cara main, penyesuai dan kesukaran kesukaan.
+
+[osu.Game.Resources.Localisation.MultiplayerTeamResultsScreen]
+team_wins=Pasukan {0} menang!
+the_teams_are_tied=Kedua-dua pasukan seri!
+
+[osu.Game.Resources.Localisation.NamedOverlayComponent]
+beatmap_listing_description=layari untuk peta rentak baharu
+changelog_description=jejak kemas kini pembangunan terkini dalam ekosistem g0v0!
+dashboard_description=lihat kawan anda dan tonton pemain lain
+rankings_description=ketahui siapa yang terbaik kini
+news_description=kekal kemas kini dengan kejadian komuniti
+wiki_description=pangkalan pengetahuan
+
+[osu.Game.Resources.Localisation.Notifications]
+header_title=Notifikasi
+header_description=sedang menunggumu
+running_tasks=Menjalankan Tugas
+clear_all=Kosongkan Semua
+battery_low=Tahap bateri anda rendah! Cas peranti anda untuk elak gangguan semasa bermain.
+game_volume_too_low=Kelantangan mainan anda terlalu perlahan! Klik di sini untuk pulihkan.
+no_autoplay_mod=Cara main semasa tidak mempunyai penyesuai automain yang tersedia!
+audio_playback_issue=g0v0! nampaknya tidak boleh memutarkan audio dengan betul.\n\nSila cuba ubah peranti audio anda ke tetapan yang berguna.
+score_overlay_disabled=Tindanan markah kini dilumpuhkan. Anda boleh togol tindanan dengan menekan {0}.
+unsupported_or_dangerous_url_protocol=URL {0} mempunyai protokol yang tidak disokong atau berbahaya dan tidak akan dibuka.
+subsequent_messages_logged=Pesanan-pesanan berikut telah dilog. Klik untuk melihat fail log.
+tablet_support_disabled_due_to_error=Sokongan tablet dilumpuhkan ekoran ralat: "{0}"
+encountered_tablet_warning=Amaran tablet dihadapi. Tablet anda mungkin tidak berfungsi dengan betul. Klik di sini untuk senarai semua tablet yang disokong.
+unsupported_link_type=Jenis pautan tersebut belum disokong!
+invited_you_to_the_multiplayer={0} menjemput anda ke perlawanan pemain ramai "{1}"! Klik untuk menyertai.
+missing_beatmap_for_replay=Anda tidak mempunyai peta rentak untuk ulangan ini.
+downloading_beatmap_for_replay=Memuat turun peta rentak untuk ulangan ini...
+mismatching_beatmap_for_replay=Salinan setempat peta rentak anda untuk ulangan ini nampaknya berbeza dari jangkaan. Anda mungkin perlu mengemas kini atau memuat turun semula peta rentak ini.
+game_version_after_update=Anda kini menjalankan g0v0! {0}.\nKlik untuk melihat pembaharuan!
+update_ready_to_install=Pengemaskinian sedia untuk dipasang. Klik untuk mula semula!
+not_official_build=Binaan mainan ini tidak rasmi. Markah tidak akan diserah dan tatanan dalam talian lain mungkin tidak berguna sepatutnya.
+downloading_update=Sedang memuat turun kemas kini...
+multiplayer_room_ended=Bilik pemain ramai ini telah tamat. Klik untuk paparkan hasil bilik.
+mention=Sebut
+
+[osu.Game.Resources.Localisation.NowPlaying]
+header_title=diputar kini
+header_description=urus runut yang dimain kini
+
+[osu.Game.Resources.Localisation.OnlinePlay]
+supporter_only_duration_notice=Tempoh senarai main yang melebihi 2 minggu memerlukan tag supporter giat.
+cant_invite_this_user_as=Pengguna tidak boleh dijemput kerana telah menyekat atau disekat anda.
+cant_invite_this_user_as1=Pengguna tidak boleh dijemput kerana telah memilih keluar daripada perhubungan bukan kawan.
+
+[osu.Game.Resources.Localisation.OnlineSettings]
+online_section_header=Dalam talian
+alerts_and_privacy_header=Penyedaran dan Kebersendirian
+notify_on_mentioned=Tunjuk pemberitahuan ketika nama disebut
+notify_on_private_message=Tunjuk pemberitahuan ketika pesanan peribadi diterima
+notify_on_friend_presence_change=Tunjuk pemberitahuan timbul ketika kawan mengubah taraf
+notify_on_friend_presence_change_tooltip=Pemberitahuan akan ditunjukkan ketika kawan berada dalam/luar talian.
+integrations_header=Penyepaduan
+discord_rich_presence=Kehadiran Beraneka Discord
+external_link_warning=Beri amaran tentang pembukaan pautan luar
+prefer_no_video=Utamakan muat turun tanpa video
+automatically_download_missing_beatmaps=Muat turun secara automatik peta rentak yang tiada
+show_explicit_content=Tunjuk kandungan tidak senonoh dalam hasil carian
+hide_identifiable_information=Sorok maklumat terkenal pasti
+discord_presence_full=Penuh
+discord_presence_off=Mati
+hide_country_flags=Sorok bendera negara
+
+[osu.Game.Resources.Localisation.PlaybackSettings]
+step_backward_frame=Undur sebingkai
+step_forward_frame=Mara sebingkai
+seek_backward_seconds=Mandirkan {0} saat
+seek_forward_seconds=Mundarkan {0} saat
+
+[osu.Game.Resources.Localisation.PlayerLoader]
+epilepsy_warning_title=Peta rentak ini mengandungi adegan berwarna yang berkelip pantas
+epilepsy_warning_content=Sila awas sekiranya anda penghidap epilepsi.
+loved_beatmap_disclaimer_title=Peta rentak ini digemari
+loved_beatmap_disclaimer_content=Mata prestasi tidak akan diberi.\nPapan pendahulu mungkin akan ditetap semula.
+qualified_beatmap_disclaimer_title=Peta rentak ini dilayakkan
+qualified_beatmap_disclaimer_content=Mata prestasi tidak akan diberi.\nPapan pendahulu akan ditetap semula ketika peta rentak sudah berpangkat.
+
+[osu.Game.Resources.Localisation.PopupDialog]
+update_locally_modified_text=Adakah anda pasti ingin mengemas kini beatmap ini?
+update_locally_modified_description=Tindakan ini akan menghilangkan semua perubahan setempat yang ada pada peta rentak tersebut.
+
+[osu.Game.Resources.Localisation.ReplayFailIndicator]
+replay_failed=Ulangan gagal
+go_to_results=Ke hasil
+
+[osu.Game.Resources.Localisation.ResultsScreen]
+no_pp_for_unranked_beatmaps=Mata prestasi tidak diberi untuk markah ini kerana peta rentak ini tidak berpangkat.
+no_pp_for_unranked_mods=Mata prestasi tidak diberi untuk markah ini kerana penyesuai tanpa pangkat.
+no_pp_for_failed_scores=Mata prestasi tidak diberi untuk markah gagal.
+
+[osu.Game.Resources.Localisation.RoomStatusPill]
+ended=Tamat
+playing=Kini Main
+open_private=Terbuka (Peribadi)
+open=Terbuka
+
+[osu.Game.Resources.Localisation.RulesetSettings]
+rulesets=Cara main
+snaking_in_sliders=Gelangsar seret masuk
+snaking_out_sliders=Gelangsar seret keluar
+cursor_trail=Jejak kursor
+cursor_ripples=Riak kursor
+playfield_border_style=Gaya sempadan medan main
+no_borders=Tiada
+corner_borders=Bucu
+full_borders=Penuh
+scrolling_direction=Arah penatalan
+scrolling_up=Atas
+scrolling_down=Bawah
+scroll_speed=Kelajuan tatal
+Timing_based_colouring=Pewarnaan not berpangkalkan pemasaan
+ruleset={0}ms (kelajuan {1:N1})
+touch_control_scheme=Skema kawalan sentuhan
+mobile_layout=Bentangan bimbit
+portrait=Menegak
+landscape=Melintang
+landscape_expanded_columns=Melintang (lajur kembang)
+touch_overlay=Tindanan sentuhan
+
+[osu.Game.Resources.Localisation.ScreenImportFromStable]
+header=Import
+description=Sekiranya anda mempunyai pemasangan versi g0v0! sebelumnya, anda boleh memilih untuk menghijrah kandungan yang ada. Catat bahawa hal ini tidak mempengaruhi fail pemasangan yang ada langsung.
+import_button=Import kandungan dari versi sebelumnya
+import_in_progress=Pengimportan anda akan diteruskan pada latar. Lihat kemajuan pada palang sisi pemberitahuan!
+calculating=mengira...
+data_migration_no_extra_space=Pemindahan data akan menggunakan "pautan keras". Tiada ruang cakera tambahan digunakan dan anda boleh memadam mana-mana folder data pada bila-bila masa tanpa mempengaruhi pemasangan yang lain.
+learn_about_hard_links=Belajar lebih lanjut tentang penggunaan "pautan keras"
+lightweight_linking_not_supported=Pemautan ringan fail belum disokong pada tatanan pengendalian anda lagi jadi salinan semua fail akan dibuat semasa import.
+second_copy_will_be_made_windows=Semua fail akan dipenduakan semasa import. Untuk mengelakkan hal ini, sila pastikan folder data g0v0 berada pada pemacu yang sama dengan pemasangan g0v0! anda yang sebelumnya (dan pastikan tatanan fail adalah NTFS).
+second_copy_will_be_made_other_platforms=Semua fail akan dipenduakan semasa import. Untuk mengelakkan hal ini, sila pastikan folder data g0v0 berada pada pemacu yang sama dengan pemasangan g0v0! anda yang sebelumnya (dan pastikan pautan keras disokong tatanan fail).
+
+[osu.Game.Resources.Localisation.Settings]
+header_title=tetapan
+header_description=ubah perilaku g0v0!
+
+[osu.Game.Resources.Localisation.SkinComponents.BeatmapAttributeText]
+attribute=Atribut
+template=Pencontoh
+template_description={{Label}} dan {{Value}} termasuk atribut sembarangan seperti {{StarRating}} disokong (lihat senarai atribut untuk nilai yang disokong).
+max_pp=PP maks
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableComponentStrings]
+sprite_name=Nama peperi
+font=Fon
+text_element_text=Teks
+corner_radius=Jejari bucu
+corner_radius_description=Kebundaran bucu
+show_label=Tunjukkan label
+colour=Warna
+text_colour=Warna teks
+text_weight=Ketebalan teks
+use_relative_size=Gunakan ukuran bandingan
+collapse_during_gameplay=Kecutkan semasa permainan
+if_enabled_the_leaderboard_will=Sekiranya diupayakan, papan pendahulu akan menjadi lebih padat semasa permainan giat.
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableModDisplay]
+show_extended_information=Tunjuk maklumat lanjut
+whether_to_show_extended_information=Tunjuk maklumat lanjut setiap penyesuai.
+display_direction=Arah paparan
+expansion_mode=Mod pengembangan
+how_the_mod_display_expands=Cara pengembangan paparan penyesuai ketika interaksi.
+expand_on_hover=Kembang pada pelayangan
+always_contracted=Selalu kecut
+always_expanded=Selalu kembang
+
+[osu.Game.Resources.Localisation.SkinEditor]
+skin_editor=Sunting rupa
+components=Bahagian
+scene_library=Pustaka adegan
+song_select=Pemilih Lagu
+gameplay=Permainan
+settings=Tetapan ({0})
+currently_editing=Kini disunting
+revert_to_default_description=Semua unsur bentangan untuk lapisan pada layar semasa akan ditetap semula ke asal.
+closest=Terdekat
+anchor=Sauh
+origin=Asalan
+reset_position=Tetap semula kedudukan
+reset_rotation=Tetap semula putaran
+reset_scale=Tetap semula skala
+bring_to_front=Marakan
+send_to_back=Undurkan
+current_working_layer=Lapisan kerjaan semasa
+
+[osu.Game.Resources.Localisation.SkinSettings]
+skin_section_header=Rupa
+current_skin=Rupa semasa
+skin_name=Nama kulit
+skin_layout_editor=Penyunting bentangan rupa
+gameplay_cursor_size=Ukuran kursor permainan
+auto_cursor_size=Laraskan ukuran kursor permainan berpangkalkan peta rentak semasa
+gameplay_cursor_during_touch=Tunjuk kursor permainan semasa masukan sentuhan
+beatmap_skins=Rupa peta rentak
+beatmap_colours=Warna peta rentak
+beatmap_hitsounds=Bunyi pukulan peta rentak
+
+[osu.Game.Resources.Localisation.SongSelect]
+locally_modified=Setempat
+locally_modified_tooltip=Telah disesuaikan secara setempat
+for_all_difficulties=Untuk semua kesukaran
+for_selected_difficulty=Untuk kesukaran yang dipilih
+mark_as_played=Tanda selaku dimain
+clear_all_local_scores=Padam semua markah setempat
+
+[osu.Game.Resources.Localisation.StorageErrorDialog]
+storage_error=Ralat storan g0v0!
+location_is_not_accessible=Tempat data g0v0! yang ditentukan ("{0}") tidak tercapai. Sekiranya g0v0! berada pada storan luaran, sila sambung semula peranti dan cuba lagi.
+location_is_empty=Tempat data g0v0! yang ditentukan ("{0}") kosong. Sekiranya anda telah memindahkan fail, sila tutupkan g0v0! dan pindahkan fail kembali.
+try_again=Cuba lagi
+use_default_location=Guna tempat asal hingga mula semula
+reset_to_default_location=Tetap semula ke tempat asal
+start_fresh=Mula secara baru pada tempat yang ditentukan
+
+[osu.Game.Resources.Localisation.TabletSettings]
+tablet=Tablet
+no_tablet_detected=Tablet tidak dikesan!
+no_tablet_detected_description=Sekiranya tablet anda tidak dikesan, sila baca [FAQ ini]({0}) untuk langkah mencari silap.
+reset_to_full_area=Tetap semula ke kawasan penuh
+conform_to_current_game_aspect_ratio=Sebentukkan ke nisbah bidang mainan semasa
+x_offset=Imbangan X
+y_offset=Imbangan Y
+rotation=Putaran
+aspect_ratio=Nisbah Bidang
+lock_aspect_ratio=Kunci nisbah bidang
+tip_pressure_for_click=Klik dengan tekanan pen
+
+[osu.Game.Resources.Localisation.Toast]
+no_key_bound=tiada kekunci terikat
+music_playback=Putar Semula Muzik
+pause_track=Jeda runut
+play_track=Putar runut
+restart_track=Mula semula runut
+beatmap_saved=Peta rentak disimpan
+skin_saved=Rupa disimpan
+copied_to_clipboard=Disalin ke papan keratan
+speed_changed=Kelajuan diubah ke {0:N2}x
+
+[osu.Game.Resources.Localisation.Toolbar]
+attempting_to_reconnect=Sambungan tersampuk, akan cuba menyambung semula...
+connecting=Menyambung...
+verification_required=Pengesahan diperlukan
+home_header_title=utama
+home_header_description=kembali ke menu utama
+play_some_ruleset=main {0}
+
+[osu.Game.Resources.Localisation.TouchSettings]
+touch=Sentuhan
+disable_taps_during_gameplay=Lumpuhkan ketikan semasa permainan
+
+[osu.Game.Resources.Localisation.UserInterface]
+user_interface_section_header=Antara Muka
+cursor_rotation=Putar kursor ketika menyeret
+menu_cursor_size=Ukuran kursor menu
+show_menu_tips=Petua menu
+parallax=Paralaks
+hold_to_confirm_activation_time=Tempoh penggiatan tahan pengesahan
+main_menu_header=Menu Utama
+interface_voices=Suara antara muka
+osu_music_theme=Muzik tema g0v0!
+intro_sequence=Babak permulaan
+background_source=Sumber latar
+seasonal_backgrounds=Latar musiman
+song_select_header=Pemilih Lagu
+right_mouse_scroll=Seret kanan tetikus untuk menatal mutlak
+show_converts=Tunjuk penukaran
+show_converted_beatmaps=Tunjuk peta rentak yang ditukar
+stars_minimum=Paparkan peta rentak dari
+stars_maximum=hingga
+random_selection_algorithm=Algoritma pilihan rawak
+mod_select_hotkey_style=Gaya kekunci pintas pemilih penyesuai
+mod_select_text_search_starts_active=Tumpukan kotak teks carian secara automatik dalam pemilih penyesuai
+no_limit=tanpa batas
+beatmap_with_storyboard=Peta rentak (dengan papan cerita / video)
+always_seasonal_backgrounds=Selalu
+never_seasonal_backgrounds=Jangan
+sometimes_seasonal_backgrounds=Sesekali
+mods_sequential_hotkeys=Berurutan
+mods_classic_hotkeys=Klasik
+never_repeat_random=Jangan ulang
+true_random=Rawak Sebenar
+selected_mods=Penyesuai Pilihan
+
+[osu.Game.Resources.Localisation.Web.Accounts]
+notifications.title=Pemberitahuan
+privacy.friends_only=sekat pesanan peribadi daripada orang yang tiada pada senarai kawan
+
+[osu.Game.Resources.Localisation.Web.Artist]
+tracklist.length=tempoh
+
+[osu.Game.Resources.Localisation.Web.Authorization]
+require_login=Sila daftar masuk untuk teruskan.
+comment.store.disabled=Pengomenan dilumpuhkan
+
+[osu.Game.Resources.Localisation.Web.Bbcode]
+bold=Tebal
+help=Bantuan
+image=Gambar
+italic=Condong
+link=Pautan
+list=Senarai
+
+[osu.Game.Resources.Localisation.Web.BeatmapDiscussions]
+index.form.beatmapset_status._=Taraf Peta Rentak
+
+[osu.Game.Resources.Localisation.Web.Beatmappacks]
+show.created_by=oleh {0}
+
+[osu.Game.Resources.Localisation.Web.Beatmaps]
+hype.required_text=Gembaran: {0}/{1}
+nominations.required_text=Pencalonan: {0}/{1}
+listing.search.prompt=taipkan kata kunci...
+listing.search.not-found-quote=... tak, tak jumpa apa-apa.
+listing.search.filters.extra=Tambahan
+listing.search.filters.general=Umum
+listing.search.filters.genre=Genre
+listing.search.filters.language=Bahasa
+listing.search.filters.mode=Mod
+listing.search.filters.nsfw=Kandungan Tidak Senonoh
+listing.search.filters.played=Dimain
+listing.search.filters.rank=Gred Dicapai
+listing.search.filters.status=Kategori
+listing.search.sorting.title=Judul
+listing.search.sorting.artist=Artis
+listing.search.sorting.difficulty=Kesukaran
+listing.search.sorting.favourites=Sukaan
+listing.search.sorting.updated=Kemas kini
+listing.search.sorting.ranked=Berpangkat
+listing.search.sorting.rating=Nilai
+listing.search.sorting.plays=Mainan
+listing.search.sorting.relevance=Kaitan
+listing.search.sorting.nominations=Pencalonan
+general.converts=Sertakan peta rentak yang ditukar
+general.featured_artists=Artis Sorotan
+general.follows=Pemeta ikutan
+general.recommended=Kesukaran saranan
+general.spotlights=Peta rentak sorotan
+mode.any=Semua
+status.any=Semua
+status.favourites=Sukaan
+status.graveyard=Kubur
+status.leaderboard=Berpapan Pendahulu
+status.loved=Kegemaran
+status.mine=Petaku
+status.pending=Tergantung
+status.wip=WIP
+status.qualified=Layak
+status.ranked=Berpangkat
+genre.any=Semua
+genre.unspecified=Tidak Tentu
+genre.video-game=Mainan Video
+genre.anime=Anime
+genre.rock=Rock
+genre.pop=Pop
+genre.other=Lain-Lain
+genre.novelty=Noveliti
+genre.hip-hop=Hip Hop
+genre.electronic=Elektronik
+genre.metal=Metal
+genre.classical=Klasik
+genre.folk=Rakyat
+genre.jazz=Jaz
+language.any=Semua
+language.english=Inggeris
+language.chinese=Cina
+language.french=Perancis
+language.german=German
+language.italian=Itali
+language.japanese=Jepun
+language.korean=Korea
+language.spanish=Sepanyol
+language.swedish=Sweden
+language.russian=Rusia
+language.polish=Poland
+language.instrumental=Instrumental
+language.other=Lain-Lain
+language.unspecified=Tidak Tentu
+nsfw.exclude=Sorok
+nsfw.include=Tunjuk
+played.any=Semua
+played.played=Telah Main
+played.unplayed=Belum Main
+extra.video=Ada Video
+extra.storyboard=Ada Papan Cerita
+rank.xh=SS Perak
+rank.sh=S Perak
+panel.playcount=Jumlah mainan: {0}
+panel.favourites=Sukaan: {0}
+variant.mania.4k=4k
+variant.mania.7k=7k
+
+[osu.Game.Resources.Localisation.Web.Beatmapsets]
+availability.disabled=Peta rentak ini kini tidak tersedia untuk dimuat turun.
+availability.parts-removed=Sebahagian peta rentak ini telah dipadam atas permintaan pencipta atau pemegang hak pihak ketiga.
+availability.more-info=Semak sini untuk maklumat lanjut.
+download.limit_exceeded=Sabar, main lagi dulu.
+featured_artist_badge.label=Artis Sorotan
+panel.download.all=muat turun
+panel.download.video=muat turun dengan video
+panel.download.no_video=muat turun tanpa video
+nsfw_badge.label=Tidak senonoh
+show.details.by_artist=oleh {0}
+show.details.favourite=suka peta rentak ini
+show.details.favourite_login=daftar masuk untuk menyukai peta rentak ini
+show.details.mapped_by=petaan {0}
+show.details.unfavourite=nyahsuka peta rentak ini
+show.details.download._=Muat Turun
+show.details.download.no-video=tanpa Video
+show.details.download.video=dengan Video
+show.info.description=Keterangan
+show.info.genre=Genre
+show.info.language=Bahasa
+show.info.mapper_tags=Tag Pemeta
+show.info.nominators=Pencalon
+show.info.points-of-failure=Titik Kegagalan
+show.info.source=Sumber
+show.info.storyboard=Papan rentak ini mengandungi papan cerita
+show.info.success-rate=Kadar Kejayaan
+show.info.user_tags=Tag Pengguna
+show.info.video=Peta rentak ini mengandungi video
+show.scoreboard.country=Pangkat Kebangsaan
+show.scoreboard.friend=Pangkat Kawan
+show.scoreboard.global=Pangkat Dunia
+show.scoreboard.team=Pangkat Pasukan
+show.scoreboard.headers.accuracy=Kejituan
+show.scoreboard.headers.combo=Gabungan Maks
+show.scoreboard.headers.mods=P'suai
+show.scoreboard.headers.player=Pemain
+show.scoreboard.headers.rank=Pangkat
+show.scoreboard.headers.score=Markah
+show.scoreboard.headers.score_total=Jumlah Markah
+show.scoreboard.headers.time=Masa
+show.scoreboard.no_scores.country=Pemain dari negara anda belum mencapai apa-apa markah pada peta ini lagi!
+show.scoreboard.no_scores.friend=Kawan-kawan anda belum mencapai apa-apa markah pada peta ini lagi!
+show.scoreboard.no_scores.global=Tiada markah lagi. Mungkin anda patut mencapai yang baharu!
+show.scoreboard.no_scores.team=Ahli pasukan anda belum mencapai apa-apa markah pada peta ini lagi!
+show.stats.cs=Ukuran Bulatan
+show.stats.cs-mania=Jumlah Kekunci
+show.stats.drain=Aliran Nyawa
+show.stats.accuracy=Ketepatan
+show.stats.ar=Kadar Mendekat
+show.stats.stars=Nilai Bintang
+show.stats.total_length=Tempoh (Tempoh Aliran: {0})
+show.stats.bpm=BPM
+show.stats.count_circles=Jumlah Bulatan
+show.stats.count_sliders=Jumlah Gelangsar
+show.stats.offset=Imbangan dalam talian: {0}
+show.stats.user-rating=Nilai Pengguna
+show.stats.rating-spread=Sebaran Nilai
+show.stats.nominations=Pencalonan
+show.stats.playcount=Jumlah Mainan
+show.status.ranked=Berpangkat
+show.status.approved=Lulus
+show.status.loved=Kegemaran
+show.status.qualified=Layak
+show.status.wip=WIP
+show.status.pending=Tergantung
+show.status.graveyard=Kubur
+spotlight_badge.label=Sorotan
+
+[osu.Game.Resources.Localisation.Web.Chat]
+talking_in=berbual dalam {0}
+talking_with=berbual dengan {0}
+title_compact=bualan
+channels.list.title.announce=Pengumuman
+channels.list.title.pm=Pesanan langsung
+channels.list.title.public=Saluran
+channels.list.title.team=Pasukan
+input.placeholder=taip pesanan...
+
+[osu.Game.Resources.Localisation.Web.Comments]
+deleted=dipadam
+deleted_count={0} komen dipadam
+pinned=disemat
+empty=Belum ada komen.
+load_replies=muatkan balasan
+replies_count={0} balasan
+title=Komen
+guest_button.new=Daftar masuk untuk mengomen
+guest_button.reply=Daftar Masuk untuk membalas
+placeholder.new=Taip komen baharu di sini
+placeholder.reply=Taip jawapan anda di sini
+
+[osu.Game.Resources.Localisation.Web.Common]
+saved=Disimpan
+array_and.words_connector=,\u0020
+array_and.two_words_connector=\u0020dan\u0020
+array_and.last_word_connector=, dan\u0020
+buttons.back_to_previous=Kembali ke kedudukan sebelumnya
+buttons.back_to_top=Kembali ke atas
+buttons.cancel=Batal
+buttons.clear=Padam
+buttons.delete=Padam
+buttons.edit=Sunting
+buttons.post=Hantar
+buttons.reply=Balas
+buttons.see_more=lihat lagi
+buttons.show_deleted=Tunjuk padaman
+buttons.show_more=tunjuk lagi
+count.hours={0} jam
+count.minutes={0} minit
+device.keyboard=Papan kekunci
+device.mouse=Tetikus
+device.tablet=Tablet
+device.touch=Layar Sentuh
+input.search=cari...
+pagination.previous=undur
+pagination.next=mara
+time.days_ago={0} hari lalu
+time.now=kini
+
+[osu.Game.Resources.Localisation.Web.Errors]
+unknown=Ralat tidak diketahui berlaku.
+
+[osu.Game.Resources.Localisation.Web.Events]
+empty=Pengguna ini tiada kegiatan penting yang terkini!
+
+[osu.Game.Resources.Localisation.Web.Follows]
+mapping.followers=pengikut pemetaan
+
+[osu.Game.Resources.Localisation.Web.Forum]
+subforums=Subforum
+
+[osu.Game.Resources.Localisation.Web.Friends]
+title_compact=kawan
+buttons.add=tambah kawan
+buttons.disabled=pengikut
+buttons.remove=keluarkan kawan
+
+[osu.Game.Resources.Localisation.Web.Home]
+search.placeholder=taip untuk mencari
+user.beatmaps.new=Peta Rentak Berpangkat Baharu
+user.beatmaps.popular=Peta Rentak Sohor Kini
+
+[osu.Game.Resources.Localisation.Web.Layout]
+header.beatmapsets.show=maklumat
+header.changelog.index=senarai
+header.help.index=indeks
+header.users.modding=penyelarasan
+header.users.show=maklumat
+popup_login.login.forgot=Saya terlupa butiran diri
+
+[osu.Game.Resources.Localisation.Web.LegacyApiKey]
+new=Kekunci API Legasi Baharu
+
+[osu.Game.Resources.Localisation.Web.LegacyIrcKey]
+new=Kata Laluan IRC Legasi Baharu
+
+[osu.Game.Resources.Localisation.Web.Matches]
+match.score.stats.combo=Gabungan
+match.team_types.head_to_head=Head-to-head
+match.team_types.team_versus=LWN Pasukan
+
+[osu.Game.Resources.Localisation.Web.ModelValidation]
+invalid={0} tidak sah ditentukan.
+user.attributes.user_email=Alamat e-mel
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Fulfillments]
+supporter_tag.insufficient_paid=Derma anda tidak mencukupi untuk hadiah tag supporter ({0} > {1})
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Store.Product]
+insufficient_stock=Jumlah yang diminta melebihi simpanan!
+must_separate=Barang ini perlu disemak keluar secara asing daripada barang lain
+not_available=Barang ini tidak tersedia.
+too_many=Anda hanya boleh memesan {0} barang ini setiap pesanan.
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Token]
+invalid_scope.all_scope_no_client_credentials=* tidak dibenarkan dengan Kelayakan Pelanggan
+invalid_scope.all_scope_no_mix=* tidak sah dengan lingkungan lain
+invalid_scope.client_missing_owner=Pelanggan tiada pemilik.
+invalid_scope.client_unauthorized=Pelanggan tak berizin.
+invalid_scope.delegate_bot_only=Perwakilan dengan Kelayakan Pelanggan hanya tersedia untuk bot sembang.
+invalid_scope.delegate_invalid_combination=Perwakilan tidak disokong untuk gabungan lingkungan ini.
+invalid_scope.delegate_required=lingkungan wakil diperlukan.
+invalid_scope.empty=Token tanpa lingkungan tidak sah.
+invalid_scope.bot_only=Lingkungan ini hanya tersedia untuk bot sembang atau pelanggan anda sendiri.
+
+[osu.Game.Resources.Localisation.Web.News]
+index.title.info=halaman utama
+
+[osu.Game.Resources.Localisation.Web.Notifications]
+delete=Padam {0}
+loading=Memuatkan pemberitahuan belum dibaca...
+item.channel.channel._=Pesanan baharu
+
+[osu.Game.Resources.Localisation.Web.Oauth]
+cancel=Batal
+
+[osu.Game.Resources.Localisation.Web.PageTitle]
+main.beatmapsets_controller.index=senarai peta rentak
+main.beatmapsets_controller.show=maklumat peta rentak
+main.changelog_controller._=log perubahan
+main.home_controller.index=papan pemuka
+main.news_controller._=berita
+main.ranking_controller._=pangkat
+main.users_controller._=maklumat pemain
+main.wiki_controller._=wiki
+
+[osu.Game.Resources.Localisation.Web.Paypal.Errors]
+instrument_declined=Kaedah bayaran pilihan ditolak oleh Paypal.
+invalid_resource_id=Tiada maklumat bayaran ditemui.
+invalid_token=Terdapat ralat ketika melengkapkan pembayaran.
+old_format=Pautan bayaran telah luput, sila cuba lagi.
+resource_not_found=Tiada maklumat bayaran ditemui.
+unknown=Bayaran ditolak tetapi kami tidak pasti mengapa.
+
+[osu.Game.Resources.Localisation.Web.Rankings]
+filter.title=Paparkan
+kudosu.total=Diperoleh
+kudosu.available=Tersedia
+kudosu.used=Digunakan
+type.country=negara
+type.kudosu=kudosu
+spotlight.end_date=Tarikh Akhir
+spotlight.map_count=Jumlah Peta
+spotlight.participants=Peserta
+spotlight.start_date=Tarikh Mula
+stat.accuracy=Kejituan
+stat.active_users=Pengguna Giat
+stat.play_count=Jumlah Mainan
+stat.performance=Prestasi
+stat.total_score=Jumlah Markah
+stat.ranked_score=Markah Berpangkat
+stat.average_score=Markah Purata
+stat.average_performance=Prestasi Purata
+
+[osu.Game.Resources.Localisation.Web.Report]
+comment.button=Laporkan
+comment.title=Laporkan komen {0}?
+user.button=Lapor
+user.title=Laporkan {0}?
+
+[osu.Game.Resources.Localisation.Web.Scores]
+show.player.by=Dimain oleh
+status.non_best=Hanya markah terbaik peribadi memberi pp
+status.no_pp=pp tidak diberi untuk markah ini
+status.processing=Markah ini masih dikira dan akan dipaparkan sebentar lagi
+
+[osu.Game.Resources.Localisation.Web.Sort]
+_=Susun menurut
+all=Semua
+friends=Kawan
+last_visit=Kegiatan terkini
+new=Terkini
+old=Terlama
+rank=Pangkat
+top=Sohor
+username=Nama pengguna
+
+[osu.Game.Resources.Localisation.Web.UserVerification]
+box.info.check_spam=Pastikan anda menyemak folder spam sekiranya anda tidak boleh mencari e-mel tersebut.
+box.info.recover_link=proses pemulihan e-mel di sini
+box.info.reissue_link=minta kod baharu
+box.info.logout_link=daftar keluar
+
+[osu.Game.Resources.Localisation.Web.Users]
+blocks.button.block=Sekat
+blocks.button.unblock=Nyahsekat
+card.send_message=Kirim pesanan
+login.button=Daftar masuk
+login.password=Kata Laluan
+login.username=Nama Pengguna
+report.button_text=Laporkan
+report.comments=Komen
+report.placeholder=Sila berikan mana-mana maklumat yang anda rasa bermanfaat.
+report.reason=Sebab
+report.thanks=Terima kasih atas laporan anda!
+report.actions.send=Kirim Laporan
+report.options.cheating=Menipu
+report.options.inappropriate_chat=Perilaku perbualan tidak senonoh
+report.options.insults=Menghina saya / orang lain
+report.options.multiple_accounts=Menggunakan lebih daripada satu akaun
+report.options.nonsense=Mengarut
+report.options.other=Lain-lain (taip di bawah)
+report.options.spam=Spam
+report.options.unwanted_content=Memaut kandungan tidak enak
+show.first_members=Di sini sejak permulaan
+show.lastvisit_online=Kini dalam talian
+show.previous_usernames=dahulu dikenali selaku
+show.cover.to_0=Sorok kulit
+show.cover.to_1=Tunjuk kulit
+show.daily_challenge.daily_streak_best=Turutan Harian Terbaik
+show.daily_challenge.daily_streak_current=Turutan Harian Terkini
+show.daily_challenge.playcount=Jumlah Pesertaan
+show.daily_challenge.title=Cabaran\\nHarian
+show.daily_challenge.top_10p_placements=Kedudukan 10% Teratas
+show.daily_challenge.top_50p_placements=Kedudukan 50% Teratas
+show.daily_challenge.weekly_streak_best=Turutan Mingguan Terbaik
+show.daily_challenge.weekly_streak_current=Turutan Mingguan Semasa
+show.edit.default_playmode.is_default_tooltip=mod mainan asal
+show.extra.unranked=Tiada mainan terkini
+show.extra.beatmaps.title=Peta Rentak
+show.extra.beatmaps.favourite.title=Peta Rentak Sukaan
+show.extra.beatmaps.graveyard.title=Peta Rentak di Kubur
+show.extra.beatmaps.guest.title=Peta Rentak Pesertaan Tamu
+show.extra.beatmaps.loved.title=Peta Rentak Kegemaran
+show.extra.beatmaps.nominated.title=Calon Peta Rentak Berpangkat
+show.extra.beatmaps.pending.title=Peta Rentak Tergantung
+show.extra.beatmaps.ranked.title=Peta Rentak Berpangkat
+show.extra.historical.title=Sejarah
+show.extra.historical.monthly_playcounts.title=Sejarah Mainan
+show.extra.historical.monthly_playcounts.count_label=Mainan
+show.extra.historical.most_played.count=kali dimain
+show.extra.historical.most_played.title=Peta Rentak Kerap
+show.extra.historical.recent_plays.title=Mainan Semasa (24 jam)
+show.extra.historical.replays_watched_counts.title=Sejarah Tontonan Ulangan
+show.extra.historical.replays_watched_counts.count_label=Tontonan Ulangan
+show.extra.kudosu.title=Kudosu!
+show.extra.kudosu.total=Jumlah Kudosu Diperoleh
+show.extra.kudosu.entry.empty=Pengguna ini belum pernah menerima kudosu!
+show.extra.me.title=saya!
+show.extra.medals.title=Pingat
+show.extra.recent_activity.title=Terkini
+show.extra.top_ranks.not_ranked=Hanya peta rentak berpangkat memberi pp
+show.extra.top_ranks.pp_weight=terwajar {0}
+show.extra.top_ranks.title=Gred
+show.extra.top_ranks.best.title=Prestasi Terbaik
+show.extra.top_ranks.first.title=Gred Pangkat Pertama
+show.extra.top_ranks.pinned.title=Markah yang Disemat
+show.rank.country_simple=Pangkat Kebangsaan
+show.rank.global_simple=Pangkat Dunia
+show.rank.highest=Pangkat tertinggi: {0} pada {1}
+show.season_stats.division_top_percentage={0} tertinggi
+show.season_stats.total_score=Jumlah markah
+show.stats.hit_accuracy=Ketepatan Pukulan
+show.stats.hits_per_play=Pukulan Setiap Permainan
+show.stats.level=Level {0}
+show.stats.level_progress=kemajuan ke tahap seterusnya
+show.stats.maximum_combo=Gabungan Maksimum
+show.stats.medals=Pingat
+show.stats.play_count=Jumlah Mainan
+show.stats.play_time=Jumlah Masa Permainan
+show.stats.ranked_score=Markah Berpangkat
+show.stats.replays_watched_by_others=Ulangan Tontonan Orang Lain
+show.stats.total_hits=Jumlah Pukulan
+show.stats.total_score=Jumlah Markah
+status.all=Semua
+status.online=Dalam talian
+status.offline=Luar Talian
+view_mode.brick=Penampilan batu-bata
+view_mode.card=Penampilan kad
+view_mode.list=Penampilan senarai
+
+[osu.Game.Resources.Localisation.Web.Wiki]
+show.fallback_translation=Halaman pintaan belum lagi diterjemah kepada bahasa pilihan ({0}). Versi Bahasa Inggeris ditunjuk.
+show.incomplete_or_outdated=Kandungan pada halaman ini tidak lengkap atau usang. Sekiranya anda boleh membantu, sila kemas kini rencana ini!
+show.needs_cleanup_or_rewrite=Halaman ini tidak memenuhi piawaian wiki g0v0! dan perlu dibersihkan atau ditulis semula. Sekiranya anda boleh membantu, sila kemas kini rencana ini!
+show.stub=Rencana ini tidak lengkap dan perlu dikembangkan lagi.
+show.toc=Kandungan
+show.edit.link=Tunjuk di Github
+show.translation.outdated=Halaman ini mengandungi terjemahan kandungan asal yang usang. Sila semak {0} untuk maklumat terjitu (dan silalah juga bantu mengemas kini terjemahan sekiranya anda mampu)!
+show.translation.default=Versi Bahasa Inggeris
+
+[osu.Game.Resources.Localisation.WindowsAssociationManager]
+osu_beatmap=Peta Rentak g0v0!
+osu_replay=Ulangan g0v0!
+osu_skin=Rupa g0v0!
+osu_protocol=g0v0!
+osu_multiplayer=g0v0! Multipemain

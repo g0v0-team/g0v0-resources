@@ -1,0 +1,1303 @@
+# no. Keys must exist in en.lang; the English text lives in the code.
+
+[osu.Game.Resources.Localisation.AccountCreation]
+new_player_registration=Registrer ny bruker
+lets_get_you_started=La oss komme i gang
+lets_create_an_account=La oss opprette en konto!
+multi_account_warning_help=Hjelp, jeg får ikke tilgang til kontoen min!
+multi_account_warning_accept=Jeg forstår. Denne kontoen er ikke til meg.
+username_description=Dette vil være din offentlige tilstedeværelse. Ingen banning, ingen etterligning. Unngå også å gi ut dine egne personlige opplysninger!
+email_description_1=Vil bli brukt til varslinger, kontobekreftelse og hvis du glemmer passordet ditt. Ingen spam, aldri.
+email_description_2=\u0020Sørg for at det blir rett!
+
+[osu.Game.Resources.Localisation.AudioSettings]
+audio_section_header=Lyd
+audio_devices_header=Enheter
+volume_header=Volum
+output_device=Utgangsenhet
+positional_hitsound_audio_level=Hitsound stereo fordeling
+master_volume=Hovedvolum
+master_volume_inactive=Hovedvolum (vindu ute av fokus)
+effect_volume=Effekt
+music_volume=Musikk
+offset_header=Offset justering
+audio_offset=Lyd offset
+suggested_offset_note=Spill noen beatmaps for å få en foreslått offset!
+suggested_offset_correct=Basert på de(n) siste {0} spillingen(e), er din offset riktig innstilt!
+suggested_offset_value_received=Basert på de(n) {0} siste spillingen(e), er foreslått offset {1} ms.
+apply_suggested_offset=Bruk foreslått offset
+offset_wizard=Offset wizard
+
+[osu.Game.Resources.Localisation.BeatmapOffsetControl]
+beatmap_offset=Lyd-offset (dette beatmappet)
+previous_play=Forrige kart:
+previous_play_too_short_to_use_for_calibration=Forrige avspilling for kort til å brukes til kalibrering
+calibrate_using_last_play=Kalibrer med siste avspilling
+hit_objects_appear_later=(treff på objekter vises senere)
+hit_objects_appear_earlier=(treff på objekter vises tidligere)
+
+[osu.Game.Resources.Localisation.BeatmapOverlayStrings]
+understood=Jeg forstår
+
+[osu.Game.Resources.Localisation.BeatmapSubmission]
+beatmap_submission_title=Beatmap innsending
+beatmap_submission_description=Del ditt beatmap med verden!
+content_permissions=Innholdstillatelser
+content_permissions_acknowledgement=Jeg forstår
+frequently_asked_questions=Ofte spurte spørsmål
+submission_settings=Innstillinger for innsending
+confirm_submission=Send inn beatmap!
+exporting=Eksporterer beatmap for kompatibilitet...
+preparing=Forbereder opplasting...
+uploading=Laster opp beatmap innhold...
+finishing=Fullfører...
+content_permissions_disclaimer=Før du fortsetter, ber vi deg sjekke om innholdet du laster opp er klarert for opplasting. Vær oppmerksom på at du har ansvaret for innholdet du laster opp til plattformen og hvis du er i tvil, bør du be om tillatelse fra innholdsskaperne før opplasting!
+check_content_usage_guidelines=Sjekk retningslinjer for bruk av innhold for mer informasjon
+beatmap_ranking_criteria=Beatmap rangeringskriterier
+beatmap_ranking_criteria_description=Er du sikker på at du er innenfor retningslinjene? Sjekk listen og fremskynde rangeringsprosessen!
+submission_process=Prosess for innlevering
+submission_process_description=Usikker på innsendingsprosessen? Sjekk ut wiki-oppføringen!
+mapping_help_forum=Tilording av hjelpeforum
+mapping_help_forum_description=Har du noen spørsmål om mapping og innsending? Spør om det i forumet!
+modding_queues_forum=Modding køer forum
+modding_queues_forum_description=Har du trøbbel ved å få tilbakemelding? Gjerne spør i en mod kø!
+beatmap_submission_target_caption=Hvor vil du legge ut beatmappet ditt?
+beatmap_submission_target_wip=Under arbeid / Hjelp (ikke komplett, ikke klar for rangering)
+beatmap_submission_target_pending=Venter (fullført, klar for rangering)
+notify_for_discussion_replies=Motta varsler om diskusjon svar
+load_in_browser_after_submission=Last inn i nettleser etter innsending
+legacy_export_disclaimer=Merk: For å gjøre det mulig for brukere av all g0v0!-versjoner for å nyte ditt beatmap, vil den bli eksportert i et bakovers-kompatibelt format. Samtidig som vi har arbeidet for å sikre at denne prosessen holder beatmappet som er spillbar i sin tiltenkte form. noen data relatert til funksjoner som tidligere versjoner av g0v0! ikke støtter kan gå tapt.
+empty_beatmaps_cannot_be_submitted=Tomme beatmaps kan ikke sendes.
+update_beatmap=Oppdater beatmap!
+upload_new_beatmap=Last opp NY beatmap!
+
+[osu.Game.Resources.Localisation.BindingSettings]
+shortcut_and_gameplay_bindings=Snarveis- og spillbindinger
+configure=Konfigurer
+change_bindings_button=endre globale snarveistaster og spillbindinger
+
+[osu.Game.Resources.Localisation.BreakInfo]
+current_progress_title=Nåværende fremgang
+show_info_grade=Karakter
+
+[osu.Game.Resources.Localisation.ButtonSystem]
+solo=solo
+multi=multi
+playlists=spillelister
+play=spill\n
+edit=rediger
+browse=bla gjennom
+settings=instillinger
+back=tilbake
+exit=avslutt
+daily_challenge=daglig utfordring
+lounge=venterom
+quick_play=kvikk spill
+ranked_play=rangert spill
+mobile_disclaimer_header=Et par viktige ord fra utviklerne!
+mobile_disclaimer_body=Selv om vi har gitt ut g0v0! på mobile plattformer for at så mange som mulig kan nyte spillet, ligger fokusen vårt fortsatt på PC-versjonen.\n\nTiden din med spillet vil ikke være perfekt, og kan til og med oppleves som dårligere, i forhold til spill som er laget spesifikt for mobil.\n\nVær så snill og vær tålmodig med oss mens vi gjør spillet bedre for deg!
+mobile_disclaimer_ok_button=Forstått
+
+[osu.Game.Resources.Localisation.Chat]
+header_title=chat
+header_description=bli med i sanntidsdiskusjonen
+mention_user=Nevn
+in_game_input_placeholder=trykk enter for å chatte...
+
+[osu.Game.Resources.Localisation.Common]
+back=Tilbake
+next=Neste
+finish=Fullfør
+enabled=Aktivert
+disabled=Deaktivert
+default=Standard
+export=Eksporter
+width=Bredde
+height=Høyde
+downloading=Laster ned...
+importing=Importerer...
+deselect_all=Fjern all markering
+select_all=Velg alle
+beatmaps=Beatmaps
+scores=Rekorder
+skins=Stiler
+collections=Samlinger
+mod_presets=Mod-forholdsinnstillinger
+name=Navn
+description=Beskrivelse
+menu_bar_file=Fil
+menu_bar_edit=Rediger
+menu_bar_view=Vis
+undo=Angre
+redo=Gjenta
+cut=Klipp ut
+copy=Kopier
+paste=Lim inn
+clone=Dupliser
+exit=Avslutt
+caps_lock_is_active=Caps lock er på
+revert_to_default=Gjenopprett systemstandard
+general=Generelt
+copy_link=Kopier lenke
+
+[osu.Game.Resources.Localisation.ContextMenu]
+view_profile=Vis profil
+view_beatmap=Vis beatmap
+invite_player=Inviter til rommet
+spectate_player=Se på
+confirm_block_user=Er du sikker på at du vil blokkere {0}?
+confirm_unblock_user=Er du sikker på at du vil oppheve blokkeringen av {0}?
+
+[osu.Game.Resources.Localisation.DailyChallenge]
+todays_daily_challenge_has_concluded=Dagens dagelige utfordring har konkludert - takk for at du spilte!\n\nMorgendagens utfordring forberedes nå og vil dukke opp snart.
+todays_daily_challenge_is_now=Dagens daglige utfordring er live nå! Klikk her for å spille.
+
+[osu.Game.Resources.Localisation.DailyChallengeStatsDisplay]
+unit_day={0}d
+unit_week={0}u
+
+[osu.Game.Resources.Localisation.DebugSettings]
+import_files=Importer filer
+run_latency_certifier=Kjør offsetsertifikator\u0020
+
+[osu.Game.Resources.Localisation.DeleteConfirmationContent]
+beatmaps=Er du sikker på at du vil slette alle beatmaps?
+beatmap_videos=Er du sikker på at du vil slette alle beatmap videoer? Dette er ikke reverserbart!
+offsets=Er du sikker på at du vil tilbakestille alle lokale beatmap offsets? Dette can ikke angres!
+skins=Er du sikker på at du vil slette alle skin? Dette er ikke reverserbart!
+collections=Er du sikker på at du vil slette alle kolleksjoner? Dette er ikke reverserbart!
+scores=Er du sikker på at du vil slette alle scores? Dette er ikke reverserbart!
+mod_presets=Er du sikker på at du vil fjerne alle forhånds innstilt mod innstillinger?\u0020
+
+[osu.Game.Resources.Localisation.Dialog]
+header_text=Merk
+deletion_header_text=Vil du virkelig slette følgende:
+confirm=Ja. Gjør det.
+cancel=Nei! Avbryt oppdraget
+stable_directory_location_header_text=Kunne ikke automatisk finne en stable installasjon.
+stable_directory_location_body_text=En eksisterende installasjon kan ikke bli funnet. Om du vet hvor den ligger, kan du hjelpe å finne den.
+stable_directory_location_ok_button=Jepp! Jeg vet hvor den ligger!
+stable_directory_location_cancel_button=Faktisk, så har jeg ikke stable installert.
+beatmap_clear_scores_body_text=Alle lokale poengsummer på {0}
+close_playlist_header_text=Er du sikker på at du vil lukke følgende spilleliste:
+confirm_abort_match_header_text=Er du sikker på at du vil avbryte denne kampen?
+confirm_exit_header_text=Er du sikker på at du vil avslutte g0v0!?
+confirm_exit_body_text=Siste sjanse å snu
+confirm_exit_body_text_ongoing_operations=Det pågår noen bakgrunnsoperasjoner som vil bli avbrutt om du fortsetter:\n\n{0}
+confirm_exit_body_text_other_ongoing_operations=Det pågår noen bakgrunnsoperasjoner som vil bli avbrutt om du fortsetter:\n\n{0}\n\nog {1} andre operasjon(er).
+confirm_exit_ok_button=La meg ut!
+confirm_exit_cancel_button=Bare litt til...
+confirm_discard_changes_header_text=Er du sikker på at du vil gå tilbake?
+confirm_discard_changes_body_text=Dette vil kaste bort alle ulagrede endringer
+confirm_discard_changes_cancel_button=Nei jeg mente ikke å
+external_link_body_text=Er du sikker på at du vil åpne følgende link i en nettleser?\n\n{0}
+external_link_ok_button=Åpne i nettleser
+delete_comment_body_text=Er du sikker på at du vil slette din kommentar?
+confirm_exit_multiplayer_match_body_text=Er du sikker på at du vil forlate denne flerspillerkampen?
+
+[osu.Game.Resources.Localisation.Editor]
+beatmap_editor=Beatmap redigeringsverktøy
+waveform_opacity=Bølgeformsopasitet
+show_hit_markers=Vis treffmarkører
+auto_seek_on_placement=Beveg automatisk etter plassering av objekter
+timing=Timing\n
+set_preview_point_to_current=Angi forhåndsvisningpunkt som nåværende tidspunkt
+export_for_editing=For redigering (.olz)
+export_for_compatibility=For kompatibilitet (.osz)
+create_new_difficulty=Lag ny vanskelighetsgrad
+change_difficulty=Endre vanskelighetsgrad
+delete_difficulty=Slett vanskelighetsgrad
+setup_screen=oppsett
+compose_screen=komponer
+design_screen=design
+timing_screen=timing
+verify_screen=bekreft
+playback_speed=Avspillingshastighet
+test_beatmap=Test!
+rotation_unsnapped={0:0}°
+rotation_snapped={0:0}° (snapped)
+must_be_in_editor_to_handle_links=Må være i redigeringsmodus for å håndtere redigeringslenker
+failed_to_parse_edtior_link=Feilet å lese redigeringslenken
+
+[osu.Game.Resources.Localisation.EditorDialogs]
+new_difficulty_dialog_header=Ønsker du å opprette en blank vanskelighetsgrad?
+create_new=Ja, la oss starte på nytt!
+create_copy=Nei, lag en lik kopi av denne vanskelighetsgraden
+keep_editing=Jeg har ombestemt meg, jeg vil forsette å redigere på denne vanskelighetsgraden
+save_dialog_header=Vil du lagre endringene dine?
+save=Lagre mesterverket mitt!
+forget_all_changes=Forkast alle endringer
+continue_editing=Oops, fortsett redigering
+editor_reload_dialog_header=Editoren må lastes inn på nytt for å bruke denne endringen. Beatmappet vil bli lagret.
+discard_unsaved_changes_dialog_header=Forkast alle ulagrede endringer? Dette kan ikke angres.
+
+[osu.Game.Resources.Localisation.EditorSetup]
+beatmap_setup=Oppsett av Beatmap/Beatmap-oppsett
+beatmap_setup_description=endre generelle innstillinger for beatmap-en din
+colours_header=Farger
+hit_circle_slider_combos=Treffsirkel / Sliderkomboer
+design_header=Design
+enable_countdown=Aktiver nedtelling
+countdown_description=Hvis aktivert, vil en "Er du klar? 3, 2, 1, GO!" nedtelling vil bli satt inn i begynnelsen av beatmap, forutsatt at det er nok tid til å gjøre det.
+countdown_speed=Nedtellingshastighet
+countdown_offset_description=Hvis nedtellingen høres ut som den er ute av sync, bruk dette for å flytte den ett eller flere taktslag tidligere.
+countdown_offset=Nedtellingsforskyvning
+widescreen_support=Widescreen-støtte
+widescreen_support_description=Lar storyboards bruke hele skjermen, i stedet for å være begrenset til et 4:3-område.
+epilepsy_warning=Epilepsi-advarsel
+epilepsy_warning_description=Anbefales hvis storyboardet eller videoen inneholder scener med raskt blinkende farger.
+letterbox_during_breaks=Letterbox under pauser
+letterbox_during_breaks_description=Legger til horisontal letterboxing for å gi et filmatisk utseende i pauser.
+samples_match_playback_rate=Samplene samsvarer med avspillingshastigheten
+samples_match_playback_rate_description=Når aktivert, vil alle samples øke eller redusere hastigheten når mods som endrer på hastigeheten er aktivert.
+circle_size_description=Størrelsen av alle treffobjekt
+drain_rate_description=Graden av passiv liv-tømming under spill
+approach_rate_description=Hvor fort objektene vises til spilleren
+overall_difficulty_description=Hårdheten til treffvinduer og vanskeligheten til spesielle gjenstander (f. eks. spinnere)
+tick_rate=Tick Rate
+tick_rate_description=Angir hvor mange "ticks" som genereres i lange treffobjekter. 1 setter tick på hver slag, 2 vil være to ganger per slag osv.
+base_velocity=Grunnhastighet
+base_velocity_description=Grunnhastigheten til beatmappet påvirker ting som gliderhastighet og skollehastigheten i noen spill-moduser.
+metadata_header=Metadata
+romanised_artist=Romanisert artist
+romanised_title=Romanisert tittel
+creator=Skaper
+difficulty_name=Vansklighetsgradens navn
+resources_header=Ressurser
+audio_track=Lydspor
+click_to_select_track=Trykk for å velge ett spor
+click_to_select_background=Trykk for å velge ett bakgrunnsbilde
+ruleset=Ruleset ({0})
+combo_colour_prefix=Kombo
+artist=Artist
+title=Tittel
+difficulty_header=Vanskelighetsgrad
+drag_to_set_background=Dra bilde hit for å angi bakgrunnsbilde!
+
+[osu.Game.Resources.Localisation.FirstRunSetupBeatmapScreen]
+header=Henter Beatmaps/Skaffe Beatmaps\n
+description=«Beatmaps» er det vi kaller spillbare nivåer. g0v0! kommer ikke med noen forhåndsinnlastede beatmaps. Dette trinnet hjelper deg med å komme i gang med beatmapsamlingen din.
+bundled_description=For å få deg i gang har vi noen anbefalte beatmaps.
+bundled_button=Hent anbefalte beatmaps
+downloading_in_background=Beatmaps vil lastes ned i bakgrunnen. Du kan fortsette med opsettet mens dette skjer!
+obtain_more_beatmaps=Du kan også skaffe flere beatmaps i hovedmenyen "Bla gjennom" når som helst.
+currently_loaded_beatmaps=Du har for øyeblikket {0} beatmap(s) lastet!
+
+[osu.Game.Resources.Localisation.FirstRunSetupOverlay]
+get_started=Kom igang
+click_to_resume_first_run_setup_at_any_point=Klikk her for å gjenoppta oppsetting når som helst
+first_run_setup_title=Oppsett
+first_run_setup_description=Tilpass g0v0 for å passe deg
+welcome_title=Velkommen
+welcome_description=Velkommen til oppsetningsguiden\n\ng0v0! er ett svært konfigurerbart spill, og å hoppe rett inn i innstillingene kan noen ganger være veldig overveldende. Denne guiden vil hjelpe deg med å få de viktige valgene ut av veien for å sikre deg en god førstegangsopplevelse!
+ui_scale_description=Størrelsen av g0v0! sitt grensesnitt kan bli justert til din smak.
+behaviour=Oppførsel
+behaviour_description=Noen ny standarder for spilloppførsel har blitt implementert med mål om å forbedre spillopplevelsen og gjøre den mer tilgjengelig for alle.\n\nVi anbefaler at du tester de nye standardene, men hvis du vil at ting skal føles mer som de klassiske versjonene av g0v0!, så kan du enkelt bruke noen fornuftige standarder nedenfor.
+new_defaults=Nye standarder
+classic_defaults=Klassiske standarder
+
+[osu.Game.Resources.Localisation.GameplayMenuOverlay]
+continue=Fortsett
+retry=Prøv igjen
+quit=Avslutt
+failed_header=mislyktes
+paused_header=pauset
+retry_count=Antall ganger prøvd på nytt:\u0020
+song_progress=Sangens fremdrift:\u0020
+
+[osu.Game.Resources.Localisation.GameplaySettings]
+gameplay_section_header=Spill
+beatmap_header=Beatmap
+audio=Lyd
+h_u_d=HUD
+input=Inndata
+background=Bakgrunn
+dim=Bakgrunnsdimming
+blur=Uskarp bakgrunn
+lighten_during_breaks=Lys opp spillområde i pauser
+hud_visibility_mode=Hud-overlay synlighets-modus
+show_health_display_when_cant_fail=Vis liv selv om du ikke kan mislykkes
+show_replay_settings_overlay=Vis repriseinnstillingsoverlegg
+fade_playfield_when_health_low=Farg spillområdet rødt når du har lavt liv
+star_fountains=Stjerne fontener
+key_overlay=Alltid vis inndata-overlay
+gameplay_leaderboard=Alltid vis spill-rekorder
+always_show_hold_for_menu_button=Vis alltid hold for meny-knapp
+require_holding_key_to_pause_gameplay=Krev holdningsnøkkel for å sette på pause
+always_play_first_combo_break=Alltid spill av første combo-break lyd
+score_display_mode=Rekord-visningsmodus
+disable_win_key=Deaktiver Windows-tasten under spill
+mods_header=Modifikasjoner
+increase_first_object_visibility=Øk synligheten av første objekt når synsnedsettelses mods er aktivert
+hide_during_gameplay=Skjul under spill
+always_show_hud=Alltid
+never_show_hud=Aldri
+standardised_score_display=Standarisert
+classic_score_display=Klassisk
+
+[osu.Game.Resources.Localisation.GeneralSettings]
+language_header=Språk
+language_dropdown=Språk
+prefer_original=Foretrekk metadata på originalspråket
+prefer_24_hour_time_display=Foretrekk 24-timers tidsvisning
+update_header=Oppdateringer
+release_stream=Oppdateringsstrøm
+check_update=Se etter oppdateringer
+checking_for_updates=Ser etter oppdateringer
+open_osu_folder=Åpne g0v0! mappe
+export_logs=Eksporter logger
+change_folder_location=Endre mappeplassering...
+run_setup_wizard=Kjør oppsettingsguide
+change_release_stream_package_warning=Sjekk med din pakkebehandler / leverandør for andre utgivelsestrømmer.
+change_release_stream_confirmation=Er du sikker på at du ønsker å starte en potensielt ustabil versjon av spillet?
+change_release_stream_confirmation_info=Hvis du støter på problemer ved å starte spillet kan du laste ned installeringsprogrammet fra det offisielle nettstedet for gjenoppretting.
+running_latest_release=Du kjører den siste utgivelsen ({0})
+
+[osu.Game.Resources.Localisation.GlobalActionKeyBinding]
+toggle_chat=Åpne/lukke chat-overlay
+toggle_social=Åpne/lukke sosial-overlay
+reset_input_settings=Tilbakestill inndatainnstillingene
+toggle_toolbar=Åpne/lukke verktøyslinje
+toggle_settings=Åpne/lukke innstillinger
+toggle_beatmap_listing=Åpne/lukke beatmap-liste
+increase_volume=Øk volum
+decrease_volume=Demp volum
+toggle_mute=Slå demping av/på
+skip_cutscene=Hopp over filmsekvens
+quick_retry=Prøv på nytt raskt (hold)
+take_screenshot=Ta ett skjermbilde
+toggle_gameplay_mouse_buttons=Vis/skjul museknappene i spill
+back=Tilbake
+increase_scroll_speed=Øk rullehastighet
+decrease_scroll_speed=Reduser rullehastighet
+select=Velg
+quick_exit=Kjapp avsluttning (hold)
+music_next=Neste sang
+music_prev=Forrige sang
+music_play=Spill av / Pause
+toggle_now_playing=Skru av/på avspillingsoverlay
+select_previous=Forrige valg
+select_next=Neste valg
+home=Hjem
+toggle_notifications=Åpne/lukke notifikasjonspanel
+toggle_profile=Åpne/lukke profil
+pause_gameplay=Pause/fortsett spill
+editor_setup_mode=Installasjonsmodus
+editor_compose_mode=Komposisjonsmodus
+editor_design_mode=Designmodus
+editor_timing_mode=Timing-modus
+editor_tap_for_bpm=Trykk for BPM
+editor_clone_selection=Klon markeringen
+editor_test_gameplay=Test beatmap
+hold_for_hud=Hold for HUD
+random_skin=Tilfeldig skin
+toggle_pause_replay=Pause / fortsett reprise
+toggle_in_game_interface=Vis/skjul spill-grensesnitt
+toggle_mod_selection=Åpne/lukke mod-valgsskjerm
+deselect_all_mods=Deaktiver alle mods
+select_next_random=Tilfeldig
+select_previous_random=Spol tilbake
+toggle_beatmap_options=Beatmap innstillinger
+editor_verify_mode=Verifikasjonsmodus
+editor_nudge_left=Skyv markeringen til venstre
+editor_nudge_right=Skyv markeringen til høyre
+editor_flip_horizontally=Vend markeringen vannrett
+editor_flip_vertically=Vend markeringen loddrett
+editor_increase_distance_spacing=Øk avstand
+editor_decrease_distance_spacing=Reduser avstand
+toggle_skin_editor=Åpne/lukke skin editor
+toggle_fps_counter=Slå på/av FPS-viseren
+previous_volume_meter=Siste volummeter
+next_volume_meter=Neste volummeter
+seek_replay_forward=Spol frem i reprisen
+seek_replay_backward=Spol tilbake i reprisen
+toggle_chat_focus=Skift chat-fokus
+
+[osu.Game.Resources.Localisation.GraphicsSettings]
+graphics_section_header=Grafikk
+renderer_header=Renderer
+renderer=Renderer
+frame_limiter=FPS-begrensing
+threading_mode=Tråd-tilstand
+show_fps=Vis FPS
+layout_header=Layout
+screen_mode=Skjermmodus
+resolution=Oppløsning
+display=Skjerm
+ui_scaling=UI-skalering
+screen_scaling=Skjerm-skalering
+horizontal_position=Horisontal posisjon
+vertical_position=Vertikal posisjon
+horizontal_scale=Horisontal skalering
+vertical_scale=Vertikal skalering
+not_fullscreen_note=Kjøring uten fullskjerm vil øke inndataforsinkelsen din!
+detail_settings_header=Detaljeinnstillinger
+storyboard_video=Storyboard / video
+combo_colour_normalisation=Combofarge-normalisering
+hit_lighting=Treffbelysning
+screenshots=Skjermbilder
+screenshot_format=Skjermbilde-format
+show_cursor_in_screenshots=Vis meny-musepeker i skjermbilder
+video_header=Video
+use_hardware_acceleration=Bruk hardware-akselerasjon
+jpg_web_friendly=JPG (nett-vennlig)
+png_lossless=PNG (tapsfri)
+change_renderer_configuration=For å endre renderer vil spillet lukkes. Vennligst åpne spillet igjen.
+minimise_on_focus_loss=Minimer g0v0! når du bytter til en annen app
+shrink_game_to_safe_area=Forminsk spillet for å unngå kameraer og hakk
+
+[osu.Game.Resources.Localisation.HUD.BarHitErrorMeter]
+judgement_line_thickness=Linjetykkelsen til bedømmelsene
+judgement_line_thickness_description=Hvor tykk de individuelle linjene skal være.
+colour_bar_visibility=Vis fargelinjer
+show_moving_average=Vis glidende gjennomsnittspil
+show_moving_average_description=Om en pil skal bevege seg under baren som viser gjennomsnittlig avvik.
+centre_marker_style=Sentrer markørstil
+centre_marker_style_description=Hvordan signalisere midten av skjermen
+centre_marker_styles_none=Ingen
+centre_marker_styles_circle=Sirkel
+centre_marker_styles_line=Linje
+label_style=Etikettstil
+label_style_description=Hvordan vise tidlige/sene ekstremiteter
+label_styles_none=Ingen
+label_styles_icons=Ikoner
+label_styles_text=Tekst
+
+[osu.Game.Resources.Localisation.HUD.ColourHitError]
+judgement_count=Antall bedømmelser
+judgement_count_description=Antall viste bedømmelser
+judgement_spacing=Bedømmelsesavstand
+judgement_spacing_description=Avstanden mellom hver viste bedømmelse
+judgement_shape=Bedømmelsesform
+judgement_shape_description=Formen på hver viste bedømmelse
+shape_style_cricle=Sirkel
+shape_style_square=Kvadrat
+
+[osu.Game.Resources.Localisation.HUD.GameplayAccuracyCounter]
+accuracy_display=Presisjonsvisningsmodus
+accuracy_display_description=Hvilken presisjonsmodus som skal vises.
+accuracy_display_mode_standard=Standard
+accuracy_display_mode_max=Maksimum oppnåelig
+accuracy_display_mode_min=Minimum oppnåelig
+
+[osu.Game.Resources.Localisation.HUD.JudgementCounterDisplay]
+judgement_display_mode=Visningsmodus
+flow_direction=Motretning
+show_judgement_names=Vis bedømmelsesnavn
+show_max_judgement=Vis maks bedømmelse
+judgement_display_mode_simple=Enkel
+judgement_display_mode_normal=Normal
+judgement_display_mode_all=Alle
+
+[osu.Game.Resources.Localisation.HUD.SongProgress]
+show_graph=Vis vanskelighetsgraf
+show_graph_description=Om en vanskelighetsgraf skal vises gjennom hele beatmappet
+show_time=Vis tid
+show_time_description=Om bestått og gjenværende tid skal vises
+
+[osu.Game.Resources.Localisation.HUD.SpectatorList]
+spectator_count=Tilskuere ({0})
+
+[osu.Game.Resources.Localisation.InputSettings]
+input_section_header=Inndata
+global_key_binding_header=Global
+overlays_section=Overlay-er
+song_select_section=Sangvalg
+replay_section=Reprise
+audio_section=Lyd
+editor_section=Redigering
+reset_section_button=Tilbakestill alle knapper i seksjonen
+key_binding_panel_header=konfigurasjon
+key_binding_panel_description=Tilpass knappene dine!
+key_binding_conflict_detected=Bindingen du har valgt er i konflikt med en annen eksisterende binding.
+keep_existing_binding=Behold eksisterende
+apply_new_binding=Ta i bruk ny
+action_has_no_key_binding=(ingen)
+
+[osu.Game.Resources.Localisation.JoystickSettings]
+joystick_gamepad=Joystick / Kontroller
+deadzone_threshold=Deadzone
+
+[osu.Game.Resources.Localisation.LayoutSettings]
+checking_for_fullscreen_capabilities=Sjekker fullskjermsegenskaper...\u0020
+osu_is_running_exclusive_fullscreen=g0v0! kjører i eksklusiv fullskjerm, med garanti for lav latency!
+unable_to_run_exclusive_fullscreen=Kan ikke kjøre i eksklusiv fullskjerm. Du kan oppleve en viss inndataforsinkelse.
+fullscreen_macos_note=Bruk av fullskjerm på macOS gjør at interaksjon med menylinjen og mellomrom ikke lenger fungerer, og kan føre til at det fryser hvis en systemdialog vises. Det anbefales å bruke borderless window.
+scale_everything_excluding_overlays=Eksluder overlays
+scale_everything=Alt
+scale_gameplay=Spill
+scaling_off=Av
+
+[osu.Game.Resources.Localisation.Leaderboard]
+couldnt_fetch_scores=Kunne ikke hente rekorder!
+please_select_a_beatmap=Vennligst velg ett beatmap!
+leaderboards_are_not_available_for_this_ruleset=Rangeringsliste er ikke tilgjengelig for dette rulesettet!
+leaderboards_are_not_available_for_this_beatmap=Rangeringsliste er ikke tilgjengelig for dette beatmappet!
+no_records_yet=Ingen rekorder enda!
+please_sign_in_to_view_online_leaderboards=Vennligst logg på for å se rangeringslister!
+no_team=Du er ikke en del av et lag. Har du vurdert å bli med i et?
+
+[osu.Game.Resources.Localisation.LoginPanel]
+do_not_disturb=Ikke forstyrr
+appear_offline=Vis som frakoblet
+signed_in=Logget inn
+sign_out=Logg ut
+account=Konto
+remember_username=Husk brukernavn
+stay_signed_in=Husk meg
+register=Registrer
+
+[osu.Game.Resources.Localisation.MaintenanceSettings]
+maintenance_section_header=Vedlikehold
+select_directory=Velg mappe
+migration_in_progress=Migrering pågår
+migration_description=Dette kan ta noen minutter basert på hastigheten til disk(ene) din(e).
+prohibited_interact_during_migration=Vennligst unngå interaksjon med spillet!
+select_new_location=Vennligst velg ny mappe
+target_directory_already_installed_osu=Det ser ut som at den velgte mappen allerede har en g0v0!-installasjon. Vil du bruke denne dataen istedet?
+delete_all_beatmaps=Slett ALLE beatmaps
+delete_all_beatmap_videos=Slett ALLE beatmapvideoer
+delete_all_scores=Slett ALLE rekorder
+delete_all_skins=Slett ALLE skins
+delete_all_collections=Slett ALLE samlinger
+restore_all_hidden_difficulties=Gjenopprett alle skulte vanskelighetsgrader
+restore_all_recently_deleted_beatmaps=Gjenopprett alle nylig slettede beatmaps
+delete_all_mod_presets=Slett ALLE mod-forholdsinnstillinger
+restore_all_recently_deleted_mod_presets=Gjenopprett alle nylig slettede mod-forholdsinnstillinger
+deleted_all_collections=Slettet alle samlinger!
+deleted_all_mod_presets=Slettet alle mod-forholdsinnstillinger!
+restored_all_deleted_mod_presets=Gjenopprettet alle mod-forholdsinnstillinger!
+stable_directory_select_header=Vennligst velg din stable installasjonsmappe
+
+[osu.Game.Resources.Localisation.ModSelectOverlay]
+mod_select_title=Mod Velg
+mod_select_description=Mods gir forskjellige måter å nyte spillet. Noen har en effekt på poengsummen du kan oppnå ved rangert spill. Andre er kun for moro.
+mod_customisation=Mod tilpasning
+personal_presets=Personlige forhåndsinnstillinger
+add_preset=Legg til forhåndsinnstilling
+use_current_mods=Bruk gjeldende mods
+tab_to_search=tab for å søke...
+score_multiplier=Score Multiplikator
+ranked=Rangert
+ranked_explanation=Performance points kan bli gitt for de aktive moddene.
+unranked=Urangert
+
+[osu.Game.Resources.Localisation.MouseSettings]
+mouse=Mus
+not_applicable_full_screen=Kan ikke brukes i fullskjermsmodus
+high_precision_mouse=Bruk direkte input
+high_precision_mouse_tooltip=Forsøker å omgå enhver museakselerasjonssystem. På windows er dette tidligere kjent som "Rå input".
+confine_mouse_mode=Begrens musepekern til vinduet
+disable_mouse_wheel_volume_adjust=Deaktiver musehjulet under spill
+disable_mouse_wheel_volume_adjust_tooltip=Volumet kan fortsatt bli justert med musehjulet ved å holde "ALT"
+disable_clicks=Deaktiver klikk under spilling
+enable_high_precision_for_sensitivity_adjust=Aktiver direkte input for å justere sensitivitet
+cursor_sensitivity=Musefølsomhet
+high_precision_platform_warning=Denne innstillingen har kjente problemer på din platform. Hvis du får problemer, så er det anbefalt å justere sensitivitet eksternt og holde denne innstillingen deaktivert inntil videre.
+always_confine=Alltid
+confine_during_gameplay=Under Spill
+never_confine=Aldri
+
+[osu.Game.Resources.Localisation.MultiplayerMatchStrings]
+stop_countdown=Stopp nedtelling
+countdown_settings=Nedtellingsinnstillinger
+start_match_width_countdown=Start match i {0}
+
+[osu.Game.Resources.Localisation.MultiplayerTeamResultsScreen]
+team_wins=Lag {0} vinner!
+the_teams_are_tied=Det ble uavgjort mellom lagene!
+
+[osu.Game.Resources.Localisation.NamedOverlayComponent]
+beatmap_listing_description=finn nye beatmaps
+changelog_description=se nyeste oppdateringer i g0v0! økosystem
+dashboard_description=vis dine venner og annen informasjon
+rankings_description=finn ut hvem som er best akkurat nå
+news_description=se nyheter om samfunnsbegivenheter
+wiki_description=kunnskapsbase
+
+[osu.Game.Resources.Localisation.Notifications]
+header_title=varsler
+header_description=venter på deg
+running_tasks=Pågående Oppgaver
+clear_all=Tøm alt
+battery_low=Batterinivået ditt er lavt! Lad enheten din for å forhindre avbrudd når du spiller.
+game_volume_too_low=Spillvolumet ditt er for lavt for å høre noe! Trykk her for å gjenopprette det.
+no_autoplay_mod=Dette rulesettet har ikke en autoplay mod tilgjengelig!
+audio_playback_issue=Det ser ut som at g0v0! ikke klarer å lage lyd. Vennligst prøv å endre lyd-enhet til en fungerende innstilling.
+score_overlay_disabled=Rekord-overlayet er deaktivert. Du kan slå den på ved å trykke på {0}.
+unsupported_or_dangerous_url_protocol=URL-adressen {0} har en ustøttet eller farlig protokoll og vil dermed ikke bli åpnet.
+subsequent_messages_logged=Påfølgende meldinger har blitt logget. Klikk for å se loggfiler.
+tablet_support_disabled_due_to_error=Deaktiverer støtte for tegnebrett på grunn av feil: "{0}"
+encountered_tablet_warning=Advarsel om tegnebrett, tegnebrett ditt blir kanskje ikke å fungere som det skal. Klikk her for en liste over alle tegnebrett som støttes.
+unsupported_link_type=Denne lenke-typen støttes ikke enda!
+invited_you_to_the_multiplayer={0} inviterte deg til flerspillerkamp "{1}"! Klikk for å bli med.
+missing_beatmap_for_replay=Du har ikke beatmappet for denne reprisen.
+downloading_beatmap_for_replay=Laster ned manglende beatmap for denne reprisen...
+mismatching_beatmap_for_replay=Din lokale kopi av beatmappet for denne reprisen ser ut til å være annerledes enn forventet. Du må kanskje oppdatere eller laste ned beatmappet på nytt.
+game_version_after_update=Du kjører nå g0v0! {0}.\nKlikk for å se hva som er nytt!
+update_ready_to_install=Oppdatering klar for installering. Klikk for å starte på nytt!
+downloading_update=Laster ned oppdatering...
+
+[osu.Game.Resources.Localisation.NowPlaying]
+header_title=spiller nå
+header_description=håndter sangen som spilles av
+
+[osu.Game.Resources.Localisation.OnlinePlay]
+supporter_only_duration_notice=Spillelistevarigheter lengre enn 2 uker krever enn aktiv supporter tagg.
+cant_invite_this_user_as=Kan ikke invitere denne brukeren da du har blokkert dem eller de har blokkert deg.
+cant_invite_this_user_as1=Kan ikke invitere denne brukeren da de ikke tillater ikke-vennskommunikasjon.
+
+[osu.Game.Resources.Localisation.OnlineSettings]
+online_section_header=Tilkoblet
+alerts_and_privacy_header=Varsler og Personvern
+notify_on_mentioned=Vis et varsel når noen nevner navnet ditt
+notify_on_private_message=Vis et varsel når du får en privat melding
+integrations_header=Integrasjoner\u0020
+discord_rich_presence=Discord Rich Presence
+external_link_warning=Advar om å åpne eksterne lenker
+prefer_no_video=Foretrekk nedlastinger uten video
+automatically_download_missing_beatmaps=Automatisk nedlasting av manglende beatmaps
+show_explicit_content=Vis eksplisitt innhold i søkeresultater
+hide_identifiable_information=Skjul identifiserbar informasjon
+discord_presence_full=Full
+discord_presence_off=Av
+
+[osu.Game.Resources.Localisation.PlaybackSettings]
+step_backward_frame=Hopp bakover et bilde
+step_forward_frame=Hopp fremover et bilde
+seek_backward_seconds=Spol {0} sekunder bakover
+seek_forward_seconds=Spol {0} sekunder fremover
+
+[osu.Game.Resources.Localisation.PopupDialog]
+update_locally_modified_text=Er du sikker på at du vil oppdatere denne beatmappen?
+update_locally_modified_description=Dette vil kaste bort alle lokale forandringer du har på dette beatmappet.
+
+[osu.Game.Resources.Localisation.ResultsScreen]
+no_pp_for_unranked_beatmaps=Ytelsespunkter  gis ikke for denne scoren fordi beatmappet ikke er rangert.
+no_pp_for_unranked_mods=Ytelsespunkter gis ikke for denne scoren fordi beatmappet ikke er rangert.
+no_pp_for_failed_scores=Ytelsespoeng gis ikke for mislykkede poengsum.
+
+[osu.Game.Resources.Localisation.RoomStatusPill]
+ended=Avsluttet
+playing=Spiller
+open_private=Åpne (privat)
+open=Åpent
+
+[osu.Game.Resources.Localisation.RulesetSettings]
+rulesets=Rulesets
+snaking_in_sliders=Gli in sliders
+snaking_out_sliders=Gli ut sliders
+cursor_trail=Markørspor
+playfield_border_style=Ramme for spillområde-stil
+no_borders=Ingen
+corner_borders=Hjørner
+full_borders=Full
+scrolling_direction=Rullretning
+scrolling_up=Opp
+scrolling_down=Ned
+scroll_speed=Rullehastighet
+Timing_based_colouring=Tids-basert notefarge
+ruleset={0}ms (hastighet {1})
+
+[osu.Game.Resources.Localisation.ScreenImportFromStable]
+header=Importer
+description=Dersom du har en tidligere g0v0! versjon installert, kan du velge å migrere det eksisterende innholdet ditt. Merk at dette ikke vil påvirke filene til den eksisterende installasjonen på noen måte.
+import_button=Importer innhold fra tidligere versjon
+import_in_progress=Din importering vil fortsette i bakgrunnen. Sjekk fremdriften i notifikasjonspanelet!
+calculating=beregner...
+data_migration_no_extra_space=Datamigrering vil bruke "harde lenker". Ingen ekstra diskplass vil bli brukt, og du kan slette begge datamappene når som helst uten å påvirke den andre installasjonen.
+learn_about_hard_links=Lær mer om hvordan "harde linker" fungerer
+lightweight_linking_not_supported=Lettvektig sammenkobling av filer støttes ikke på operativsystemet ditt enda, så en kopi av alle filene vil bli gjort under import.
+second_copy_will_be_made_windows=En annen kopi av alle filene vil bli gjort under import. For å unngå dette må du sørge for at datamappen til g0v0 er på samme disk som din tidligere g0v0! installasjon (og filsystemet er NTFS).
+second_copy_will_be_made_other_platforms=En annen kopi av alle filene vil bli gjort under import. For å unngå dette må du sørge for at datamappen til g0v0 er på samme disk som din tidligere g0v0! installasjon (og filsystemet støtter harde lenker).
+
+[osu.Game.Resources.Localisation.Settings]
+header_title=innstillinger
+header_description=endre hvordan g0v0! oppfører seg
+
+[osu.Game.Resources.Localisation.SkinComponents.BeatmapAttributeText]
+attribute=Egenskap
+template=Mal
+template_description=Støtter {{Label}} og {{Value}}, men inkluderer også vilkårlige attributter som {{StarRating}} (se attributtlisten for støttede verdier).
+max_pp=Maks PP
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableComponentStrings]
+sprite_name=Navn på sprite
+font=Skrifttype
+text_element_text=Tekst
+corner_radius=Hjørneradius
+corner_radius_description=Hvor runde hjørnene skal være.
+show_label=Vis etikett
+colour=Farge
+text_colour=Tekstfarge
+text_weight=Tekstvekt
+use_relative_size=Bruk relativ størrelse
+collapse_during_gameplay=Kollaps under spilling
+if_enabled_the_leaderboard_will=Hvis aktivert, vil poengtavlen bli mer kompakt under aktiv spilling.
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableModDisplay]
+show_extended_information=Vis utvidet informasjon
+whether_to_show_extended_information=Om utvidet informasjon skal vises for hver enkel mod.
+display_direction=Visningsretning
+expansion_mode=Utvidelsesmodus
+how_the_mod_display_expands=Hvordan mod-visningen utvider når den er interagert med.
+expand_on_hover=Utvid ved peking
+always_contracted=Alltid sammentrukket
+always_expanded=Alltid utvidet
+
+[osu.Game.Resources.Localisation.SkinEditor]
+skin_editor=Skin editor
+components=Komponent
+scene_library=Scenebibliotek
+song_select=Sang valg
+gameplay=Spill
+settings=Innstillinger ({0})
+currently_editing=Redigerer for øyeblikket
+revert_to_default_description=Alle layoutelementer for lagene i gjeldende skjerm vil bli tilbakestilt til standardverdier.
+
+[osu.Game.Resources.Localisation.SkinSettings]
+skin_section_header=Tema
+current_skin=Nåværende tema
+skin_layout_editor=Skin layout editor
+gameplay_cursor_size=Størrelse på spillmarkør
+auto_cursor_size=Juster spillmarkør basert på gjeldende beatmap
+gameplay_cursor_during_touch=Vis spillmarkør ved skjermberøringsinndata
+beatmap_skins=Beatmap skins
+beatmap_colours=Beatmap farger
+beatmap_hitsounds=Beatmap trefflyder
+
+[osu.Game.Resources.Localisation.SongSelect]
+locally_modified=Lokalt
+locally_modified_tooltip=Har blitt endret lokalt
+for_all_difficulties=For alle vanskelighetsgrader
+for_selected_difficulty=For valgt vanskelighetsgrad
+mark_as_played=Marker som spilt
+clear_all_local_scores=Fjern alle lokale scorer
+
+[osu.Game.Resources.Localisation.StorageErrorDialog]
+storage_error=g0v0! lagringsfeil
+location_is_not_accessible=Den angitte g0v0!-dataplasseringen ("{0}") er ikke tilgjengelig. Hvis det er på ekstern lagring, vennligst koble til enheten igjen og prøv igjen.
+location_is_empty=Den angitte g0v0!-dataplasseringen ("{0}") er tom. Hvis du har flyttet filene, vennligst lukk g0v0! og flytt dem tilbake.
+try_again=Prøv igjen
+use_default_location=Bruk standard plassering til omstart
+reset_to_default_location=Tilbakestill til standardplassering
+start_fresh=Start ny på angitt sted
+
+[osu.Game.Resources.Localisation.TabletSettings]
+tablet=Tegnebrett
+no_tablet_detected=Ingen tegnebrett oppdaget!
+no_tablet_detected_description=Hvis tegnebrettet ditt ikke er oppdaget, vennligst les [denne FAQ]({0}) for feilsøkingssteg.
+reset_to_full_area=Nullstill til hele området
+conform_to_current_game_aspect_ratio=Konverter til nåværende spill-bildeformat
+x_offset=Vannrett-forskyvning
+y_offset=Loddrett-forskyvning
+rotation=Rotasjon
+aspect_ratio=Bildeformat
+lock_aspect_ratio=Lås bildeformat
+
+[osu.Game.Resources.Localisation.Toast]
+no_key_bound=ingen tast bundet
+music_playback=Musikkavspiling
+pause_track=Sett låt på pause
+play_track=Spill av låt
+restart_track=Restart låt
+beatmap_saved=Beatmap lagret
+skin_saved=Tema lagret
+copied_to_clipboard=Kopiert til utklippstavle
+speed_changed=Endret hastighet til {0:N2}x
+
+[osu.Game.Resources.Localisation.Toolbar]
+attempting_to_reconnect=Tilkoblingen avbrutt, vil prøve å koble til på nytt...
+connecting=Kobler til...
+verification_required=Verifisering påkrevd
+home_header_title=hjem
+home_header_description=tilbake til hovedmenyen
+play_some_ruleset=spill litt {0}
+
+[osu.Game.Resources.Localisation.TouchSettings]
+touch=Berøringsskjærm
+disable_taps_during_gameplay=Deaktiver trykk under spill
+
+[osu.Game.Resources.Localisation.UserInterface]
+user_interface_section_header=Brukergrensesnitt
+cursor_rotation=Roter markøren når du trykker
+menu_cursor_size=Størrelse på menymarkøren
+show_menu_tips=Meny tips
+parallax=Parralax
+hold_to_confirm_activation_time=Hold-til-bekreftelse aktiveringstid
+main_menu_header=Hovedmeny
+interface_voices=Grensesnitt-stemmer
+osu_music_theme=g0v0!-signatursang
+intro_sequence=Introsekvens
+background_source=Bakgrunnskilde
+seasonal_backgrounds=Sesongsbakgrunner
+song_select_header=Sangvalg
+right_mouse_scroll=Høyreklikk til absolutt rulling
+show_converted_beatmaps=Vis konverterte beatmaps
+stars_minimum=Vis beatmaps fra
+stars_maximum=opp til
+random_selection_algorithm=Tilfeldig valgalgorytme
+mod_select_hotkey_style=Mod-valg hotkey stil
+mod_select_text_search_starts_active=Automatisk fokus på tekstbokssøkefeltet i modseleksjonsmenyen
+no_limit=ingen grense
+beatmap_with_storyboard=Beatmaps (med storyboard / video)
+always_seasonal_backgrounds=Alltid
+never_seasonal_backgrounds=Aldri
+sometimes_seasonal_backgrounds=Noen ganger
+mods_sequential_hotkeys=Sekvensielt
+mods_classic_hotkeys=Klassisk
+never_repeat_random=Aldri repeter
+true_random=Ekte tilfeldighet
+
+[osu.Game.Resources.Localisation.Web.Accounts]
+notifications.title=Varsler
+privacy.friends_only=blokker private meldinger fra personer som ikke er på vennelisten din
+
+[osu.Game.Resources.Localisation.Web.Artist]
+tracklist.length=lengde
+
+[osu.Game.Resources.Localisation.Web.Authorization]
+require_login=Vennligst logg inn for å fortsette.
+comment.store.disabled=Kommentarer er deaktivert
+
+[osu.Game.Resources.Localisation.Web.Bbcode]
+bold=Fet
+help=Hjelp
+image=Bilde
+italic=Kursiv
+link=Lenke
+list=Liste
+
+[osu.Game.Resources.Localisation.Web.BeatmapDiscussions]
+index.form.beatmapset_status._=Beatmap Status
+
+[osu.Game.Resources.Localisation.Web.Beatmappacks]
+show.created_by=av {0}
+
+[osu.Game.Resources.Localisation.Web.Beatmaps]
+hype.required_text=Hype: {0}/{1}
+nominations.required_text=Nominasjoner {0}/{1}
+listing.search.prompt=skriv inn nøkkelord...
+listing.search.not-found-quote=... nei, ingenting ble funnet.
+listing.search.filters.extra=ekstra
+listing.search.filters.general=Generelt
+listing.search.filters.genre=Sjanger
+listing.search.filters.language=Språk
+listing.search.filters.mode=Modus
+listing.search.filters.nsfw=Eksplisitt innhold
+listing.search.filters.played=Spilt
+listing.search.filters.rank=Rangering Oppnådd
+listing.search.filters.status=Kategorier
+listing.search.sorting.title=Tittel
+listing.search.sorting.artist=Artist
+listing.search.sorting.difficulty=Vanskelighetsgrad
+listing.search.sorting.favourites=Favoritter
+listing.search.sorting.updated=Oppdatert
+listing.search.sorting.ranked=Rangert
+listing.search.sorting.rating=Vurdering
+listing.search.sorting.plays=Spillforsøk
+listing.search.sorting.relevance=Relevanse
+listing.search.sorting.nominations=Nominasjoner
+general.converts=Inkluder konverterte beatmaps
+general.featured_artists=Utvalgte artister
+general.follows=Abonnerte mappers
+general.recommended=Anbefalt vanskelighetsgrad
+general.spotlights=Utvalgte beatmaps
+mode.any=Alle
+status.any=Alle
+status.favourites=Favoritter
+status.graveyard=Gravplassert
+status.leaderboard=Har Resultatliste
+status.loved=Elsket
+status.mine=Mine Maps
+status.pending=Ventende & WIP
+status.wip=WIP
+status.qualified=Kvalifisert
+status.ranked=Rangert
+genre.any=Alle
+genre.unspecified=Uspesifisert
+genre.video-game=Dataspill
+genre.anime=Anime
+genre.rock=Rock
+genre.pop=Pop
+genre.other=Andre
+genre.novelty=Novelty
+genre.hip-hop=Hip Hop
+genre.electronic=Elektronisk
+genre.metal=Metall
+genre.classical=Klassisk
+genre.folk=Folkemusikk
+genre.jazz=Jazz
+language.any=\u0020\u0020\u0020\u0020Alle
+language.english=Engelsk
+language.chinese=Kinesisk
+language.french=Fransk
+language.german=Tysk
+language.italian=Italiensk
+language.japanese=Japansk
+language.korean=Koreansk
+language.spanish=Spansk
+language.swedish=Svensk
+language.russian=Russisk
+language.polish=Polsk
+language.instrumental=Instrumental
+language.other=Andre
+language.unspecified=Uspesifisert
+nsfw.exclude=Skjul
+nsfw.include=Vis
+played.any=Alle
+played.played=Spilt
+played.unplayed=Uspilt
+extra.video=Har Video
+extra.storyboard=Har Storyboard
+rank.xh=Sølv SS
+rank.sh=Sølv S
+panel.playcount=Spillforsøk: {0}
+panel.favourites=Favoritter: {0}
+variant.mania.4k=4K
+variant.mania.7k=7K
+
+[osu.Game.Resources.Localisation.Web.Beatmapsets]
+availability.disabled=Dette beatmappet er for øyeblikket ikke tilgjengelig for nedlastning.
+availability.parts-removed=Deler av dette beatmappet har blitt fjernet etter forespørsel av skaperen eller en tredjepart rettighetshaver.
+availability.more-info=Klikk her for mer informasjon.
+download.limit_exceeded=Ro ned, spill mer.
+featured_artist_badge.label=Utvalgt artist
+panel.download.all=last ned
+panel.download.video=last ned med video
+panel.download.no_video=last ned med video
+nsfw_badge.label=Eksplisitt
+show.details.by_artist=av {0}
+show.details.favourite=Marker dette beatmapsettet som en favoritt
+show.details.favourite_login=logg inn for å legge dette beatmappet til i favoritter
+show.details.mapped_by=mappet av {0}
+show.details.unfavourite=Fjern dette beatmapsettet som en favoritt
+show.details.download._=Last ned
+show.details.download.no-video=uten Video
+show.details.download.video=med Video
+show.info.description=Beskrivelse
+show.info.genre=Sjanger
+show.info.language=Språk
+show.info.nominators=Nominerende
+show.info.points-of-failure=Feilpunkter
+show.info.source=Kilde
+show.info.storyboard=Dette beatmappet inneholder storyboard
+show.info.success-rate=Suksessrate
+show.info.video=Dette beatmappet inneholder video
+show.scoreboard.country=Landsrangering
+show.scoreboard.friend=Vennerangering
+show.scoreboard.global=Global Rangering
+show.scoreboard.headers.accuracy=Presisjon
+show.scoreboard.headers.combo=Maks Kombo
+show.scoreboard.headers.mods=Modifikasjoner
+show.scoreboard.headers.player=Spiller
+show.scoreboard.headers.rank=Rang
+show.scoreboard.headers.score=Poengsum
+show.scoreboard.headers.score_total=Total Poengsum
+show.scoreboard.headers.time=Tid
+show.scoreboard.no_scores.country=Ingen fra landet ditt har satt en poengsum på denne mappen enda!
+show.scoreboard.no_scores.friend=Ingen av vennene dine har satt en poengsum på denne mappen enda!
+show.scoreboard.no_scores.global=Ingen poengsummer enda. Kanskje du skulle prøve å sette noen?
+show.stats.cs=Sirkel Størrelse
+show.stats.cs-mania=Antall Tangenter
+show.stats.drain=HP Drenering
+show.stats.accuracy=Presisjon
+show.stats.ar=Tilnærmingsrate
+show.stats.stars=Vanskelighetsgrad (*)
+show.stats.total_length=Lengde
+show.stats.bpm=BPM
+show.stats.count_circles=Antall Sirkler
+show.stats.count_sliders=Antall Glidere
+show.stats.offset=Globalt offset {0}
+show.stats.user-rating=Brukervurderinger
+show.stats.rating-spread=Vurderingsskjema
+show.stats.nominations=Nominasjoner
+show.stats.playcount=Spillforsøk
+show.stats.favourites=Favoritter
+show.status.ranked=Rangert
+show.status.approved=Godkjent
+show.status.loved=Elsket
+show.status.qualified=Kvalifisert
+show.status.wip=Arbeid pågår
+show.status.pending=Avventes
+show.status.graveyard=Gravplassert
+spotlight_badge.label=Spotlight
+
+[osu.Game.Resources.Localisation.Web.Chat]
+talking_in=snakker i {0}
+talking_with=snakker med {0}
+title_compact=chat
+channels.list.title.announce=Kunngjøringer
+channels.list.title.pm=Direktemeldinger
+channels.list.title.public=Kanaler
+input.placeholder=skriv melding...
+
+[osu.Game.Resources.Localisation.Web.Comments]
+deleted=slettet
+deleted_count={0} slettet kommentar|{0} slettede kommentarer
+pinned=festet
+empty=Ingen kommentarer ennå.
+load_replies=last inn svar
+replies_count={0} reply|{0} kommentarer
+title=Kommentarer
+guest_button.new=Logg inn for å kommentere
+guest_button.reply=Logg inn for å svare
+placeholder.new=Skriv ny kommentar her
+placeholder.reply=Skriv din respons her
+
+[osu.Game.Resources.Localisation.Web.Common]
+saved=Lagret
+array_and.words_connector=,\u0020
+array_and.two_words_connector=\u0020og\u0020
+array_and.last_word_connector=, og\u0020
+buttons.back_to_previous=Returner til forrige posisjon
+buttons.back_to_top=Tilbake til toppen
+buttons.cancel=Avbryt
+buttons.clear=Fjern
+buttons.delete=Slett
+buttons.edit=Rediger
+buttons.post=Del
+buttons.reply=Svar
+buttons.see_more=se mer
+buttons.show_deleted=Vis slettede
+buttons.show_more=vis mer
+count.hours={0} time|{0} timer
+count.minutes=:{0} minutt|{0} minutter
+device.keyboard=Tastatur
+device.mouse=Mus
+device.tablet=Tegnebrett
+device.touch=Trykkskjerm
+input.search=søk...
+pagination.previous=forrige
+pagination.next=neste
+time.days_ago={0} dag siden|{0} dager siden
+time.now=nå
+
+[osu.Game.Resources.Localisation.Web.Errors]
+unknown=En ukjent feil har oppstått.
+
+[osu.Game.Resources.Localisation.Web.Events]
+empty=Denne brukeren har ikke gjort noe bemerkelsesverdig nylig!
+
+[osu.Game.Resources.Localisation.Web.Follows]
+mapping.followers=mapping følgere
+
+[osu.Game.Resources.Localisation.Web.Forum]
+subforums=Underforumer
+
+[osu.Game.Resources.Localisation.Web.Friends]
+title_compact=venner
+buttons.add=legg til som venn
+buttons.disabled=venner
+buttons.remove=fjern som venn
+
+[osu.Game.Resources.Localisation.Web.Home]
+search.placeholder=skriv for å søke
+user.beatmaps.new=Nye Rangerte Beatmaps
+user.beatmaps.popular=Populære Beatmaps
+
+[osu.Game.Resources.Localisation.Web.Layout]
+header.beatmapsets.show=info
+header.changelog.index=liste
+header.help.index=indeks
+header.users.modding=modding
+header.users.show=info
+popup_login.login.forgot=Jeg har glemt kontoinformasjonen min
+
+[osu.Game.Resources.Localisation.Web.LegacyApiKey]
+new=Ny nøkkel for gammel API
+
+[osu.Game.Resources.Localisation.Web.LegacyIrcKey]
+new=Nytt passford for gammel IRC
+
+[osu.Game.Resources.Localisation.Web.Matches]
+match.score.stats.combo=Kombo
+
+[osu.Game.Resources.Localisation.Web.ModelValidation]
+invalid=Ugyldig {0} angitt.
+user.attributes.user_email=E-postadresse
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Fulfillments]
+supporter_tag.insufficient_paid=Donasjon er mindre enn nødvendig for supporter gave({0} > {1})
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Store.Product]
+insufficient_stock=Det er ikke nok av dette produktet igjen!
+must_separate=Dette produktet må behandles separat fra andre produkter
+not_available=Dette produktet er ikke tilgjengelig.
+too_many=Du kan bare bestille {0} av dette produktet per bestilling.
+
+[osu.Game.Resources.Localisation.Web.News]
+index.title.info=Hjemmeside
+
+[osu.Game.Resources.Localisation.Web.Notifications]
+delete=Slett {0}
+loading=Laster inn uleste varsler...
+item.channel.channel._=Ny melding
+
+[osu.Game.Resources.Localisation.Web.Oauth]
+cancel=Avbryt
+
+[osu.Game.Resources.Localisation.Web.PageTitle]
+main.beatmapsets_controller.index=beatmapliste
+main.beatmapsets_controller.show=beatmap info
+main.changelog_controller._=endringslogg
+main.home_controller.index=dashbord
+main.news_controller._=nyheter
+main.ranking_controller._=rangering
+main.users_controller._=spillerinfo
+main.wiki_controller._=wiki
+
+[osu.Game.Resources.Localisation.Web.Paypal.Errors]
+instrument_declined=Den utvalgte betalingsmåten ble avvist av Paypal.
+invalid_resource_id=Ingen betalingsinformasjon ble funnet.
+invalid_token=Det oppstod en feil under fullføring av din betaling.
+old_format=Betalingslenken er utgått, vennligst prøv igjen.
+resource_not_found=Ingen betalingsinformasjon ble funnet.
+unknown=Betalingen ble avvist, men vi er ikke sikker på hvorfor.
+
+[osu.Game.Resources.Localisation.Web.Rankings]
+filter.title=Vis
+kudosu.total=Opptjent
+kudosu.available=Tilgjengelig
+kudosu.used=Brukt
+type.country=Land
+type.kudosu=kudosu
+spotlight.end_date=Slutt Dato
+spotlight.map_count=Antall Maps
+spotlight.participants=Deltakere
+spotlight.start_date=Start Dato
+stat.accuracy=Presisjon
+stat.active_users=Aktive Brukere
+stat.play_count=Spillforsøk
+stat.performance=Prestasjon
+stat.total_score=Total Poengsum
+stat.ranked_score=Rangert Poengsum
+stat.average_score=Gjennomsnitt Poengsum
+stat.average_performance=Gjenomsnitt Prestasjon.
+
+[osu.Game.Resources.Localisation.Web.Report]
+comment.button=Rapporter
+comment.title=Rapporter {0} sin kommentar?
+user.button=Rapportér
+user.title=Rapporter {0}?
+
+[osu.Game.Resources.Localisation.Web.Scores]
+show.player.by=Avspilt av
+status.non_best=Kun personlige rekorder tilldeler pp
+status.no_pp=pp er ikke tildelt for denne scoren
+status.processing=Denne scoren blir fremdeles beregnet og vil vises snart
+
+[osu.Game.Resources.Localisation.Web.Sort]
+_=Sorter etter
+all=Alle
+friends=Venner
+last_visit=Nylig aktiv
+new=Nylige
+old=Gammel
+rank=Rangering
+top=Mest likt
+username=Brukernavn
+
+[osu.Game.Resources.Localisation.Web.UserVerification]
+box.info.check_spam=Husk å sjekke spam-mappen din hvis du ikke finner e-posten.
+box.info.recover_link=e-post gjenopprettingsprosess her
+box.info.reissue_link=be om en annen kode
+box.info.logout_link=logg ut
+
+[osu.Game.Resources.Localisation.Web.Users]
+blocks.button.block=Blokker
+blocks.button.unblock=Fjern blokkering
+card.send_message=Send melding
+login.button=Logg inn
+login.password=Passord
+login.username=Brukernavn
+report.button_text=Rapporter
+report.comments=Ytterlige Kommentarer
+report.placeholder=Vennligst angi hva som helst av informasjon som du tror kan være nyttig.
+report.reason=Årsak
+report.thanks=Takk for din anmeldelse!
+report.actions.send=Send Anmeldelse
+report.options.cheating=Juksing
+report.options.inappropriate_chat=Upassende chat atferd
+report.options.insults=Fornærmer meg / andre
+report.options.multiple_accounts=Bruker flere kontoer
+report.options.nonsense=Tull
+report.options.other=Annet (skriv under)
+report.options.spam=Spamming
+report.options.unwanted_content=Deling av upassende innhold
+show.first_members=Her siden begynnelsen
+show.lastvisit_online=Pålogget for øyeblikket
+show.previous_usernames=tidligere kjent som
+show.cover.to_0=Skjul banner
+show.cover.to_1=Vis banner
+show.daily_challenge.daily_streak_best=Beste Daglig Streak
+show.daily_challenge.daily_streak_current=Nåværende Daglig Streak
+show.daily_challenge.playcount=Total Deltagelse
+show.daily_challenge.title=Daglig\\nUtfordring
+show.daily_challenge.top_10p_placements=Topp 10% Plassering
+show.daily_challenge.top_50p_placements=Topp 50% Plassering
+show.daily_challenge.weekly_streak_best=Beste Ukentlig Streak
+show.daily_challenge.weekly_streak_current=Nåværende Ukentlig Streak
+show.edit.default_playmode.is_default_tooltip=standard spillmodus
+show.extra.unranked=Ingen nylige spill
+show.extra.beatmaps.title=Beatmaps
+show.extra.beatmaps.favourite.title=Favorittbeatmaps
+show.extra.beatmaps.graveyard.title=Gravlagte Beatmaps
+show.extra.beatmaps.guest.title=Gjestebidrag Beatmaps
+show.extra.beatmaps.loved.title=Elskede Beatmaps
+show.extra.beatmaps.nominated.title=Nominerte Rangerte Beatmaps
+show.extra.beatmaps.pending.title=Ventende Beatmaps
+show.extra.beatmaps.ranked.title=Rangerte & Godkjente Beatmaps
+show.extra.historical.title=Historikk
+show.extra.historical.monthly_playcounts.title=Spillhistorikk
+show.extra.historical.monthly_playcounts.count_label=Spillforsøk
+show.extra.historical.most_played.count=antall forsøk
+show.extra.historical.most_played.title=Mest Spilte Beatmaps
+show.extra.historical.recent_plays.title=Nylige spillforsøk (24t)
+show.extra.historical.replays_watched_counts.title=Historikk For Repriser
+show.extra.historical.replays_watched_counts.count_label=Repriser Sett
+show.extra.kudosu.title=Kudosu!
+show.extra.kudosu.total=Total Kudosu Opptjent
+show.extra.kudosu.entry.empty=Denne brukeren har ikke mottatt noen kudosu!
+show.extra.me.title=om meg!
+show.extra.medals.title=Medaljer
+show.extra.recent_activity.title=Nylige
+show.extra.top_ranks.not_ranked=Bare rangerte beatmaps gir pp.
+show.extra.top_ranks.pp_weight=veid {0}
+show.extra.top_ranks.title=Rangeringer
+show.extra.top_ranks.best.title=Beste Prestasjoner
+show.extra.top_ranks.first.title=Førsteplasser
+show.extra.top_ranks.pinned.title=Festet Scores
+show.rank.country_simple=Landsrangering
+show.rank.global_simple=Global Rangering
+show.rank.highest=Høyeste rangering: {0} den {1}
+show.season_stats.division_top_percentage=Topp {0}
+show.season_stats.total_score=Total poengsum
+show.stats.hit_accuracy=Presisjon
+show.stats.hits_per_play=Treff per spill
+show.stats.level=Nivå {0}
+show.stats.level_progress=Fremgang til neste nivå
+show.stats.maximum_combo=Maks kombo nådd
+show.stats.medals=Medaljer
+show.stats.play_count=Antall Spillforsøk
+show.stats.play_time=Total Spilletid
+show.stats.ranked_score=Rangert Poengsum
+show.stats.replays_watched_by_others=Repriser Sett av Andre
+show.stats.total_hits=Totale Treff
+show.stats.total_score=Samlet Poengsum
+status.all=Alle
+status.online=Tilkoblet
+status.offline=Frakoblet
+view_mode.brick=Blokk-visning
+view_mode.card=Bilde-visning
+view_mode.list=Listevisning
+
+[osu.Game.Resources.Localisation.Web.Wiki]
+show.fallback_translation=Forespurt side er ennå ikke oversatt til det valgte språket ({0}). Viser Engelsk versjon.
+show.incomplete_or_outdated=Innholdet på denne siden er utdatert eller ikke fullført. Vennligst vurder å oppdatere denne artikkelen om du vil hjelpe oss!
+show.needs_cleanup_or_rewrite=Denne siden oppfyller ikke standardene til g0v0!-wikien og må ryddes opp eller skrives om. Hvis du kan hjelpe til, vurder å oppdatere artikkelen!
+show.stub=Denne artikkelen er ufullstendig og venter på at noen fyller den ut.
+show.toc=Innhold
+show.edit.link=Vis på GitHub
+show.translation.outdated=Denne siden inneholder en utdatert oversettelse av det opprinnelige innholdet. Vennligst sjekk {0} for den mest nøyaktige informasjonen (og vurder å oppdatere oversettelsen hvis du kan hjelpe til)!
+show.translation.default=Engelsk versjon

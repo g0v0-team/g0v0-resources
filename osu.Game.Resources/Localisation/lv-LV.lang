@@ -1,0 +1,1854 @@
+# lv-LV. Keys must exist in en.lang; the English text lives in the code.
+
+[osu.Game.Resources.Localisation.AccountCreation]
+new_player_registration=Jauna lietotāja reģistrācija
+lets_get_you_started=Sagatavosim tevi
+lets_create_an_account=Izveidosim kontu!
+multi_account_warning_help=Palīgā, nevaru piekļūt savam kontam!
+multi_account_warning_accept=Saprotu. Šis nav mans konts.
+username_description=Šī būs tava publiskā identitāte. Atdarināšana un rupjības netiks pieļautas. Nepublicē savus personīgos datus!
+email_description_1=Tiks izmantots paziņojumiem, konta verifikācijai un gadījumā, ja esat aizmirsis paroli. Nebūs surogātpasts, apsolām.
+email_description_2=\u0020Pārliecinies, ka viss ir pareizi!
+
+[osu.Game.Resources.Localisation.AudioSettings]
+audio_section_header=Audio
+audio_devices_header=Ierīces
+volume_header=Skaļums
+output_device=Izvadierīce
+positional_hitsound_audio_level=Sitskaņu stereo atdalījums
+master_volume=Galvenais
+master_volume_inactive=Galvenais (neaktīvs logs)
+effect_volume=Efekti
+music_volume=Mūzika
+offset_header=Nobīdes Pielāgojums
+audio_offset=Audio nobīde
+suggested_offset_note=Spēlējiet dažas bītkartes, lai saņemtu ieteikto nobīdi!
+suggested_offset_correct=Balstoties uz pēdējās {0} spēles, tava nobīde ir iestatīta pareizi!|Balstoties uz pēdējām {0} spēlēm, tava nobīde ir iestatīta pareizi!
+suggested_offset_value_received=Balstoties uz pēdējās {0} spēles, ieteicamā nobīde ir {1} ms.|Balstoties uz pēdējām {0} spēlēm, ieteicamā nobīde ir {1} ms.
+apply_suggested_offset=Izmantot ieteikto nobīdi
+offset_wizard=Nobīdes vednis
+adjust_beatmap_offset_automatically=Automātiski pielāgot bītkartes nobīdi
+adjust_beatmap_offset_automatically_tooltip=Ja ieslēgts, pēdējās spēles laikā ieteiktā bītkartes nobīde tiks automātiski piemērota.
+legacy_audio_label=Izmantot iepriekšējo audio režīmu
+legacy_audio_tooltip=Izmantojiet šo ja rodas problēmas ar skaņu. Ņemiet vērā ka ieslēdzot šo režīmu skaņas aizkave būs lielāka.
+
+[osu.Game.Resources.Localisation.BeatmapCarouselFilterGrouping]
+never_played=Nekad
+other_symbols=Cits
+today=Šodien
+yesterday=Vakar
+last_week=Pagājušajā nedēļā
+last_month=Pagājušajā mēnesī
+months_ago=Pirms {0} mēneša|Pirms {0} mēnešiem
+over_months_ago=Pirms vairāk nekā {0} mēneša|Pirms vairāk nekā {0} mēnešiem
+unranked=Nerangots
+under_bpm=Zem {0} BPM
+range_bpm={0} - {1} BPM
+over_bpm=Virs {0} BPM
+below_stars=Zem {0} zvaigznes|Zem {0} zvaigznēm
+stars={0} zvaigzne|{0} zvaigznes
+over_stars=Virs {0} zvaigznes|Virs {0} zvaigznēm
+minutes_or_less={0} minūte vai mazāk|{0} minūtes vai mazāk
+over_minutes={0} minūte vai vairāk|{0} minūtes vai vairāk
+unsourced=Bez avota
+not_in_collection=Nav kolekcijā
+my_maps=Manas kartes
+unplayed=Nav spēlēts
+favourites=Favorīti
+
+[osu.Game.Resources.Localisation.BeatmapLeaderboardWedge]
+scope=Atlase
+local=Vietējais
+global=Globālais
+country=Valsts
+friend=Draugos
+team=Komandā
+sort=Kārtot
+score=Punkti
+accuracy=Precizitāte
+max_combo=Maks. Kombo
+misses=Kļūdas
+date=Datums
+personal_best=Personīgais rekords
+personal_best_with_position=Personīgais rekords (#{0:N0} of {1:N0})
+
+[osu.Game.Resources.Localisation.BeatmapOffsetControl]
+beatmap_offset=Audio nobīde (šī bītkarte)
+previous_play=Iepriekšējā spēle:
+previous_play_too_short_to_use_for_calibration=Iepriekšējā spēle pārāk īsa priekš kalibrācijas
+calibrate_using_last_play=Kalibrēt, izmantojot pēdējo spēli
+hit_objects_appear_later=(trāpījuma objekti parādās vēlāk)
+hit_objects_appear_earlier=(trāpījuma objekti parādās agrāk)
+beatmap_offset_was_adjusted_to=Bītkartes nobīde tika pielāgota uz {0} ms.
+
+[osu.Game.Resources.Localisation.BeatmapOverlayStrings]
+understood=Sapratu
+
+[osu.Game.Resources.Localisation.BeatmapStatisticStrings]
+circles=Apļi
+sliders=Slīdņi
+spinners=Spineri
+hits=Sitieni
+drumrolls=Bungu rīboņas
+swells=Uzbriedumi
+fruits=Augļi
+juice_streams=Sulas Plūsmas
+banana_showers=Banānu Duša
+notes=Notis
+hold_notes=Turāmās Notis
+
+[osu.Game.Resources.Localisation.BeatmapSubmission]
+beatmap_submission_title=Bītkartes iesniegšana
+beatmap_submission_description=Parādi savu bītkarti pasaulei!
+content_permissions=Satura atļaujas
+content_permissions_acknowledgement=Sapratu
+frequently_asked_questions=Biežāk uzdotie jautājumi
+submission_settings=Iesniegšana iestatījumi
+confirm_submission=Iesniegt bītkarti!
+exporting=Eksportē bītkartes priekš saderības...
+preparing=Gatavo augšupielādei...
+uploading=Augšupielādē bītkartes saturu...
+finishing=Gandrīz pabeigts...
+content_permissions_disclaimer=Pirms tu turpini, mēs vēlamies paprasīt vai tu esi pārbaudījis saturu, kuru tu taisies publicēt. Lūdzu saproti, ka tu esi atbildīgs par saturu, kuru tu augšupielādē platformā, un ja tev ir šaubas, pajautā atļauju satura izveidotājam pirms publicēšanas!
+check_content_usage_guidelines=\u0020Pārbaudi materiāla izmantošanas noteikumus, lai iegūtu vairāk informāciju
+beatmap_ranking_criteria=Bītkaršu rangošanas kritēriji
+beatmap_ranking_criteria_description=Neesi drošs vai tu seko noteikumiem? Pārbaudi sarakstu un paātrini novērtēšanas procesu!
+submission_process=Iesniegšanas process
+submission_process_description=Neesi drošs par iesniegšanas procesu? Apskati wiki rakstu!
+mapping_help_forum=Kartēšanas palīdzības forums
+mapping_help_forum_description=Ir jautājumi par kartēšanu un iesniegšanu? Uzdod tos forumā!
+modding_queues_forum=Bītkaršu pārbaudes rindu forums
+modding_queues_forum_description=Grūti saņemt atsauksmes? Pamēģini pieteikties bītkaršu pārbaudes rindā!
+beatmap_submission_target_caption=Kur tu vēlētos publicēt savu bītkarti?
+beatmap_submission_target_wip=Pabeigšanas Procesā / Palīdzība (nepabeigta, nav gatava rangošanai)
+beatmap_submission_target_pending=Neizskatīts (pabeigtas, gatavas novērtēšanai)
+notify_for_discussion_replies=Saņemt paziņojumus par diskusiju atbildēm
+load_in_browser_after_submission=Ielādēt pārlūkā pēc iesniegšanas
+legacy_export_disclaimer=Piezīme: Lai visu g0v0! versijas lietotāji varētu izbaudīt tavu ritma-karti, tā tiks eksportēta atgriezeniski saderīgā formātā. Kamēr mēs esam centušies ar šo procesu, uzturēt ritma-karti spēlējamu tās nodomātajā formā, dati, kuri ir saistīti ar jaunām spēles funkcijām, kuras iepriekšējās g0v0! versijas neatbalsta, varētu tikt pazaudēti.
+empty_beatmaps_cannot_be_submitted=Tukšas bītkartes nevar tikt iesniegšanas.
+update_beatmap=Atjaunināt bītkarti!
+upload_new_beatmap=Augšupielādēt JAUNU bītkarti!
+
+[osu.Game.Resources.Localisation.BindingSettings]
+shortcut_and_gameplay_bindings=Īsceļu un spēles sasaistes
+configure=Konfigurēt
+change_bindings_button=mainīt globālos īsceļu taustiņus un spēļu sasaistes
+
+[osu.Game.Resources.Localisation.BreakInfo]
+current_progress_title=Pašreizējais progress
+show_info_grade=Rangs
+
+[osu.Game.Resources.Localisation.ButtonSystem]
+solo=solo
+multi=multi
+playlists=atskaņošanas saraksti
+play=spēlēt
+edit=rediģēt
+browse=pārlūkot
+settings=iestatījumi
+back=atpakaļ
+exit=iziet
+daily_challenge=ikdienas izaicinājums
+lounge=istabas
+quick_play=ātrā spēle
+ranked_play=rangota spēle
+mobile_disclaimer_header=Daži svarīgi vārdi no tavas dev komandas!
+mobile_disclaimer_body=Lai pēc iespējas vairāk cilvēki varētu izbaudīt spēli, mūsu uzmanība vēl joprojām tiek veltīta datora versijai, kaut arī ir izlaista g0v0! mobīlā versija.\n\nTava pieredze nebūs perfekta, un iespējams liksies sliktāka, salīdzinot ar citām spēlēm, kuras ir sākotnēji uztaisītas priekš telefoniem.\n\nLūdzam būt pacietīgiem, kamēr strādājam pie spēles uzlabošanas!
+mobile_disclaimer_ok_button=Sapratu
+
+[osu.Game.Resources.Localisation.Catch.Action]
+move_left=Aizej pa kreisi
+move_right=Aizej pa labi
+dash=Izmanto paātrinājumu
+
+[osu.Game.Resources.Localisation.Catch.CatchEditor]
+fruit_tool=Augļi
+juice_stream_tool=Sulas straume
+banana_shower_tool=Banānu duša
+
+[osu.Game.Resources.Localisation.Catch.CatchRuleset]
+circle_size_description=Izmaina augļu izmēru
+fruit_radius=Augļu rādius
+approach_rate_description=Izmaina cik agri augļi izgaisīs uz ekrāna.
+fade_in_time=Parādīšanās laiks
+
+[osu.Game.Resources.Localisation.Chat]
+header_title=tērzēšana
+header_description=pievienoties reāla laika diskusijai
+mention_user=Pieminēt
+in_game_input_placeholder=nospiediet enter lai tērzētu...
+
+[osu.Game.Resources.Localisation.Collections]
+manage_collections_title=Pārvaldīt kolekcijas
+collection=Kolekcija
+all_beatmaps=Visas bītkartes
+manage_collections=Pārvaldīt kolekcijas...
+create_new=Izveidot jaunu kolekciju
+remove_selected_beatmap=Noņemt izvēlēto bītkarti
+add_selected_beatmap=Pievienot izvēlēto bītkarti
+
+[osu.Game.Resources.Localisation.Common]
+back=Atpakaļ
+next=Tālāk
+finish=Pabeigt
+enabled=Ieslēgts
+disabled=Izslēgts
+default=Noklusējums
+rename=Pārsaukt
+export=Eksportēt
+width=Platums
+height=Augstums
+download=Lejupielādēt
+downloading=Lejupielādē...
+importing=Importē...
+deselect_all=Noņemt Atlasi
+select_all=Atlasīt Visu
+beatmaps=Bītkartes
+scores=Rezultāti
+skins=Skini
+collections=Kolekcijas
+mod_presets=Modu sagataves
+name=Nosaukums
+description=Apraksts
+menu_bar_file=Fails
+menu_bar_edit=Rediģēt
+menu_bar_view=Skats
+undo=Atsaukt
+redo=Atcelt atsaukšanu
+cut=Izgriezt
+copy=Kopēt
+paste=Ielīmēt
+clone=Klonēt
+exit=Iziet
+caps_lock=Caps Lock
+caps_lock_is_active=Caps Lock ir aktīvs
+revert_to_default=Atgriezt uz noklusējumu
+general=Vispārīgi
+open_link=Atvērt
+copy_link=Kopēt saiti
+manage=Pārvaldīt...
+details=Detaļas...
+mapper=Kartētājs
+delete_with_confrmation=Dzēst...
+go_to_beatmap=Iet uz bītmapi
+view_in_browser=Skatīt pārlūkā
+create_copy=Izveidot kopiju
+items_count={0} vienums|{0} vienumi
+beatmaps_count={0} bītkarte|{0} bītkartes
+
+[osu.Game.Resources.Localisation.ContextMenu]
+view_profile=Skatīt profilu
+view_beatmap=Skatīt bītmapi
+invite_player=Uzaicināt uz istabu
+spectate_player=Skatīties
+duel_player=Duelis
+confirm_block_user=Vai tiešām vēlies bloķēt {0}?
+confirm_unblock_user=Vai tiešām vēlies atbloķēt {0}?
+
+[osu.Game.Resources.Localisation.DailyChallenge]
+todays_daily_challenge_has_concluded=Šodienas ikdienas izaicinājums ir beidzies - Paldies ka spēlēji! \n\nRītdienas izaicinājums tiek sagatavots un drīzumā tas parādīsies.
+todays_daily_challenge_is_now=Šodienas ikdienas izaicinājums ir sācies! Spied šeit lai spēlētu.
+todays_challenge=Šodienas izaicinājums
+difficulty_info=Grūtība: {0}
+section_time_remaining=Atlikušais Laiks
+section_score_breakdown=Rezultāta sadalījums
+section_total_passes=Pabeigto spēļu skaits
+section_cumulative_score=Kopējo punktu skaits
+section_events=Notikumi
+you=Tu
+score_breakdown_bar_tooltip={0:N0} passi {1:N0}–{2:N0} diapazonā
+
+[osu.Game.Resources.Localisation.DailyChallengeStatsDisplay]
+unit_day={0}d
+unit_week={0}n
+
+[osu.Game.Resources.Localisation.DebugSettings]
+import_files=Importēt failus
+import_selected_file=Importēt atlasīto failu
+import_all_files_from_directory=Importēt visus failus no mapes
+import_all_files_from_directory_tooltip=Importē visus g0v0! failus no atlasītās mapes
+select_file=Atlasīt failu
+run_latency_certifier=Palaist latentuma pārbaudītāju
+
+[osu.Game.Resources.Localisation.DefaultRankDisplay]
+play_samples_on_rank_change=Atskaņot skaņu paraugus, mainoties rangam
+
+[osu.Game.Resources.Localisation.DeleteConfirmationContent]
+beatmaps=Vai tu esi drošs, ka vēlies izdzēst visas bītkartes?
+beatmap_videos=Vai tu esi drošs, ka vēlies izdzēst visu bītkaršu video? Šo darbību nevar atgriezt!
+offsets=Vai tiešām vēlies atiestatīt visas vietējās bītkaršu nobīdes? Šo darbību nevar atsaukt!
+skins=Vai tiešām vēlies izdzēst visus skinus? Šo darbību nevar atsaukt!
+collections=Vai tiešām vēlies izdzēst visas kolekcijas? Šo darbību nevar atsaukt!
+scores=Vai tiešām vēlies izdzēst visus rezultātus? Šo darbību nevar atgriezt!
+mod_presets=Vai tiešām vēlies izdzēst visus modu komplektus?
+
+[osu.Game.Resources.Localisation.Dialog]
+header_text=Uzmanību
+deletion_header_text=Vai tu esi drošs, ka vēlies izdzēst sekojošo:
+confirm=Jā. Darām to.
+cancel=Nē! Atcelt misiju
+stable_directory_location_header_text=Neizdevās automātiski atrast stable instalāciju.
+stable_directory_location_body_text=Esošo instalāciju neizdevās atrast. Ja zini tās atrašanās vietu, vari to norādīt.
+stable_directory_location_ok_button=Protams! Es zinu, kur tā atrodas!
+stable_directory_location_cancel_button=Patiesībā man nav instalēts stable.
+beatmap_clear_scores_body_text=Visi vietējie rezultāti {0}
+close_playlist_header_text=Vai tiešām vēlies aizvērt šo atskaņošanas sarakstu:
+confirm_abort_match_header_text=Vai tiešām vēlies pārtraukt spēli?
+confirm_exit_header_text=Vai tiešām vēlies iziet no g0v0!?
+confirm_exit_body_text=Pēdējā iespēja pārdomāt
+confirm_exit_body_text_ongoing_operations=Pašlaik fonā notiek darbības, kas tiks pārtrauktas, ja turpināsi:\n\n{0}
+confirm_exit_body_text_other_ongoing_operations=Pašlaik fonā notiek darbības, kas tiks pārtrauktas, ja turpināsi:\n\n{0}\n\nun vēl {1} darbība(s).
+confirm_exit_ok_button=Ļauj man iziet!
+confirm_exit_cancel_button=Vēl tikai mazliet...
+confirm_discard_changes_header_text=Vai tiešām vēlies atgriezties?
+confirm_discard_changes_body_text=Visas nesaglabātās izmaiņas tiks zaudētas.
+confirm_discard_changes_cancel_button=Nē, es to negribēju.
+external_link_body_text=Vai tiešām vēlies atvērt šo saiti pārlūkprogrammā?\n{0}
+external_link_ok_button=Atvērt pārlūkprogrammā
+delete_comment_body_text=Vai tiešām vēlies dzēst savu komentāru?
+confirm_exit_multiplayer_match_body_text=Vai tiešām vēlies pamest šo vairāku spēlētāju maču?
+
+[osu.Game.Resources.Localisation.DrawableRoomPlaylistItem]
+completed_tooltip=Tu esi pabeidzis šo bītkarti
+
+[osu.Game.Resources.Localisation.Editor]
+beatmap_editor=Bītkaršu redaktors
+waveform_opacity=Viļņu formas caurspīdīgums
+show_storyboard=Rādīt montāžu
+show_hit_markers=Rādīt trāpījumu marķierus
+auto_seek_on_placement=Automātiski tīt pēc objektu nolikšanas
+timing=Laika noteikšana
+set_preview_point_to_current=Iestatīt priekšskatījuma punktu uz pašreizējo laiku
+snap_all_notes_to_current_snap_divisor=Piesaistīt visas notis pašreizējam dalījumam...
+adjust_existing_objects_on_timing_changes=Bīdīt jau novietotus objektus, kad izmaina laiku
+export_for_editing=Rediģēšanai (.olz)
+export_for_compatibility=Savienojamībai (.osz)
+export_guest_difficulty=Viesautora grūtību. (.osu)
+create_new_difficulty=Izveidot jaunu grūtību
+change_difficulty=Nomainīt grūtību
+delete_difficulty=Dzēst grūtību
+edit_externally=Rediģēt ārēji...
+submit_beatmap=Iesūtīt ritma-karti...
+setup_screen=uzstādīšana
+compose_screen=veidot
+design_screen=dizains
+timing_screen=laika noteikšana
+verify_screen=apliecināt
+playback_speed=Atskaņošanas ātrums
+test_beatmap=Testēt!
+rotation_unsnapped={0:0}°
+rotation_snapped={0:0}° (pa 15°)
+limit_placement_to_current_time=Atļaut novietošanu tikai pašreizējā laikā
+contract_sidebars=Samazināt sāna slīdņus, kad nav aizskarti
+must_be_in_editor_to_handle_links=Jābūt rediģēšanas režīmā, lai apstrādātu redaktora saites
+failed_to_parse_edtior_link=Neizdevās analizēt redaktora saiti
+timeline=Laika skala
+timeline_show_timing_changes=Rādīt grafika izmaiņas
+Finish editing and import changes=Pabeidz rediģēt un importē izmaiņas
+timeline_show_breaks=Rādīt pārtraukumus
+timeline_show_ticks=Rādīt iezīmes
+bookmarks=Grāmatzīmes
+add_bookmark=Pievienot grāmatzīmes
+remove_closest_bookmark=Noņemt tuvāko grāmatzīmi
+seek_to_previous_bookmark=Iet uz iepriekšējo grāmatzīmi
+seek_to_next_bookmark=Iet uz nākamo grāmatzīmi
+reset_bookmarks...=Atiestatīt grāmatzīmes...
+open_info_page=Atver bītkaršu informācijas lapu
+open_discussion_page=Atvērti bītkaršu diskusiju lapa
+check_current_difficulty=Pašreizējā grūtība
+check_entire_beatmap_set=Viss bītkaršu komplekts
+ruleset_not_support_saving=Šajā spēles režīmā saglabāšana vēl nav pieejama, atvaino!
+export_failed=Eksportēšana neizdevās!
+import_failed=Importēšana neizdevās!
+open_folder=Atvērt mapi
+external_edit_cleaning_up=Sakopj...
+external_edit_exporting=Eksportē rediģēšanai...
+beatmap_mounted_externally=Bītkarte ir pievienota no ārēja avota
+external_edit_mounted_explanation=Visas eksportētajā mapē veiktās izmaiņas tiks importētas spēlē, tostarp failu pievienošana, mainīšana un dzēšana.
+new_combo=Jauns kombo
+bank=Krātuve
+normal_bank=Parastā krātuve
+addition_bank=Papildskaņu krātuve
+sample_volume=Skaļums
+sample=Paraugs
+sample_set=Paraugu kopa
+select_tool=Atlasīt
+synchronise=Sinhronizēt...
+seek_backwards=Pārtīt atpakaļ
+seek_forwards=Pārtīt uz priekšu
+seek_to_previous_timing_point=Pāriet uz iepriekšējo ritma punktu
+seek_to_next_timing_point=Pāriet uz nākošo ritma punktu
+seek_to_start=Pāriet uz pirmo objektu / dziesmas sākumu
+play_from_start=Atskaņot no dziesmas sākuma
+toggle_pause=Pauzēt
+seek_to_end=Pāriet uz pēdējo objektu / dziesmas beigām
+toggle_new_combo=Pārslēgt jaunu kombo
+toggle_whistle_sound=Pārslēgt svilpi
+toggle_finish_sound=Pārslēgt finišu
+toggle_clap_sound=Pārslēgt plaukšķi
+toggle_normal_auto_bank=Iestatīt pamatskaņu krātuvi uz auto
+toggle_normal_normal_bank=Iestatīt pamatskaņu krātuvi uz normal
+toggle_normal_soft_bank=Iestatīt pamatskaņu krātuvi uz soft
+toggle_normal_drum_bank=Iestatīt pamatskaņu krātuvi uz drum
+toggle_addition_auto_bank=Iestatīt papildskaņu krātuvi uz auto
+toggle_addition_normal_bank=Iestatīt papildskaņu krātuvi uz normal
+toggle_addition_soft_bank=Iestatīt papildskaņu krātuvi uz soft
+toggle_addition_drum_bank=Iestatīt papildskaņu krātuvi uz drum
+toggle_distance_snap=Pārslēgt attāluma piesaistes režģi
+
+[osu.Game.Resources.Localisation.EditorDialogs]
+new_difficulty_dialog_header=Vai vēlaties izveidot tukšu grūtību?
+create_new=Jā, sāksim no nulles!
+create_copy=Nē, izveidot precīzu šīs grūtības kopiju
+keep_editing=Es pārdomāju, vēlos turpināt rediģēt šo grūtību
+save_dialog_header=Vai vēlaties saglabāt izmaiņas?
+save=Saglabāt manu šedevru!
+forget_all_changes=Aizmirst visas izmaiņas
+continue_editing=Ups, turpināt rediģēt\u0020
+editor_reload_dialog_header=Lai piemērotu šīs izmaiņas, redaktors ir jāpārlādē. Bītkarte tiks saglabāta.
+discard_unsaved_changes_dialog_header=Atcelt visas nesaglabātās izmaiņas? Šo darbību nevar atsaukt.
+save_required_dialog_header=Lai turpinātu šo darbību, bītkarte tiks saglabāta.
+sounds_good=Izklausās labi, turpinām!
+delete_difficulty_details=Grūtība “{0}” ar {1} objektiem
+sync_metadata_confirmation_body=Tas pārrakstīs izpildītāju, nosaukumu, avotu un tagus visās pārējās grūtībās. Šo darbību nevar atsaukt.
+all_bookmarks=Visas grāmatzīmes
+snap_all_notes_confirmation_header=Piesaistīt visas notis pašreizējam dalījumam?
+snap_all_notes_confirmation_body=Visi šīs grūtības sitiena objekti tiks pārvietoti uz tuvāko iedaļu atbilstoši pašreizējam dalījumam. Slīdņu un turējumu ilgums var mainīties. Šo darbību vari atsaukt redaktora vēsturē.
+sync_timing_confirmation_header=Sinhronizēt ritma parametrus?
+sync_timing_confirmation_body=Atlasiet ritma parametrus, kurus sinhronizēt no šīs grūtības ar visām pārējām grūtībām. Šo darbību nevar atsaukt.
+sync_timing_option_bookmarks=Grāmatzīmes
+sync_timing_option_preview_point=Priekšskatījuma punkts
+
+[osu.Game.Resources.Localisation.EditorSetup]
+beatmap_setup=Bītkartes iestatījumi
+beatmap_setup_description=maini savas bītkartes vispārīgos iestatījumus
+colours_header=Krāsas
+accent_colours_in_beatmap_background=Akcenta krāsas no bītkartes fona:
+hit_circle_slider_combos=Apļu  / Slīdņu Kombo
+design_header=Dizains
+enable_countdown=Ieslēgt atskaiti
+countdown_description=Ja ieslēgts, tiek parādīts paziņojums "Vai esat gatavs? 3, 2, 1, AIZIET!" atskaite tiks ievietota bītmapes sākumā, ja vien ir pietiekami daudz laika.
+countdown_speed=Atskaites ātrums
+countdown_offset_description=Ja atskaite nesakrīt ar ritmu, izmanto šo opciju, lai tā parādītos vienu vai vairākus sitienus agrāk.
+countdown_offset=Atskaites nobīde
+widescreen_support=Platekrāna atbalsts
+widescreen_support_description=Atļauj montāžām izmantot visu ekrāna laukumu, nevis tikai 4:3 apgabalu.
+epilepsy_warning=Epilepsijas brīdinājums
+epilepsy_warning_description=Ieteicams, ja montāža vai videoklipā ir ainas ar strauji mirgojošām krāsām.
+letterbox_during_breaks=Melnās joslas pārtraukumos
+letterbox_during_breaks_description=Pievieno melnās joslas, lai iedotu kinematogrāfisku efektu pārtraukumu laikā.
+samples_match_playback_rate=Paraugi atbilst atskaņošanas ātrumam
+samples_match_playback_rate_description=Kad ieslēgts, visi paraugi paātrināsies vai palēnināsies, ja ir iespējoti ātruma maiņas modi.
+circle_size_description=Visu trāpījumu objektu lielums
+drain_rate_description=Pasīvās dzīvības izsīkšanas ātrums visā spēles laikā
+approach_rate_description=Ātrums, ar kādu objekti tiek rādīti spēlētājam
+overall_difficulty_description=Trāpījumu logu skarbums un īpašo objektu (t. i., griezēju) sarežģītība\n
+tick_rate=Tiku Biežums
+tick_rate_description=Nosaka, cik daudz "tiku" tiek ģenerēts garā trāpījuma objektos. Ja tiku biežums ir 1, tad tiki tiks ģenerēti katru sitienu, ja 2, tad divas reizes sitienā utt.
+base_velocity=Pamatātrums
+base_velocity_description=Bītkartes pamatātrums, kas ietekmē, piemēram, slīdņa ātrumu un ritināšanas ātrumu dažādos spēles režīmos.
+metadata_header=Metadati
+romanised_artist=Romanizēts Mākslinieks
+romanised_title=Romanizēts Nosaukums
+creator=Autors
+source=Avots
+difficulty_name=Grūtības Nosaukums
+resources_header=Resursi
+audio_track=Audio Celiņš
+video=Video
+video_hint=Video tiks izmantots statiskā fona vietā, ja tas būs pieejams. Bītkarti var lejupielādēt gan ar video, gan bez tā, tāpēc, pievienojot video, jānodrošina arī tam atbilstošs fons.
+custom_sample_sets=Pielāgotas skaņu paraugu kopas
+click_to_select_track=Klikšķiniet, lai atlasītu celiņu
+click_to_select_video=Noklikšķini, lai atlasītu video
+click_to_select_background=Klikšķiniet, lai atlasītu fona attēlu
+application_scope_selection_title=Piemērot šīs izmaiņas visām grūtībām?
+apply_to_all_difficulties=Piemērot to visām grūtībām
+apply_to_this_difficulty=Piemērot to tikai šajai grūtībai
+sync_metadata_with_all_difficulties=Sinhronizēt metadatus ar visām grūtībām
+sync_metadata_with_all_difficulties_tooltip=Kopē izpildītāju, nosaukumu, avotu un tagus uz visām grūtībām.
+ruleset=Spēles režīms ({0})
+combo_colour_prefix=Kombo
+artist=Izpildītājs
+title=Nosaukums
+difficulty_header=Grūtība
+drag_to_set_background=Ievelc attēlu šeit, lai iestatītu bītkartes fonu!
+drag_to_set_video=Ievelc video šeit, lai iestatītu bītkartes video!
+
+[osu.Game.Resources.Localisation.FirstRunSetupBeatmapScreen]
+header=Bītkaršu iegūšana
+description=“Bītkartes” ir spēlējamu līmeņu kopas. g0v0! nav nevienas iepriekš ielādētas bītkartes. Šis solis palīdzēs tev sākt veidot savu bītkaršu kolekciju.
+bundled_description=Iesākumam esam sagatavojuši dažas ieteiktās bītkartes.
+bundled_button=Iegūt ieteicamās bītkartes
+downloading_in_background=Bītkartes tiks lejupielādētas fonā. Tikmēr vari turpināt iestatīšanu!
+obtain_more_beatmaps=Vairāk bītkaršu jebkurā laikā vari iegūt arī, izmantojot galvenās izvēlnes pogu “Pārlūkot”.
+currently_loaded_beatmaps=Tev pašlaik ir ielādēta {0} bītkarte!|Tev pašlaik ir ielādētas {0} bītkartes!
+
+[osu.Game.Resources.Localisation.FirstRunSetupOverlay]
+get_started=Sākt
+click_to_resume_first_run_setup_at_any_point=Noklikšķiniet, lai jebkurā brīdī turpinātu pirmās palaišanas iestatīšanu
+first_run_setup_title=Pirmās palaišanas iestatīšana
+first_run_setup_description=Uzstādiet g0v0! pēc savām vajadzībām
+welcome_title=Sveicināti
+welcome_description=Laipni lūdzam sākotnējās iestatīšanas ceļvedī!\n\n\ng0v0! piedāvā ļoti plašas pielāgošanas iespējas, tāpēc uzreiz ķerties pie iestatījumiem reizēm var būt mulsinoši. Šis ceļvedis palīdzēs tev veikt svarīgākās izvēles, lai pirmā spēlēšanas pieredze būtu pēc iespējas labāka!
+ui_scale_description=g0v0! lietotāja saskarnes izmērus var pielāgot pēc saviem ieskatiem.
+behaviour=Uzvedība
+behaviour_description=Lai uzlabotu spēles pieredzi un padarītu to pieejamāku ikvienam, ir ieviesti daži jauni noklusējuma iestatījumi attiecībā uz spēles uzvedību.\n\nMēs iesakām izmēģināt jaunos noklusējuma iestatījumus, bet, ja vēlaties, lai viss vairāk līdzinātos klasiskajai g0v0! versijai, varat viegli piemērot saprātīgus noklusējuma iestatījumus, kas minēti zemāk.
+new_defaults=Jaunie noklusējumi
+classic_defaults=Klasiskie noklusējumi
+
+[osu.Game.Resources.Localisation.GameplayMenuOverlay]
+continue=Turpināt
+retry=Atkārtot
+quit=Iziet
+failed_header=neizdevās
+paused_header=pauzēts
+retry_count=Atkārtojumu skaits:\u0020
+song_progress=Dziesmas progress:\u0020
+
+[osu.Game.Resources.Localisation.GameplaySettings]
+gameplay_section_header=Spēle
+beatmap_header=Bītkarte
+audio=Audio
+h_u_d=HUD
+input=Ievade
+background=Fons
+dim=Fona blāvums
+blur=Fona izplūdums
+lighten_during_breaks=Padarīt spēles laukumu gaišāku pārtraukumos
+hud_visibility_mode=HUD pārklājuma redzamības režīms
+show_health_display_when_cant_fail=Rādīt dzīvības displeju pat tad, kad nevar izgāzties
+show_replay_settings_overlay=Rādīt ieraksta iestatījumu pārklājumu
+fade_playfield_when_health_low=Izbalināt spēles laukumu sarkanu, kad dzīvība ir zema
+star_fountains=Zvaigžņu strūklaka
+key_overlay=Vienmēr rādīt taustiņu pārklājumu
+gameplay_leaderboard=Vienmēr rādīt spēles līderu-sarakstu
+always_show_hold_for_menu_button=Vienmēr rādīt turēt izvēlnes pogai
+require_holding_key_to_pause_gameplay=Nepieciešams turēt taustiņu lai apturētu spēli
+always_play_first_combo_break=Vienmēr atskaņot pirmo kombinācijas salūšanas skaņu
+score_display_mode=Punktu displeja režīms
+disable_win_key=Izslēgt Windows taustiņu spēles laikā
+mods_header=Modi
+increase_first_object_visibility=Palielināt pirmā objekta redzamību, ja ir iespējoti redzes apgrūtinājuma modi
+hide_during_gameplay=Slēpt spēles laikā
+always_show_hud=Vienmēr
+never_show_hud=Nekad
+standardised_score_display=Standartizētais
+classic_score_display=Klasiskais
+
+[osu.Game.Resources.Localisation.GeneralSettings]
+language_header=Valoda
+language_dropdown=Valoda
+prefer_original=Dot priekšroku metadatiem oriģinālvalodā
+prefer_24_hour_time_display=Priekšroka 24h laika formātam
+installation_header=Instalācija
+quick_actions_header=Ātrās darbības
+update_header=Atjauninājumi
+release_stream=Izstrādes plūsma
+check_update=Meklēt atjauninājumus
+checking_for_updates=Pārbauda atjauninājumus
+open_osu_folder=Atvērt g0v0! mapi
+export_logs=Eksportēt log failus
+change_folder_location=Mainīt mapes atrašanās vietu...
+change_folder_location_tooltip=Pārvieto pašreizējos datus uz jaunu mapi vai norādi g0v0!, kur atrodas iepriekš dublētie dati.
+run_setup_wizard=Palaist uzstādīšanas vedni
+report_issue=Ziņot par kļūdu
+report_issue_tooltip=Ziņot par problēmu ar spēli izstrādātājiem.
+change_release_stream_package_warning=Pārbaidu savu paku menedžeri / piegādātāju priekš citiem laidiena kanāliem.
+change_release_stream_confirmation=Vai tiešām vēlies palaist iespējami nestabilu spēles versiju?
+change_release_stream_confirmation_info=Ja tu saskrienies ar problēmām startējot spēli, tu visbiežāk vari palaist instalētāju no oficiālās mājaslapas, lai to atjaunotu.
+release_stream_non_stable_upgrade_information=Ņem vērā, ka, izmantojot nestabilu laidiena kanālu, spēle joprojām var tikt atjaunināta uz stabilo laidienu, ja tas ir jaunāks.
+running_latest_release=Tu izmanto jaunāko versiju ({0})
+
+[osu.Game.Resources.Localisation.GlobalActionKeyBinding]
+toggle_chat=Pārslēgt saraksta pārklājumu
+toggle_social=Pārslēgt sociālo pārklājumu
+reset_input_settings=Atiestatīt ievades iestatījumus
+toggle_toolbar=Pārslēgt rīkjoslu
+toggle_settings=Pārslēgt iestatījumus
+toggle_beatmap_listing=Pārslēgt ritma-mapju sarakstu
+increase_volume=Palielināt skaļumu
+decrease_volume=Samazināt skaļumu
+toggle_mute=Pārslēgt skaņas izslēgšanu/ieslēgšanu
+skip_cutscene=Izlaist ainu
+quick_retry=Ātrā atkārtošana (turēt)
+take_screenshot=Uzņemt ekrānuzņēmumu
+toggle_gameplay_mouse_buttons=Ieslēgt/izslēgt peles pogas spēles laikā
+back=Atpakaļ
+increase_scroll_speed=Palielināt ritēšanas ātrumu
+decrease_scroll_speed=Samazināt ritēšanas ātrumu
+select=Atlasīt
+quick_exit=Ātrā iziešana (turēt)
+music_next=Nākamā dziesma
+music_prev=Iepriekšējā dziesma
+music_play=Atskaņot / pauzēt
+toggle_now_playing=Pārslēgt tagad atskaņošanas pārklājumu
+select_previous=Iepriekšējā atlase
+select_next=Nākamā atlase
+activate_previous_set=Aktivizēt iepriekšējo komplektu
+activate_next_set=Aktivizēt nākamo komplektu
+expand_previous_group=Paplašinā iepriekšējo grupu
+expand_next_group=Paplašināt nākamo grupu
+toggle_current_group=Ieslēgt paplašināšanu pašreizējai grupai
+home=Sākums
+toggle_notifications=Pārslēgt paziņojumus
+toggle_profile=Pārslēgt profilu
+pause_gameplay=Pauzēt spēli
+editor_setup_mode=Uzstādīšanas režīms
+editor_compose_mode=Kompozīcijas režīms
+editor_design_mode=Dizaina režīms
+editor_timing_mode=Laika sinhronizācijas režīms
+editor_tap_for_bpm=Pieskarties priekš BPM
+editor_clone_selection=Klonēt atlasi
+editor_cycle_grid_spacing=Ciklēt plakņu atstarpes
+editor_cycle_grid_type=Ciklēt plakņu veidus
+editor_test_gameplay=Testēt spēli
+hold_for_hud=Turēt priekš HUD
+random_skin=Nejaušs motīvs
+toggle_pause_replay=Pauzēt / turpināt atkārtojumu
+toggle_in_game_interface=Ieslēgt spēles saskarni
+toggle_in_game_leaderboard=Ieslēgt spēles līderu sarakstu
+toggle_mod_selection=Ieslēgt modifikāciju atlasi
+deselect_all_mods=Atcelt visu modifikāciju atlasi
+select_next_random=Nejaušs
+select_previous_random=Atgriezt
+toggle_beatmap_options=Ritma-mapju Opcijas
+editor_verify_mode=Pārbaudes režīms
+editor_nudge_left=Pabīdīt atlasi pa kreisi
+editor_nudge_right=Pabīdīt atlasi pa labi
+editor_flip_horizontally=Apgriezt atlasi horizontāli
+editor_flip_vertically=Apgriezt atlasi vertikāli
+editor_increase_distance_spacing=Palielināt attālumu
+editor_decrease_distance_spacing=Samazināt attālumu
+editor_cycle_previous_beat_snap_divisor=Ciklēt uz iepriekšējo ritma sadalījumu
+editor_cycle_next_snap_divisor=Ciklēt uz nākamo ritma sadalījumu
+toggle_skin_editor=Pārslēgt motīvu redaktoru
+toggle_fps_counter=Pārslēgt FPS skaitītāju
+previous_volume_meter=Iepriekšējais skaļuma mērītājs
+next_volume_meter=Nākamais skaļuma mērītājs
+seek_replay_forward=Tīt atkārtojumu uz priekšu
+seek_replay_backward=Tīt atkārtojumu atpakaļ
+step_replay_forward=Aizsūtīt atkārtojumu vienu kadru uz priekšu
+step_replay_backward=Aizsūtīt atkārtojumu vienu kadru atpakaļ
+toggle_chat_focus=Pārslēgt čata fokusu
+toggle_replay_settings=Pārslēgt atkārtojuma iestatījumus
+save_replay=Saglabāt atkārtojumu
+export_replay=Eksportēt atkārtojumu
+increase_offset=Palielināt nobīdi
+decrease_offset=Samazināt nobīdi
+editor_toggle_rotate_control=Pārslēgt rotācijas kontroli
+editor_toggle_scale_control=Pārslēgt mērogošanas kontroli
+editor_test_play_toggle_autoplay=Pārslēgt automātisko atskaņošanu
+editor_test_play_toggle_quick_pause=Pārslēgt ātro pauzi
+editor_test_play_quick_exit_to_initial_time=Ātri iziet uz sākuma laiku
+editor_test_play_quick_exit_to_current_time=Ātri iziet uz pašreizējo laiku
+increase_mod_speed=Palielināt ātrumu
+decrease_mod_speed=Samazināt ātrumu
+editor_seek_to_previous_hit_object=Iet uz iepriekšējo sitamo objektu
+editor_seek_to_next_hit_object=Iet uz nākamo sitamo objektu
+editor_seek_to_previous_sample_point=Iet uz iepriekšējo pamata punktu
+editor_seek_to_next_sample_point=Iet uz nāmkamo pamata punktu
+editor_add_bookmark=Pievienot grāmatzīmi
+editor_remove_closest_bookmark=Noņemt tuvāko grāmatzīni
+editor_seek_to_previous_bookmark=Iet uz iepriekšējo grāmatzīmi
+editor_seek_to_next_bookmark=Iet uz nākamo grāmatzīmi
+absolute_scroll_song_list=Absolūtais ritināšanas dziesmu saraksts
+editor_toggle_move_control=Pārslēgt kustības kontroli
+editor_discard_unsaved_changes=Atcelt nesaglabātās izmaiņas
+
+[osu.Game.Resources.Localisation.GraphicsSettings]
+graphics_section_header=Grafika
+renderer_header=Renderētājs
+renderer=Renderētājs
+frame_limiter=Kadru ierobežotājs
+threading_mode=Pavedienu režīms
+show_fps=Radīt FPS
+layout_header=Izkārtojums
+screen_mode=Ekrāna režīms
+resolution=Izšķirtspēja
+display=Displejs
+ui_scaling=Lietotāja interfeisa mērogošana
+screen_scaling=Ekrāna mērogošana
+horizontal_position=Horizontālā pozīcija
+vertical_position=Vertikālā pozīcija
+horizontal_scale=Horizontālais mērogs
+vertical_scale=Vertikālais mērogs
+not_fullscreen_note=Darbība bez pilnekrāna režīma palielinās ievades aizkavi!
+detail_settings_header=Detaļu Iestatījumi
+storyboard_video=Montāža / video
+combo_colour_normalisation=Kombo krāsas normalizācija
+hit_lighting=Trāpījumu izgaismojums
+screenshots=Ekrānattēli
+screenshot_format=Ekrānattēlu formāts
+show_cursor_in_screenshots=Rādīt izvēlnes kursoru ekrānattēlos
+video_header=Video Atskaņošana
+use_hardware_acceleration=Izmantot aparatūras paātrināšanu
+jpg_web_friendly=JPG (tīmeklim draudzīgs)
+png_lossless=PNG (bezzudumu)
+change_renderer_configuration=Lai mainītu renderētāju, spēle tiks aizvērta. Lūdzu, palaid to vēlreiz.
+minimise_on_focus_loss=Minimizēt g0v0!, pārslēdzoties uz citu lietotni
+shrink_game_to_safe_area=Samazināt spēli, lai izvairītos no kamerām un iegriezumiem
+
+[osu.Game.Resources.Localisation.HUD.AimErrorMeterStrings]
+hit_marker_size=Trāpījuma marķiera izmērs
+hit_marker_size_description=Nosaka marķieru izmēru, kas parādās pēc katra trāpījuma.
+hit_marker_style=Trāpījuma marķiera stils
+hit_marker_style_description=Trāpījuma marķieru vizuālais stils.
+average_marker_size=Vidējās pozīcijas marķiera izmērs
+average_marker_size_description=Nosaka marķiera izmēru, kas attēlo vidējo trāpījuma pozīciju.
+average_marker_style=Vidējās pozīcijas marķiera stils
+average_marker_style_description=Vidējās pozīcijas marķiera vizuālais stils.
+position_style=Pozīcijas attēlošanas stils
+position_style_description=Nosaka, vai pozīcijas mērītājā tiek attēlotas absolūti (kā redzams ekrānā), vai normalizēti (attiecībā pret kustības virzienu no iepriekšējā objekta).
+absolute=Absolūts
+normalised=Normalizēts
+
+[osu.Game.Resources.Localisation.HUD.BarHitErrorMeter]
+judgement_line_thickness=Novērtējuma līnijas biezums
+judgement_line_thickness_description=Cik biezām individuālajām līnijām jābūt.
+colour_bar_visibility=Rādīt krāsu joslas
+show_moving_average=Rādīt slīdošās vidējās vērtības bultiņu
+show_moving_average_description=Vai bultai vajadzētu kustēties zem joslas kas parāda slīdošās vidējās vērtības kļūdu.
+centre_marker_style=Centra marķiera stils
+centre_marker_style_description=Kā izcelt ekrāna centru
+centre_marker_styles_none=Nekas
+centre_marker_styles_circle=Riņķis
+centre_marker_styles_line=Līnija
+label_style=Birkas stils
+label_style_description=Kā radīt agros/vēlos galējos punktus
+label_styles_none=Nekas
+label_styles_icons=Ikonas
+label_styles_text=Teksts
+
+[osu.Game.Resources.Localisation.HUD.ColourHitError]
+judgement_count=Vērtējumu skaits
+judgement_count_description=Attēloto vērtējumu skaits
+judgement_spacing=Vērtējuma atstarpe
+judgement_spacing_description=Atstarpe starp attēlotajiem vērtējumiem
+judgement_shape=Vērtējuma forma
+judgement_shape_description=Forma katram attēlotajam vērtējumam
+shape_style_cricle=Riņķis
+shape_style_square=Kvadrāts
+
+[osu.Game.Resources.Localisation.HUD.GameplayAccuracyCounter]
+accuracy_display=Precizitātes attēlošanas režīms
+accuracy_display_description=Kuru attēlošanas režīmu būtu jāparāda.
+accuracy_display_mode_standard=Standarts
+accuracy_display_mode_max=Maksimālais sasniedzamais
+accuracy_display_mode_min=Minimālais sasniedzamais
+
+[osu.Game.Resources.Localisation.HUD.JudgementCounterDisplay]
+judgement_display_mode=Attēlošanas režīms
+flow_direction=Skaitītāja virziens
+show_judgement_names=Rādīt vērtējuma nosaukumus
+show_max_judgement=Rādīt maksimālo vērtējumu
+judgement_display_mode_simple=Vienkāršots
+judgement_display_mode_misses_only=Tikai kļūdas
+judgement_display_mode_normal=Parastais
+judgement_display_mode_all=Visi
+
+[osu.Game.Resources.Localisation.HUD.SongProgress]
+show_graph=Rādīt grūtības diagrammu
+show_graph_description=Vai diagramma kas attēlo grūtības pakāpi būtu jārāda viscaur mapi
+show_time=Rādīšanas laiks
+show_time_description=Vai izieto un atlikušo laiku vajadzētu rādīt
+
+[osu.Game.Resources.Localisation.HUD.SpectatorList]
+spectator_count=Skatītāji ({0})
+
+[osu.Game.Resources.Localisation.InputSettings]
+input_section_header=Ievade
+device=Ierīce {0}
+global_key_binding_header=Globāli
+overlays_section=Pārklājumi
+song_select_section=Dziesmas Izvēlne
+replay_section=Ieraksts
+audio_section=Audio
+editor_section=Redaktors
+editor_test_play_section=Izmēģināt
+reset_section_button=Atiestatīt visas sasaistes sekcijā
+key_binding_panel_header=taustiņu konfigurācija
+key_binding_panel_description=Pielāgojiet savus taustiņus!
+key_binding_conflict_detected=Atlasītā saīsne konfliktē ar citu jau esošu saīsni.
+keep_existing_binding=Paturēt eksistējošos
+apply_new_binding=Pielietot jaunos
+action_has_no_key_binding=(nekas)
+press_akey_combination_to=Nospied taustiņu kombināciju, lai iestatītu jaunu saīsni...
+clear_binding_button=Notīrīt saīsni
+
+[osu.Game.Resources.Localisation.JoystickSettings]
+joystick_gamepad=Kursorsvira / Spēles panelis
+deadzone_threshold=Mirusī zona
+
+[osu.Game.Resources.Localisation.LayoutSettings]
+checking_for_fullscreen_capabilities=Pārbauda pilnekrāna iespējas...
+osu_is_running_exclusive_fullscreen=g0v0! darbojas ekskluzīvā pilnekrāna režīmā, garantējot zemu aizkavi!
+unable_to_run_exclusive_fullscreen=Nevar palaist ekskluzīvā pilnekrāna režīmā. Var rasties zināma ievades aizkave.
+fullscreen_macos_note=Izmantojot pilnekrānu uz macOS, vairs nedarbojas mijiedarbība ar izvēlnes joslu un atstarpēm, un, ja tiek parādīts sistēmas dialoglodziņš, var rasties programmas sasalšana. Ieteicams izmantot bez malu režīmu.
+scale_everything_excluding_overlays=Neiekļauj pārklājumus
+scale_everything=Viss
+scale_gameplay=Spēle
+scaling_off=Izslēgts
+
+[osu.Game.Resources.Localisation.Leaderboard]
+couldnt_fetch_scores=Nevarēja iegūt rezultātus!
+please_select_a_beatmap=Lūdzu, atlasiet bītkarti!
+leaderboards_are_not_available_for_this_ruleset=Līdersaraksti šim spēles režīmam nav pieejami!
+leaderboards_are_not_available_for_this_beatmap=Līdersaraksti šai bītkartei nav pieejami!
+no_records_yet=Pagaidām nav rekordu!
+please_sign_in_to_view_online_leaderboards=Lūdzu, pierakstieties, lai skatītu tiešsaistes līdersarakstus!
+no_team=Tu neesi komandā. Varbūt pievienojies kādai!
+
+[osu.Game.Resources.Localisation.LoginPanel]
+do_not_disturb=Netraucēt
+appear_offline=Izlikties bezsaistē
+signed_in=Pierakstījies
+sign_out=Izrakstīties
+account=Konts
+remember_username=Atcerēties lietotājvārdu
+stay_signed_in=Saglabāt pierakstīšanos
+register=Reģistrēties
+code_sent=Tev ir nosūtīts e-pasts ar verifikācijas kodu. Ievadi kodu.
+enter_code=Ievadi kodu
+
+[osu.Game.Resources.Localisation.LoungeSubScreen]
+room_filter_privacy_setting=Redzamība
+room_filter_in_progress=Rādīt iesāktās istabas
+room_filter_in_progress_description=Daudzspēlētāju istabai var pievienoties arī tad, kad spēle tajā jau ir sākusies.
+room_filter_full_rooms=Rādīt pilnās istabas
+room_filter_full_rooms_description=Dažām istabām var būt maksimālais spēlētāju limits ko iestata istabas saimnieks.
+playlist_filter_category=Kategorija
+room_filter_state=Statuss
+
+[osu.Game.Resources.Localisation.MaintenanceSettings]
+maintenance_section_header=Uzturēšana
+select_directory=Atlasiet direktoriju
+migration_in_progress=Notiek migrācija
+migration_description=Atkarībā no disku ātruma tas var aizņemt dažas minūtes.
+prohibited_interact_during_migration=Lūdzu, izvairieties no mijiedarbības ar spēli!
+select_new_location=Lūdzu, atlasiet jaunu atrašanās vietu
+target_directory_already_installed_osu=Izvēlētajā direktorijā, šķiet, jau ir g0v0! instalēts. Vai izmantot tos datus?
+delete_all_beatmaps=Izdzēst VISAS bītkartes
+delete_all_beatmap_videos=Izdzēst VISUS bītkaršu video
+reset_all_offsets=Atiestatīt VISAS bītkaršu nobīdes
+delete_all_scores=Izdzēst VISUS rezultātus
+delete_all_skins=Izdzēst VISUS motīvus
+delete_all_collections=Izdzēst VISAS kolekcijas
+restore_all_hidden_difficulties=Atjaunot visus slēptos grūtības līmeņus
+restore_all_recently_deleted_beatmaps=Atjaunot visas nesen izdzēstās bītkartes
+delete_all_mod_presets=Izdzēst VISUS modu komplektus
+restore_all_recently_deleted_mod_presets=Atjaunot visas nesen izdzēstās modu sagataves
+deleted_all_collections=Izdzēstas visas kolekcijas!
+no_collections_found_to_delete=Nav atrasta neviena kolekcija, ko izdzēst!
+deleted_all_mod_presets=Izdzēstas visas modu sagataves!
+no_mod_presets_found_to_delete=Nav atrasta neviena modu sagatave, ko izdzēst!
+restored_all_deleted_mod_presets=Atjaunotas visas izdzēstās modu sagataves!
+no_mod_presets_found_to_restore=Nav atrasta neviena modu sagatave, ko atjaunot!
+stable_directory_select_header=Lūdzu, atlasiet savu stable instalācijas atrašanās vietu
+all_offsets_reset=Visas nobīdes ir atiestatītas!
+no_videos_found_to_delete=Netika atrasts neviens dzēšams video!
+
+[osu.Game.Resources.Localisation.Mania.Action]
+key=Taustiņš {0}
+
+[osu.Game.Resources.Localisation.Mania.ManiaEditor]
+note_tool=Nots
+hold_note_tool=Turamā nots
+
+[osu.Game.Resources.Localisation.Mania.ManiaRuleset]
+key_count_description=Ietekmē taustiņu kolonnu skaitu laukumā.
+accuracy_description=Ietekmē nošu laika precizitātes prasības.
+variant_description=Taustiņi
+
+[osu.Game.Resources.Localisation.MenuTip]
+toggle_toolbar_shortcut=Nospied {0} jebkurā vietā spēlē, lai parādītu vai paslēptu rīkjoslu!
+game_settings_shortcut=Nospied {0} jebkurā vietā spēlē, lai piekļūtu iestatījumiem!
+dynamic_settings=Visi iestatījumi ir dinamiski un stājas spēkā reāllaikā. Pamēģini nomainīt skinu, skatoties autoplay!
+new_features_are_coming_online=Ar katru atjauninājumu kļūst pieejamas jaunas iespējas. Gādā, lai spēle vienmēr būtu atjaunināta!
+ui_scaling_settings=Ja tev šķiet ka UI ir par lielu vai par mazu, pamēģini to izmainīt UI izmēra iestatījumos!
+screen_scaling_settings=Pamēģini noregulēt "Ekrāna Izmēra" režīmu, lai izmainītu spēli vai UI teritoriju, pat pilnekrāna režīmā!
+free_osu_direct=Tas, kas agrāk bija pazīstams kā "direct", tagad ir pieejams visiem lietotājiem tāpat kā tīmekļa vietnē. Tam vari piekļūt jebkur, izmantojot {0}!
+replay_seeking=Iešana cauri ierakstiem ir pieejama, velkot progresa līniju ekrāna apakšā, vai izmantojot labās un kreisās bultu taustiņus!
+try_new_mods=Pamēģini modu atlasē ritināt pa labi, lai atrastu daudz jaunu un jautru modu!
+embedded_web_content=Lielākā daļa no interneta satura (profili, rangi, utt.) ir dabiski pieejami iekšā spēlē no ikonas darbarīku joslā!
+beatmap_right_click=Iegūsti vairāk opcijas, paslēp vai izdzēs bītkarti, uzspiežot uz tās paneļa dziesmu izvēlē, ar peles labo taustiņu!
+discover_playlists=Apskati "dziesmu izlase" sistēmu, kura atļauj lietotājiem izveidot pašiem savu personalizējamu un paliekošu līderu sarakstu!
+toggle_advanced_fps_counter=Nospied Ctrl-F11, lai parādītu vai paslēptu paplašināto kadru un pavedienu statistiku!
+replay_pausing=Ieraksta laikā vari to pauzēt, nospiežot {0}!
+configurable_hotkeys=Lielāko daļu spēles saīšņu vari pielāgot un iestatīt pēc saviem ieskatiem. Apskati saīšņu paneli ievades iestatījumos!
+skin_editor=Savu spēles HUD vari pielāgot, izmantojot skina izkārtojuma redaktoru. Atver to jebkurā laikā, izmantojot {0}!
+mod_presets=Vari izveidot modu sagataves, lai būtu vieglāk pārslēgt savas iecienītākās modu kombinācijas!
+mod_customisation_settings=Daudziem modiem ir pielāgošanas iestatījumi, kas var būtiski mainīt to darbību. Noklikšķini uz pogas "Pielāgot", lai skatītu iestatījumus!
+random_skin_shortcut=Nospied {0}, lai izvēlētos nejaušu skinu! Izmanto {1} un {2}, lai pārslēgtos starp skiniem.
+toggle_replay_settings_shortcut=Skatoties Ierakstu, nospied {0}, lai parādītu vai paslēptu atkārtojuma iestatījumus!
+copy_mods_from_score=Tu vari viegli nokopēt modus no līderu saraksta rezultāta, uzklikšķinot uz to ar labo peles pogu!
+autoplay_beatmap_shortcut=Ctrl-Enter dziesmu izvēlē, sāks bītkarti automātiskajā režīmā!
+multithreading_support=Daudzpavedienu atbalsts nozīmē, ka pat ar zemu "FPS" tavi ievades signāli būs precīzi!
+temporary_delete_operations=Visas dzēšanas darbības ir īslaicīgas līdz spēles aizvēršanai. Nejauši izdzēstu saturu vari atjaunot uzturēšanas iestatījumos!
+global_statistics_shortcut=Paskaties uz veiktspējas skaitītājiem dziļāk, un ieslēdz veiktspējas pierakstus ar Ctrl-F2!
+peek_hud_when_hidden=Kas tavs spēles HUD ir paslēpts, tu vari uzspiest un turēt {0}, lai to īslaicīgi ieraudzītu!
+drag_and_drop_image_in_skin_editor=Ievelc jebkuru attēlu skinu redaktorā, lai to ātri ielādētu!
+right_mouse_absolute_scroll=Pamēģini turēt nospiestu peles labo pogu bītkaršu karuseļa tuvumā, lai ātri ritinātu uz noteiktu pozīciju!
+shift_click_in_beatmap_overlay=Turot nospiestu Shift, noklikšķini uz bītkartes paneļa bītkaršu saraksta pārklājumā, lai ātri lejupielādētu bītkarti vai skatītu to dziesmu atlasē!
+menu_tip_title=padoms:
+
+[osu.Game.Resources.Localisation.ModSelectOverlay]
+mod_select_title=Modu Izvēlne
+mods={0} modi
+all_mods=visi modi
+mod_select_description=Modi nodrošina dažādus veidus, kā izbaudīt spēli. Daži no tiem ietekmē rezultātu, ko varat sasniegt ranga spēles laikā. Citi ir vienkārši izklaidei.
+mod_customisation=Modu Pielāgošana
+personal_presets=Personīgās sagataves
+add_preset=Pievienot sagatavi
+use_current_mods=Izmantot pašreizējos modus
+tab_to_search=nospiediet tab, lai meklētu...
+score_multiplier=Punktu Reizinātājs
+ranked=Rangots
+ranked_explanation=Prasmju punkti var tikt atalgoti ar aktīvajām modifikācijām.
+unranked=Nerangots
+unranked_explanation=Aktīvo modu dēļ prasmju punkti netiks piešķirti.
+customisation_panel_header=Personalizēt
+customisation_panel_disabled_reason=Neviena izvēlētā modifikācija nevar tikt personalizēta.
+
+[osu.Game.Resources.Localisation.MouseSettings]
+mouse=Pele
+not_applicable_full_screen=Nav piemērojams pilnekrāna režīmā
+high_precision_mouse=Augstas precizitātes pele
+high_precision_mouse_tooltip=Mēģina apiet jebkuru operētājsistēmas peles paātrinājumu. Windows operētājsistēmā tas ir ekvivalents tam, ko agrāk sauca par "Raw Input" (neapstrādāta ievade).
+confine_mouse_mode=Ierobežot peles kursoru uz logu
+disable_mouse_wheel_volume_adjust=Atslēgt peles riteņa skaļuma regulēšanu spēles laikā
+disable_mouse_wheel_volume_adjust_tooltip=Skaļumu joprojām var regulēt, izmantojot peles riteni, turot "Alt"
+disable_clicks=Atspējot peles klikšķus spēles laikā
+enable_high_precision_for_sensitivity_adjust=Ieslēdziet augstas precizitātes peli, lai pielāgotu jutību
+cursor_sensitivity=Kursora jūtība
+high_precision_platform_warning=Šim iestatījumam ir zināmas problēmas uz jūsu platformas. Ja rodas problēmas, ieteicams jutību regulēt ārēji un pagaidām šo iestatījumu atstāt atspējotu.
+always_confine=Vienmēr
+confine_during_gameplay=Spēles Laikā
+never_confine=Nekad
+cursor_sensitivity_for_tablets_elsewhere=Vēlies mainīt savas grafiskās planšetes jutību? Tā vietā meklē "pildspalvas jutība".
+
+[osu.Game.Resources.Localisation.MultiplayerMatchStrings]
+stop_countdown=Pārtraukt atpakaļskaitīšanu
+countdown_settings=Atpakaļskaitīšanas iestatījumi
+start_match_width_countdown=Sākt maču pēc {0}
+required_mods_button_tooltip=Izvēlējiet modifikācijas ar kurām visiem spēlētajiem jāspēlē.
+free_mods_button_tooltip=Katrs spēlētājs var izvēlēties savas vēlamās modifikācijas no atlasītā saraksta.
+freestyle_button_tooltip=Katrs spēlētājs var izvēlēties savu vēlamo grūtību, spēļu režīmu un modifikācijas.
+searching_for_opponents=Meklē Pretiniekus...
+match_is_ready=Tavs mačs ir gatavs! Noklikšķini, lai pievienotos.
+empty_slot=(tukša vieta)
+move_to_slot=Pāriet uz vietu
+give_host=Nodot vadību
+kick=Izmest
+
+[osu.Game.Resources.Localisation.MultiplayerTeamResultsScreen]
+team_wins=Komanda {0} uzvar!
+the_teams_are_tied=Komandām ir neizšķirts!
+
+[osu.Game.Resources.Localisation.NamedOverlayComponent]
+beatmap_listing_description=pārlūkot jaunas bītkartes
+changelog_description=seko līdzi jaunākajiem izstrādes jaunumiem g0v0! ekosistēmā
+dashboard_description=apskatiet savus draugus un citu informāciju
+rankings_description=uzziniet, kurš šobrīd ir labākais
+news_description=saņemiet jaunāko informāciju par kopienas notikumiem
+wiki_description=zināšanu krātuve
+
+[osu.Game.Resources.Localisation.Notifications]
+header_title=paziņojumi
+header_description=gaida tevi
+running_tasks=Aktīvie Uzdevumi
+clear_all=Notīrīt Visu
+battery_low=Jūsu akumulatora uzlādes līmenis ir zems! Uzlādējiet ierīci, lai novērstu traucējumus spēles laikā.
+game_volume_too_low=Jūsu spēles skaļums ir pārāk zems, lai kaut ko dzirdētu! Klikšķiniet šeit, lai to atjaunotu.
+no_autoplay_mod=Pašreizējam spēles režīmam nav pieejams automātiskās atskaņošanas mods!
+audio_playback_issue=g0v0! nespēj pareizi atskaņot audio.\\n\\nPamēģiniet nomainīt audio ierīci uz darbojošos iestatījumu.
+score_overlay_disabled=Rezultātu pārklājums pašlaik ir atspējots. To var pārslēgt, nospiežot {0}.
+unsupported_or_dangerous_url_protocol=Saitei {0} ir neatbalstīts vai bīstams protokols, un tā netiks atvērta.
+subsequent_messages_logged=Turpmākās ziņas tiks pierakstītas. Izspied lai redzētu pierakstu failu.
+tablet_support_disabled_due_to_error=Izbeidz zīmēšanas planšetes atbalstu kļūdas dēļ: "{0}"
+encountered_tablet_warning=Saskārām zīmēšanas planšetes brīdinājumu, tā iespējams nefunkcionē pareizi. Uzspied lai redzētu sarakstu ar atbalstītajām zīmēšanas planšetēm.
+unsupported_link_type=Šīs saites veids nav atbalstīts!
+invited_you_to_the_multiplayer={0} tevi ielūdza uz daudzspēlētāju spēli "{1}"! Uzspied lai pievienotos.
+missing_beatmap_for_replay=Tev nav ritma-mape šim atkārtojumam.
+downloading_beatmap_for_replay=Ielādē trūkstošo ritma-mapi šim atkārtojumam...
+mismatching_beatmap_for_replay=Tavi lokālais ritma-mapes atkārtojums izskatās citādāk nekā paredzēts. Tev iespējams to vajag atjaunināt vai atkārtoti to lejupielādēt.
+game_version_after_update=Tu tagad esi palaidis g0v0! {0}.\nUzspied lai apskatītu kas ir jauns!
+update_ready_to_install=Atjauninājums gatavs instalēšanai. Noklikšķiniet, lai restartētu!
+not_official_build=Šī nav oficiāla spēles uzbūve. Rezultāti netiks iesūtīti un citas tiešsaistes sistēmas iespējams nestrādās kā paredzētas.
+downloading_update=Lejupielādē atjauninājumus...
+multiplayer_room_ended=Šī daudzspēlētāju istaba ir beigusies. Uzspied lai parādītu istabas rezultātus.
+mention=Pieminēt
+
+[osu.Game.Resources.Localisation.NowPlaying]
+header_title=šobrīd spēlē
+header_description=pārvaldīt pašlaik atskaņoto dziesmu
+
+[osu.Game.Resources.Localisation.OnlinePlay]
+supporter_only_duration_notice=Dziesmu sarakstu, kurš ir garāks par 2 nedēļām ir iespējams tikai ar supporter.
+cant_invite_this_user_as=Nevar uzaicināt šo lietotāju, jo esat viens otru bloķējuši.
+cant_invite_this_user_as1=Nevar uzaicināt šo lietotāju, jo viņš ir atteicies no saziņas ar lietotājiem, kuri nav viņa draugu sarakstā.
+footer_button_playlist_add=Pievienot sarakstam
+footer_button_freemods=Freemods
+footer_button_freestyle=Freestyle
+playlist_tray_description=Pārvaldīt vienumus iepriekšējā ekrānā
+multiplayer_beatmap_queue=Bītkaršu rinda
+playlist_progress=Progress
+playlist_leaderboard=Līderu saraksts
+difficulty=Grūtība
+chat=Čats
+close_playlist=Aizvērt sarakstu
+
+[osu.Game.Resources.Localisation.OnlineSettings]
+online_section_header=Tiešsaistē
+alerts_and_privacy_header=Brīdinājumi un konfidencialitāte
+notify_on_mentioned=Rādīt paziņojumu, kad kāds piemin jūsu vārdu
+notify_on_private_message=Rādīt paziņojumu, saņemot privātu ziņojumu
+notify_on_friend_presence_change=Rādīt paziņojumu, kad draugi maina statusu
+notify_on_friend_presence_change_tooltip=Paziņojumi tiks rādīti, kad draugi nāk tiešsaistē/bezsaistē.
+integrations_header=Integrācijas
+discord_rich_presence=Discord Rich Presence
+content_and_downloads=Ārējais saturs un lejupielādes
+external_link_warning=Brīdināt par ārējo saišu atvēršanu
+prefer_no_video=Dot priekšroku lejupielādēm bez video
+automatically_download_missing_beatmaps=Automātiski lejupielādēt zudušās bītkartes
+show_explicit_content=Rādīt nepiedienīgu saturu meklēšanas rezultātos
+hide_identifiable_information=Slēpt identificējamu informāciju
+discord_presence_full=Pilns
+discord_presence_off=Izslēgts
+hide_country_flags=Paslēpt valstu karogus
+
+[osu.Game.Resources.Localisation.Osu.Action]
+left_button=Kreisā poga
+right_button=Labā poga
+smoke=Dūmi
+
+[osu.Game.Resources.Localisation.Osu.OsuEditor]
+hit_circle_tool=Sitiena aplis
+slider_tool=Slīdnis
+spinner_tool=Griezējs
+grid_from_points_tool=Režģis
+toggle_grid_snap=Pārslēgt pozīcijas piesaistes režģi
+
+[osu.Game.Resources.Localisation.Osu.OsuEditorSetupStrings]
+stack_leniency=Kaudzes Elastīgums
+stack_leniency_description=Spēļu režīmā, g0v0! automātiski saliek kaudzē notis, kuras parādās tajā pašā vietā. Palielinot šo vērtību nozīmē ka būs lielāka iespēja pievilkt klāt notis no lielākas laika atšķirības.
+
+[osu.Game.Resources.Localisation.Osu.OsuRuleset]
+circle_size_description=Izmaina apļu un slīdņu izmēru
+hit_circle_radius=Sitienu apļu rādius
+approach_rate_description=Izmaina cik agri objekti parādās uz ekrāna relatīvi no to sitienu laika.
+approach_time=Parādīšanās ātrums
+accuracy_description=Izmaina precizitātes prasības priekš sitienu apļiem un griežšanas ātruma prasības priekš griežņiem.
+rpm_required_to_clear_spinners=G/M nepieciešami lai izgriestu griežņus
+rpm_required_to_get_full_spinner_bonus=G/M nepieciešami lai babūtu pilnu griežņu bonusu
+
+[osu.Game.Resources.Localisation.PenSettings]
+tablet_external=Planšete (Ārējā)
+pen_sensitivity=Pildspalvas jutība
+
+[osu.Game.Resources.Localisation.PlaybackSettings]
+step_backward_frame=Soli atpakaļ par vienu kadru
+step_forward_frame=Soli uz priekšu par vienu kadru
+seek_backward_seconds=Pārtīt atpakaļ par {0} sekundēm
+seek_forward_seconds=Pārtīt uz priekšu par {0} sekundēm
+playback_speed=Atskaņošanas ātrums
+show_click_markers=Rādīt klikšķu marķierus
+show_frame_markers=Rādīt kadru marķierus
+show_cursor_path=Rādīt kursora ceļu
+hide_gameplay_cursor=Slēpt spēles kursoru
+display_length=Rādīšanas ilgums\n
+playback_title=Atskaņošana
+visual_settings_title=Vizualie iestatījumi\n
+audio_settings_title=Audio iestatījumi
+input_settings_title=Ievades iestatījumi
+analysis_settings_title=Analīzes iestatījumi
+
+[osu.Game.Resources.Localisation.PlayerLoader]
+epilepsy_warning_title=Šī bītkarte satur kadrus ar ātri mirgojošām krāsām
+epilepsy_warning_content=Lūdzu, ievēro piesardzību, ja tev ir epilepsija.
+loved_beatmap_disclaimer_title=Šī bītkarte ir iemīlēta
+loved_beatmap_disclaimer_content=Prasmju punkti netiks piešķirti.\nLīderu saraksti var tikt atiestatīti.
+qualified_beatmap_disclaimer_title=Šī bītkarte ir kvalificēta
+qualified_beatmap_disclaimer_content=Prasmju punkti netiks atalgoti.\nLīderu saraksti tiks atiestatīti, kad bītkarte tiks rangota.
+loading_paused=Ielāde pauzēta...
+
+[osu.Game.Resources.Localisation.PopupDialog]
+update_locally_modified_text=Vai tiešām vēlaties atjaunināt šo bītkarti?
+update_locally_modified_description=Tādējādi tiks zaudētas visas šajā bītkartē veiktās vietējās izmaiņas.
+
+[osu.Game.Resources.Localisation.RankingStatisticsStrings]
+average_hit_error_title=Vidējā trāpījuma kļūda
+unstable_rate_title=Nestabilitātes rādītājs
+early={0:N2} ms par agru
+late={0:N2} ms par vēlu
+not_available=(nav pieejams)
+classic_scoring_always_used=Šai statistikai vienmēr tiek izmantots klasiskais rezultātu skaitīšanas režīms.
+
+[osu.Game.Resources.Localisation.ReplayFailIndicator]
+replay_failed=Ieraksts neizdevās
+go_to_results=Atvērt rezultātus
+
+[osu.Game.Resources.Localisation.ResultsScreen]
+no_pp_for_unranked_beatmaps=Snieguma punkti (PP) netiks iedoti šim rezultātam, dēļ tā, ka dziema nav rankota.
+no_pp_for_unranked_mods=Snieguma punkti (PP) netiks iedoti šim rezultātam, dēļ tā, ka modifikācijas nav rankotas.
+no_pp_for_failed_scores=Performances punktus nedod priekš izgāzušajiem rezultātiem.
+
+[osu.Game.Resources.Localisation.RoomStatusPill]
+ended=Beidzies
+playing=Atskaņo
+open_private=Atvērta (privāta)
+open=Atvērt
+
+[osu.Game.Resources.Localisation.RulesetSettings]
+rulesets=Spēles Režīmi
+snaking_in_sliders=Ieplūstoši slīdņi
+snaking_out_sliders=Aizplūstoši slīdņi
+cursor_trail=Kursora aste
+cursor_ripples=Kursora viļņi
+playfield_border_style=Spēles lauka malas stils
+no_borders=Neviens
+corner_borders=Stūri
+full_borders=Pilns
+scrolling_direction=Ritināšanas virziens
+scrolling_up=Uz augšu
+scrolling_down=Uz leju
+scroll_speed=Ritēšanas ātrums
+Timing_based_colouring=Uz laiku balstīts notu krāsojums
+rate_adjusted_hit_animation=Ātrum-pielāgotas trāpījumu animācijas
+rate_adjusted_hit_animation_tooltip=Trāpījumi aizlidos ātrāk vai lēnāk, ja bītkartes ātrums tiek mainīts ar modiem.
+hit_animations=Trāpījumu animācijas
+hit_animations_taiko_tooltip=Ja šī opcija ir ieslēgta, trāpījumi aizlidos no ekrāna. Ja tā ir izslēgta, trāpījumi uzreiz pazudīs.
+hit_animations_osu_tooltip=Ja šī opcija ir ieslēgta, sitiena apļi pēc trāpījuma atskaņos animāciju. Ja tā ir izslēgta, tie gandrīz uzreiz pazudīs.
+ruleset={0}ms (ātrums {1:N1})
+touch_control_scheme=Skāriena kontroles shēma
+mobile_layout=Mobīlais izkārtojums
+portrait=Portrets
+landscape=Ainava
+landscape_expanded_columns=Ainava (paplašinātas kolonas)
+touch_overlay=Pieskāriena pārklājums
+
+[osu.Game.Resources.Localisation.ScreenImportFromStable]
+header=Importēt
+description=Ja jums ir iepriekšējās g0v0! versijas instalācija, varat migrēt esošo saturu. Ņemiet vērā, ka tas nekādā veidā neietekmēs jūsu esošās instalācijas failus.
+import_button=Importēt saturu no iepriekšējās versijas
+import_in_progress=Importēšana turpināsies fonā. Pārbaudiet tās progresu paziņojumu sānu joslā!
+calculating=aprēķina...
+data_migration_no_extra_space=Datu migrācija izmantos "cietās saites". Vairāk diska vietas netiks izmantotas, un tu vari izdzēst jebkuru datu mapi jebkurā laikā, neietekmējot otru instalāciju.
+learn_about_hard_links=Uzzini vairāk par to kā "cietās saites" strādā
+lightweight_linking_not_supported=Tava operācijas sistēma neatbalsta vieglsvara failu sasaisti, tā kā importēšanas laikā tiks izveidota kopija ar visiem failiem.
+second_copy_will_be_made_windows=Otra kopija ar visiem failiem tiks izveidota importēšanas laikā. Lai izvairītos no tā, pārliecinies ka g0v0 datu mape ir tajā pašā diskā kur tava iepriekšējā g0v0! instalizācija (un ka tava failu sistēma ir NTFS).
+second_copy_will_be_made_other_platforms=Otra kopija ar visiem failiem tiks izveidota importēšanas laikā. Lai izvairītos no tā, pārliecinies ka g0v0 datu mape ir tajā pašā diskā kur tava iepriekšējā g0v0! instalizācija (un ka tava failu sistēma atbalsta cietas saites).
+
+[osu.Game.Resources.Localisation.Settings]
+header_title=iestatījumi
+header_description=mainīt g0v0! darbību
+copy_version=Kopēt versiju
+
+[osu.Game.Resources.Localisation.SkinComponents.BeatmapAttributeText]
+attribute=Atribūts
+template=Šablons
+template_description=Atbalsta {{Label}} un {{Value}}, bet ietver arī patvaļīgus atribūtus, piemēram, {{StarRating}} (skatīt atribūtu sarakstu, kurā norādītas atbalstītās vērtības).
+max_pp=Maksimālais PP
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableComponentStrings]
+sprite_name=Sprita nosaukums
+font=Fonts
+text_element_text=Teksts
+corner_radius=Stūra rādiuss
+corner_radius_description=Cik noapaļotiem jābūt stūriem.
+show_label=Rādīt etiķeti
+colour=Krāsa
+text_colour=Teksta krāsa
+text_weight=Teksta smagums
+use_relative_size=Izmantot līdzīgus lielumus
+collapse_during_gameplay=Smazināt spēlējot
+if_enabled_the_leaderboard_will=Ja ieslēgts, līderu saraksts kļūs saspiests aktīvā spēles laikā
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableModDisplay]
+show_extended_information=Rādīt paplašinātu informāciju
+whether_to_show_extended_information=Vai rādīt paplašināto informāciju katri modifikācijai.
+display_direction=Rādīt virzienu
+expansion_mode=Paplašināšanas režīms
+how_the_mod_display_expands=Kā modifikāciju izvēlne paplašinās, kad tiek aiztikta.
+expand_on_hover=Paplašināt, kad kursors ir virsū
+always_contracted=Vienmēr pievilkts
+always_expanded=Vienmēr paplašināts
+
+[osu.Game.Resources.Localisation.SkinEditor]
+skin_editor=Skinu redaktors
+components=Komponenti
+scene_library=Ainu bibliotēka
+song_select=Dziesmas Atlase
+gameplay=Spēle
+settings=Iestatījumi ({0})
+currently_editing=Pašlaik rediģē
+revert_to_default_description=Visi kārtējā ekrāna slāņu izkārtojuma elementi tiks atiestatīti uz noklusējuma iestatījumiem.
+closest=Tuvākais
+anchor=Enkurs
+origin=Avots
+reset_position=Atiestatīt pozīciju
+reset_rotation=Atiestatīt rotāciju
+reset_scale=Atiestatīt izmēru
+bring_to_front=Aiznest uz priekšu
+send_to_back=Aiznest uz aizmuguri
+current_working_layer=Pašreizējais darba slānis
+navigate_to_skinnable_screen=Lūdzu, izmanto ainu bibliotēku, lai pārietu uz ekrānu, kuram var pielāgot skinu
+return_to_game=Atgriezties spēlē
+skin_mounted_externally=Skins ir pievienots no ārēja avota
+
+[osu.Game.Resources.Localisation.SkinSettings]
+skin_section_header=Skins
+current_skin=Pašreizējais skins
+skin_name=Skina nosaukums
+skin_layout_editor=Skinu izkārtojuma redaktors
+gameplay_cursor_size=Spēles kursora lielums
+auto_cursor_size=Pielāgojiet spēles kursora lielumu, pamatojoties uz pašreizējo bītkarti
+gameplay_cursor_during_touch=Rādīt spēles kursoru skārienjūtīgās ievades režīmā
+beatmap_skins=Bītkartes skini
+beatmap_colours=Bītkartes krāsas
+beatmap_hitsounds=Bītkartes sitskaņas
+
+[osu.Game.Resources.Localisation.SoloSpectatorScreen]
+spectator_mode=Skatītāja režīms
+start_watching=Sākt skatīties
+
+[osu.Game.Resources.Localisation.SongSelect]
+mods=Modi
+random=Nejaušs
+rewind=Atgriezt
+options=Opcijas
+locally_modified=Vietēja
+locally_modified_tooltip=Tikusi vietēji modificēta
+status_unknown=Nezināms
+total_plays=Kopā izspēlēts
+personal_plays=Personīgi izspēlēts
+circle_size=Apļu Lielums
+key_count=Taustiņu Skaits
+approach_rate=Parādīšanās Ātrums
+accuracy=Precizitāte
+hit_result_window={0} trāpījuma logs
+hp_drain=HP zudums
+hp_drain_description=Ietekmē dzīvības samazināšanās ātrumu un sodu par netrāpījumiem.
+scroll_speed=Ritēšanas ātrums
+submitted=Iesniegts
+ranked=Rangots
+details=Detaļas
+ranking=Novietojums
+use_these_mods=Izmantot šos modus
+watch_replay=Skatīties ierakstu
+for_all_difficulties=Visām grūtībām
+for_selected_difficulty=Izvēlētajai grūtībai
+update_beatmap_tooltip=Atjaunināt bītkarti ar tiešsaistes izmaiņām
+mark_as_played=Atzīmēt kā spēlētu
+remove_from_played=Noņemt no spēlētajām
+clear_all_local_scores=Dzēst visus lokālos rezultātus...
+restore_all_hidden=Atjaunot visus paslēptos
+stars={0} zvaigznes
+sort=Kārtot
+group=Grupa
+none=Nav
+title=Nosaukums
+artist=Izpildītājs
+author=Autors
+bpm=BPM
+date_submitted=Iesniegšanas Datums
+date_ranked=Rangošanas Datums
+date_added=Pievienošanas datums
+last_played=Pēdējo reizi spēlēts
+difficulty=Grūtība
+length=Garums
+favourites=Favorīti
+my_maps=Manas kartes
+collections=Kolekcijas
+rank_achieved=Sasniegtais rangs
+ranked_status=Novērtēšanas Satus
+source=Avots
+no_matching_beatmaps=Nav atbilstošas bītkartes
+no_matching_beatmaps_description=Nav bītkartes, kuras atbilst taviem kritērijiem!
+mostly_bpm=pārsvarā {0}
+matches_count={0:#,0} rezultāts|{0:#,0} rezultāti
+
+[osu.Game.Resources.Localisation.StorageErrorDialog]
+storage_error=g0v0! krātuves kļūda
+location_is_not_accessible=Norādītā g0v0! datu atrašanās vieta ("{0}") nav pieejama. Ja tā atrodas ārējā krātuvē, lūdzu, atkārtoti pievienojiet ierīci un mēģiniet vēlreiz.
+location_is_empty=Norādītā g0v0! datu atrašanās vieta ("{0}") ir tukša. Ja esat pārvietojis failus, lūdzu, aizveriet g0v0! un pārvietojiet tos atpakaļ.
+try_again=Mēģini vēlreiz
+use_default_location=Izmantot noklusējuma atrašanās vietu līdz restartam
+reset_to_default_location=Atiestatīt uz noklusējuma atrašanās vietu
+start_fresh=Sākt no jauna norādītajā vietā
+
+[osu.Game.Resources.Localisation.TabletSettings]
+tablet=Grafiskā planšete
+no_tablet_detected=Nav atrasta neviena grafiskā planšete!
+no_tablet_detected_description=Ja jūsu grafiskā planšete netiek atpazīta, izlasiet [šo FAQ]({0}), lai uzzinātu problēmu novēršanas soļus.
+reset_to_full_area=Atiestatīt uz pilnu laukumu
+conform_to_current_game_aspect_ratio=Pielāgot pašreizējai spēles malu attiecībai
+x_offset=X Nobīde
+y_offset=Y Nobīde
+rotation=Rotācija
+aspect_ratio=Malu Attiecība
+lock_aspect_ratio=Fiksēt malu attiecību
+tip_pressure_for_click=Uzgaļa spiediens klikšķim
+
+[osu.Game.Resources.Localisation.Taiko.Action]
+left_rim=Kreisi (mala)
+left_centre=Kreisi (centrs)
+right_centre=Labi (
+right_rim=Labā (mala)
+
+[osu.Game.Resources.Localisation.Taiko.TaikoEditor]
+hit_tool=Sitiens
+drum_roll_tool=bungu rīboņa
+swell_tool=Uzbriedums
+
+[osu.Game.Resources.Localisation.Taiko.TaikoRuleset]
+accuracy_description=Izmaina precizitātes uzsvaru priekš sitieniem un uztūkumiem
+hits_per_second_required_to_clear_swells=SItieni sekundē nepieciešami lai izietu uztūkumus
+scroll_speed_description=Reizinātājs pielikts pamata skrulēšanas ātrumam spēles laukumā
+
+[osu.Game.Resources.Localisation.Toast]
+no_key_bound=neviens taustiņš saistīts
+music_playback=Mūzikas Atskaņošana
+pause_track=Pauzēt dziesmu
+play_track=Atskaņot dziesmu
+restart_track=Atkārtot dziesmu
+beatmap_saved=Bītkarte saglabāta
+skin_saved=Skins saglabāts
+copied_to_clipboard=Kopēts starpliktuvē
+speed_changed=Ātrums nomainīts uz {0:N2}x
+
+[osu.Game.Resources.Localisation.Toolbar]
+attempting_to_reconnect=Savienojums pārtraukts, mēģināsim atjaunot savienojumu...
+connecting=Savienojas...
+verification_required=Verifikācija nepieciešama
+home_header_title=sākums
+home_header_description=atgriezties galvenajā izvēlnē
+play_some_ruleset=paspēlē {0}
+time_running=darbojas
+
+[osu.Game.Resources.Localisation.TouchSettings]
+touch=Skārienjūtīgais ekrāns
+disable_taps_during_gameplay=Atspējot pieskārienus spēles laikā
+
+[osu.Game.Resources.Localisation.UserInterface]
+user_interface_section_header=Lietotāja Saskarne
+cursor_rotation=Rotēt kursoru velkot
+menu_cursor_size=Izvēlnes kursora lielums
+show_menu_tips=Izvēlnes padomi
+parallax=Paralakse
+hold_to_confirm_activation_time="Turēt, lai apstiprinātu" aktivizācijas laiks
+main_menu_header=Galvenā Izvēlne
+interface_voices=Saskarnes balsis
+osu_music_theme=g0v0! mūzikas tēma
+intro_sequence=Ievada secība
+intro_random=Nejaušs
+background_source=Fona attēlu avots
+seasonal_backgrounds=Sezonālie foni
+song_select_header=Dziesmas Atlase
+right_mouse_scroll=Vilkt ar peles labo pogu, lai veiktu absolūto ritināšanu
+show_converts=Rādīt konvertus\u0020
+show_converted_beatmaps=Rādīt pārveidotās bītkartes
+stars_minimum=Radīt bītkartes no
+stars_maximum=līdz
+random_selection_algorithm=Nejaušās atlases algoritms
+mod_select_hotkey_style=Modu atlases karstā taustiņa stils
+mod_select_text_search_starts_active=Automātiski fokusēt meklēšanas teksta kasti, modu izvēlnē
+no_limit=bez ierobežojuma
+beatmap_with_storyboard=Bītkarte (ar montāžu / video)
+always_seasonal_backgrounds=Vienmēr
+never_seasonal_backgrounds=Nekad
+sometimes_seasonal_backgrounds=Dažreiz
+mods_sequential_hotkeys=Secīgi
+mods_classic_hotkeys=Klasiski
+never_repeat_random=Nekad neatkārtot
+true_random=Absolūta Nejaušība
+selected_mods=Izvēlētie Modi
+hold_for_menu=turēt, lai atvērtu izvēlni
+press_for_menu=nospiest, lai atvērtu izvēlni
+device=Ierīce
+show_hidden=Rādīt slēptos
+currently_online=Pašlaik tiešsaistē
+user_search=Lietotāju meklēšana
+
+[osu.Game.Resources.Localisation.Web.Accounts]
+notifications.title=Paziņojumi
+privacy.friends_only=bloķēt privātās ziņas no cilvēkiem, kuri nav jūsu draugu sarakstā
+
+[osu.Game.Resources.Localisation.Web.Artist]
+tracklist.length=garums
+
+[osu.Game.Resources.Localisation.Web.Authorization]
+require_login=Lūdzu, pieraksties, lai turpinātu.
+comment.store.disabled=Komentāri ir izslēgti
+
+[osu.Game.Resources.Localisation.Web.Bbcode]
+bold=Treknraksts
+help=Palīdzība
+image=Attēls
+italic=Slīpraksts
+link=Saite
+list=Saraksts
+
+[osu.Game.Resources.Localisation.Web.BeatmapDiscussions]
+index.form.beatmapset_status._=Ritma-Kartes Statuss
+
+[osu.Game.Resources.Localisation.Web.Beatmappacks]
+show.created_by=no {0}
+
+[osu.Game.Resources.Localisation.Web.Beatmaps]
+hype.required_text=Uzslava: {0}/{1}
+nominations.required_text=Nominācijas {0}/{1}
+listing.search.prompt=rakstiet atslēgas vārdus...
+listing.search.not-found-quote=... nah, nekas netika atrasts.
+listing.search.filters.extra=Papildus
+listing.search.filters.general=Vispārīgi
+listing.search.filters.genre=Žanrs
+listing.search.filters.language=Valoda
+listing.search.filters.mode=Režīms
+listing.search.filters.nsfw=Nepiemērots Saturs
+listing.search.filters.played=Spēlēts
+listing.search.filters.rank=Rangs Sasniegts
+listing.search.filters.status=Kategorijas
+listing.search.sorting.title=Nosaukums
+listing.search.sorting.artist=Mākslinieks
+listing.search.sorting.difficulty=Grūtība
+listing.search.sorting.favourites=Favorīti
+listing.search.sorting.updated=Atjaunināta
+listing.search.sorting.ranked=Novērtēta
+listing.search.sorting.rating=Reitingi
+listing.search.sorting.plays=Spēles
+listing.search.sorting.relevance=Aktualitāte
+listing.search.sorting.nominations=Nominācijas
+general.converts=Iekļaut pārveidotās ritma-kartes
+general.featured_artists=Kontraktētie Mākslinieki
+general.follows=Abonētie kartētāji
+general.recommended=Ieteiktais grūtības līmenis
+general.spotlights=Ritma-Kartes Uzmanības Centrā
+mode.any=Jebkurš
+status.any=Viss
+status.favourites=Favorīti
+status.graveyard=Pamesta
+status.leaderboard=Ir Līderu Saraksts
+status.loved=Iemīļots
+status.mine=Manas kartes
+status.pending=Procesā
+status.wip=WIP
+status.qualified=Kvalificēts
+status.ranked=Rangots
+genre.any=Viss
+genre.unspecified=Nenorādīts
+genre.video-game=Video Spēle
+genre.anime=Anime
+genre.rock=Roks
+genre.pop=Pop
+genre.other=Citi
+genre.novelty=Jaunums
+genre.hip-hop=Hip Hop
+genre.electronic=Elektroniskā
+genre.metal=Metāls
+genre.classical=Klasiskais
+genre.folk=Tautas
+genre.jazz=Džezs
+language.any=Jebkura
+language.english=Angļu
+language.chinese=Ķīniešu
+language.french=Franču
+language.german=Vāciešu
+language.italian=Itāļu
+language.japanese=Japāņu
+language.korean=Korejiešu
+language.spanish=Spāņu
+language.swedish=Zviedru
+language.russian=Krievu
+language.polish=Poļu
+language.instrumental=Instrumentālā
+language.other=Citi
+language.unspecified=Nenorādīts
+nsfw.exclude=Slēpt
+nsfw.include=Rādīt
+played.any=Viss
+played.played=Spēlēts
+played.unplayed=Nespēlēts
+extra.video=Ir Video
+extra.storyboard=Ir montāža
+rank.xh=Sudraba SS
+rank.sh=Sudraba S
+panel.playcount=Spēlējumu skaits: {0}
+panel.favourites=Patīk: {0}
+variant.mania.4k=4K
+variant.mania.7k=7K
+
+[osu.Game.Resources.Localisation.Web.Beatmapsets]
+availability.disabled=Šīs ritma-kartes lejupielāde šobrīd nav iespējama.
+availability.parts-removed=Daļas no šīs ritma-mapes ir noņemtas pēc autora vai trešās puses tiesību īpašnieka pieprasījuma.
+availability.more-info=Lai iegūtu papildu informāciju, noklikšķiniet šeit.
+download.limit_exceeded=Piebremzējiet, spēlējiet vairāk.
+featured_artist_badge.label=Kontraktētais mākslinieks
+panel.download.all=lejupielādēt
+panel.download.video=lejupielādēt ar video
+panel.download.no_video=lejupielādēt bez video
+nsfw_badge.label=Nepiemērota satura
+show.details.by_artist={0}
+show.details.favourite=iemīļot šo ritma-karti
+show.details.favourite_login=pierakstieties, lai iemīļotu šo ritma-karti
+show.details.mapped_by=kartēja {0}
+show.details.unfavourite=noņemt iemīļojumu šajai ritma-kartei
+show.details.download._=Lejupielādēt
+show.details.download.no-video=bez Video
+show.details.download.video=ar Video
+show.info.description=Apraksts
+show.info.genre=Žanrs
+show.info.language=Valoda
+show.info.mapper_tags=Kartētāju Piekariņš
+show.info.nominators=Nominētāji
+show.info.points-of-failure=Izkrišanas punkti
+show.info.source=Avots
+show.info.storyboard=Šī ritma-mape satur vizuālo saturu
+show.info.success-rate=Izdošanās līmenis
+show.info.user_tags=Lietotāju Piekariņš
+show.info.video=Šī ritma-mape satur video
+show.scoreboard.country=Valsts rangi
+show.scoreboard.friend=Draugu rangi
+show.scoreboard.global=Pasaules rangi
+show.scoreboard.team=Komandas Novietojums
+show.scoreboard.headers.accuracy=Precizitāte
+show.scoreboard.headers.combo=Max Kombinācija
+show.scoreboard.headers.mods=Modifikācijas
+show.scoreboard.headers.player=Spēlētājs
+show.scoreboard.headers.rank=Rangs
+show.scoreboard.headers.score=Rezultāts
+show.scoreboard.headers.score_total=Kopējie Punkti
+show.scoreboard.headers.time=Laiks
+show.scoreboard.no_scores.country=Neviens no jūsu valsts vēl nav uzstādījis rezultātu šajā mapē!
+show.scoreboard.no_scores.friend=Neviens no jūsu draugiem vēl nav uzstādījis rezultātu šajā mapē!
+show.scoreboard.no_scores.global=Pagaidām nav rezultātu. Varbūt pamēģināt kādu uzstādīt?
+show.scoreboard.no_scores.team=Neviens no tavas komandas pagaidām nav uzstādījis rezultātu uz šīs ritma-kartes!
+show.stats.cs=Apļu Lielums
+show.stats.cs-mania=Taustiņu Skaits
+show.stats.drain=HP Izsīkšana
+show.stats.accuracy=Precizitāte
+show.stats.ar=Pietuvināšanās Ātrums
+show.stats.stars=Grūtība Zvaigznēs
+show.stats.total_length=Garums (Izsīkšanas garums: {0})
+show.stats.bpm=BPM
+show.stats.count_circles=Apļu Skaits
+show.stats.count_sliders=Slīdņu Skaits
+show.stats.offset=Tiešsaistes nobīde: {0}
+show.stats.user-rating=Lietotāju Vērtējums
+show.stats.rating-spread=Vērtējumu Diapazons
+show.stats.nominations=Nominācijas
+show.stats.playcount=Reizes spēlēts
+show.stats.favourites=Iecienītās
+show.stats.no_favourites=Vēl nav iecienīto
+show.status.ranked=Ierindota
+show.status.approved=Apstiprināta
+show.status.loved=Iemīļota
+show.status.qualified=Kvalificēta
+show.status.wip=WIP
+show.status.pending=Procesā
+show.status.graveyard=Pamesta
+spotlight_badge.label=Uzmanības Centrā
+
+[osu.Game.Resources.Localisation.Web.Chat]
+talking_in=runā {0}
+talking_with=runā ar {0}
+title_compact=čats
+channels.list.title.announce=Paziņojumi
+channels.list.title.pm=Privātās ziņas
+channels.list.title.public=Kanāli
+channels.list.title.team=Komanda
+input.placeholder=rakstīt ziņu...
+
+[osu.Game.Resources.Localisation.Web.Comments]
+deleted=dzēsts
+deleted_count={0} izdzēsts komentārs|{0} izdzēsti komentāri
+pinned=piesprausts
+empty=Pagaidām nav komentāru.
+load_replies=ielādēt atbildes
+replies_count={0} atbilde|{0} atbildes
+title=Komentāri
+guest_button.new=Pierakstieties, lai komentētu
+guest_button.reply=Pierakstieties, lai atbildētu
+placeholder.new=Rakstīt jaunu komentāru šeit
+placeholder.reply=Rakstīt savu atbildi šeit
+
+[osu.Game.Resources.Localisation.Web.Common]
+saved=Saglabāts
+array_and.words_connector=,\u0020
+array_and.two_words_connector=\u0020un\u0020
+array_and.last_word_connector=, un\u0020
+buttons.back_to_previous=Atgriezties iepriekšējā pozīcijā
+buttons.back_to_top=Atpakaļ uz augšu
+buttons.cancel=Atcelt
+buttons.clear=Notīrīt
+buttons.delete=Dzēst
+buttons.edit=Rediģēt
+buttons.post=Publicēt
+buttons.reply=Atbildēt
+buttons.see_more=skatīt vairāk
+buttons.show_deleted=Rādīt dzēstos
+buttons.show_more=rādīt vairāk
+count.hours={0} stunda|{0} stundas
+count.minutes={0} minūte|{0} minūtes
+device.keyboard=Tastatūra
+device.mouse=Pele
+device.tablet=Grafiskā planšete
+device.touch=Skārienjūtīgais ekrāns
+input.search=meklēt...
+pagination.previous=iepr.
+pagination.next=nāk.
+time.days_ago=pirms {0} dienas|pirms {0} dienām
+time.now=tagad
+
+[osu.Game.Resources.Localisation.Web.Errors]
+unknown=Notika nezināma kļūda.
+
+[osu.Game.Resources.Localisation.Web.Events]
+empty=Šis lietotājs pēdējā laikā nav izdarījis neko ievērojamu!
+
+[osu.Game.Resources.Localisation.Web.Follows]
+mapping.followers=ritma-mapju izveidotāju abonenti
+
+[osu.Game.Resources.Localisation.Web.Forum]
+subforums=Apakšforuma
+
+[osu.Game.Resources.Localisation.Web.Friends]
+title_compact=draugi
+buttons.add=pievienot kā draugu
+buttons.disabled=sekotāji
+buttons.remove=noņemt draugu
+
+[osu.Game.Resources.Localisation.Web.GroupHistory]
+view=Skatīt grupas vēsturi
+
+[osu.Game.Resources.Localisation.Web.Home]
+search.placeholder=rakstiet, lai meklētu
+user.beatmaps.new=Jaunās Rankotās Bītmapes
+user.beatmaps.popular=Populārās Bītmapes
+
+[osu.Game.Resources.Localisation.Web.Layout]
+header.beatmapsets.show=info
+header.changelog.index=saraksts
+header.help.index=indekss
+header.users.modding=moderēšana
+header.users.show=info
+popup_login.login.forgot=Esmu aizmirsis/usi savus datus
+
+[osu.Game.Resources.Localisation.Web.LegacyApiKey]
+new=Jauna Legacy API Atslēga
+
+[osu.Game.Resources.Localisation.Web.LegacyIrcKey]
+new=Jauna Legacy IRC Parole
+
+[osu.Game.Resources.Localisation.Web.Matches]
+match.score.stats.combo=Kombinācija
+match.team_types.head_to_head=Viens-pret-vienu
+match.team_types.team_versus=Komanda VS
+
+[osu.Game.Resources.Localisation.Web.ModelValidation]
+invalid=Nepareizs {0} specificēts.
+user.attributes.user_email=E-pasta adrese
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Fulfillments]
+supporter_tag.insufficient_paid=Ziedojums ir mazāks nekā nepieciešams supporter taga dāvanai ({0} > {1})
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Store.Product]
+insufficient_stock=Šīs preces vairs nav pietiekami daudz!
+must_separate=Šī prece ir jāreģistrē atsevišķi no citām precēm
+not_available=Šī prece nav pieejama.
+too_many=Vienā pasūtījumā jūs varat pasūtīt tikai {0} no šīs preces.
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Token]
+invalid_scope.all_scope_no_client_credentials=* nav atļauts ar Klienta Pilnvarām
+invalid_scope.all_scope_no_mix=* nav derīgs ar citām darbības jomām
+invalid_scope.client_missing_owner=Klientam trūkst īpašnieks.
+invalid_scope.client_unauthorized=Klients nav autorizēts.
+invalid_scope.delegate_bot_only=Deleģēšana ar klienta pilnvarām ir pieejama tikai tērzēšanas robotiem.
+invalid_scope.client_credentials_only=Šis darbības tvērums ir derīgs tikai client_credentials tipa marķieriem.
+invalid_scope.delegate_invalid_combination=Šai darbības jomu kombinācijai deleģēšana netiek atbalstīta.
+invalid_scope.delegate_required=ir nepieciešama delegāta darbības joma.
+invalid_scope.empty=Žetoni bez darbības jomām nav derīgi.
+invalid_scope.bot_only=Šī darbības joma ir pieejama tikai tērzēšanas robotiem vai jūsu klientiem.
+
+[osu.Game.Resources.Localisation.Web.News]
+index.title.info=sākumlapa
+
+[osu.Game.Resources.Localisation.Web.Notifications]
+delete=Izdzēst {0}
+loading=Ielādē neizlasītos paziņojumus...
+item.channel.channel._=Jauna ziņa
+
+[osu.Game.Resources.Localisation.Web.Oauth]
+cancel=Atcelt
+
+[osu.Game.Resources.Localisation.Web.PageTitle]
+main.beatmapsets_controller.index=ritma-mapju saraksts
+main.beatmapsets_controller.show=ritma-mapes info
+main.changelog_controller._=izmaiņu pieraksts
+main.home_controller.index=panelis
+main.news_controller._=jaunumi
+main.ranking_controller._=novietojums
+main.users_controller._=spēlētāja info
+main.wiki_controller._=vikipēdija
+
+[osu.Game.Resources.Localisation.Web.Paypal.Errors]
+instrument_declined=Paypal noraidīja izvēlēto maksājuma veidu.
+invalid_resource_id=Informācija par maksājumu netika atrasta.
+invalid_token=Maksājuma veikšanā tika pieļauta kļūda.
+old_format=Maksājuma saites lietošanas termiņš ir beidzies, lūdzu, mēģiniet vēlreiz.
+resource_not_found=Maksājuma informācija netika atrasta.
+unknown=Maksājums tika noraidīts, bet mēs nezinām, kāpēc.
+
+[osu.Game.Resources.Localisation.Web.Rankings]
+filter.title=Rādīt
+kudosu.total=Nopelnīts
+kudosu.available=Pieejams
+kudosu.used=Iztērēts
+type.country=valsts
+type.kudosu=kudosu
+spotlight.end_date=Beigu datums
+spotlight.map_count=Izveidošanas? skaits
+spotlight.participants=Dalībnieki
+spotlight.start_date=Sākuma datums
+stat.accuracy=Precizitāte
+stat.active_users=Aktīvie lietotāji
+stat.play_count=Spēļu skaits
+stat.performance=Veiktspēja
+stat.total_score=Kopējais punktu skaits
+stat.ranked_score=Novērtējamais Rezultāts
+stat.average_score=Vidējais punktu skaits
+stat.average_performance=Vid. Veik.
+
+[osu.Game.Resources.Localisation.Web.Report]
+comment.button=Nosūdzēt
+comment.title=Pasūdzēties par {0} komentāru?
+user.button=Nosūdzēt
+user.title=Pasūdzēties par {0}?
+
+[osu.Game.Resources.Localisation.Web.Scores]
+show.player.by=Spēlēja
+status.non_best=Tikai personīgie labākie rezultāti izsniedz pp
+status.no_pp=šim rezultātam pp netiks izsniegts
+status.processing=Šis rezultāts vēl kalkulējās un tiks parādīts drīz
+
+[osu.Game.Resources.Localisation.Web.Sort]
+_=Filtrēt pēc
+all=Visi
+friends=Draugi
+last_visit=Visnesenāk aktīvi
+new=Nesen
+old=Vecs
+rank=Novietojums
+top=Virsotne
+username=Lietotājvārds
+
+[osu.Game.Resources.Localisation.Web.UserVerification]
+box.info.check_spam=Pārliecinies ka esi arī pārbaudījis nevēlamajā sadaļā, ja tu nevari to atrast.
+box.info.recover_link=e-pasta atgūšanas process šeit
+box.info.reissue_link=pieprasīt vēl vienu kodu
+box.info.logout_link=izrakstīties
+box_totp.heading=Lūdzu, ievadi kodu no savas autentifikatora lietotnes.
+
+[osu.Game.Resources.Localisation.Web.Users]
+blocks.button.block=Bloķēt
+blocks.button.unblock=Atbloķēt
+card.send_message=nosūtīt ziņu
+login.button=Ienākt
+login.password=Parole
+login.username=Lietotājvārds
+report.button_text=Ziņot
+report.comments=Papildus Komentāri
+report.placeholder=Lūgums nodrošināt jebkādu informāciju, kas jūsuprāt būtu noderīga.
+report.reason=Iemesls
+report.thanks=Paldies par jūsu sūdzību!
+report.actions.send=Nosūtīt Sūdzību
+report.options.cheating=Netīra spēle / Krāpšanās
+report.options.inappropriate_chat=Nepiedienīga uzvedība tērzētavā
+report.options.insults=Mani / Citus aizvainoja
+report.options.multiple_accounts=Izmanto vairākus kontus
+report.options.nonsense=Bezsakars
+report.options.other=Cits (norādīt zemāk)
+report.options.spam=Spams
+report.options.unwanted_content=Pievieno neatbilstošu saturu
+show.first_members=Šeit kopš paša sākuma
+show.lastvisit_online=Pašlaik tiešsaistē
+show.previous_usernames=agrāk pazīstams kā
+show.cover.to_0=Paslēpt pārvalku
+show.cover.to_1=Rādīt pārvalku
+show.daily_challenge.daily_streak_best=Labākais Dienu\u0020
+show.daily_challenge.daily_streak_current=Pašreizējais Dienu\u0020
+show.daily_challenge.playcount=Kopējais piedalīšanās skaits
+show.daily_challenge.title=Ikdienas\\nIzaicinājums
+show.daily_challenge.top_10p_placements=Top 10% Novietojums
+show.daily_challenge.top_50p_placements=Top 50% Novietojums
+show.daily_challenge.weekly_streak_best=Labākais Nedēļu\u0020
+show.daily_challenge.weekly_streak_current=Pašreizējais Nedēļu\u0020
+show.edit.default_playmode.is_default_tooltip=noklusējuma spēles režīms
+show.extra.unranked=Nav beidzamo spēļu
+show.extra.beatmaps.title=Bītmape
+show.extra.beatmaps.favourite.title=Mīļākās Bītmapes
+show.extra.beatmaps.graveyard.title=Kapā Metamās Bītmapes
+show.extra.beatmaps.guest.title=Viesu Dalības Ritma-Mapēs
+show.extra.beatmaps.loved.title=Mīļākās Bītmapes
+show.extra.beatmaps.nominated.title=Nominētās Novērtētās Ritma-mapes
+show.extra.beatmaps.pending.title=Gaidošās Ritma-mapes
+show.extra.beatmaps.ranked.title=Novērtētās Ritma-mapes
+show.extra.historical.title=Vēsturiski
+show.extra.historical.monthly_playcounts.title=Spēļu Vēsture
+show.extra.historical.monthly_playcounts.count_label=Spēles
+show.extra.historical.most_played.count=reizes spēlēts
+show.extra.historical.most_played.title=Visspēlētākās Bītmapes
+show.extra.historical.recent_plays.title=Beidzamās Spēles (24h)
+show.extra.historical.replays_watched_counts.title=Skatītie Atkārtojumi Vēsturiski
+show.extra.historical.replays_watched_counts.count_label=Atkārtojumi Apskatīti
+show.extra.kudosu.title=Kudosu!
+show.extra.kudosu.total=Kopā Iegūtie Kudosu
+show.extra.kudosu.entry.empty=Šis lietotājs vēl nav saņēmis nevienu kudosu!
+show.extra.me.title=Es!
+show.extra.medals.title=Medaļas
+show.extra.recent_activity.title=Nesenie
+show.extra.top_ranks.not_ranked=Tikai ierindotās bītmapes dod pp.
+show.extra.top_ranks.pp_weight=nosvērti {0}
+show.extra.top_ranks.title=Ranki
+show.extra.top_ranks.best.title=Labākais Sniegums
+show.extra.top_ranks.first.title=Pirmās Vietas Ranki
+show.extra.top_ranks.pinned.title=Piespraustie Rezultāti
+show.rank.country_simple=Valsts Pozīcijas
+show.rank.global_simple=Globālās Pozīcijas
+show.rank.highest=Augstākais novietojums: {0} {1}
+show.season_stats.division_top_percentage=Top {0}
+show.season_stats.total_score=Kopējais punktu skaits
+show.stats.hit_accuracy=Trāpījuma Precizitāte
+show.stats.hits_per_play=Sitieni Katrā Mēģinājumā
+show.stats.level=Līmenis {0}
+show.stats.level_progress=progress uz nākamo līmeni
+show.stats.maximum_combo=Maksimālā Kombinācija
+show.stats.medals=Medaļas
+show.stats.play_count=Spēļu skaits
+show.stats.play_time=Kopējais Spēlēšanas Laiks
+show.stats.ranked_score=Novērtēto Punktu Daudzums
+show.stats.replays_watched_by_others=Atkārtojumi, kurus citi ir noskatījušies
+show.stats.total_hits=Totālie sitieni
+show.stats.total_score=Totālais Punktu Skaits
+status.all=Viss
+status.online=Pieslēdzies
+status.offline=Atslēdzies
+view_mode.brick=Ķieğeļa skats
+view_mode.card=Profila skats
+view_mode.list=Saraksta skats
+
+[osu.Game.Resources.Localisation.Web.Wiki]
+show.fallback_translation=Pieprasītā lapa vēl nav iztulkota izvēlētajā valodā ({0}). Tiek rādīta Angļu valodas versija.
+show.incomplete_or_outdated=Lapas saturs ir nepabeigts vai jau ir novecojis. Ja variet kā palīdzēt, lūdzu apsveriet raksta atjaunināšanu!
+show.needs_cleanup_or_rewrite=Šī lapa neatbilst g0v0! vikipēdijas standartiem, un to vajag nopulēt vai pārrakstīt. Ja tu vari izpalīdzēt, lūdzu apdomā atjaunināt artikulu!
+show.stub=Šis artikuls nav pabeigts, un kāds to drīz paplašinās.
+show.toc=Saturs
+show.edit.link=Parādīt caur GitHub
+show.translation.outdated=Šī lapa izmanto novecojušu tulkotāju ar tās oriģinālo saturu. Lūdzu pārbaudiet {0} precīzākai informācijai (un apsveriet domu atjaunināt tulkotāju, ja jūs variet sev ar to palīdzēt)!
+show.translation.default=Angļu valodas versija
+
+[osu.Game.Resources.Localisation.WindowsAssociationManager]
+osu_beatmap=g0v0! Bītkarte
+osu_replay=g0v0! Ieraksts
+osu_skin=g0v0! Skins
+osu_protocol=g0v0!
+osu_multiplayer=g0v0! Vairāku spēlētāju režīms
