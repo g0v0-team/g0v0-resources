@@ -61,17 +61,11 @@
   <data name="bold" xml:space="preserve">
     <value>Tučně</value>
   </data>
-  <data name="heading" xml:space="preserve">
-    <value>Nadpis</value>
-  </data>
   <data name="help" xml:space="preserve">
     <value>Nápověda</value>
   </data>
   <data name="image" xml:space="preserve">
     <value>Obrázek</value>
-  </data>
-  <data name="imagemap" xml:space="preserve">
-    <value>Image Map</value>
   </data>
   <data name="italic" xml:space="preserve">
     <value>Kurzíva</value>
@@ -81,29 +75,5 @@
   </data>
   <data name="list" xml:space="preserve">
     <value>Seznam</value>
-  </data>
-  <data name="list_numbered" xml:space="preserve">
-    <value>Číslovaný seznam</value>
-  </data>
-  <data name="size._" xml:space="preserve">
-    <value>Velikost písma</value>
-  </data>
-  <data name="size.tiny" xml:space="preserve">
-    <value>Drobné</value>
-  </data>
-  <data name="size.small" xml:space="preserve">
-    <value>Malé</value>
-  </data>
-  <data name="size.normal" xml:space="preserve">
-    <value>Normální</value>
-  </data>
-  <data name="size.large" xml:space="preserve">
-    <value>Velké</value>
-  </data>
-  <data name="spoilerbox" xml:space="preserve">
-    <value>Box se spoilery</value>
-  </data>
-  <data name="strikethrough" xml:space="preserve">
-    <value>Přeškrtnutí</value>
   </data>
 </root>

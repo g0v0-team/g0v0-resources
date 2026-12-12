@@ -61,9 +61,6 @@
   <data name="title_compact" xml:space="preserve">
     <value>vrienden</value>
   </data>
-  <data name="too_many" xml:space="preserve">
-    <value>Vrienden limiet bereikt.</value>
-  </data>
   <data name="buttons.add" xml:space="preserve">
     <value>voeg vriend toe</value>
   </data>

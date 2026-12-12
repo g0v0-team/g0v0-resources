@@ -61,17 +61,11 @@
   <data name="bold" xml:space="preserve">
     <value>太字</value>
   </data>
-  <data name="heading" xml:space="preserve">
-    <value>ヘッダー</value>
-  </data>
   <data name="help" xml:space="preserve">
     <value>ヘルプ</value>
   </data>
   <data name="image" xml:space="preserve">
     <value>画像</value>
-  </data>
-  <data name="imagemap" xml:space="preserve">
-    <value>イメージマップ</value>
   </data>
   <data name="italic" xml:space="preserve">
     <value>斜体</value>
@@ -81,29 +75,5 @@
   </data>
   <data name="list" xml:space="preserve">
     <value>リスト</value>
-  </data>
-  <data name="list_numbered" xml:space="preserve">
-    <value>番号付きリスト</value>
-  </data>
-  <data name="size._" xml:space="preserve">
-    <value>フォントサイズ</value>
-  </data>
-  <data name="size.tiny" xml:space="preserve">
-    <value>極小</value>
-  </data>
-  <data name="size.small" xml:space="preserve">
-    <value>小</value>
-  </data>
-  <data name="size.normal" xml:space="preserve">
-    <value>中</value>
-  </data>
-  <data name="size.large" xml:space="preserve">
-    <value>大</value>
-  </data>
-  <data name="spoilerbox" xml:space="preserve">
-    <value>スポイラー</value>
-  </data>
-  <data name="strikethrough" xml:space="preserve">
-    <value>取り消し線</value>
   </data>
 </root>

@@ -58,9 +58,6 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="loading_users" xml:space="preserve">
-    <value>gebruikers laden...</value>
-  </data>
   <data name="talking_in" xml:space="preserve">
     <value>je praat in {0}</value>
   </data>
@@ -70,26 +67,8 @@
   <data name="title_compact" xml:space="preserve">
     <value>chat</value>
   </data>
-  <data name="unread_messages" xml:space="preserve">
-    <value>ongelezen berichten</value>
-  </data>
-  <data name="cannot_send.channel" xml:space="preserve">
-    <value>Je kan helaas nu geen berichten sturen in dit kanaal. Dit kan worden veroorzaakt door een van de volgende redenen:</value>
-  </data>
-  <data name="cannot_send.user" xml:space="preserve">
-    <value>Je kan op het moment geen berichten sturen naar deze gebruiker. Dit kan worden veroorzaakt door een van de volgende redenen:</value>
-  </data>
-  <data name="channels.confirm_part" xml:space="preserve">
-    <value>Wil je dit kanaal verbergen? Je ontvangt nog steeds berichten van dit kanaal.</value>
-  </data>
-  <data name="channels.create" xml:space="preserve">
-    <value>aankondiging maken</value>
-  </data>
   <data name="channels.list.title.announce" xml:space="preserve">
     <value>Aankondigingen</value>
-  </data>
-  <data name="channels.list.title.group" xml:space="preserve">
-    <value>Groepen</value>
   </data>
   <data name="channels.list.title.pm" xml:space="preserve">
     <value>Privéberichten</value>
@@ -97,40 +76,7 @@
   <data name="channels.list.title.public" xml:space="preserve">
     <value>Kanalen</value>
   </data>
-  <data name="form.title.announcement" xml:space="preserve">
-    <value>Nieuwe Aankondiging Maken</value>
-  </data>
-  <data name="form.labels.description" xml:space="preserve">
-    <value>beschrijving</value>
-  </data>
-  <data name="form.labels.message" xml:space="preserve">
-    <value>bericht</value>
-  </data>
-  <data name="form.labels.name" xml:space="preserve">
-    <value>kamer naam</value>
-  </data>
-  <data name="form.labels.users" xml:space="preserve">
-    <value>spelers om toevoegen</value>
-  </data>
-  <data name="not_found.message" xml:space="preserve">
-    <value>Er is hier niks, misschien heb je het kanaal verlaten of het bestaat niet...</value>
-  </data>
-  <data name="not_found.title" xml:space="preserve">
-    <value>kanaal niet gevonden</value>
-  </data>
-  <data name="input.create" xml:space="preserve">
-    <value>Aanmaken</value>
-  </data>
-  <data name="input.disabled" xml:space="preserve">
-    <value>niet in staat om bericht te verzenden...</value>
-  </data>
-  <data name="input.disconnected" xml:space="preserve">
-    <value>Verbinding verbroken</value>
-  </data>
   <data name="input.placeholder" xml:space="preserve">
     <value>stuur een bericht...</value>
-  </data>
-  <data name="input.send" xml:space="preserve">
-    <value>Stuur</value>
   </data>
 </root>

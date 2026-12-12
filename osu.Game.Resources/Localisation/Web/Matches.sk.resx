@@ -58,52 +58,7 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="match.beatmap-deleted" xml:space="preserve">
-    <value>vymazaná beatmapa</value>
-  </data>
-  <data name="match.failed" xml:space="preserve">
-    <value>ZLYHAL</value>
-  </data>
-  <data name="match.header" xml:space="preserve">
-    <value>Multiplayer Zápasy</value>
-  </data>
-  <data name="match.in-progress" xml:space="preserve">
-    <value>(prebieha zápas)</value>
-  </data>
-  <data name="match.in_progress_spinner_label" xml:space="preserve">
-    <value>prebieha zápas</value>
-  </data>
-  <data name="match.loading-events" xml:space="preserve">
-    <value>Načítanie udalosti...</value>
-  </data>
-  <data name="match.winner" xml:space="preserve">
-    <value>{0} vyhráva</value>
-  </data>
-  <data name="match.score.stats.accuracy" xml:space="preserve">
-    <value>Presnosť</value>
-  </data>
   <data name="match.score.stats.combo" xml:space="preserve">
     <value>Combo</value>
-  </data>
-  <data name="match.score.stats.score" xml:space="preserve">
-    <value>Skóre</value>
-  </data>
-  <data name="match.teams.blue" xml:space="preserve">
-    <value>Modrý tím</value>
-  </data>
-  <data name="match.teams.red" xml:space="preserve">
-    <value>Červený tím</value>
-  </data>
-  <data name="game.scoring-type.score" xml:space="preserve">
-    <value>Najvyššie Skóre</value>
-  </data>
-  <data name="game.scoring-type.accuracy" xml:space="preserve">
-    <value>Najvyššia Presnosť</value>
-  </data>
-  <data name="game.scoring-type.combo" xml:space="preserve">
-    <value>Najvyššie Combo</value>
-  </data>
-  <data name="game.scoring-type.scorev2" xml:space="preserve">
-    <value>Score V2</value>
   </data>
 </root>

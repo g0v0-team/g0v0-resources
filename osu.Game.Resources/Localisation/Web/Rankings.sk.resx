@@ -76,9 +76,6 @@
   <data name="stat.active_users" xml:space="preserve">
     <value>Aktívni Užívatelia</value>
   </data>
-  <data name="stat.country" xml:space="preserve">
-    <value>Krajina</value>
-  </data>
   <data name="stat.play_count" xml:space="preserve">
     <value>Počet Zahraní</value>
   </data>

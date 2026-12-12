@@ -58,49 +58,7 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="comment.empty" xml:space="preserve">
-    <value>Sem comentários a serem seguidos.</value>
-  </data>
-  <data name="comment.page_title" xml:space="preserve">
-    <value>lista de observação de comentários</value>
-  </data>
-  <data name="comment.title" xml:space="preserve">
-    <value>comentários</value>
-  </data>
-  <data name="comment.table.latest_comment_empty" xml:space="preserve">
-    <value>sem comentários</value>
-  </data>
-  <data name="comment.table.latest_comment_value" xml:space="preserve">
-    <value>{0} por {1}</value>
-  </data>
-  <data name="forum_topic.title" xml:space="preserve">
-    <value>tópico do fórum</value>
-  </data>
-  <data name="index.title_compact" xml:space="preserve">
-    <value>listas de observação</value>
-  </data>
-  <data name="mapping.empty" xml:space="preserve">
-    <value>Sem criadores de mapas a serem seguidos.</value>
-  </data>
   <data name="mapping.followers" xml:space="preserve">
     <value>subscritores de criação de mapas</value>
-  </data>
-  <data name="mapping.page_title" xml:space="preserve">
-    <value>lista de observação de criadores de mapas</value>
-  </data>
-  <data name="mapping.title" xml:space="preserve">
-    <value>criador de mapas</value>
-  </data>
-  <data name="mapping.to_0" xml:space="preserve">
-    <value>parar de notificar-me quando este utilizador carregar um novo mapa</value>
-  </data>
-  <data name="mapping.to_1" xml:space="preserve">
-    <value>notificar-me quando este utilizador carregar um novo mapa</value>
-  </data>
-  <data name="modding.title" xml:space="preserve">
-    <value>discussão do mapa</value>
-  </data>
-  <data name="store.too_many" xml:space="preserve">
-    <value>Limite de seguidores atingido.</value>
   </data>
 </root>

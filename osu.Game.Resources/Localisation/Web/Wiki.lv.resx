@@ -64,20 +64,8 @@
   <data name="show.incomplete_or_outdated" xml:space="preserve">
     <value>Lapas saturs ir nepabeigts vai jau ir novecojis. Ja variet kā palīdzēt, lūdzu apsveriet raksta atjaunināšanu!</value>
   </data>
-  <data name="show.missing" xml:space="preserve">
-    <value>Pieprasītā lapa "{0}" netika atrasta.</value>
-  </data>
-  <data name="show.missing_title" xml:space="preserve">
-    <value>Nav Atrasts</value>
-  </data>
-  <data name="show.missing_translation" xml:space="preserve">
-    <value>Pieprasītā lapa netika atrasta ar pašreizējo, izvēlēto valodu.</value>
-  </data>
   <data name="show.needs_cleanup_or_rewrite" xml:space="preserve">
     <value>Šī lapa neatbilst osu! vikipēdijas standartiem, un to vajag nopulēt vai pārrakstīt. Ja tu vari izpalīdzēt, lūdzu apdomā atjaunināt artikulu!</value>
-  </data>
-  <data name="show.search" xml:space="preserve">
-    <value>Meklēt esošās lapas {0}.</value>
   </data>
   <data name="show.stub" xml:space="preserve">
     <value>Šis artikuls nav pabeigts, un kāds to drīz paplašinās.</value>
@@ -87,12 +75,6 @@
   </data>
   <data name="show.edit.link" xml:space="preserve">
     <value>Parādīt caur GitHub</value>
-  </data>
-  <data name="show.edit.refresh" xml:space="preserve">
-    <value>Atsvaidzināt</value>
-  </data>
-  <data name="show.translation.legal" xml:space="preserve">
-    <value>Šis tulkojums ir sagādāts ērtību pēc. Oriģinālam {0} būtu jābūt tikai un vienīgi legāli saistītai versijai ar šo tekstu.</value>
   </data>
   <data name="show.translation.outdated" xml:space="preserve">
     <value>Šī lapa izmanto novecojušu tulkotāju ar tās oriģinālo saturu. Lūdzu pārbaudiet {0} precīzākai informācijai (un apsveriet domu atjaunināt tulkotāju, ja jūs variet sev ar to palīdzēt)!</value>

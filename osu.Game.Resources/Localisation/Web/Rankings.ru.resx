@@ -58,35 +58,8 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="countries.all" xml:space="preserve">
-    <value>Все</value>
-  </data>
-  <data name="countries.title" xml:space="preserve">
-    <value>Страна</value>
-  </data>
-  <data name="daily_challenge.beatmap" xml:space="preserve">
-    <value>Сложность</value>
-  </data>
-  <data name="daily_challenge.theme" xml:space="preserve">
-    <value>Тема</value>
-  </data>
-  <data name="daily_challenge.top_10p" xml:space="preserve">
-    <value>Минимальное значение очков в топ 10%</value>
-  </data>
-  <data name="daily_challenge.top_50p" xml:space="preserve">
-    <value>Минимальное значение очков в топ 50%</value>
-  </data>
-  <data name="daily_challenge.unavailable.future" xml:space="preserve">
-    <value>Карты дня в указанную дату пока ещё не было!</value>
-  </data>
-  <data name="daily_challenge.unavailable.past" xml:space="preserve">
-    <value>Карты дня в указанную дату никогда не было!</value>
-  </data>
   <data name="filter.title" xml:space="preserve">
     <value>Показать</value>
-  </data>
-  <data name="filter.variant.title" xml:space="preserve">
-    <value>Вариативно</value>
   </data>
   <data name="kudosu.total" xml:space="preserve">
     <value>Получено</value>
@@ -100,83 +73,20 @@
   <data name="matchmaking.plays" xml:space="preserve">
     <value>Игры</value>
   </data>
-  <data name="matchmaking.points" xml:space="preserve">
-    <value>Очки</value>
-  </data>
-  <data name="matchmaking.provisional" xml:space="preserve">
-    <value>Предварительный рейтинг из-за недостаточного количества недавних игр</value>
-  </data>
   <data name="matchmaking.rating" xml:space="preserve">
     <value>Рейтинг</value>
   </data>
   <data name="matchmaking.wins" xml:space="preserve">
     <value>Победы</value>
   </data>
-  <data name="multiplayer.room_name" xml:space="preserve">
-    <value>Название комнаты</value>
-  </data>
-  <data name="performance.insufficient_history" xml:space="preserve">
-    <value>Этот пользователь начал играть рейтинговые карты менее 30 дней назад.</value>
-  </data>
-  <data name="top_plays.empty" xml:space="preserve">
-    <value>Идёт обработка данных...</value>
-  </data>
-  <data name="top_plays.last_updated" xml:space="preserve">
-    <value>Последнее обновление</value>
-  </data>
-  <data name="playlists.charts" xml:space="preserve">
-    <value>чарты (устарел)</value>
-  </data>
-  <data name="playlists.featured" xml:space="preserve">
-    <value>избранные</value>
-  </data>
-  <data name="playlists.season_room" xml:space="preserve">
-    <value>комната сезона</value>
-  </data>
-  <data name="playlists.seasons" xml:space="preserve">
-    <value>сезоны</value>
-  </data>
   <data name="type.country" xml:space="preserve">
     <value>по странам</value>
-  </data>
-  <data name="type.daily_challenge" xml:space="preserve">
-    <value>по картам дня</value>
-  </data>
-  <data name="type.global" xml:space="preserve">
-    <value>мировой</value>
   </data>
   <data name="type.kudosu" xml:space="preserve">
     <value>по кудосу</value>
   </data>
-  <data name="type.matchmaking" xml:space="preserve">
-    <value>по рейтинговой игре</value>
-  </data>
   <data name="type.playlists" xml:space="preserve">
     <value>по плейлистам</value>
-  </data>
-  <data name="type.team" xml:space="preserve">
-    <value>по командам</value>
-  </data>
-  <data name="type.top_plays" xml:space="preserve">
-    <value>по наилучшим рекордам</value>
-  </data>
-  <data name="seasons.empty" xml:space="preserve">
-    <value>В этом сезоне ещё нет комнат.</value>
-  </data>
-  <data name="seasons.ongoing" xml:space="preserve">
-    <value>Этот сезон все ещё продолжается (плейлисты ещё будут добавляться).</value>
-  </data>
-  <data name="seasons.room_count" xml:space="preserve">
-    <value>Количество плейлистов</value>
-  </data>
-  <data name="seasons.summary" xml:space="preserve">
-    <value>Открыть сводку сезона</value>
-  </data>
-  <data name="seasons.url" xml:space="preserve">
-    <value>Открыть подробную статью об этом сезоне.</value>
-  </data>
-  <data name="seasons.validation.not_enough_factors" xml:space="preserve">
-    <value>не набрано достаточно критериев для корректного подсчёта очков</value>
   </data>
   <data name="spotlight.end_date" xml:space="preserve">
     <value>Дата окончания</value>
@@ -195,15 +105,6 @@
   </data>
   <data name="stat.active_users" xml:space="preserve">
     <value>Активные игроки</value>
-  </data>
-  <data name="stat.country" xml:space="preserve">
-    <value>Страна</value>
-  </data>
-  <data name="stat.division" xml:space="preserve">
-    <value>Ранг</value>
-  </data>
-  <data name="stat.members" xml:space="preserve">
-    <value>Участники</value>
   </data>
   <data name="stat.play_count" xml:space="preserve">
     <value>Количество игр</value>

@@ -61,17 +61,11 @@
   <data name="bold" xml:space="preserve">
     <value>Îngroșat</value>
   </data>
-  <data name="heading" xml:space="preserve">
-    <value>Antet</value>
-  </data>
   <data name="help" xml:space="preserve">
     <value>Ajutor</value>
   </data>
   <data name="image" xml:space="preserve">
     <value>Imagine</value>
-  </data>
-  <data name="imagemap" xml:space="preserve">
-    <value>Harta Imagine</value>
   </data>
   <data name="italic" xml:space="preserve">
     <value>Italic</value>
@@ -81,29 +75,5 @@
   </data>
   <data name="list" xml:space="preserve">
     <value>Listă</value>
-  </data>
-  <data name="list_numbered" xml:space="preserve">
-    <value>Listă Numerotată</value>
-  </data>
-  <data name="size._" xml:space="preserve">
-    <value>Mărime Font</value>
-  </data>
-  <data name="size.tiny" xml:space="preserve">
-    <value>Minuscul</value>
-  </data>
-  <data name="size.small" xml:space="preserve">
-    <value>Mic</value>
-  </data>
-  <data name="size.normal" xml:space="preserve">
-    <value>Normal</value>
-  </data>
-  <data name="size.large" xml:space="preserve">
-    <value>Mare</value>
-  </data>
-  <data name="spoilerbox" xml:space="preserve">
-    <value>Cutie Spoiler</value>
-  </data>
-  <data name="strikethrough" xml:space="preserve">
-    <value>Barat</value>
   </data>
 </root>

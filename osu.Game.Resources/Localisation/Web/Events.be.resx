@@ -58,61 +58,7 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="achievement" xml:space="preserve">
-    <value>Карыстальнік &lt;strong&gt;&lt;em&gt;{0}&lt;/em&gt;&lt;/strong&gt; адкрыў дасягненне "&lt;strong&gt;{1}&lt;/strong&gt;"!</value>
-  </data>
-  <data name="beatmap_playcount" xml:space="preserve">
-    <value>Бітмапа {0} гулялася {1} раз!</value>
-  </data>
-  <data name="beatmapset_approve" xml:space="preserve">
-    <value>{0} ад &lt;strong&gt;{1}&lt;/strong&gt; была {2}!</value>
-  </data>
-  <data name="beatmapset_delete" xml:space="preserve">
-    <value>{0} быў выдалены.</value>
-  </data>
-  <data name="beatmapset_revive" xml:space="preserve">
-    <value>{0} быў адноўлены &lt;strong&gt;{1}&lt;/strong&gt;.</value>
-  </data>
-  <data name="beatmapset_update" xml:space="preserve">
-    <value>&lt;strong&gt;&lt;em&gt;{0}&lt;/em&gt;&lt;/strong&gt; абнавіў бітмапу "&lt;em&gt;{1}&lt;/em&gt;"</value>
-  </data>
-  <data name="beatmapset_upload" xml:space="preserve">
-    <value>&lt;strong&gt;&lt;em&gt;{0}&lt;/em&gt;&lt;/strong&gt; апублікаваў бітмапу "{1}"</value>
-  </data>
   <data name="empty" xml:space="preserve">
     <value>Гэта карыстальнік не рабіў нічога заўважнага ў апошні час!</value>
-  </data>
-  <data name="rank" xml:space="preserve">
-    <value>&lt;strong&gt;&lt;em&gt;{0}&lt;/em&gt;&lt;/strong&gt; дасягнуў #{1} рангу на бітмапе &lt;em&gt;{2}&lt;/em&gt; ({3})</value>
-  </data>
-  <data name="rank_lost" xml:space="preserve">
-    <value>Карыстальнік &lt;strong&gt;&lt;em&gt;{0}&lt;/em&gt;&lt;/strong&gt; страціў лідэрства на бітмапе &lt;em&gt;{1}&lt;/em&gt; ({2})</value>
-  </data>
-  <data name="user_support_again" xml:space="preserve">
-    <value>Карыстальнік &lt;strong&gt;{0}&lt;/strong&gt; зноў набыў тэг osu!supporter. Дзякуем за вашу падтрымку!</value>
-  </data>
-  <data name="user_support_first" xml:space="preserve">
-    <value>Карыстальнік &lt;strong&gt;{0}&lt;/strong&gt; набыў тэг osu!supporter. Дзякуем за вашу падтрымку!</value>
-  </data>
-  <data name="user_support_gift" xml:space="preserve">
-    <value>Карыстальнік &lt;strong&gt;{0}&lt;/strong&gt; атрымаў тэг osu!supporter як падарунак!</value>
-  </data>
-  <data name="username_change" xml:space="preserve">
-    <value>Карыстальнік &lt;strong&gt;{0}&lt;/strong&gt; змяніў сваё імя карыстальніка на &lt;strong&gt;&lt;em&gt;{1}&lt;/strong&gt;&lt;/em&gt;!</value>
-  </data>
-  <data name="beatmapset_status.approved" xml:space="preserve">
-    <value>зацверджана</value>
-  </data>
-  <data name="beatmapset_status.loved" xml:space="preserve">
-    <value>любімая</value>
-  </data>
-  <data name="beatmapset_status.qualified" xml:space="preserve">
-    <value>кваліфікавана</value>
-  </data>
-  <data name="beatmapset_status.ranked" xml:space="preserve">
-    <value>ранкавана</value>
-  </data>
-  <data name="value.rank" xml:space="preserve">
-    <value>ранг #{0}</value>
   </data>
 </root>

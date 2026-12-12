@@ -58,28 +58,7 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="no_restricted_access" xml:space="preserve">
-    <value>Nie ste schopní vykonať túto akciu, zatiaľ čo váš účet je v obmedzenom stave.</value>
-  </data>
-  <data name="supporter_only" xml:space="preserve">
-    <value>Musíte byť g0v0! supporter pre použitie tejto funkcie.</value>
-  </data>
   <data name="unknown" xml:space="preserve">
     <value>Nastala neznáma chyba.</value>
-  </data>
-  <data name="codes.http-401" xml:space="preserve">
-    <value>Pre pokračovanie sa prosím prihláste.</value>
-  </data>
-  <data name="codes.http-403" xml:space="preserve">
-    <value>Prístup zamietnutý.</value>
-  </data>
-  <data name="codes.http-404" xml:space="preserve">
-    <value>Nenašlo sa.</value>
-  </data>
-  <data name="codes.http-429" xml:space="preserve">
-    <value>Priveľa pokusov. Skúste to znova neskôr.</value>
-  </data>
-  <data name="account.profile-order.generic" xml:space="preserve">
-    <value>Nastala chyba. Skúste obnoviť stránku.</value>
   </data>
 </root>

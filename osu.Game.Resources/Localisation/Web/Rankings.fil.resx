@@ -58,17 +58,8 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="countries.all" xml:space="preserve">
-    <value>Lahat</value>
-  </data>
-  <data name="countries.title" xml:space="preserve">
-    <value>Bansa</value>
-  </data>
   <data name="filter.title" xml:space="preserve">
     <value>Ipakita</value>
-  </data>
-  <data name="filter.variant.title" xml:space="preserve">
-    <value>Iba-iba</value>
   </data>
   <data name="kudosu.total" xml:space="preserve">
     <value>Nakuha</value>
@@ -84,18 +75,6 @@
   </data>
   <data name="type.kudosu" xml:space="preserve">
     <value>kudosu</value>
-  </data>
-  <data name="seasons.empty" xml:space="preserve">
-    <value>Wala pang mga kwarto sa season na ito.</value>
-  </data>
-  <data name="seasons.ongoing" xml:space="preserve">
-    <value>Ang season na ito ay nagpapatuloy pa rin (magkakaroon pa ng mga playlist na idaragdag).</value>
-  </data>
-  <data name="seasons.room_count" xml:space="preserve">
-    <value>Bilang ng playlist</value>
-  </data>
-  <data name="seasons.url" xml:space="preserve">
-    <value>Magpakita ng higit pang mga impormasyon sa season na iyon.</value>
   </data>
   <data name="spotlight.end_date" xml:space="preserve">
     <value>Katapusang Petsa</value>
@@ -114,9 +93,6 @@
   </data>
   <data name="stat.active_users" xml:space="preserve">
     <value>Mga Aktibong User</value>
-  </data>
-  <data name="stat.country" xml:space="preserve">
-    <value>Bansa</value>
   </data>
   <data name="stat.play_count" xml:space="preserve">
     <value>Bilang ng Beses na Naglaro</value>

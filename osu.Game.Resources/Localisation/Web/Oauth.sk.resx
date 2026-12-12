@@ -61,16 +61,4 @@
   <data name="cancel" xml:space="preserve">
     <value>Zrušiť</value>
   </data>
-  <data name="client.id" xml:space="preserve">
-    <value>ID klienta</value>
-  </data>
-  <data name="client.name" xml:space="preserve">
-    <value>Názov aplikácie</value>
-  </data>
-  <data name="own_clients.revoked.false" xml:space="preserve">
-    <value>Odstrániť</value>
-  </data>
-  <data name="own_clients.revoked.true" xml:space="preserve">
-    <value>Vymazané</value>
-  </data>
 </root>

@@ -61,17 +61,11 @@
   <data name="bold" xml:space="preserve">
     <value>Қалың қаріп</value>
   </data>
-  <data name="heading" xml:space="preserve">
-    <value>Басы</value>
-  </data>
   <data name="help" xml:space="preserve">
     <value>Көмек</value>
   </data>
   <data name="image" xml:space="preserve">
     <value>Сурет</value>
-  </data>
-  <data name="imagemap" xml:space="preserve">
-    <value>Сурет Картасы</value>
   </data>
   <data name="italic" xml:space="preserve">
     <value>Курсив</value>
@@ -81,29 +75,5 @@
   </data>
   <data name="list" xml:space="preserve">
     <value>Тізім</value>
-  </data>
-  <data name="list_numbered" xml:space="preserve">
-    <value>Нөмірленген Тізім</value>
-  </data>
-  <data name="size._" xml:space="preserve">
-    <value>Қаріп өлшемі</value>
-  </data>
-  <data name="size.tiny" xml:space="preserve">
-    <value>Өте кішкентай</value>
-  </data>
-  <data name="size.small" xml:space="preserve">
-    <value>Кішкентай</value>
-  </data>
-  <data name="size.normal" xml:space="preserve">
-    <value>Кәдімгідей</value>
-  </data>
-  <data name="size.large" xml:space="preserve">
-    <value>Үлкен</value>
-  </data>
-  <data name="spoilerbox" xml:space="preserve">
-    <value>Спойлер қорабы</value>
-  </data>
-  <data name="strikethrough" xml:space="preserve">
-    <value>Сызып Тастау</value>
   </data>
 </root>

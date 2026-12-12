@@ -67,22 +67,7 @@
   <data name="title_compact" xml:space="preserve">
     <value>چت</value>
   </data>
-  <data name="cannot_send.channel" xml:space="preserve">
-    <value>شما در حال حاضر نمی توانید در این چنل پیام بدهید.</value>
-  </data>
-  <data name="cannot_send.user" xml:space="preserve">
-    <value>شما در حال حاضر نمی توانید به این کاربر پیام بدهید.</value>
-  </data>
-  <data name="input.disabled" xml:space="preserve">
-    <value>امکان ارسال پیام وجود ندارد...</value>
-  </data>
-  <data name="input.disconnected" xml:space="preserve">
-    <value>اتصال قطع شد</value>
-  </data>
   <data name="input.placeholder" xml:space="preserve">
     <value>پیامی بنویسید...</value>
-  </data>
-  <data name="input.send" xml:space="preserve">
-    <value>ارسال</value>
   </data>
 </root>

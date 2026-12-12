@@ -61,26 +61,14 @@
   <data name="deleted" xml:space="preserve">
     <value>διαγράφηκε</value>
   </data>
-  <data name="deleted_by" xml:space="preserve">
-    <value>διαγράφηκε {0} από {1}</value>
-  </data>
-  <data name="deleted_by_system" xml:space="preserve">
-    <value>σύστημα</value>
-  </data>
   <data name="deleted_count" xml:space="preserve">
     <value>{0} διαγραμμένο σχόλιο|{0} διαγραμμένα σχόλια</value>
-  </data>
-  <data name="edited" xml:space="preserve">
-    <value>επεξεργάστηκε {0} απο {1}</value>
   </data>
   <data name="pinned" xml:space="preserve">
     <value>καρφιτσωμένο</value>
   </data>
   <data name="empty" xml:space="preserve">
     <value>Κανένα σχόλιο ακόμη.</value>
-  </data>
-  <data name="empty_other" xml:space="preserve">
-    <value>Κανένα άλλο σχόλιο ακόμα.</value>
   </data>
   <data name="load_replies" xml:space="preserve">
     <value>φόρτωση απαντήσεων</value>
@@ -91,58 +79,16 @@
   <data name="title" xml:space="preserve">
     <value>Σχόλια</value>
   </data>
-  <data name="commentable_name.beatmapset" xml:space="preserve">
-    <value>Beatmap</value>
-  </data>
-  <data name="commentable_name.build" xml:space="preserve">
-    <value>Αλλαγές</value>
-  </data>
-  <data name="commentable_name.news_post" xml:space="preserve">
-    <value>Ειδήσεις</value>
-  </data>
-  <data name="commentable_name._deleted" xml:space="preserve">
-    <value>Διαγραμμένο στοιχείο</value>
-  </data>
-  <data name="editor.textarea_hint._" xml:space="preserve">
-    <value>Πατήστε enter για να {0}. Χρησιμοποιήστε shift + enter για νέα γραμμή.</value>
-  </data>
-  <data name="editor.textarea_hint.edit" xml:space="preserve">
-    <value>αποθήκευση</value>
-  </data>
-  <data name="editor.textarea_hint.new" xml:space="preserve">
-    <value>δημοσίευση</value>
-  </data>
-  <data name="editor.textarea_hint.reply" xml:space="preserve">
-    <value>απάντηση</value>
-  </data>
   <data name="guest_button.new" xml:space="preserve">
     <value>Συνδεθείτε για να σχολιάσετε</value>
   </data>
   <data name="guest_button.reply" xml:space="preserve">
     <value>Συνδεθείτε για να απαντήσετε</value>
   </data>
-  <data name="index.nav_comments" xml:space="preserve">
-    <value>σχόλια</value>
-  </data>
-  <data name="index.nav_title" xml:space="preserve">
-    <value>καταχώρηση</value>
-  </data>
-  <data name="index.no_comments" xml:space="preserve">
-    <value>δεν βρέθηκαν σχόλια...</value>
-  </data>
-  <data name="ogp.title" xml:space="preserve">
-    <value>σχόλιο από {0}</value>
-  </data>
-  <data name="placeholder.edit" xml:space="preserve">
-    <value>Επεξεργαστείτε το σχόλιο εδώ</value>
-  </data>
   <data name="placeholder.new" xml:space="preserve">
     <value>Πληκτρολόγηση σχολίου εδώ</value>
   </data>
   <data name="placeholder.reply" xml:space="preserve">
     <value>Πληκτρολόγηση απάντησης εδώ</value>
-  </data>
-  <data name="show.nav_title" xml:space="preserve">
-    <value>σχόλια</value>
   </data>
 </root>

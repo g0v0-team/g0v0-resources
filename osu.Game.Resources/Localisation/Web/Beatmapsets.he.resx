@@ -67,18 +67,6 @@
   <data name="availability.more-info" xml:space="preserve">
     <value>בדוק כאן למידע נוסף.</value>
   </data>
-  <data name="availability.rule_violation" xml:space="preserve">
-    <value>חלק מהקבצים של המפה הוסרו אחרי שהגדרו כלא מתאימים לשימוש ב-!g0v0.</value>
-  </data>
-  <data name="index.title" xml:space="preserve">
-    <value>רישום מפות</value>
-  </data>
-  <data name="index.guest_title" xml:space="preserve">
-    <value>מפות</value>
-  </data>
-  <data name="panel.empty" xml:space="preserve">
-    <value>אין מפות</value>
-  </data>
   <data name="panel.download.all" xml:space="preserve">
     <value>להוריד</value>
   </data>
@@ -88,47 +76,14 @@
   <data name="panel.download.no_video" xml:space="preserve">
     <value>להוריד בלי סירטון</value>
   </data>
-  <data name="panel.download.direct" xml:space="preserve">
-    <value>פתח ב- osu!direct</value>
-  </data>
-  <data name="nominate.hybrid_requires_modes" xml:space="preserve">
-    <value>הכלאת קבוצה של מפות מתבקש ממך לבחור לפחות מצב אחד בשביל לדרג את המפה.</value>
-  </data>
-  <data name="nominate.incorrect_mode" xml:space="preserve">
-    <value>אין לך הרשאה לדרג למצב: {0}</value>
-  </data>
-  <data name="nominate.too_many" xml:space="preserve">
-    <value>דרישות המעומדות כבר בוצעו.</value>
-  </data>
-  <data name="nominate.dialog.confirmation" xml:space="preserve">
-    <value>האם אתה בטוח שאתה רוצה לדרג מפה זאת?</value>
-  </data>
-  <data name="nominate.dialog.header" xml:space="preserve">
-    <value>דירוג מפה</value>
-  </data>
-  <data name="nominate.dialog.hybrid_warning" xml:space="preserve">
-    <value>הערה: אתה רשאי לדרג רק פעם אחת, אנא דרג כל אחד ממצבי המשחק שאתה מתכוון אליהם</value>
-  </data>
-  <data name="nominate.dialog.which_modes" xml:space="preserve">
-    <value>דרג לאיזה מודים?</value>
-  </data>
-  <data name="show.discussion" xml:space="preserve">
-    <value>דיון</value>
-  </data>
   <data name="show.details.favourite" xml:space="preserve">
     <value>הוסף מפה למועדפות</value>
-  </data>
-  <data name="show.details.logged-out" xml:space="preserve">
-    <value>אתה צריך להתחבר לפני הורדת מפות כלשהן!</value>
   </data>
   <data name="show.details.mapped_by" xml:space="preserve">
     <value>נוצרה על ידי {0}</value>
   </data>
   <data name="show.details.unfavourite" xml:space="preserve">
     <value>הסר מפה ממועדפות</value>
-  </data>
-  <data name="show.details.updated_timeago" xml:space="preserve">
-    <value>עודכנה לאחרונה {0}</value>
   </data>
   <data name="show.details.download._" xml:space="preserve">
     <value>הורד</value>
@@ -139,60 +94,6 @@
   <data name="show.details.download.video" xml:space="preserve">
     <value>עם וידאו</value>
   </data>
-  <data name="show.details.login_required.bottom" xml:space="preserve">
-    <value>כדי לגשת לתכונות נוספות</value>
-  </data>
-  <data name="show.details.login_required.top" xml:space="preserve">
-    <value>התחבר</value>
-  </data>
-  <data name="show.details_date.approved" xml:space="preserve">
-    <value>אושר ב-{0}</value>
-  </data>
-  <data name="show.details_date.loved" xml:space="preserve">
-    <value>קיבל סטטוס- Loved לפני-{0}</value>
-  </data>
-  <data name="show.details_date.qualified" xml:space="preserve">
-    <value>קיבל סטטוס-qualifie לפני {0}</value>
-  </data>
-  <data name="show.details_date.ranked" xml:space="preserve">
-    <value>קיבל סטטוס-Ranked לפני {0}</value>
-  </data>
-  <data name="show.details_date.submitted" xml:space="preserve">
-    <value>הושלם לפני {0}</value>
-  </data>
-  <data name="show.details_date.updated" xml:space="preserve">
-    <value>עידכון אחרון לפני {0}</value>
-  </data>
-  <data name="show.favourites.limit_reached" xml:space="preserve">
-    <value>יש לך יותר מדי מפות מועדפות! בבקשה הסר כמה לפני שתנסה שוב.</value>
-  </data>
-  <data name="show.hype.action" xml:space="preserve">
-    <value>תן הייפ למפה זו אם נהנית לשחק בה כדי לעזור לה להתקדם לסטטוס &lt;strong&gt;מדורגת&lt;/strong&gt;.</value>
-  </data>
-  <data name="show.hype.current._" xml:space="preserve">
-    <value>מפה זו כרגע {0}.</value>
-  </data>
-  <data name="show.hype.current.status.pending" xml:space="preserve">
-    <value>בהמתנה</value>
-  </data>
-  <data name="show.hype.current.status.qualified" xml:space="preserve">
-    <value>מוסמכת</value>
-  </data>
-  <data name="show.hype.current.status.wip" xml:space="preserve">
-    <value>בתהליך</value>
-  </data>
-  <data name="show.hype.disqualify._" xml:space="preserve">
-    <value>אם נמצאה תקלה כל שהיא במפה, אבא פסול אותה {0}.</value>
-  </data>
-  <data name="show.hype.report._" xml:space="preserve">
-    <value>אם מצאת שגיאה במפה, אבא דווח זאת {0} בשביל לידע את הצוות.</value>
-  </data>
-  <data name="show.hype.report.button" xml:space="preserve">
-    <value>דווח על בעיה</value>
-  </data>
-  <data name="show.hype.report.link" xml:space="preserve">
-    <value>כאן</value>
-  </data>
   <data name="show.info.description" xml:space="preserve">
     <value>תיאור</value>
   </data>
@@ -201,9 +102,6 @@
   </data>
   <data name="show.info.language" xml:space="preserve">
     <value>שפה</value>
-  </data>
-  <data name="show.info.no_scores" xml:space="preserve">
-    <value>נתונים עדיין מחושבים...</value>
   </data>
   <data name="show.info.points-of-failure" xml:space="preserve">
     <value>נקודות כשל</value>
@@ -214,12 +112,6 @@
   <data name="show.info.success-rate" xml:space="preserve">
     <value>אחוז הצלחה</value>
   </data>
-  <data name="show.nsfw_warning.buttons.show" xml:space="preserve">
-    <value>הצג</value>
-  </data>
-  <data name="show.scoreboard.achieved" xml:space="preserve">
-    <value>הושג {0}</value>
-  </data>
   <data name="show.scoreboard.country" xml:space="preserve">
     <value>דירוג מדינה</value>
   </data>
@@ -229,23 +121,11 @@
   <data name="show.scoreboard.global" xml:space="preserve">
     <value>דירוג עולמי</value>
   </data>
-  <data name="show.scoreboard.supporter-link" xml:space="preserve">
-    <value>לחץ &lt;a href="{0}"&gt;כאן&lt;/a&gt; כדי לראות את כל הפיצ'רים המגניבים שאתה מקבל!</value>
-  </data>
-  <data name="show.scoreboard.supporter-only" xml:space="preserve">
-    <value>אתה צריך להיות osu!supporter כדי לגשת לדירוג חברים ומדינה!</value>
-  </data>
-  <data name="show.scoreboard.title" xml:space="preserve">
-    <value>לוח תוצאות</value>
-  </data>
   <data name="show.scoreboard.headers.accuracy" xml:space="preserve">
     <value>דיוק</value>
   </data>
   <data name="show.scoreboard.headers.combo" xml:space="preserve">
     <value>קומבו מירבי</value>
-  </data>
-  <data name="show.scoreboard.headers.miss" xml:space="preserve">
-    <value>פספוס</value>
   </data>
   <data name="show.scoreboard.headers.mods" xml:space="preserve">
     <value>מודים</value>
@@ -273,18 +153,6 @@
   </data>
   <data name="show.scoreboard.no_scores.global" xml:space="preserve">
     <value>אין ציונים עדיין. אולי תנסה להשיג כמה?</value>
-  </data>
-  <data name="show.scoreboard.no_scores.loading" xml:space="preserve">
-    <value>טוען ציונים...</value>
-  </data>
-  <data name="show.scoreboard.no_scores.unranked" xml:space="preserve">
-    <value>מפה לא מדורגת.</value>
-  </data>
-  <data name="show.scoreboard.score.first" xml:space="preserve">
-    <value>מוביל</value>
-  </data>
-  <data name="show.scoreboard.score.own" xml:space="preserve">
-    <value>הכי טוב שלך</value>
   </data>
   <data name="show.stats.cs" xml:space="preserve">
     <value>גודל העיגול</value>

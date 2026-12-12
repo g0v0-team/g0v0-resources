@@ -58,63 +58,7 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="achievement" xml:space="preserve">
-    <value>{0} a débloqué la médaille "{1}" !</value>
-  </data>
-  <data name="beatmap_playcount" xml:space="preserve">
-    <value>{0} a été jouée {1} fois !</value>
-  </data>
-  <data name="beatmapset_approve" xml:space="preserve">
-    <value>{0} par {1} a été {2} !</value>
-  </data>
-  <data name="beatmapset_delete" xml:space="preserve">
-    <value>{0} a été supprimée.</value>
-  </data>
-  <data name="beatmapset_revive" xml:space="preserve">
-    <value>{0} a été réveillée de son sommeil éternel par {1}.</value>
-  </data>
-  <data name="beatmapset_update" xml:space="preserve">
-    <value>{0} a mis à jour la beatmap "{1}"</value>
-  </data>
-  <data name="beatmapset_upload" xml:space="preserve">
-    <value>{0} a publié une nouvelle beatmap "{1}"</value>
-  </data>
   <data name="empty" xml:space="preserve">
     <value>Cet utilisateur n'a rien fait de notable récemment !</value>
-  </data>
-  <data name="rank" xml:space="preserve">
-    <value>{0} a atteint le {1} sur {2} ({3})</value>
-  </data>
-  <data name="rank_lost" xml:space="preserve">
-    <value>{0} a perdu la première place sur {1} ({2})</value>
-  </data>
-  <data name="user_support_again" xml:space="preserve">
-
-    <value>{0} a de nouveau choisi de soutenir g0v0! - merci pour votre générosité !</value>
-  </data>
-  <data name="user_support_first" xml:space="preserve">
-    <value>{0} a soutenu g0v0! - merci pour votre générosité !</value>
-
-  </data>
-  <data name="user_support_gift" xml:space="preserve">
-    <value>{0} a reçu osu!supporter en cadeau !</value>
-  </data>
-  <data name="username_change" xml:space="preserve">
-    <value>{0} a changé son pseudo en {1} !</value>
-  </data>
-  <data name="beatmapset_status.approved" xml:space="preserve">
-    <value>approuvée</value>
-  </data>
-  <data name="beatmapset_status.loved" xml:space="preserve">
-    <value>loved</value>
-  </data>
-  <data name="beatmapset_status.qualified" xml:space="preserve">
-    <value>qualifiée</value>
-  </data>
-  <data name="beatmapset_status.ranked" xml:space="preserve">
-    <value>classée</value>
-  </data>
-  <data name="value.rank" xml:space="preserve">
-    <value>rang #{0}</value>
   </data>
 </root>

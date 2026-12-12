@@ -64,20 +64,8 @@
   <data name="show.incomplete_or_outdated" xml:space="preserve">
     <value>Садржај на овој страници је недовршен или застарео. Ако сте у могућности да помогнете, размотрите да ажурирате чланак!</value>
   </data>
-  <data name="show.missing" xml:space="preserve">
-    <value>Захтевана страница "{0}" није пронађена.</value>
-  </data>
-  <data name="show.missing_title" xml:space="preserve">
-    <value>Није пронађено</value>
-  </data>
-  <data name="show.missing_translation" xml:space="preserve">
-    <value>Захтевана страница не може бити нађена за тренутно изабран језик.</value>
-  </data>
   <data name="show.needs_cleanup_or_rewrite" xml:space="preserve">
     <value>Ова страница не испуњава стандарде osu! википедије и треба бити очишћена или написана изнова. Ако сте у могућности да помогнете, размотрите о ажурирању чланка!</value>
-  </data>
-  <data name="show.search" xml:space="preserve">
-    <value>Тражите постојеће странице за {0}.</value>
   </data>
   <data name="show.stub" xml:space="preserve">
     <value>Овај чланак је недовршен и чека некога да је прошири.</value>
@@ -87,12 +75,6 @@
   </data>
   <data name="show.edit.link" xml:space="preserve">
     <value>Погледај на GitHub</value>
-  </data>
-  <data name="show.edit.refresh" xml:space="preserve">
-    <value>Освежи</value>
-  </data>
-  <data name="show.translation.legal" xml:space="preserve">
-    <value>Овај превод је обезбеђен само ради погодности. Оригинал {0} ће бити једина правно обавезујућа верзија овог текста.</value>
   </data>
   <data name="show.translation.outdated" xml:space="preserve">
     <value>Ова страница садржи застарели превод оригиналног садржаја. Молимо Вас да погледате {0} за најтачније информације (и размотрите о ажурирању превода ако сте у могућности да помогнете)!</value>

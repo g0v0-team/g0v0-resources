@@ -58,17 +58,8 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="countries.all" xml:space="preserve">
-    <value>Alle</value>
-  </data>
-  <data name="countries.title" xml:space="preserve">
-    <value>Land</value>
-  </data>
   <data name="filter.title" xml:space="preserve">
     <value>Vis</value>
-  </data>
-  <data name="filter.variant.title" xml:space="preserve">
-    <value>Variant</value>
   </data>
   <data name="kudosu.total" xml:space="preserve">
     <value>Opptjent</value>
@@ -79,26 +70,11 @@
   <data name="kudosu.used" xml:space="preserve">
     <value>Brukt</value>
   </data>
-  <data name="performance.insufficient_history" xml:space="preserve">
-    <value>Denne brukeren har mindre enn 30 dager av nylig rang historie.</value>
-  </data>
   <data name="type.country" xml:space="preserve">
     <value>Land</value>
   </data>
   <data name="type.kudosu" xml:space="preserve">
     <value>kudosu</value>
-  </data>
-  <data name="seasons.empty" xml:space="preserve">
-    <value>Det er ingen rom i denne sesongen ennå.</value>
-  </data>
-  <data name="seasons.ongoing" xml:space="preserve">
-    <value>Denne sesongen er pågående (flere spillelister vil bli lagt til).</value>
-  </data>
-  <data name="seasons.room_count" xml:space="preserve">
-    <value>Antall spillelister</value>
-  </data>
-  <data name="seasons.url" xml:space="preserve">
-    <value>Vis mer informasjon om den sesongen.</value>
   </data>
   <data name="spotlight.end_date" xml:space="preserve">
     <value>Slutt Dato</value>
@@ -117,9 +93,6 @@
   </data>
   <data name="stat.active_users" xml:space="preserve">
     <value>Aktive Brukere</value>
-  </data>
-  <data name="stat.country" xml:space="preserve">
-    <value>Land</value>
   </data>
   <data name="stat.play_count" xml:space="preserve">
     <value>Spillforsøk</value>

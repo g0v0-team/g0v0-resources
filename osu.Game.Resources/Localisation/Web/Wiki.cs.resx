@@ -64,20 +64,8 @@
   <data name="show.incomplete_or_outdated" xml:space="preserve">
     <value>Tato stránka je nedodělaná nebo zastaralá. Pokud chcete, můžete pomoci s aktualizací článku!</value>
   </data>
-  <data name="show.missing" xml:space="preserve">
-    <value>Požadovaná stránka "{0}" nebyla nalezena.</value>
-  </data>
-  <data name="show.missing_title" xml:space="preserve">
-    <value>Nenalezeno</value>
-  </data>
-  <data name="show.missing_translation" xml:space="preserve">
-    <value>Požadovaná stránka nebyla nalezena pro zvolený jazyk.</value>
-  </data>
   <data name="show.needs_cleanup_or_rewrite" xml:space="preserve">
     <value>Tato stránka nesplňuje standardy osu! wiki a potřebuje být vylepšena nebo přepsána. Pokud chcete, můžete pomoci s aktualizací článku!</value>
-  </data>
-  <data name="show.search" xml:space="preserve">
-    <value>Prohledat existující stránky pro {0}.</value>
   </data>
   <data name="show.stub" xml:space="preserve">
     <value>Tento článek je neúplný a čeká na někoho, kdo ho rozšíří.</value>
@@ -87,12 +75,6 @@
   </data>
   <data name="show.edit.link" xml:space="preserve">
     <value>Zobrazit na GitHubu</value>
-  </data>
-  <data name="show.edit.refresh" xml:space="preserve">
-    <value>Aktualizovat</value>
-  </data>
-  <data name="show.translation.legal" xml:space="preserve">
-    <value>Tento překlad je poskytnutý jen pro vaše pohodlí. Původní {0} by měla být jedinou právně závazní verzí tohoto textu.</value>
   </data>
   <data name="show.translation.outdated" xml:space="preserve">
     <value>Tato stránka obsahuje zastaralý překlad původního obsahu. Prosím, koukněte na {0} pro co nejvíc přesné informace (a zvažujte aktualizaci překladu, pokud je to možné pomoci)!</value>

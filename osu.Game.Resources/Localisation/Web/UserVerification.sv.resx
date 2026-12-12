@@ -58,29 +58,11 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="box.sent" xml:space="preserve">
-    <value>Ett e-postmeddelande har skickats till {0} med en verifieringskod. Ange koden.</value>
-  </data>
-  <data name="box.title" xml:space="preserve">
-    <value>Kontobekräftelse</value>
-  </data>
-  <data name="box.verifying" xml:space="preserve">
-    <value>Bekräftar...</value>
-  </data>
-  <data name="box.issuing" xml:space="preserve">
-    <value>Skickar ny kod...</value>
-  </data>
   <data name="box.info.check_spam" xml:space="preserve">
     <value>Se till att kolla skräpposten ifall du inte kan hitta e-postmeddelandet.</value>
   </data>
-  <data name="box.info.recover" xml:space="preserve">
-    <value>Om du inte kan komma åt din e-post eller har glömt vilken du använde, vänligen följ {0}. </value>
-  </data>
   <data name="box.info.recover_link" xml:space="preserve">
     <value>e-poståterställningsprocess här </value>
-  </data>
-  <data name="box.info.reissue" xml:space="preserve">
-    <value>Du kan också {0} eller {1}.</value>
   </data>
   <data name="box.info.reissue_link" xml:space="preserve">
     <value>begär en ny kod</value>
@@ -90,38 +72,5 @@
   </data>
   <data name="box_totp.heading" xml:space="preserve">
     <value>Ange koden från din autentiseringsapp.</value>
-  </data>
-  <data name="box_totp.info.logout._" xml:space="preserve">
-    <value>Du kan också {0}.</value>
-  </data>
-  <data name="box_totp.info.logout.link" xml:space="preserve">
-    <value>logga ut</value>
-  </data>
-  <data name="box_totp.info.mail_fallback._" xml:space="preserve">
-    <value>Om du inte har åtkomst till din app, {0}.</value>
-  </data>
-  <data name="box_totp.info.mail_fallback.link" xml:space="preserve">
-    <value>du kan verifiera med e-post istället</value>
-  </data>
-  <data name="errors.expired" xml:space="preserve">
-    <value>Verifieringskoden har löpt ut, ett nytt bekräftelsemejl har skickats.</value>
-  </data>
-  <data name="errors.incorrect_key" xml:space="preserve">
-    <value>Felaktig bekräftelsekod.</value>
-  </data>
-  <data name="errors.retries_exceeded" xml:space="preserve">
-    <value>Felaktig bekräftelsekod. Försöksgränsen har uppnåtts, ett nytt bekräftelsemejl har skickats.</value>
-  </data>
-  <data name="errors.reissued" xml:space="preserve">
-    <value>Verifieringskod återutfärdad, ett nytt bekräftelsemail har skickats.</value>
-  </data>
-  <data name="errors.totp_used_key" xml:space="preserve">
-    <value>Verifikationskoden har redan använts. Vänta och använd en ny.</value>
-  </data>
-  <data name="errors.totp_gone" xml:space="preserve">
-    <value>Autentiseringstoken har tagits bort, växlar till e-postverifiering. Verifieringsmejl har skickats.</value>
-  </data>
-  <data name="errors.unknown" xml:space="preserve">
-    <value>Ett okänt problem uppstod, ett nytt bekräftelsemejl har skickats.</value>
   </data>
 </root>

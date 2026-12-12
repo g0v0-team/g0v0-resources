@@ -58,61 +58,7 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="achievement" xml:space="preserve">
-    <value>&lt;strong&gt;&lt;em&gt;{0}&lt;/em&gt;&lt;/strong&gt; feloldotta a következő medált: "&lt;strong&gt;{1}&lt;/strong&gt;"!</value>
-  </data>
-  <data name="beatmap_playcount" xml:space="preserve">
-    <value>{0} beatmap-et már {1} alkalommal játszották!</value>
-  </data>
-  <data name="beatmapset_approve" xml:space="preserve">
-    <value>{0} beatmap &lt;strong&gt;{1}&lt;/strong&gt; által {2} lett!</value>
-  </data>
-  <data name="beatmapset_delete" xml:space="preserve">
-    <value>{0} törölve lett.</value>
-  </data>
-  <data name="beatmapset_revive" xml:space="preserve">
-    <value>{0} fel lett támasztva az örök álomból &lt;strong&gt;{1}&lt;/strong&gt; által.</value>
-  </data>
-  <data name="beatmapset_update" xml:space="preserve">
-    <value>&lt;strong&gt;&lt;em&gt;{0}&lt;/em&gt;&lt;/strong&gt; frissítette "&lt;em&gt;{1}&lt;/em&gt;" beatmap-jét</value>
-  </data>
-  <data name="beatmapset_upload" xml:space="preserve">
-    <value>&lt;strong&gt;&lt;em&gt;{0}&lt;/em&gt;&lt;/strong&gt; feltöltött egy új beatmap-et "{1}"</value>
-  </data>
   <data name="empty" xml:space="preserve">
     <value>Ez a felhasználó nem tett semmit jelentőset mostanában!</value>
-  </data>
-  <data name="rank" xml:space="preserve">
-    <value>&lt;strong&gt;&lt;em&gt;{0}&lt;/em&gt;&lt;/strong&gt; {1}. helyezést ért el &lt;em&gt;{2}&lt;/em&gt; ({3}) beatmapen</value>
-  </data>
-  <data name="rank_lost" xml:space="preserve">
-    <value>&lt;strong&gt;&lt;em&gt;{0}&lt;/em&gt;&lt;/strong&gt; elvesztette az első helyezését &lt;em&gt;{1}&lt;/em&gt; ({2}) beatmapen</value>
-  </data>
-  <data name="user_support_again" xml:space="preserve">
-    <value>&lt;strong&gt;{0}&lt;/strong&gt; újra úgy döntött, hogy g0v0! támogató lesz - köszönjük a nagylelkűségedet!</value>
-  </data>
-  <data name="user_support_first" xml:space="preserve">
-    <value>&lt;strong&gt;{0}&lt;/strong&gt; g0v0! támogató lett - köszönjük a nagylelkűségedet!</value>
-  </data>
-  <data name="user_support_gift" xml:space="preserve">
-    <value>&lt;strong&gt;{0}&lt;/strong&gt; g0v0! támogatót kapott ajándékba!</value>
-  </data>
-  <data name="username_change" xml:space="preserve">
-    <value>&lt;strong&gt;{0}&lt;/strong&gt; megváltoztatta a felhasználónevét és mostmár &lt;strong&gt;&lt;em&gt;{1}&lt;/strong&gt;&lt;/em&gt;!</value>
-  </data>
-  <data name="beatmapset_status.approved" xml:space="preserve">
-    <value>jóváhagyott</value>
-  </data>
-  <data name="beatmapset_status.loved" xml:space="preserve">
-    <value>kedvelt</value>
-  </data>
-  <data name="beatmapset_status.qualified" xml:space="preserve">
-    <value>kvalifikált</value>
-  </data>
-  <data name="beatmapset_status.ranked" xml:space="preserve">
-    <value>rangsorolt</value>
-  </data>
-  <data name="value.rank" xml:space="preserve">
-    <value>{0}. helyezés</value>
   </data>
 </root>

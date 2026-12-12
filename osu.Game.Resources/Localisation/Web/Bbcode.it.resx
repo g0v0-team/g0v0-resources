@@ -61,17 +61,11 @@
   <data name="bold" xml:space="preserve">
     <value>Grassetto</value>
   </data>
-  <data name="heading" xml:space="preserve">
-    <value>Intestazione</value>
-  </data>
   <data name="help" xml:space="preserve">
     <value>Aiuto</value>
   </data>
   <data name="image" xml:space="preserve">
     <value>Immagine</value>
-  </data>
-  <data name="imagemap" xml:space="preserve">
-    <value>Immagine Mappata</value>
   </data>
   <data name="italic" xml:space="preserve">
     <value>Corsivo</value>
@@ -81,29 +75,5 @@
   </data>
   <data name="list" xml:space="preserve">
     <value>Lista</value>
-  </data>
-  <data name="list_numbered" xml:space="preserve">
-    <value>Lista Numerata</value>
-  </data>
-  <data name="size._" xml:space="preserve">
-    <value>Dimensione Font</value>
-  </data>
-  <data name="size.tiny" xml:space="preserve">
-    <value>Minuscolo</value>
-  </data>
-  <data name="size.small" xml:space="preserve">
-    <value>Piccolo</value>
-  </data>
-  <data name="size.normal" xml:space="preserve">
-    <value>Normale</value>
-  </data>
-  <data name="size.large" xml:space="preserve">
-    <value>Grande</value>
-  </data>
-  <data name="spoilerbox" xml:space="preserve">
-    <value>Spoiler Box</value>
-  </data>
-  <data name="strikethrough" xml:space="preserve">
-    <value>Barrato</value>
   </data>
 </root>

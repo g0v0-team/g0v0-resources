@@ -61,34 +61,4 @@
   <data name="new" xml:space="preserve">
     <value>Kunci API Lawas Baru</value>
   </data>
-  <data name="none" xml:space="preserve">
-    <value>Tidak ada kunci.</value>
-  </data>
-  <data name="docs._" xml:space="preserve">
-    <value>Dokumentasi lebih lanjut seputar API g0v0! bisa dilihat di {0}.</value>
-  </data>
-  <data name="docs.github" xml:space="preserve">
-    <value>GitHub</value>
-  </data>
-  <data name="form.create" xml:space="preserve">
-    <value>Buat Kunci</value>
-  </data>
-  <data name="view.hide" xml:space="preserve">
-    <value>Sembunyikan Kunci</value>
-  </data>
-  <data name="view.show" xml:space="preserve">
-    <value>Tampilkan Kunci</value>
-  </data>
-  <data name="view.delete" xml:space="preserve">
-    <value>Hapus</value>
-  </data>
-  <data name="warning.line1" xml:space="preserve">
-    <value>Jangan bagikan informasi ini kepada siapa pun.</value>
-  </data>
-  <data name="warning.line2" xml:space="preserve">
-    <value>Tindakan ini sama halnya dengan memberikan kata sandimu.</value>
-  </data>
-  <data name="warning.line3" xml:space="preserve">
-    <value>Harap untuk tidak membagikan informasi ini.</value>
-  </data>
 </root>

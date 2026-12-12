@@ -58,47 +58,11 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="beatmapset.button" xml:space="preserve">
-    <value>Bildir</value>
-  </data>
-  <data name="beatmapset.title" xml:space="preserve">
-    <value>{0} kullanıcısının beatmapi bildirilsin mi?</value>
-  </data>
-  <data name="beatmapset_discussion_post.button" xml:space="preserve">
-    <value>Bildir</value>
-  </data>
-  <data name="beatmapset_discussion_post.title" xml:space="preserve">
-    <value>{0} kullanıcısının gönderisi bildirilsin mi?</value>
-  </data>
   <data name="comment.button" xml:space="preserve">
     <value>Bildir</value>
   </data>
   <data name="comment.title" xml:space="preserve">
     <value>{0} kullanıcısının yorumunu bildirilsin mi?</value>
-  </data>
-  <data name="forum_post.button" xml:space="preserve">
-    <value>Bildir</value>
-  </data>
-  <data name="forum_post.title" xml:space="preserve">
-    <value>{0}: kullanıcısının gönderisi bildirilsin mi?</value>
-  </data>
-  <data name="message.button" xml:space="preserve">
-    <value>Mesajı rapor et</value>
-  </data>
-  <data name="message.title" xml:space="preserve">
-    <value>{0}'in mesajını rapor etmek istiyor musun?</value>
-  </data>
-  <data name="scores.button" xml:space="preserve">
-    <value>Skoru Bildir</value>
-  </data>
-  <data name="scores.title" xml:space="preserve">
-    <value>{0} kullanıcısının skoru bildirilsin mi?</value>
-  </data>
-  <data name="team.button" xml:space="preserve">
-    <value>Takımı Bildir</value>
-  </data>
-  <data name="team.title" xml:space="preserve">
-    <value>{0} kullanıcısının takımını bildir?</value>
   </data>
   <data name="user.button" xml:space="preserve">
     <value>Bildir</value>

@@ -61,17 +61,11 @@
   <data name="bold" xml:space="preserve">
     <value>粗体</value>
   </data>
-  <data name="heading" xml:space="preserve">
-    <value>标题</value>
-  </data>
   <data name="help" xml:space="preserve">
     <value>帮助</value>
   </data>
   <data name="image" xml:space="preserve">
     <value>图片</value>
-  </data>
-  <data name="imagemap" xml:space="preserve">
-    <value>图片映射</value>
   </data>
   <data name="italic" xml:space="preserve">
     <value>斜体</value>
@@ -81,29 +75,5 @@
   </data>
   <data name="list" xml:space="preserve">
     <value>无序列表</value>
-  </data>
-  <data name="list_numbered" xml:space="preserve">
-    <value>有序列表</value>
-  </data>
-  <data name="size._" xml:space="preserve">
-    <value>字体大小</value>
-  </data>
-  <data name="size.tiny" xml:space="preserve">
-    <value>极小</value>
-  </data>
-  <data name="size.small" xml:space="preserve">
-    <value>小</value>
-  </data>
-  <data name="size.normal" xml:space="preserve">
-    <value>普通</value>
-  </data>
-  <data name="size.large" xml:space="preserve">
-    <value>大</value>
-  </data>
-  <data name="spoilerbox" xml:space="preserve">
-    <value>折叠框</value>
-  </data>
-  <data name="strikethrough" xml:space="preserve">
-    <value>删除线</value>
   </data>
 </root>

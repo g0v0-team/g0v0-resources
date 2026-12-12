@@ -58,118 +58,13 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="match.beatmap-deleted" xml:space="preserve">
-    <value>διαγραμμένο beatmap</value>
-  </data>
-  <data name="match.failed" xml:space="preserve">
-    <value>ΑΠΈΤΥΧΕ</value>
-  </data>
-  <data name="match.header" xml:space="preserve">
-    <value>Παιχνίδια πολλών παικτών</value>
-  </data>
-  <data name="match.in-progress" xml:space="preserve">
-    <value>(ματς σε εξέλιξη)</value>
-  </data>
-  <data name="match.in_progress_spinner_label" xml:space="preserve">
-    <value>ματς σε εξέλιξη</value>
-  </data>
-  <data name="match.loading-events" xml:space="preserve">
-    <value>Φόρτωση events...</value>
-  </data>
-  <data name="match.winner" xml:space="preserve">
-    <value>Η {0} νίκησε</value>
-  </data>
-  <data name="match.winner_by" xml:space="preserve">
-    <value>{0} από {1}</value>
-  </data>
-  <data name="match.events.game_aborted" xml:space="preserve">
-    <value>το παιχνίδι ακυρώθηκε</value>
-  </data>
-  <data name="match.events.game_aborted_no_user" xml:space="preserve">
-    <value>το παιχνίδι ακυρώθηκε</value>
-  </data>
-  <data name="match.events.game_completed" xml:space="preserve">
-    <value>το παιχνίδι έχει τελειώσει</value>
-  </data>
-  <data name="match.events.game_completed_no_user" xml:space="preserve">
-    <value>το παιχνίδι έχει τελειώσει</value>
-  </data>
-  <data name="match.events.host_changed" xml:space="preserve">
-    <value>Ο {0} έγινε ο host</value>
-  </data>
-  <data name="match.events.host_changed_no_user" xml:space="preserve">
-    <value>ο host άλλαξε</value>
-  </data>
-  <data name="match.events.player_joined" xml:space="preserve">
-    <value>Ο {0} μπήκε στο ματς</value>
-  </data>
-  <data name="match.events.player_joined_no_user" xml:space="preserve">
-    <value>ένας παίχτης μπήκε στο ματς</value>
-  </data>
-  <data name="match.events.player_kicked" xml:space="preserve">
-    <value>Ο {0} εκδιώχθηκε από το ματς</value>
-  </data>
-  <data name="match.events.player_kicked_no_user" xml:space="preserve">
-    <value>ένας παίχτης εκδιώχθηκε από το ματς</value>
-  </data>
-  <data name="match.events.player_left" xml:space="preserve">
-    <value>Ο {0} έφυγε από το ματς</value>
-  </data>
-  <data name="match.events.player_left_no_user" xml:space="preserve">
-    <value>ένας παίχτης άφησε το ματς</value>
-  </data>
-  <data name="match.events.room_created" xml:space="preserve">
-    <value>{0} δημιούργησε το ματς</value>
-  </data>
-  <data name="match.events.room_created_no_user" xml:space="preserve">
-    <value>το ματς δημιουργήθηκε</value>
-  </data>
-  <data name="match.events.room_disbanded" xml:space="preserve">
-    <value>το ματς εγκαταλείφθηκε</value>
-  </data>
-  <data name="match.events.room_disbanded_no_user" xml:space="preserve">
-    <value>ο αγώνας διαλύθηκε</value>
-  </data>
-  <data name="match.score.stats.accuracy" xml:space="preserve">
-    <value>Ακρίβεια</value>
-  </data>
   <data name="match.score.stats.combo" xml:space="preserve">
     <value>Combo</value>
-  </data>
-  <data name="match.score.stats.score" xml:space="preserve">
-    <value>Σκορ</value>
   </data>
   <data name="match.team_types.head_to_head" xml:space="preserve">
     <value>Head-to-head</value>
   </data>
-  <data name="match.team_types.tag_coop" xml:space="preserve">
-    <value>Ετικέτα Συν-op</value>
-  </data>
-  <data name="match.team_types.tag_team_versus" xml:space="preserve">
-    <value>Ομάδα Ετικετών VS</value>
-  </data>
   <data name="match.team_types.team_versus" xml:space="preserve">
     <value>Ομάδα VS</value>
-  </data>
-  <data name="match.teams.blue" xml:space="preserve">
-    <value>Μπλε Ομάδα</value>
-  </data>
-  <data name="match.teams.red" xml:space="preserve">
-    <value>Κόκκινη Ομάδα</value>
-  </data>
-  <data name="game.freestyle" xml:space="preserve">
-    <value>Ελεύθερο</value>
-  </data>
-  <data name="game.scoring-type.score" xml:space="preserve">
-    <value>Yψηλότερο Σκορ</value>
-  </data>
-  <data name="game.scoring-type.accuracy" xml:space="preserve">
-    <value>Υψηλότερη Ακρίβεια</value>
-  </data>
-  <data name="game.scoring-type.combo" xml:space="preserve">
-    <value>Υψηλότερο Combo</value>
-  </data>
-  <data name="game.scoring-type.scorev2" xml:space="preserve">
-    <value>Σκορ V2</value>
   </data>
 </root>

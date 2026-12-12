@@ -64,20 +64,8 @@
   <data name="show.incomplete_or_outdated" xml:space="preserve">
     <value>Táto stránka je nedorobené alebo zastaraná. Ak chcete, môžete pomôcť s aktualizáciou článku!</value>
   </data>
-  <data name="show.missing" xml:space="preserve">
-    <value>Požadovanú stránku "{0}" sa nepodarilo nájsť.</value>
-  </data>
-  <data name="show.missing_title" xml:space="preserve">
-    <value>Nenašlo Sa</value>
-  </data>
-  <data name="show.missing_translation" xml:space="preserve">
-    <value>Požadovaná stránka nebola nájdená vo zvolenom jazyku.</value>
-  </data>
   <data name="show.needs_cleanup_or_rewrite" xml:space="preserve">
     <value>Táto stránka nespĺňa štandardy osu! wiki a potrebuje byť vylepšená alebo prepísané. Ak chcete, môžete pomôcť s aktualizáciou článku!</value>
-  </data>
-  <data name="show.search" xml:space="preserve">
-    <value>Prehliadať existujúce stránky pre {0}.</value>
   </data>
   <data name="show.stub" xml:space="preserve">
     <value>Tento článok nie je hotový a čaká na rozšírenie.</value>
@@ -87,12 +75,6 @@
   </data>
   <data name="show.edit.link" xml:space="preserve">
     <value>Zobraziť na GitHube</value>
-  </data>
-  <data name="show.edit.refresh" xml:space="preserve">
-    <value>Obnoviť</value>
-  </data>
-  <data name="show.translation.legal" xml:space="preserve">
-    <value>Tento preklad je poskytnutý len pre pohodlie. Pôvodný {0} bude jediným právne záväznou verziou tohto textu.</value>
   </data>
   <data name="show.translation.outdated" xml:space="preserve">
     <value>Tato stránka obsahuje zastaralý preklad pôvodného obsahu. Skontrolujte prosím {0} pre najpresnejšiu informáciu (a ak môžete, pokúste sa tento preklad aktualizovať sami)!</value>

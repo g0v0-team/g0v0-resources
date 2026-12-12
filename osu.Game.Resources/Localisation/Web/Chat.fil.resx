@@ -58,9 +58,6 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="loading_users" xml:space="preserve">
-    <value>naglo-load ng mga user...</value>
-  </data>
   <data name="talking_in" xml:space="preserve">
     <value>nakikipag-usap sa {0}</value>
   </data>
@@ -70,26 +67,8 @@
   <data name="title_compact" xml:space="preserve">
     <value>chat</value>
   </data>
-  <data name="unread_messages" xml:space="preserve">
-    <value>hindi pa nababasang mga mensahe</value>
-  </data>
-  <data name="cannot_send.channel" xml:space="preserve">
-    <value>Hindi ka makakapag-mensahe sa channel na ito sa oras na ito.</value>
-  </data>
-  <data name="cannot_send.user" xml:space="preserve">
-    <value>Hindi ka makakapadala ng mensahe sa taong ito ngayon. Ito ay maaaring dahil sa alinman sa mga sumusunod na dahilan:</value>
-  </data>
-  <data name="channels.confirm_part" xml:space="preserve">
-    <value>Gusto mo bang itago ang channel na ito? Ikaw ay makakatanggap pa rin ng mga mensahe mula sa channel na ito.</value>
-  </data>
-  <data name="channels.create" xml:space="preserve">
-    <value>lumikha ng anunsyo</value>
-  </data>
   <data name="channels.list.title.announce" xml:space="preserve">
     <value>Mga Anunsyo</value>
-  </data>
-  <data name="channels.list.title.group" xml:space="preserve">
-    <value>Mga grupo</value>
   </data>
   <data name="channels.list.title.pm" xml:space="preserve">
     <value>Mga direktang mensahe</value>
@@ -97,40 +76,7 @@
   <data name="channels.list.title.public" xml:space="preserve">
     <value>Mga Channel</value>
   </data>
-  <data name="form.title.announcement" xml:space="preserve">
-    <value>Lumikha ng Bagong Anunsyo</value>
-  </data>
-  <data name="form.labels.description" xml:space="preserve">
-    <value>deskripsyon</value>
-  </data>
-  <data name="form.labels.message" xml:space="preserve">
-    <value>mensahe</value>
-  </data>
-  <data name="form.labels.name" xml:space="preserve">
-    <value>pangalan ng room</value>
-  </data>
-  <data name="form.labels.users" xml:space="preserve">
-    <value>mga manlalaro na idadagdag</value>
-  </data>
-  <data name="not_found.message" xml:space="preserve">
-    <value>Walang laman dito, maaaring umalis ka sa channel o wala ito...</value>
-  </data>
-  <data name="not_found.title" xml:space="preserve">
-    <value>ang channel ay hindi nahanap</value>
-  </data>
-  <data name="input.create" xml:space="preserve">
-    <value>Lumikha</value>
-  </data>
-  <data name="input.disabled" xml:space="preserve">
-    <value>hindi maipadala ang mensahe...</value>
-  </data>
-  <data name="input.disconnected" xml:space="preserve">
-    <value>Disconnected</value>
-  </data>
   <data name="input.placeholder" xml:space="preserve">
     <value>mag-type ng mensahe...</value>
-  </data>
-  <data name="input.send" xml:space="preserve">
-    <value>Ipadala</value>
   </data>
 </root>

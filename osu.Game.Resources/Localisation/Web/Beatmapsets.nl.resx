@@ -67,29 +67,11 @@
   <data name="availability.more-info" xml:space="preserve">
     <value>Klik hier voor meer informatie.</value>
   </data>
-  <data name="availability.rule_violation" xml:space="preserve">
-    <value>Sommige activa in deze map zijn verwijderd nadat ze zijn beschouwd als niet geschikt voor gebruik in g0v0!.</value>
-  </data>
-  <data name="cover.deleted" xml:space="preserve">
-    <value>Beatmap verwijderd</value>
-  </data>
   <data name="download.limit_exceeded" xml:space="preserve">
     <value>Niet zo snel, speel meer.</value>
   </data>
-  <data name="download.no_mirrors" xml:space="preserve">
-    <value>Geen download servers beschikbaar.</value>
-  </data>
   <data name="featured_artist_badge.label" xml:space="preserve">
     <value>Uitgelichte artiest</value>
-  </data>
-  <data name="index.title" xml:space="preserve">
-    <value>Beatmap-catalogus</value>
-  </data>
-  <data name="index.guest_title" xml:space="preserve">
-    <value>Beatmaps</value>
-  </data>
-  <data name="panel.empty" xml:space="preserve">
-    <value>geen beatmaps</value>
   </data>
   <data name="panel.download.all" xml:space="preserve">
     <value>download</value>
@@ -100,68 +82,8 @@
   <data name="panel.download.no_video" xml:space="preserve">
     <value>download zonder video</value>
   </data>
-  <data name="panel.download.direct" xml:space="preserve">
-    <value>open in osu!direct</value>
-  </data>
-  <data name="nominate.bng_limited_too_many_rulesets" xml:space="preserve">
-    <value>Proef nomineurs kunnen niet meerdere regels nomineren.</value>
-  </data>
-  <data name="nominate.full_nomination_required" xml:space="preserve">
-    <value>Je moet een volledige nominator zijn om de eindnominatie van een spelmodus uit te voeren.</value>
-  </data>
-  <data name="nominate.hybrid_requires_modes" xml:space="preserve">
-    <value>Een hybride beatmapset vereist dat je minimaal één speelmodus selecteert om voor te nomineren.</value>
-  </data>
-  <data name="nominate.incorrect_mode" xml:space="preserve">
-    <value>Je hebt geen toestemming om te nomineren voor modus: {0}</value>
-  </data>
-  <data name="nominate.invalid_limited_nomination" xml:space="preserve">
-    <value>Deze beatmap heeft ongeldige nominaties en kan niet gekwalificeerd zijn in deze staat.</value>
-  </data>
-  <data name="nominate.invalid_ruleset" xml:space="preserve">
-    <value>Deze nominatie heeft ongeldige spelmodi.</value>
-  </data>
-  <data name="nominate.too_many" xml:space="preserve">
-    <value>Nominatievereising is al vervuld.</value>
-  </data>
-  <data name="nominate.too_many_non_main_ruleset" xml:space="preserve">
-    <value>Nominatie eisen voor niet-hoofd spelmodus is al vervuld.</value>
-  </data>
-  <data name="nominate.dialog.confirmation" xml:space="preserve">
-    <value>Weet je zeker dat je deze Beatmap wilt nomineren?</value>
-  </data>
-  <data name="nominate.dialog.different_nominator_warning" xml:space="preserve">
-    <value>Door deze beatmap met verschillende nominators te kwalificeren, wordt de kwalificatie rij positie gereset.</value>
-  </data>
-  <data name="nominate.dialog.header" xml:space="preserve">
-    <value>Nomineer Beatmap</value>
-  </data>
-  <data name="nominate.dialog.hybrid_warning" xml:space="preserve">
-    <value>opmerking: je mag maar één keer nomineren, dus zorg er alsjeblieft voor dat je nomineert voor alle spelmodi die je van plan bent te nomineren</value>
-  </data>
-  <data name="nominate.dialog.current_main_ruleset" xml:space="preserve">
-    <value>De hoofd spelmodus is momenteel: {0}</value>
-  </data>
-  <data name="nominate.dialog.which_modes" xml:space="preserve">
-    <value>Welke modi nomineren?</value>
-  </data>
   <data name="nsfw_badge.label" xml:space="preserve">
     <value>Expliciet</value>
-  </data>
-  <data name="show.discussion" xml:space="preserve">
-    <value>Discussie</value>
-  </data>
-  <data name="show.admin.full_size_cover" xml:space="preserve">
-    <value>Bekijk afbeelding op volledige grootte</value>
-  </data>
-  <data name="show.admin.page" xml:space="preserve">
-    <value>Bekijk admin pagina</value>
-  </data>
-  <data name="show.deleted_banner.title" xml:space="preserve">
-    <value>Deze beatmap is verwijderd.</value>
-  </data>
-  <data name="show.deleted_banner.message" xml:space="preserve">
-    <value>(alleen moderators kunnen dit zien)</value>
   </data>
   <data name="show.details.by_artist" xml:space="preserve">
     <value>door {0}</value>
@@ -172,20 +94,11 @@
   <data name="show.details.favourite_login" xml:space="preserve">
     <value>Log in om deze beatmap als favoriet te markeren</value>
   </data>
-  <data name="show.details.logged-out" xml:space="preserve">
-    <value>Je moet ingelogd zijn voordat je beatmaps kan downloaden!</value>
-  </data>
   <data name="show.details.mapped_by" xml:space="preserve">
     <value>gemapped door {0}</value>
   </data>
-  <data name="show.details.mapped_by_guest" xml:space="preserve">
-    <value>gast moeilijkheidsgraad door {0}</value>
-  </data>
   <data name="show.details.unfavourite" xml:space="preserve">
     <value>Verwijder markering als favoriet</value>
-  </data>
-  <data name="show.details.updated_timeago" xml:space="preserve">
-    <value>laatst bijgewerkt {0}</value>
   </data>
   <data name="show.details.download._" xml:space="preserve">
     <value>Downloaden</value>
@@ -195,60 +108,6 @@
   </data>
   <data name="show.details.download.video" xml:space="preserve">
     <value>met Video</value>
-  </data>
-  <data name="show.details.login_required.bottom" xml:space="preserve">
-    <value>voor toegang tot meer functies</value>
-  </data>
-  <data name="show.details.login_required.top" xml:space="preserve">
-    <value>Inloggen</value>
-  </data>
-  <data name="show.details_date.approved" xml:space="preserve">
-    <value>goedgekeurd {0}</value>
-  </data>
-  <data name="show.details_date.loved" xml:space="preserve">
-    <value>geliefd {0}</value>
-  </data>
-  <data name="show.details_date.qualified" xml:space="preserve">
-    <value>gekwalificeerd {0}</value>
-  </data>
-  <data name="show.details_date.ranked" xml:space="preserve">
-    <value>geranked {0}</value>
-  </data>
-  <data name="show.details_date.submitted" xml:space="preserve">
-    <value>ingediend {0}</value>
-  </data>
-  <data name="show.details_date.updated" xml:space="preserve">
-    <value>laatst bijgewerkt {0}</value>
-  </data>
-  <data name="show.favourites.limit_reached" xml:space="preserve">
-    <value>Je hebt te veel favoriete beatmaps! Verwijder er een paar voor je het opnieuw probeert.</value>
-  </data>
-  <data name="show.hype.action" xml:space="preserve">
-    <value>Hype deze map als je hem leuk vond om te spelen en om hem te helpen de &lt;strong&gt;ranked&lt;/strong&gt; status te bereiken.</value>
-  </data>
-  <data name="show.hype.current._" xml:space="preserve">
-    <value>Deze map is momenteel {0}.</value>
-  </data>
-  <data name="show.hype.current.status.pending" xml:space="preserve">
-    <value>in behandeling</value>
-  </data>
-  <data name="show.hype.current.status.qualified" xml:space="preserve">
-    <value>gekwalificeerd</value>
-  </data>
-  <data name="show.hype.current.status.wip" xml:space="preserve">
-    <value>werk in uitvoering</value>
-  </data>
-  <data name="show.hype.disqualify._" xml:space="preserve">
-    <value>Als je een probleem vindt met deze beatmap, diskwalificeer hem alsjeblieft {0}.</value>
-  </data>
-  <data name="show.hype.report._" xml:space="preserve">
-    <value>Als je een probleem vindt met deze beatmap, rapporteer deze dan {0} om het team te waarschuwen.</value>
-  </data>
-  <data name="show.hype.report.button" xml:space="preserve">
-    <value>Rapporteer Probleem</value>
-  </data>
-  <data name="show.hype.report.link" xml:space="preserve">
-    <value>hier</value>
   </data>
   <data name="show.info.description" xml:space="preserve">
     <value>Beschrijving</value>
@@ -262,20 +121,8 @@
   <data name="show.info.mapper_tags" xml:space="preserve">
     <value>Mapper Labels</value>
   </data>
-  <data name="show.info.no_scores" xml:space="preserve">
-    <value>Data nog aan het berekenen...</value>
-  </data>
   <data name="show.info.nominators" xml:space="preserve">
     <value>Nominatoren</value>
-  </data>
-  <data name="show.info.nsfw" xml:space="preserve">
-    <value>Expliciete inhoud</value>
-  </data>
-  <data name="show.info.offset" xml:space="preserve">
-    <value>Online offset</value>
-  </data>
-  <data name="show.info.pack_tags" xml:space="preserve">
-    <value>Beatmap Pakketten</value>
   </data>
   <data name="show.info.points-of-failure" xml:space="preserve">
     <value>Faalpunten</value>
@@ -289,38 +136,14 @@
   <data name="show.info.success-rate" xml:space="preserve">
     <value>Slagingspercentage</value>
   </data>
-  <data name="show.info.success_rate_plays" xml:space="preserve">
-    <value>{0} van {1} gespeeld{0} van {1} gespeeld</value>
-  </data>
   <data name="show.info.user_tags" xml:space="preserve">
     <value>Gebruiker Labels</value>
   </data>
   <data name="show.info.video" xml:space="preserve">
     <value>Deze beatmap bevat een video</value>
   </data>
-  <data name="show.nsfw_warning.details" xml:space="preserve">
-    <value>Deze beatmap bevat expliciet, beledigende of verontrustende inhoud. Wilt je het toch bekijken?</value>
-  </data>
-  <data name="show.nsfw_warning.title" xml:space="preserve">
-    <value>Expliciete inhoud</value>
-  </data>
-  <data name="show.nsfw_warning.buttons.disable" xml:space="preserve">
-    <value>Waarschuwing uitschakelen</value>
-  </data>
-  <data name="show.nsfw_warning.buttons.listing" xml:space="preserve">
-    <value>Beatmap Lijst</value>
-  </data>
-  <data name="show.nsfw_warning.buttons.show" xml:space="preserve">
-    <value>Weergeven</value>
-  </data>
-  <data name="show.scoreboard.achieved" xml:space="preserve">
-    <value>bereikt op {0}</value>
-  </data>
   <data name="show.scoreboard.country" xml:space="preserve">
     <value>Landranking</value>
-  </data>
-  <data name="show.scoreboard.error" xml:space="preserve">
-    <value>Ranglijst laden is mislukt</value>
   </data>
   <data name="show.scoreboard.friend" xml:space="preserve">
     <value>Vriendenranking</value>
@@ -328,17 +151,8 @@
   <data name="show.scoreboard.global" xml:space="preserve">
     <value>Globale Ranking</value>
   </data>
-  <data name="show.scoreboard.supporter-link" xml:space="preserve">
-    <value>Klik &lt;a href="{0}"&gt;hier&lt;/a&gt; om alle chique functies die je krijgt te zien!</value>
-  </data>
-  <data name="show.scoreboard.supporter-only" xml:space="preserve">
-    <value>Je moet een osu!supporter zijn om toegang te krijgen tot land- en vriendenrankings, net als mod-specifieke ranglijsten!</value>
-  </data>
   <data name="show.scoreboard.team" xml:space="preserve">
     <value>Team Ranglijst</value>
-  </data>
-  <data name="show.scoreboard.title" xml:space="preserve">
-    <value>Scorebord</value>
   </data>
   <data name="show.scoreboard.headers.accuracy" xml:space="preserve">
     <value>Nauwkeurigheid</value>
@@ -346,14 +160,8 @@
   <data name="show.scoreboard.headers.combo" xml:space="preserve">
     <value>Max. Combo</value>
   </data>
-  <data name="show.scoreboard.headers.miss" xml:space="preserve">
-    <value>Mis</value>
-  </data>
   <data name="show.scoreboard.headers.mods" xml:space="preserve">
     <value>Mods</value>
-  </data>
-  <data name="show.scoreboard.headers.pin" xml:space="preserve">
-    <value>Vastzetten</value>
   </data>
   <data name="show.scoreboard.headers.player" xml:space="preserve">
     <value>Speler</value>
@@ -379,26 +187,8 @@
   <data name="show.scoreboard.no_scores.global" xml:space="preserve">
     <value>Nog geen scores. Probeer er een paar te halen?</value>
   </data>
-  <data name="show.scoreboard.no_scores.loading" xml:space="preserve">
-    <value>Scoren aan het laden...</value>
-  </data>
   <data name="show.scoreboard.no_scores.team" xml:space="preserve">
     <value>Niemand uit jouw team heeft nog een score behaald op deze map!</value>
-  </data>
-  <data name="show.scoreboard.no_scores.unranked" xml:space="preserve">
-    <value>Ongerankte beatmap.</value>
-  </data>
-  <data name="show.scoreboard.score.first" xml:space="preserve">
-    <value>Aan de Leiding</value>
-  </data>
-  <data name="show.scoreboard.score.own" xml:space="preserve">
-    <value>Jouw beste Rang</value>
-  </data>
-  <data name="show.scoreboard.supporter_link._" xml:space="preserve">
-    <value>Benieuwd naar de functies de je krijgt? Klik {0}!</value>
-  </data>
-  <data name="show.scoreboard.supporter_link.here" xml:space="preserve">
-    <value>hier</value>
   </data>
   <data name="show.stats.cs" xml:space="preserve">
     <value>Cirkelgrootte</value>

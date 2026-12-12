@@ -58,29 +58,11 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="box.sent" xml:space="preserve">
-    <value>Se ha enviado un correo a {0} con un código de verificación. Introduce el código.</value>
-  </data>
-  <data name="box.title" xml:space="preserve">
-    <value>Verificación de la cuenta</value>
-  </data>
-  <data name="box.verifying" xml:space="preserve">
-    <value>Verificando...</value>
-  </data>
-  <data name="box.issuing" xml:space="preserve">
-    <value>Emitiendo un nuevo código...</value>
-  </data>
   <data name="box.info.check_spam" xml:space="preserve">
     <value>Asegúrate de revisar tu carpeta de spam si no encuentras el correo electrónico.</value>
   </data>
-  <data name="box.info.recover" xml:space="preserve">
-    <value>Si no puedes acceder a tu correo electrónico o has olvidado el que utilizaste, sigue el {0}.</value>
-  </data>
   <data name="box.info.recover_link" xml:space="preserve">
     <value>proceso de recuperación de correo electrónico aquí</value>
-  </data>
-  <data name="box.info.reissue" xml:space="preserve">
-    <value>También puedes {0} o {1}.</value>
   </data>
   <data name="box.info.reissue_link" xml:space="preserve">
     <value>solicitar otro código</value>
@@ -90,38 +72,5 @@
   </data>
   <data name="box_totp.heading" xml:space="preserve">
     <value>Introduce el código de tu aplicación de autenticación.</value>
-  </data>
-  <data name="box_totp.info.logout._" xml:space="preserve">
-    <value>También puedes {0}.</value>
-  </data>
-  <data name="box_totp.info.logout.link" xml:space="preserve">
-    <value>cerrar la sesión</value>
-  </data>
-  <data name="box_totp.info.mail_fallback._" xml:space="preserve">
-    <value>Por si no puedes aceder a tu aplicación, {0}.</value>
-  </data>
-  <data name="box_totp.info.mail_fallback.link" xml:space="preserve">
-    <value>puedes verificarte usando tu correo electrónico en su lugar</value>
-  </data>
-  <data name="errors.expired" xml:space="preserve">
-    <value>El código de verificación ha expirado, se ha enviado un nuevo correo electrónico de verificación.</value>
-  </data>
-  <data name="errors.incorrect_key" xml:space="preserve">
-    <value>Código de verificación incorrecto.</value>
-  </data>
-  <data name="errors.retries_exceeded" xml:space="preserve">
-    <value>Código de verificación incorrecto. Se ha excedido el límite de intentos, se ha enviado un nuevo correo de verificación.</value>
-  </data>
-  <data name="errors.reissued" xml:space="preserve">
-    <value>El código de verificación se ha vuelto a emitir, se ha enviado un nuevo correo electrónico de verificación.</value>
-  </data>
-  <data name="errors.totp_used_key" xml:space="preserve">
-    <value>El código de verificación ya ha sido utilizado. Por favor espera y usa uno nuevo.</value>
-  </data>
-  <data name="errors.totp_gone" xml:space="preserve">
-    <value>El token de autenticación ha sido removido y hemos cambiado a la verificación de correo electrónico. Se ha enviado un correo de verificación.</value>
-  </data>
-  <data name="errors.unknown" xml:space="preserve">
-    <value>Se ha producido un problema desconocido, se ha enviado un nuevo correo electrónico de verificación.</value>
   </data>
 </root>

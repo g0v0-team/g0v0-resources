@@ -58,52 +58,7 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="match.beatmap-deleted" xml:space="preserve">
-    <value>מפה שנמחקה</value>
-  </data>
-  <data name="match.failed" xml:space="preserve">
-    <value>נכשל</value>
-  </data>
-  <data name="match.header" xml:space="preserve">
-    <value>משחקים מרובי משתתפים</value>
-  </data>
-  <data name="match.in-progress" xml:space="preserve">
-    <value>(משחק בתהליך)</value>
-  </data>
-  <data name="match.in_progress_spinner_label" xml:space="preserve">
-    <value>משחק בתהליך</value>
-  </data>
-  <data name="match.loading-events" xml:space="preserve">
-    <value>טוען אירועים...</value>
-  </data>
-  <data name="match.winner" xml:space="preserve">
-    <value>{0} ניצחו</value>
-  </data>
-  <data name="match.score.stats.accuracy" xml:space="preserve">
-    <value>דיוק</value>
-  </data>
   <data name="match.score.stats.combo" xml:space="preserve">
     <value>רצף</value>
-  </data>
-  <data name="match.score.stats.score" xml:space="preserve">
-    <value>תוצאה</value>
-  </data>
-  <data name="match.teams.blue" xml:space="preserve">
-    <value>קבוצה כחולה</value>
-  </data>
-  <data name="match.teams.red" xml:space="preserve">
-    <value>קבוצה אדומה</value>
-  </data>
-  <data name="game.scoring-type.score" xml:space="preserve">
-    <value>התוצאה הכי גבוהה</value>
-  </data>
-  <data name="game.scoring-type.accuracy" xml:space="preserve">
-    <value>הדיוק הכי גבוה</value>
-  </data>
-  <data name="game.scoring-type.combo" xml:space="preserve">
-    <value>הרצף הכי גבוה</value>
-  </data>
-  <data name="game.scoring-type.scorev2" xml:space="preserve">
-    <value>תוצאה V2</value>
   </data>
 </root>

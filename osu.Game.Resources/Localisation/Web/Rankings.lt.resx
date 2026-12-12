@@ -58,35 +58,8 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="countries.all" xml:space="preserve">
-    <value>Visi</value>
-  </data>
-  <data name="countries.title" xml:space="preserve">
-    <value>Šalis</value>
-  </data>
-  <data name="daily_challenge.beatmap" xml:space="preserve">
-    <value>Sunkumas</value>
-  </data>
-  <data name="daily_challenge.theme" xml:space="preserve">
-    <value>Tema</value>
-  </data>
-  <data name="daily_challenge.top_10p" xml:space="preserve">
-    <value>Top 10% Rezultatas</value>
-  </data>
-  <data name="daily_challenge.top_50p" xml:space="preserve">
-    <value>Top 50% Rezultatas</value>
-  </data>
-  <data name="daily_challenge.unavailable.future" xml:space="preserve">
-    <value>Nurodytoje datoje dar nėra kasdienio iššūkio!</value>
-  </data>
-  <data name="daily_challenge.unavailable.past" xml:space="preserve">
-    <value>Nurodytoje datoje nėra kasdienio iššūkio!</value>
-  </data>
   <data name="filter.title" xml:space="preserve">
     <value>Rodyti</value>
-  </data>
-  <data name="filter.variant.title" xml:space="preserve">
-    <value>Variantai</value>
   </data>
   <data name="kudosu.total" xml:space="preserve">
     <value>Gauta</value>
@@ -100,68 +73,20 @@
   <data name="matchmaking.plays" xml:space="preserve">
     <value>Žaidimai</value>
   </data>
-  <data name="matchmaking.points" xml:space="preserve">
-    <value>Taškai</value>
-  </data>
   <data name="matchmaking.rating" xml:space="preserve">
     <value>Reitingas</value>
   </data>
   <data name="matchmaking.wins" xml:space="preserve">
     <value>Laimėjimai</value>
   </data>
-  <data name="multiplayer.room_name" xml:space="preserve">
-    <value>Kambario pavadinimas</value>
-  </data>
-  <data name="performance.insufficient_history" xml:space="preserve">
-    <value>Šis vartotojas turi mažiau nei 30 dienų pastarojo reitingo istorijos.</value>
-  </data>
-  <data name="top_plays.empty" xml:space="preserve">
-    <value>Duomenys skaičiuojami...</value>
-  </data>
-  <data name="top_plays.last_updated" xml:space="preserve">
-    <value>Paskutinį kartą atnaujinta</value>
-  </data>
-  <data name="playlists.season_room" xml:space="preserve">
-    <value>sezono kambarys</value>
-  </data>
-  <data name="playlists.seasons" xml:space="preserve">
-    <value>sezonai</value>
-  </data>
   <data name="type.country" xml:space="preserve">
     <value>šalys</value>
-  </data>
-  <data name="type.daily_challenge" xml:space="preserve">
-    <value>kasdieniai iššūkiai</value>
-  </data>
-  <data name="type.global" xml:space="preserve">
-    <value>pasaulis</value>
   </data>
   <data name="type.kudosu" xml:space="preserve">
     <value>kudosu</value>
   </data>
   <data name="type.playlists" xml:space="preserve">
     <value>grojaraščiai</value>
-  </data>
-  <data name="type.team" xml:space="preserve">
-    <value>komandos</value>
-  </data>
-  <data name="type.top_plays" xml:space="preserve">
-    <value>geriausi žaidmai</value>
-  </data>
-  <data name="seasons.empty" xml:space="preserve">
-    <value>Dar nėra kambariu šiame sezone.</value>
-  </data>
-  <data name="seasons.ongoing" xml:space="preserve">
-    <value>Šis sezonas dar tęsiasi (bus pridėta daugiau grojaraščių).</value>
-  </data>
-  <data name="seasons.room_count" xml:space="preserve">
-    <value>Grojaraščių skaičius</value>
-  </data>
-  <data name="seasons.url" xml:space="preserve">
-    <value>Rodyti daugiau informacijos apie šį sezoną.</value>
-  </data>
-  <data name="seasons.validation.not_enough_factors" xml:space="preserve">
-    <value>nepakankamai rezultatų daugiklių deramam apskaičiavimui</value>
   </data>
   <data name="spotlight.end_date" xml:space="preserve">
     <value>Pabaigos data</value>
@@ -180,15 +105,6 @@
   </data>
   <data name="stat.active_users" xml:space="preserve">
     <value>Aktyvūs Vartotojai</value>
-  </data>
-  <data name="stat.country" xml:space="preserve">
-    <value>Šalis</value>
-  </data>
-  <data name="stat.division" xml:space="preserve">
-    <value>Divizija</value>
-  </data>
-  <data name="stat.members" xml:space="preserve">
-    <value>Nariai</value>
   </data>
   <data name="stat.play_count" xml:space="preserve">
     <value>Sužaidimų Skaičius</value>

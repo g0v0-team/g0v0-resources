@@ -61,17 +61,11 @@
   <data name="bold" xml:space="preserve">
     <value>Krepko</value>
   </data>
-  <data name="heading" xml:space="preserve">
-    <value>Vrh strani</value>
-  </data>
   <data name="help" xml:space="preserve">
     <value>Pomoč</value>
   </data>
   <data name="image" xml:space="preserve">
     <value>Slika</value>
-  </data>
-  <data name="imagemap" xml:space="preserve">
-    <value>Interaktivna slika</value>
   </data>
   <data name="italic" xml:space="preserve">
     <value>Ležeče</value>
@@ -81,29 +75,5 @@
   </data>
   <data name="list" xml:space="preserve">
     <value>Seznam</value>
-  </data>
-  <data name="list_numbered" xml:space="preserve">
-    <value>Oštevilčen seznam</value>
-  </data>
-  <data name="size._" xml:space="preserve">
-    <value>Velikost pisave</value>
-  </data>
-  <data name="size.tiny" xml:space="preserve">
-    <value>Zelo majhna</value>
-  </data>
-  <data name="size.small" xml:space="preserve">
-    <value>Majhna</value>
-  </data>
-  <data name="size.normal" xml:space="preserve">
-    <value>Normalna</value>
-  </data>
-  <data name="size.large" xml:space="preserve">
-    <value>Velika</value>
-  </data>
-  <data name="spoilerbox" xml:space="preserve">
-    <value>Polje s spoilerji</value>
-  </data>
-  <data name="strikethrough" xml:space="preserve">
-    <value>Prečrtano</value>
   </data>
 </root>

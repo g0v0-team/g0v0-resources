@@ -58,55 +58,7 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="load_failed" xml:space="preserve">
-    <value>Nie udało się załadować danych.</value>
-  </data>
-  <data name="missing_route" xml:space="preserve">
-    <value>Nieprawidłowy adres URL lub nieprawidłowa metoda żądania.</value>
-  </data>
-  <data name="no_restricted_access" xml:space="preserve">
-    <value>Nie możesz wykonać tej czynności podczas blokady konta.</value>
-  </data>
-  <data name="param_too_large" xml:space="preserve">
-    <value>Parametr „{0}” może zawierać maksymalnie {1} element|Parametr „{0}” może zawierać maksymalnie {1} elementy|Parametr „{0}” może zawierać maksymalnie {1} elementów</value>
-  </data>
-  <data name="supporter_only" xml:space="preserve">
-    <value>Do skorzystania z tej funkcji wymagany jest aktywny status donatora g0v0!.</value>
-  </data>
   <data name="unknown" xml:space="preserve">
     <value>Wystąpił nieoczekiwany błąd.</value>
-  </data>
-  <data name="codes.http-401" xml:space="preserve">
-    <value>Zaloguj się, aby kontynuować.</value>
-  </data>
-  <data name="codes.http-403" xml:space="preserve">
-    <value>Odmowa dostępu.</value>
-  </data>
-  <data name="codes.http-404" xml:space="preserve">
-    <value>Nie znaleziono.</value>
-  </data>
-  <data name="codes.http-429" xml:space="preserve">
-    <value>Zbyt wiele prób. Spróbuj ponownie później.</value>
-  </data>
-  <data name="account.profile-order.generic" xml:space="preserve">
-    <value>Wystąpił błąd. Spróbuj odświeżyć stronę.</value>
-  </data>
-  <data name="checkout.generic" xml:space="preserve">
-    <value>Wystąpił błąd podczas przygotowywania twojego zamówienia.</value>
-  </data>
-  <data name="scores.invalid_id" xml:space="preserve">
-    <value>Nieprawidłowy identyfikator wyniku.</value>
-  </data>
-  <data name="search.default" xml:space="preserve">
-    <value>Nie udało się niczego znaleźć, spróbuj ponownie później.</value>
-  </data>
-  <data name="search.invalid_cursor_exception" xml:space="preserve">
-    <value>Określono nieprawidłowy parametr kursora. </value>
-  </data>
-  <data name="search.operation_timeout_exception" xml:space="preserve">
-    <value>Wyszukiwanie jest obecnie bardziej obciążone niż zwykle, spróbuj ponownie później.</value>
-  </data>
-  <data name="user_report.recently_reported" xml:space="preserve">
-    <value>Twoje zgłoszenie zostało już niedawno przesłane.</value>
   </data>
 </root>

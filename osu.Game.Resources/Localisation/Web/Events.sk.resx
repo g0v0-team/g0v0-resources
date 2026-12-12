@@ -58,58 +58,7 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="achievement" xml:space="preserve">
-    <value>&lt;strong&gt;&lt;em&gt;{0}&lt;/em&gt;&lt;/strong&gt; získal "&lt;strong&gt;{1}&lt;/strong&gt;" medailu!</value>
-  </data>
-  <data name="beatmap_playcount" xml:space="preserve">
-    <value>{0} bola zahraná už {1}át!</value>
-  </data>
-  <data name="beatmapset_approve" xml:space="preserve">
-    <value>{0} od &lt;strong&gt;{1}&lt;/strong&gt; bol {2}!</value>
-  </data>
-  <data name="beatmapset_delete" xml:space="preserve">
-    <value>{0} bol odstránený.</value>
-  </data>
-  <data name="beatmapset_revive" xml:space="preserve">
-    <value>{0} bol oživený z večného spánku užívateľom &lt;strong&gt;{1}&lt;/strong&gt;.</value>
-  </data>
-  <data name="beatmapset_update" xml:space="preserve">
-    <value>&lt;strong&gt;&lt;em&gt;{0}&lt;/em&gt;&lt;/strong&gt; aktualizoval beatmapu "&lt;em&gt;{1}&lt;/em&gt;"</value>
-  </data>
-  <data name="beatmapset_upload" xml:space="preserve">
-    <value>&lt;strong&gt;&lt;em&gt;{0}&lt;/em&gt;&lt;/strong&gt; zverejnil novú beatmapu "{1}"</value>
-  </data>
   <data name="empty" xml:space="preserve">
     <value>Tento užívateľ nespravil nič pozoruhodné v poslednej dobe!</value>
-  </data>
-  <data name="rank" xml:space="preserve">
-    <value>&lt;strong&gt;&lt;em&gt;{0}&lt;/em&gt;&lt;/strong&gt; dosiahol pozíciu #{1} on &lt;em&gt;{2}&lt;/em&gt; ({3})</value>
-  </data>
-  <data name="rank_lost" xml:space="preserve">
-    <value>&lt;strong&gt;&lt;em&gt;{0}&lt;/em&gt;&lt;/strong&gt; stratil prvé miesto na &lt;em&gt;{1}&lt;/em&gt; ({2})</value>
-  </data>
-  <data name="user_support_again" xml:space="preserve">
-    <value>&lt;strong&gt;{0}&lt;/strong&gt; sa opäť rozhodol podporiť g0v0! - díky za tvoju štedrosť!</value>
-  </data>
-  <data name="user_support_first" xml:space="preserve">
-    <value>&lt;strong&gt;{0}&lt;/strong&gt; sa stal g0v0! podporovateľom - díky za tvoju štedrosť!</value>
-  </data>
-  <data name="user_support_gift" xml:space="preserve">
-    <value>&lt;strong&gt;{0}&lt;/strong&gt; obdržal darček g0v0! podporovateľ!</value>
-  </data>
-  <data name="username_change" xml:space="preserve">
-    <value>&lt;strong&gt;{0}&lt;/strong&gt; sa premenoval na &lt;strong&gt;&lt;em&gt;{1}&lt;/strong&gt;&lt;/em&gt;!</value>
-  </data>
-  <data name="beatmapset_status.approved" xml:space="preserve">
-    <value>schválené</value>
-  </data>
-  <data name="beatmapset_status.loved" xml:space="preserve">
-    <value>obľúbené</value>
-  </data>
-  <data name="beatmapset_status.qualified" xml:space="preserve">
-    <value>kvalifikované</value>
-  </data>
-  <data name="beatmapset_status.ranked" xml:space="preserve">
-    <value>hodnotené</value>
   </data>
 </root>

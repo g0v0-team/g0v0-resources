@@ -58,12 +58,6 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="loading_users" xml:space="preserve">
-    <value>loading users...</value>
-  </data>
-  <data name="searching_users" xml:space="preserve">
-    <value>searching for users...</value>
-  </data>
   <data name="talking_in" xml:space="preserve">
     <value>talking in {0}</value>
   </data>
@@ -73,32 +67,8 @@
   <data name="title_compact" xml:space="preserve">
     <value>chat</value>
   </data>
-  <data name="unread_messages" xml:space="preserve">
-    <value>unread messages</value>
-  </data>
-  <data name="cannot_send.channel" xml:space="preserve">
-    <value>You cannot message this channel at this time.</value>
-  </data>
-  <data name="cannot_send.user" xml:space="preserve">
-    <value>You cannot message this user at this time.</value>
-  </data>
-  <data name="channels.confirm_part" xml:space="preserve">
-    <value>Do you want to hide this channel? You will still receive messages from this channel.</value>
-  </data>
-  <data name="channels.create" xml:space="preserve">
-    <value>create announcement</value>
-  </data>
-  <data name="channels.join" xml:space="preserve">
-    <value>join channel</value>
-  </data>
-  <data name="channels.none" xml:space="preserve">
-    <value>no channel</value>
-  </data>
   <data name="channels.list.title.announce" xml:space="preserve">
     <value>Announcements</value>
-  </data>
-  <data name="channels.list.title.group" xml:space="preserve">
-    <value>Groups</value>
   </data>
   <data name="channels.list.title.pm" xml:space="preserve">
     <value>Direct messages</value>
@@ -109,49 +79,7 @@
   <data name="channels.list.title.team" xml:space="preserve">
     <value>Team</value>
   </data>
-  <data name="form.title.announcement" xml:space="preserve">
-    <value>Create New Announcement</value>
-  </data>
-  <data name="form.labels.description" xml:space="preserve">
-    <value>description</value>
-  </data>
-  <data name="form.labels.message" xml:space="preserve">
-    <value>message</value>
-  </data>
-  <data name="form.labels.name" xml:space="preserve">
-    <value>room name</value>
-  </data>
-  <data name="form.labels.users" xml:space="preserve">
-    <value>players to add</value>
-  </data>
-  <data name="not_found.message" xml:space="preserve">
-    <value>There's nothing here, maybe you left the channel or it doesn't exist...</value>
-  </data>
-  <data name="not_found.title" xml:space="preserve">
-    <value>channel not found</value>
-  </data>
-  <data name="not_joined.message" xml:space="preserve">
-    <value>Join the channel to view its messages.</value>
-  </data>
-  <data name="not_joined.join" xml:space="preserve">
-    <value>Join Channel</value>
-  </data>
-  <data name="input.create" xml:space="preserve">
-    <value>Create</value>
-  </data>
-  <data name="input.disabled" xml:space="preserve">
-    <value>unable to send message...</value>
-  </data>
-  <data name="input.disconnected" xml:space="preserve">
-    <value>Disconnected</value>
-  </data>
   <data name="input.placeholder" xml:space="preserve">
     <value>type message...</value>
-  </data>
-  <data name="input.send" xml:space="preserve">
-    <value>Send</value>
-  </data>
-  <data name="join_channels.loading" xml:space="preserve">
-    <value>Loading channel list...</value>
   </data>
 </root>

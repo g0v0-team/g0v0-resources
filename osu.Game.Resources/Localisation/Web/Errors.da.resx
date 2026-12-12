@@ -58,55 +58,7 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="load_failed" xml:space="preserve">
-    <value>Data kunne ikke indlæses.</value>
-  </data>
-  <data name="missing_route" xml:space="preserve">
-    <value>Ugyldig URL eller forkert anmodningsmetode.</value>
-  </data>
-  <data name="no_restricted_access" xml:space="preserve">
-    <value>Du kan ikke udføre denne handling mens din konto er begrænset.</value>
-  </data>
-  <data name="param_too_large" xml:space="preserve">
-    <value>{0} parameter har et maksimum på {1} ting|{0} parameter har et maksimum på {1} ting</value>
-  </data>
-  <data name="supporter_only" xml:space="preserve">
-    <value>Du skal være osu!supporter for at kunne anvende denne funktion.</value>
-  </data>
   <data name="unknown" xml:space="preserve">
     <value>En ukendt fejl er opstået.</value>
-  </data>
-  <data name="codes.http-401" xml:space="preserve">
-    <value>Log venligst ind for at fortsætte.</value>
-  </data>
-  <data name="codes.http-403" xml:space="preserve">
-    <value>Adgang nægtet.</value>
-  </data>
-  <data name="codes.http-404" xml:space="preserve">
-    <value>Ikke fundet.</value>
-  </data>
-  <data name="codes.http-429" xml:space="preserve">
-    <value>For mange forsøg. Prøv igen senere.</value>
-  </data>
-  <data name="account.profile-order.generic" xml:space="preserve">
-    <value>Der opstod en fejl. Prøv at genindlæse siden.</value>
-  </data>
-  <data name="checkout.generic" xml:space="preserve">
-    <value>Der opstod en fejl under forberedelsen af ​​dit køb.</value>
-  </data>
-  <data name="scores.invalid_id" xml:space="preserve">
-    <value>Ugyldig score id.</value>
-  </data>
-  <data name="search.default" xml:space="preserve">
-    <value>Kunne ikke få resultater, prøv igen senere.</value>
-  </data>
-  <data name="search.invalid_cursor_exception" xml:space="preserve">
-    <value>Ugyldig markørparameter angivet.</value>
-  </data>
-  <data name="search.operation_timeout_exception" xml:space="preserve">
-    <value>Søgemaskinen er i øjeblikket travlere end ellers, prøv igen senere.</value>
-  </data>
-  <data name="user_report.recently_reported" xml:space="preserve">
-    <value>Du har allerede rapporteret dette for nyligt.</value>
   </data>
 </root>

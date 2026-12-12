@@ -58,12 +58,6 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="loading_users" xml:space="preserve">
-    <value>načítání uživatelů...</value>
-  </data>
-  <data name="searching_users" xml:space="preserve">
-    <value>hledání uživatelů...</value>
-  </data>
   <data name="talking_in" xml:space="preserve">
     <value>píšete do {0}</value>
   </data>
@@ -73,32 +67,8 @@
   <data name="title_compact" xml:space="preserve">
     <value>chat</value>
   </data>
-  <data name="unread_messages" xml:space="preserve">
-    <value>nepřečtené zprávy</value>
-  </data>
-  <data name="cannot_send.channel" xml:space="preserve">
-    <value>Nemůžeme poslat vaši zprávu do tohoto kanálu. Tohle může být zapříčiněno jakýmkoliv z těchto důvodů:</value>
-  </data>
-  <data name="cannot_send.user" xml:space="preserve">
-    <value>Nemůžeme poslat vaši zprávu tomuhle uživateli. Tohle může být zapříčiněno jakýmkoliv z těchto důvodů:</value>
-  </data>
-  <data name="channels.confirm_part" xml:space="preserve">
-    <value>Chceš skrýt tento kanál? Stále budeš dostávat zprávy z tohoto kanálu.</value>
-  </data>
-  <data name="channels.create" xml:space="preserve">
-    <value>vytvořit oznámení</value>
-  </data>
-  <data name="channels.join" xml:space="preserve">
-    <value>připojit se ke kanálu</value>
-  </data>
-  <data name="channels.none" xml:space="preserve">
-    <value>žádný kanál</value>
-  </data>
   <data name="channels.list.title.announce" xml:space="preserve">
     <value>Oznámení</value>
-  </data>
-  <data name="channels.list.title.group" xml:space="preserve">
-    <value>Skupiny</value>
   </data>
   <data name="channels.list.title.pm" xml:space="preserve">
     <value>Přímé zprávy</value>
@@ -109,49 +79,7 @@
   <data name="channels.list.title.team" xml:space="preserve">
     <value>Tým</value>
   </data>
-  <data name="form.title.announcement" xml:space="preserve">
-    <value>Vytvořit nové oznámení</value>
-  </data>
-  <data name="form.labels.description" xml:space="preserve">
-    <value>popis</value>
-  </data>
-  <data name="form.labels.message" xml:space="preserve">
-    <value>zpráva</value>
-  </data>
-  <data name="form.labels.name" xml:space="preserve">
-    <value>název místnosti</value>
-  </data>
-  <data name="form.labels.users" xml:space="preserve">
-    <value>hráči k přidání</value>
-  </data>
-  <data name="not_found.message" xml:space="preserve">
-    <value>Nic tady není, možná jsi tento kanál opustil nebo neexistuje...</value>
-  </data>
-  <data name="not_found.title" xml:space="preserve">
-    <value>kanál nenalezen</value>
-  </data>
-  <data name="not_joined.message" xml:space="preserve">
-    <value>Připoj se ke kanálu pro zobrazení jeho zpráv.</value>
-  </data>
-  <data name="not_joined.join" xml:space="preserve">
-    <value>Připojit se ke kanálu</value>
-  </data>
-  <data name="input.create" xml:space="preserve">
-    <value>Vytvořit</value>
-  </data>
-  <data name="input.disabled" xml:space="preserve">
-    <value>nejsme schopni odeslat tuto zprávu...</value>
-  </data>
-  <data name="input.disconnected" xml:space="preserve">
-    <value>Odpojeno</value>
-  </data>
   <data name="input.placeholder" xml:space="preserve">
     <value>napiš zprávu...</value>
-  </data>
-  <data name="input.send" xml:space="preserve">
-    <value>Odeslat</value>
-  </data>
-  <data name="join_channels.loading" xml:space="preserve">
-    <value>Načítání seznamu kanálů...</value>
   </data>
 </root>

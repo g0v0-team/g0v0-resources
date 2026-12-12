@@ -58,26 +58,8 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="show.non_preserved" xml:space="preserve">
-    <value>Резултатът е отбелязан за изтриване и ще изчезне скоро.</value>
-  </data>
-  <data name="show.title" xml:space="preserve">
-    <value>{0} в {1} [{2}]</value>
-  </data>
-  <data name="show.beatmap.by" xml:space="preserve">
-    <value>от {0}</value>
-  </data>
   <data name="show.player.by" xml:space="preserve">
     <value>Изигран от</value>
-  </data>
-  <data name="show.player.submitted_on" xml:space="preserve">
-    <value>Публикуван на</value>
-  </data>
-  <data name="show.player.rank.country" xml:space="preserve">
-    <value>Държавно класиране</value>
-  </data>
-  <data name="show.player.rank.global" xml:space="preserve">
-    <value>Глобално класиране</value>
   </data>
   <data name="status.non_best" xml:space="preserve">
     <value>Само най-добрите лични постижения дават pp</value>
@@ -87,8 +69,5 @@
   </data>
   <data name="status.processing" xml:space="preserve">
     <value>Резултатът все още се пресмята и ще бъде показан скоро</value>
-  </data>
-  <data name="status.no_rank" xml:space="preserve">
-    <value>Този резултат не е класиран, може да е без класиране или отбелязан за изтриване</value>
   </data>
 </root>

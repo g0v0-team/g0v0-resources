@@ -58,55 +58,7 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="index.description" xml:space="preserve">
-    <value>אוספים ארוזים מראש של beatmaps המבוססים סביב נושא משותף.</value>
-  </data>
-  <data name="index.nav_title" xml:space="preserve">
-    <value>רשימה</value>
-  </data>
-  <data name="index.title" xml:space="preserve">
-    <value>חבילות Beatmap</value>
-  </data>
-  <data name="index.blurb.important" xml:space="preserve">
-    <value>קרא את זה לפני שאתה מוריד</value>
-  </data>
   <data name="show.created_by" xml:space="preserve">
     <value>נוצר על ידי {0}</value>
-  </data>
-  <data name="show.download" xml:space="preserve">
-    <value>הורד</value>
-  </data>
-  <data name="show.item.cleared" xml:space="preserve">
-    <value>סוים בהצלחה</value>
-  </data>
-  <data name="show.item.not_cleared" xml:space="preserve">
-    <value>לא סוים בהצלחה</value>
-  </data>
-  <data name="show.no_diff_reduction._" xml:space="preserve">
-    <value>{0}לא ניתן לשימוש ניקוי הפאק.</value>
-  </data>
-  <data name="show.no_diff_reduction.link" xml:space="preserve">
-    <value>צמצום קושי המודים</value>
-  </data>
-  <data name="mode.artist" xml:space="preserve">
-    <value>אמן\אלבום</value>
-  </data>
-  <data name="mode.chart" xml:space="preserve">
-    <value>Spotlights</value>
-  </data>
-  <data name="mode.standard" xml:space="preserve">
-    <value>רגיל</value>
-  </data>
-  <data name="mode.theme" xml:space="preserve">
-    <value>ערכת נושא</value>
-  </data>
-  <data name="mode.tournament" xml:space="preserve">
-    <value>טורניר</value>
-  </data>
-  <data name="require_login._" xml:space="preserve">
-    <value>אתה צריך להיות {0} כדי להוריד</value>
-  </data>
-  <data name="require_login.link_text" xml:space="preserve">
-    <value>מחובר</value>
   </data>
 </root>

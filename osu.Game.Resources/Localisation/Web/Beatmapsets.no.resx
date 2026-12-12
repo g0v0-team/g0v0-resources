@@ -67,26 +67,11 @@
   <data name="availability.more-info" xml:space="preserve">
     <value>Klikk her for mer informasjon.</value>
   </data>
-  <data name="availability.rule_violation" xml:space="preserve">
-    <value>Enkelte ressurser i dette kartet har blitt fjernet, etter som at det ikke kan brukes i g0v0!.</value>
-  </data>
-  <data name="cover.deleted" xml:space="preserve">
-    <value>Slettet beatmap</value>
-  </data>
   <data name="download.limit_exceeded" xml:space="preserve">
     <value>Ro ned, spill mer.</value>
   </data>
   <data name="featured_artist_badge.label" xml:space="preserve">
     <value>Utvalgt artist</value>
-  </data>
-  <data name="index.title" xml:space="preserve">
-    <value>Beatmapsliste</value>
-  </data>
-  <data name="index.guest_title" xml:space="preserve">
-    <value>Beatmaps</value>
-  </data>
-  <data name="panel.empty" xml:space="preserve">
-    <value>ingen beatmaps</value>
   </data>
   <data name="panel.download.all" xml:space="preserve">
     <value>last ned</value>
@@ -97,50 +82,8 @@
   <data name="panel.download.no_video" xml:space="preserve">
     <value>last ned med video</value>
   </data>
-  <data name="panel.download.direct" xml:space="preserve">
-    <value>åpne i osu!direct</value>
-  </data>
-  <data name="nominate.bng_limited_too_many_rulesets" xml:space="preserve">
-    <value>Probasjonære nominatorer kan ikke nominere flere regler.</value>
-  </data>
-  <data name="nominate.full_nomination_required" xml:space="preserve">
-    <value>Du må være en full nominator for å foreta endelig nominasjon av en regel.</value>
-  </data>
-  <data name="nominate.hybrid_requires_modes" xml:space="preserve">
-    <value>Et hybrid beatmap krever at du velger minst en spillmodus å nominere for.</value>
-  </data>
-  <data name="nominate.incorrect_mode" xml:space="preserve">
-    <value>Du har ikke tillatelse til å nominere for modus: {0}</value>
-  </data>
-  <data name="nominate.too_many" xml:space="preserve">
-    <value>Nominasjonskravet er allerede oppfylt.</value>
-  </data>
-  <data name="nominate.dialog.confirmation" xml:space="preserve">
-    <value>Er du sikker på at du vil nominere dette beatmappet?</value>
-  </data>
-  <data name="nominate.dialog.header" xml:space="preserve">
-    <value>Nominer Beatmap</value>
-  </data>
-  <data name="nominate.dialog.hybrid_warning" xml:space="preserve">
-    <value>merk: du kan kun nominere èn gang. Vær så snill å forsikre deg om at du nominerer for alle spill-modusene du har tenkt å nominere på</value>
-  </data>
-  <data name="nominate.dialog.which_modes" xml:space="preserve">
-    <value>Nominer for hvilke moduser?</value>
-  </data>
   <data name="nsfw_badge.label" xml:space="preserve">
     <value>Eksplisitt</value>
-  </data>
-  <data name="show.discussion" xml:space="preserve">
-    <value>Diskusjon</value>
-  </data>
-  <data name="show.admin.full_size_cover" xml:space="preserve">
-    <value>Vis omslagsbilde i full størrelse</value>
-  </data>
-  <data name="show.deleted_banner.title" xml:space="preserve">
-    <value>Dette beatmappet har blitt slettet.</value>
-  </data>
-  <data name="show.deleted_banner.message" xml:space="preserve">
-    <value>(kun moderatorer kan se dette)</value>
   </data>
   <data name="show.details.by_artist" xml:space="preserve">
     <value>av {0}</value>
@@ -151,20 +94,11 @@
   <data name="show.details.favourite_login" xml:space="preserve">
     <value>logg inn for å legge dette beatmappet til i favoritter</value>
   </data>
-  <data name="show.details.logged-out" xml:space="preserve">
-    <value>Du må logge inn før du kan laste ned beatmaps!</value>
-  </data>
   <data name="show.details.mapped_by" xml:space="preserve">
     <value>mappet av {0}</value>
   </data>
-  <data name="show.details.mapped_by_guest" xml:space="preserve">
-    <value>gjeste-kart av {0}</value>
-  </data>
   <data name="show.details.unfavourite" xml:space="preserve">
     <value>Fjern dette beatmapsettet som en favoritt</value>
-  </data>
-  <data name="show.details.updated_timeago" xml:space="preserve">
-    <value>sist oppdatert {0}</value>
   </data>
   <data name="show.details.download._" xml:space="preserve">
     <value>Last ned</value>
@@ -175,60 +109,6 @@
   <data name="show.details.download.video" xml:space="preserve">
     <value>med Video</value>
   </data>
-  <data name="show.details.login_required.bottom" xml:space="preserve">
-    <value>for å få tilgang til flere funksjoner</value>
-  </data>
-  <data name="show.details.login_required.top" xml:space="preserve">
-    <value>Logg inn</value>
-  </data>
-  <data name="show.details_date.approved" xml:space="preserve">
-    <value>godkjent {0}</value>
-  </data>
-  <data name="show.details_date.loved" xml:space="preserve">
-    <value>elsket {0}</value>
-  </data>
-  <data name="show.details_date.qualified" xml:space="preserve">
-    <value>kvalifisert {0}</value>
-  </data>
-  <data name="show.details_date.ranked" xml:space="preserve">
-    <value>rangert {0}</value>
-  </data>
-  <data name="show.details_date.submitted" xml:space="preserve">
-    <value>sent inn {0}</value>
-  </data>
-  <data name="show.details_date.updated" xml:space="preserve">
-    <value>sist oppdatert {0}</value>
-  </data>
-  <data name="show.favourites.limit_reached" xml:space="preserve">
-    <value>Du har lagt til for mange beatmaps som favoritter! Vennligst fjern noen av favorittene dine før du prøver igjen.</value>
-  </data>
-  <data name="show.hype.action" xml:space="preserve">
-    <value>Hype denne mappen hvis du likte å spille den, for å hjelpe den å nå &lt;strong&gt;Rangert&lt;/strong&gt; status.</value>
-  </data>
-  <data name="show.hype.current._" xml:space="preserve">
-    <value>Dette mappet er for øyeblikket {0}.</value>
-  </data>
-  <data name="show.hype.current.status.pending" xml:space="preserve">
-    <value>ventende</value>
-  </data>
-  <data name="show.hype.current.status.qualified" xml:space="preserve">
-    <value>kvalifisert</value>
-  </data>
-  <data name="show.hype.current.status.wip" xml:space="preserve">
-    <value>under konstruksjon</value>
-  </data>
-  <data name="show.hype.disqualify._" xml:space="preserve">
-    <value>Hvis du finner et problem med dette beatmappet, vennligst diskvalifiser det {0}.</value>
-  </data>
-  <data name="show.hype.report._" xml:space="preserve">
-    <value>Hvis du finner et problem med dette beatmappet, vennligst rapporter det {0} for å varsle teamet.</value>
-  </data>
-  <data name="show.hype.report.button" xml:space="preserve">
-    <value>Rapporter Problem</value>
-  </data>
-  <data name="show.hype.report.link" xml:space="preserve">
-    <value>her</value>
-  </data>
   <data name="show.info.description" xml:space="preserve">
     <value>Beskrivelse</value>
   </data>
@@ -238,17 +118,8 @@
   <data name="show.info.language" xml:space="preserve">
     <value>Språk</value>
   </data>
-  <data name="show.info.no_scores" xml:space="preserve">
-    <value>Data blir fortsatt kalkulert...</value>
-  </data>
   <data name="show.info.nominators" xml:space="preserve">
     <value>Nominerende</value>
-  </data>
-  <data name="show.info.nsfw" xml:space="preserve">
-    <value>Eksplisitt innhold</value>
-  </data>
-  <data name="show.info.offset" xml:space="preserve">
-    <value>Globalt offset</value>
   </data>
   <data name="show.info.points-of-failure" xml:space="preserve">
     <value>Feilpunkter</value>
@@ -265,29 +136,8 @@
   <data name="show.info.video" xml:space="preserve">
     <value>Dette beatmappet inneholder video</value>
   </data>
-  <data name="show.nsfw_warning.details" xml:space="preserve">
-    <value>Dette beatmappet inneholder grovt, støtende eller forstyrrende innhold. Vil du fortsette uansett?</value>
-  </data>
-  <data name="show.nsfw_warning.title" xml:space="preserve">
-    <value>Grovt Innhold</value>
-  </data>
-  <data name="show.nsfw_warning.buttons.disable" xml:space="preserve">
-    <value>Skru av advarsel</value>
-  </data>
-  <data name="show.nsfw_warning.buttons.listing" xml:space="preserve">
-    <value>Beatmapliste</value>
-  </data>
-  <data name="show.nsfw_warning.buttons.show" xml:space="preserve">
-    <value>Vis</value>
-  </data>
-  <data name="show.scoreboard.achieved" xml:space="preserve">
-    <value>oppnådd {0}</value>
-  </data>
   <data name="show.scoreboard.country" xml:space="preserve">
     <value>Landsrangering</value>
-  </data>
-  <data name="show.scoreboard.error" xml:space="preserve">
-    <value>Kunne ikke laste rangering</value>
   </data>
   <data name="show.scoreboard.friend" xml:space="preserve">
     <value>Vennerangering</value>
@@ -295,29 +145,14 @@
   <data name="show.scoreboard.global" xml:space="preserve">
     <value>Global Rangering</value>
   </data>
-  <data name="show.scoreboard.supporter-link" xml:space="preserve">
-    <value>Klikk &lt;a href="{0}"&gt;her&lt;/a&gt; for å se alle de fancy funskjonene du får tildelt!</value>
-  </data>
-  <data name="show.scoreboard.supporter-only" xml:space="preserve">
-    <value>Du må være en osu!supporter for å ha tilgang til venne- og landsrangering!</value>
-  </data>
-  <data name="show.scoreboard.title" xml:space="preserve">
-    <value>Poengliste</value>
-  </data>
   <data name="show.scoreboard.headers.accuracy" xml:space="preserve">
     <value>Presisjon</value>
   </data>
   <data name="show.scoreboard.headers.combo" xml:space="preserve">
     <value>Maks Kombo</value>
   </data>
-  <data name="show.scoreboard.headers.miss" xml:space="preserve">
-    <value>Bom</value>
-  </data>
   <data name="show.scoreboard.headers.mods" xml:space="preserve">
     <value>Modifikasjoner</value>
-  </data>
-  <data name="show.scoreboard.headers.pin" xml:space="preserve">
-    <value>Fest</value>
   </data>
   <data name="show.scoreboard.headers.player" xml:space="preserve">
     <value>Spiller</value>
@@ -342,24 +177,6 @@
   </data>
   <data name="show.scoreboard.no_scores.global" xml:space="preserve">
     <value>Ingen poengsummer enda. Kanskje du skulle prøve å sette noen?</value>
-  </data>
-  <data name="show.scoreboard.no_scores.loading" xml:space="preserve">
-    <value>Laster poengsummer...</value>
-  </data>
-  <data name="show.scoreboard.no_scores.unranked" xml:space="preserve">
-    <value>Urangert beatmap.</value>
-  </data>
-  <data name="show.scoreboard.score.first" xml:space="preserve">
-    <value>I ledelsen</value>
-  </data>
-  <data name="show.scoreboard.score.own" xml:space="preserve">
-    <value>Ditt beste</value>
-  </data>
-  <data name="show.scoreboard.supporter_link._" xml:space="preserve">
-    <value>Klikk {0} for å se alle de stilige funksjonene du får!</value>
-  </data>
-  <data name="show.scoreboard.supporter_link.here" xml:space="preserve">
-    <value>her</value>
   </data>
   <data name="show.stats.cs" xml:space="preserve">
     <value>Sirkel Størrelse</value>

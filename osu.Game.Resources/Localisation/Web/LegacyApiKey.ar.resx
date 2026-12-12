@@ -61,34 +61,4 @@
   <data name="new" xml:space="preserve">
     <value>مفتاح API كلاسيكي جديد</value>
   </data>
-  <data name="none" xml:space="preserve">
-    <value>لا يوجد مفتاح.</value>
-  </data>
-  <data name="docs._" xml:space="preserve">
-    <value>الوثائق متاحة على {0}.</value>
-  </data>
-  <data name="docs.github" xml:space="preserve">
-    <value>GitHub</value>
-  </data>
-  <data name="form.create" xml:space="preserve">
-    <value>أنشئ مفتاحًا</value>
-  </data>
-  <data name="view.hide" xml:space="preserve">
-    <value>إخفاء المفتاح</value>
-  </data>
-  <data name="view.show" xml:space="preserve">
-    <value>إظهار المفتاح</value>
-  </data>
-  <data name="view.delete" xml:space="preserve">
-    <value>حذف</value>
-  </data>
-  <data name="warning.line1" xml:space="preserve">
-    <value>لا تشاركه مع الآخرين.</value>
-  </data>
-  <data name="warning.line2" xml:space="preserve">
-    <value>إنه يعادل إعطاء كلمة مرورك.</value>
-  </data>
-  <data name="warning.line3" xml:space="preserve">
-    <value>قد يتعرض حسابك للخطر.</value>
-  </data>
 </root>

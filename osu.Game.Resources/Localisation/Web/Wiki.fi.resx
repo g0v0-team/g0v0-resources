@@ -64,20 +64,8 @@
   <data name="show.incomplete_or_outdated" xml:space="preserve">
     <value>Tämän sivun sisältö on puutteellinen tai vanhentunut. Jos pystyt auttamaan, harkitse artikkelin päivitystä!</value>
   </data>
-  <data name="show.missing" xml:space="preserve">
-    <value>Pyydettyä sivua "{0}" ei löytynyt.</value>
-  </data>
-  <data name="show.missing_title" xml:space="preserve">
-    <value>Ei löytynyt</value>
-  </data>
-  <data name="show.missing_translation" xml:space="preserve">
-    <value>Pyydettyä sivua ei löytynyt valitulle kielelle.</value>
-  </data>
   <data name="show.needs_cleanup_or_rewrite" xml:space="preserve">
     <value>Tämä sivu ei vastaa laadultaan osu!-wikin vaatimuksia ja on selkeytettävä tai uudelleenkirjoitettava. Jos sinulla on mahdollisuus auttaa, harkitse artikkelin päivittämistä!</value>
-  </data>
-  <data name="show.search" xml:space="preserve">
-    <value>Etsi olemassa olevilta sivuilta {0}.</value>
   </data>
   <data name="show.stub" xml:space="preserve">
     <value>Tämä artikkeli on puutteellinen ja odottaa, että joku laajentaa sitä.</value>
@@ -87,12 +75,6 @@
   </data>
   <data name="show.edit.link" xml:space="preserve">
     <value>Näytä GitHubissa</value>
-  </data>
-  <data name="show.edit.refresh" xml:space="preserve">
-    <value>Päivitä</value>
-  </data>
-  <data name="show.translation.legal" xml:space="preserve">
-    <value>Tämä käännös on tuotu ainoastaan yksinkertaisuutta varten. Alkuperäinen {0} saa olla ainoa laillisesti sitova versio tästä tekstistä.</value>
   </data>
   <data name="show.translation.outdated" xml:space="preserve">
     <value>Tämä sivu sisältää vanhentuneen käännöksen alkuperäisestä sisällöstä. Tarkista {0} tarkimman tiedon saamiseksi (ja harkitse käännöksen päivittämistä, jos voit auttaa)!</value>

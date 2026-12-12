@@ -58,35 +58,8 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="countries.all" xml:space="preserve">
-    <value>全部</value>
-  </data>
-  <data name="countries.title" xml:space="preserve">
-    <value>国家或地区</value>
-  </data>
-  <data name="daily_challenge.beatmap" xml:space="preserve">
-    <value>难度</value>
-  </data>
-  <data name="daily_challenge.theme" xml:space="preserve">
-    <value>主题</value>
-  </data>
-  <data name="daily_challenge.top_10p" xml:space="preserve">
-    <value>前 10% 成绩</value>
-  </data>
-  <data name="daily_challenge.top_50p" xml:space="preserve">
-    <value>前 50% 成绩</value>
-  </data>
-  <data name="daily_challenge.unavailable.future" xml:space="preserve">
-    <value>在指定日期还没有每日挑战！</value>
-  </data>
-  <data name="daily_challenge.unavailable.past" xml:space="preserve">
-    <value>在指定日期没有每日挑战！</value>
-  </data>
   <data name="filter.title" xml:space="preserve">
     <value>显示</value>
-  </data>
-  <data name="filter.variant.title" xml:space="preserve">
-    <value>筛选</value>
   </data>
   <data name="kudosu.total" xml:space="preserve">
     <value>总计</value>
@@ -100,83 +73,20 @@
   <data name="matchmaking.plays" xml:space="preserve">
     <value>游玩次数</value>
   </data>
-  <data name="matchmaking.points" xml:space="preserve">
-    <value>点数</value>
-  </data>
-  <data name="matchmaking.provisional" xml:space="preserve">
-    <value>游玩次数过少，无法准确计算等级分</value>
-  </data>
   <data name="matchmaking.rating" xml:space="preserve">
     <value>等级分</value>
   </data>
   <data name="matchmaking.wins" xml:space="preserve">
     <value>获胜次数</value>
   </data>
-  <data name="multiplayer.room_name" xml:space="preserve">
-    <value>房间名</value>
-  </data>
-  <data name="performance.insufficient_history" xml:space="preserve">
-    <value>该玩家的排名历史数据少于 30 天。</value>
-  </data>
-  <data name="top_plays.empty" xml:space="preserve">
-    <value>数据还在计算中……</value>
-  </data>
-  <data name="top_plays.last_updated" xml:space="preserve">
-    <value>上次更新于</value>
-  </data>
-  <data name="playlists.charts" xml:space="preserve">
-    <value>季赛（旧版）</value>
-  </data>
-  <data name="playlists.featured" xml:space="preserve">
-    <value>特辑</value>
-  </data>
-  <data name="playlists.season_room" xml:space="preserve">
-    <value>季赛房间</value>
-  </data>
-  <data name="playlists.seasons" xml:space="preserve">
-    <value>季赛</value>
-  </data>
   <data name="type.country" xml:space="preserve">
     <value>国家/地区</value>
-  </data>
-  <data name="type.daily_challenge" xml:space="preserve">
-    <value>每日挑战</value>
-  </data>
-  <data name="type.global" xml:space="preserve">
-    <value>全球</value>
   </data>
   <data name="type.kudosu" xml:space="preserve">
     <value>Kudosu</value>
   </data>
-  <data name="type.matchmaking" xml:space="preserve">
-    <value>排位模式</value>
-  </data>
   <data name="type.playlists" xml:space="preserve">
     <value>歌单模式</value>
-  </data>
-  <data name="type.team" xml:space="preserve">
-    <value>战队</value>
-  </data>
-  <data name="type.top_plays" xml:space="preserve">
-    <value>单图成绩</value>
-  </data>
-  <data name="seasons.empty" xml:space="preserve">
-    <value>本季赛暂无可用房间。</value>
-  </data>
-  <data name="seasons.ongoing" xml:space="preserve">
-    <value>当前季赛仍在进行中（将陆续追加更多歌单）。</value>
-  </data>
-  <data name="seasons.room_count" xml:space="preserve">
-    <value>歌单数量</value>
-  </data>
-  <data name="seasons.summary" xml:space="preserve">
-    <value>查看季赛总结</value>
-  </data>
-  <data name="seasons.url" xml:space="preserve">
-    <value>显示该季赛更多信息。</value>
-  </data>
-  <data name="seasons.validation.not_enough_factors" xml:space="preserve">
-    <value>当前得分系数不足，无法完成有效计算</value>
   </data>
   <data name="spotlight.end_date" xml:space="preserve">
     <value>截止日期</value>
@@ -195,15 +105,6 @@
   </data>
   <data name="stat.active_users" xml:space="preserve">
     <value>活跃用户</value>
-  </data>
-  <data name="stat.country" xml:space="preserve">
-    <value>国家/地区</value>
-  </data>
-  <data name="stat.division" xml:space="preserve">
-    <value>排位</value>
-  </data>
-  <data name="stat.members" xml:space="preserve">
-    <value>队员</value>
   </data>
   <data name="stat.play_count" xml:space="preserve">
     <value>游戏次数</value>

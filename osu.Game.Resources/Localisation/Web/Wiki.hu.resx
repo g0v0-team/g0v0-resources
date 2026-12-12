@@ -64,20 +64,8 @@
   <data name="show.incomplete_or_outdated" xml:space="preserve">
     <value>A tartalom ezen az oldalon befejezetlen vagy elavult. Ha segíteni bírnál ezen, kérlek frissítsd a cikket!</value>
   </data>
-  <data name="show.missing" xml:space="preserve">
-    <value>Az oldal "{0}" nem található.</value>
-  </data>
-  <data name="show.missing_title" xml:space="preserve">
-    <value>Nem Található</value>
-  </data>
-  <data name="show.missing_translation" xml:space="preserve">
-    <value>A kért oldal nem található a jelenleg kiválasztott nyelven.</value>
-  </data>
   <data name="show.needs_cleanup_or_rewrite" xml:space="preserve">
     <value>Ez az oldal elavult fordítást tartalmaz az eredeti osu! wikiről! Ha képes vagy rá, fontold meg a fordítás frissítését!</value>
-  </data>
-  <data name="show.search" xml:space="preserve">
-    <value>Létező oldalak keresése {0} után.</value>
   </data>
   <data name="show.stub" xml:space="preserve">
     <value>Ez a cikk befejezetlen, és várjuk, hogy valaki kibővítse.</value>
@@ -87,12 +75,6 @@
   </data>
   <data name="show.edit.link" xml:space="preserve">
     <value>Lásd GitHub-on</value>
-  </data>
-  <data name="show.edit.refresh" xml:space="preserve">
-    <value>Frissítés</value>
-  </data>
-  <data name="show.translation.legal" xml:space="preserve">
-    <value>Ez a fordítás csak kényelemre lett szolgáltatva. Az eredeti {0} marad az egyetlen jogilag kötelező érvényű változata ennek a szövegnek.</value>
   </data>
   <data name="show.translation.outdated" xml:space="preserve">
     <value>Ez az oldal elavult fordítást tartalmaz az eredeti tartalomról. Az {0} tartalmazza a legpontosabb információt, kérlek ezt tekintsd meg (és ha képes vagy rá, fontold meg a fordítás frissítését is)!</value>

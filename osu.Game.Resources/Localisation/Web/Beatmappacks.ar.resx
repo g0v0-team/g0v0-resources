@@ -58,67 +58,7 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="index.description" xml:space="preserve">
-    <value>مجموعات خرائط محزومة-مسبقا مبنية على اساس موضوع مشهور.</value>
-  </data>
-  <data name="index.empty" xml:space="preserve">
-    <value>قادم قريبًا!</value>
-  </data>
-  <data name="index.nav_title" xml:space="preserve">
-    <value>القائمة</value>
-  </data>
-  <data name="index.title" xml:space="preserve">
-    <value>حُزَم الخرائِط</value>
-  </data>
-  <data name="index.blurb.important" xml:space="preserve">
-    <value>اقرأ هذا قبل التحميل</value>
-  </data>
-  <data name="index.blurb.install_instruction" xml:space="preserve">
-    <value>التثبيت: بمجرد تحميل الباقة، استخرج محتويات الباقة إلى مسار اغاني g0v0! و g0v0! سوف تفعل البقية.</value>
-  </data>
   <data name="show.created_by" xml:space="preserve">
     <value>بواسطة {0}</value>
-  </data>
-  <data name="show.download" xml:space="preserve">
-    <value>تحميل</value>
-  </data>
-  <data name="show.item.cleared" xml:space="preserve">
-    <value>ممحو</value>
-  </data>
-  <data name="show.item.not_cleared" xml:space="preserve">
-    <value>غير ممحو</value>
-  </data>
-  <data name="show.no_diff_reduction._" xml:space="preserve">
-    <value>{0} قد لا يستخدم لأتمام هذه الحزمة.</value>
-  </data>
-  <data name="show.no_diff_reduction.link" xml:space="preserve">
-    <value>مودات تقليل الصعوبة</value>
-  </data>
-  <data name="mode.artist" xml:space="preserve">
-    <value>ألبوم/الفنان</value>
-  </data>
-  <data name="mode.chart" xml:space="preserve">
-    <value>تسليط الأضواء</value>
-  </data>
-  <data name="mode.featured" xml:space="preserve">
-    <value>فنان مميز</value>
-  </data>
-  <data name="mode.loved" xml:space="preserve">
-    <value>مشروع Loved</value>
-  </data>
-  <data name="mode.standard" xml:space="preserve">
-    <value>أساسي</value>
-  </data>
-  <data name="mode.theme" xml:space="preserve">
-    <value>مظهر</value>
-  </data>
-  <data name="mode.tournament" xml:space="preserve">
-    <value>البطولة</value>
-  </data>
-  <data name="require_login._" xml:space="preserve">
-    <value>يجب ان تكون {0} للتحميل</value>
-  </data>
-  <data name="require_login.link_text" xml:space="preserve">
-    <value>مُسَجَل</value>
   </data>
 </root>

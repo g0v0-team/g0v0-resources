@@ -58,9 +58,6 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="loading_users" xml:space="preserve">
-    <value>جار تحميل المستخدمين...</value>
-  </data>
   <data name="talking_in" xml:space="preserve">
     <value>يتحدث في {0}</value>
   </data>
@@ -70,32 +67,8 @@
   <data name="title_compact" xml:space="preserve">
     <value>محادثة</value>
   </data>
-  <data name="unread_messages" xml:space="preserve">
-    <value>رسائل غير مقروءة</value>
-  </data>
-  <data name="cannot_send.channel" xml:space="preserve">
-    <value>لا يمكنك الاِرسال في هذه القناة حاليا. قد يكون هذا سبب لأي من الأسباب التالية:</value>
-  </data>
-  <data name="cannot_send.user" xml:space="preserve">
-    <value>لا يمكنك الاِرسال لهذا المستخدم حاليا. قد يكون هذا سبب لأي من الأسباب التالية:</value>
-  </data>
-  <data name="channels.confirm_part" xml:space="preserve">
-    <value>هل تريد إخفاء هذه القناة؟ ستظل تتلقى رسائل من هذه القناة.</value>
-  </data>
-  <data name="channels.create" xml:space="preserve">
-    <value>إنشاء إعلان</value>
-  </data>
-  <data name="channels.join" xml:space="preserve">
-    <value>انضمام للقناة</value>
-  </data>
-  <data name="channels.none" xml:space="preserve">
-    <value>لا قنوات</value>
-  </data>
   <data name="channels.list.title.announce" xml:space="preserve">
     <value>الإعلانات</value>
-  </data>
-  <data name="channels.list.title.group" xml:space="preserve">
-    <value>المجموعات</value>
   </data>
   <data name="channels.list.title.pm" xml:space="preserve">
     <value>الرسائل المباشرة</value>
@@ -106,43 +79,7 @@
   <data name="channels.list.title.team" xml:space="preserve">
     <value>الفريق</value>
   </data>
-  <data name="form.title.announcement" xml:space="preserve">
-    <value>إنشاء إعلان جديد</value>
-  </data>
-  <data name="form.labels.description" xml:space="preserve">
-    <value>الوصف</value>
-  </data>
-  <data name="form.labels.message" xml:space="preserve">
-    <value>رسالة</value>
-  </data>
-  <data name="form.labels.name" xml:space="preserve">
-    <value>اسم الغرفة</value>
-  </data>
-  <data name="form.labels.users" xml:space="preserve">
-    <value>لاعبين للإضافة</value>
-  </data>
-  <data name="not_found.message" xml:space="preserve">
-    <value>لا يوجد شيء هنا، ربما تركت القناة أو أنها غير موجودة...</value>
-  </data>
-  <data name="not_found.title" xml:space="preserve">
-    <value>القناة غير موجودة</value>
-  </data>
-  <data name="input.create" xml:space="preserve">
-    <value>إنشاء</value>
-  </data>
-  <data name="input.disabled" xml:space="preserve">
-    <value>غير قادر على إرسال الرسالة...</value>
-  </data>
-  <data name="input.disconnected" xml:space="preserve">
-    <value>تم قطع الاتصال</value>
-  </data>
   <data name="input.placeholder" xml:space="preserve">
     <value>اكتب الرسالة...</value>
-  </data>
-  <data name="input.send" xml:space="preserve">
-    <value>إرسال</value>
-  </data>
-  <data name="join_channels.loading" xml:space="preserve">
-    <value>تحميل قائمة القنوات...</value>
   </data>
 </root>

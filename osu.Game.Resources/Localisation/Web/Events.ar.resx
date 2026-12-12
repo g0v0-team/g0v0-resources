@@ -58,61 +58,7 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="achievement" xml:space="preserve">
-    <value>&lt;strong&gt;&lt;em&gt;{0}&lt;/em&gt;&lt;/strong&gt; فتح ميدالية الـ"&lt;strong&gt;{1}&lt;/strong&gt;"!</value>
-  </data>
-  <data name="beatmap_playcount" xml:space="preserve">
-    <value>{0} لعبت {1} مرة!</value>
-  </data>
-  <data name="beatmapset_approve" xml:space="preserve">
-    <value>{0} بواسطة &lt;strong&gt;{1}&lt;/strong&gt; قد تم {2}!</value>
-  </data>
-  <data name="beatmapset_delete" xml:space="preserve">
-    <value>{0} حُذِفَت.</value>
-  </data>
-  <data name="beatmapset_revive" xml:space="preserve">
-    <value>{0} تم احياؤها من سبات ابدي بواسطة &lt;strong&gt;{1}&lt;/strong&gt;.</value>
-  </data>
-  <data name="beatmapset_update" xml:space="preserve">
-    <value>&lt;strong&gt;&lt;em&gt;{0}&lt;/em&gt;&lt;/strong&gt; قام بتحديث الخريطة "&lt;em&gt;{1}&lt;/em&gt;"</value>
-  </data>
-  <data name="beatmapset_upload" xml:space="preserve">
-    <value>&lt;strong&gt;&lt;em&gt;{0}&lt;/em&gt;&lt;/strong&gt; قام بتقديم خريطة جديدة "{1}"</value>
-  </data>
   <data name="empty" xml:space="preserve">
     <value>هذا المستخدم لم يقم بعمل اي نشاطات ملحوظة منذ فترة!</value>
-  </data>
-  <data name="rank" xml:space="preserve">
-    <value>&lt;strong&gt;&lt;em&gt;{0}&lt;/em&gt;&lt;/strong&gt; حصل على المرتبة #{1} على &lt;em&gt;{2}&lt;/em&gt; ({3})</value>
-  </data>
-  <data name="rank_lost" xml:space="preserve">
-    <value>&lt;strong&gt;&lt;em&gt;{0}&lt;/em&gt;&lt;/strong&gt; خسر المرتبة الاولى على &lt;em&gt;{1}&lt;/em&gt; ({2})</value>
-  </data>
-  <data name="user_support_again" xml:space="preserve">
-    <value>&lt;strong&gt;{0}&lt;/strong&gt; اختار مجدداََ ان يدعم g0v0! - شكرا لكرمك!</value>
-  </data>
-  <data name="user_support_first" xml:space="preserve">
-    <value>&lt;strong&gt;{0}&lt;/strong&gt; أَصبحَ osu!supporter - شكرا لكَرَمِك!</value>
-  </data>
-  <data name="user_support_gift" xml:space="preserve">
-    <value>&lt;strong&gt;{0}&lt;/strong&gt; حصل على osu!supporter كهدية!</value>
-  </data>
-  <data name="username_change" xml:space="preserve">
-    <value>&lt;strong&gt;{0}&lt;/strong&gt; غير اسمه الى &lt;strong&gt;&lt;em&gt;{1}&lt;/strong&gt;&lt;/em&gt;!</value>
-  </data>
-  <data name="beatmapset_status.approved" xml:space="preserve">
-    <value>مقبولة</value>
-  </data>
-  <data name="beatmapset_status.loved" xml:space="preserve">
-    <value>loved</value>
-  </data>
-  <data name="beatmapset_status.qualified" xml:space="preserve">
-    <value>مؤهلة</value>
-  </data>
-  <data name="beatmapset_status.ranked" xml:space="preserve">
-    <value>ranked</value>
-  </data>
-  <data name="value.rank" xml:space="preserve">
-    <value>الرتبة #{0}</value>
   </data>
 </root>

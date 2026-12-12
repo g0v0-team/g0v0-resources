@@ -64,20 +64,8 @@
   <data name="show.incomplete_or_outdated" xml:space="preserve">
     <value>此頁面上的內容不完整或過時。 如果您能夠提供幫助，請考慮更新文章！</value>
   </data>
-  <data name="show.missing" xml:space="preserve">
-    <value>請求的頁面「{0}」未找到</value>
-  </data>
-  <data name="show.missing_title" xml:space="preserve">
-    <value>未找到</value>
-  </data>
-  <data name="show.missing_translation" xml:space="preserve">
-    <value>請求的頁面沒有當前語言的版本。</value>
-  </data>
   <data name="show.needs_cleanup_or_rewrite" xml:space="preserve">
     <value>該頁面並沒有達到 osu! wiki 的標準並需要整理或者修正。如果您可以幫助修正，請考慮更新這篇文章！</value>
-  </data>
-  <data name="show.search" xml:space="preserve">
-    <value>在 wiki 中搜索 {0} 。</value>
   </data>
   <data name="show.stub" xml:space="preserve">
     <value>這篇文章尚未完成，正在等待補充。</value>
@@ -87,12 +75,6 @@
   </data>
   <data name="show.edit.link" xml:space="preserve">
     <value>在 GitHub 上顯示</value>
-  </data>
-  <data name="show.edit.refresh" xml:space="preserve">
-    <value>重新整理</value>
-  </data>
-  <data name="show.translation.legal" xml:space="preserve">
-    <value>此翻譯僅為方便起見而提供。原本 {0} 應是本文的唯一具有法律約束力的版本。</value>
   </data>
   <data name="show.translation.outdated" xml:space="preserve">
     <value>此頁面包含原始內容的過時翻譯。請檢查 {0} 獲取最準確的資訊（及如果您能夠提供幫助，請考慮更新翻譯）！</value>

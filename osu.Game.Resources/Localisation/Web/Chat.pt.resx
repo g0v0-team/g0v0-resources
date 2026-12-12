@@ -58,12 +58,6 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="loading_users" xml:space="preserve">
-    <value>a carregar utilizadores...</value>
-  </data>
-  <data name="searching_users" xml:space="preserve">
-    <value>procurando por usuários...</value>
-  </data>
   <data name="talking_in" xml:space="preserve">
     <value>a falar em {0}</value>
   </data>
@@ -73,32 +67,8 @@
   <data name="title_compact" xml:space="preserve">
     <value>conversa</value>
   </data>
-  <data name="unread_messages" xml:space="preserve">
-    <value>mensagens não lidas</value>
-  </data>
-  <data name="cannot_send.channel" xml:space="preserve">
-    <value>Não pode enviar mensagens para este canal neste momento.</value>
-  </data>
-  <data name="cannot_send.user" xml:space="preserve">
-    <value>Não pode enviar mensagens a este utilizador neste momento.</value>
-  </data>
-  <data name="channels.confirm_part" xml:space="preserve">
-    <value>Deseja ocultar este canal? Continuará a receber mensagens deste canal.</value>
-  </data>
-  <data name="channels.create" xml:space="preserve">
-    <value>criar notícia</value>
-  </data>
-  <data name="channels.join" xml:space="preserve">
-    <value>juntar-se a um canal</value>
-  </data>
-  <data name="channels.none" xml:space="preserve">
-    <value>sem canal</value>
-  </data>
   <data name="channels.list.title.announce" xml:space="preserve">
     <value>Notícias</value>
-  </data>
-  <data name="channels.list.title.group" xml:space="preserve">
-    <value>Grupos</value>
   </data>
   <data name="channels.list.title.pm" xml:space="preserve">
     <value>Mensagens diretas</value>
@@ -109,49 +79,7 @@
   <data name="channels.list.title.team" xml:space="preserve">
     <value>Equipa</value>
   </data>
-  <data name="form.title.announcement" xml:space="preserve">
-    <value>Criar notícia</value>
-  </data>
-  <data name="form.labels.description" xml:space="preserve">
-    <value>descrição</value>
-  </data>
-  <data name="form.labels.message" xml:space="preserve">
-    <value>mensagem</value>
-  </data>
-  <data name="form.labels.name" xml:space="preserve">
-    <value>nome da sala</value>
-  </data>
-  <data name="form.labels.users" xml:space="preserve">
-    <value>jogadores a adicionar</value>
-  </data>
-  <data name="not_found.message" xml:space="preserve">
-    <value>Não há nada aqui. Talvez tenha saído do canal ou ele não existe...</value>
-  </data>
-  <data name="not_found.title" xml:space="preserve">
-    <value>canal não encontrado</value>
-  </data>
-  <data name="not_joined.message" xml:space="preserve">
-    <value>Junte‑se ao canal para ver as mensagens.</value>
-  </data>
-  <data name="not_joined.join" xml:space="preserve">
-    <value>Entrar no canal</value>
-  </data>
-  <data name="input.create" xml:space="preserve">
-    <value>Criar</value>
-  </data>
-  <data name="input.disabled" xml:space="preserve">
-    <value>não foi possível enviar a mensagem...</value>
-  </data>
-  <data name="input.disconnected" xml:space="preserve">
-    <value>Desconectado</value>
-  </data>
   <data name="input.placeholder" xml:space="preserve">
     <value>escrever mensagem...</value>
-  </data>
-  <data name="input.send" xml:space="preserve">
-    <value>Enviar</value>
-  </data>
-  <data name="join_channels.loading" xml:space="preserve">
-    <value>A carregar a lista de canais...</value>
   </data>
 </root>

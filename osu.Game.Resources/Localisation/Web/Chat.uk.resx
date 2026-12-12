@@ -58,12 +58,6 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="loading_users" xml:space="preserve">
-    <value>завантаження користувачів...</value>
-  </data>
-  <data name="searching_users" xml:space="preserve">
-    <value>пошук користувачів...</value>
-  </data>
   <data name="talking_in" xml:space="preserve">
     <value>чат в {0}</value>
   </data>
@@ -73,32 +67,8 @@
   <data name="title_compact" xml:space="preserve">
     <value>чат</value>
   </data>
-  <data name="unread_messages" xml:space="preserve">
-    <value>непрочитані повідомлення</value>
-  </data>
-  <data name="cannot_send.channel" xml:space="preserve">
-    <value>Наразі ви не можете писати повідомлення в цьому каналі.</value>
-  </data>
-  <data name="cannot_send.user" xml:space="preserve">
-    <value>Наразі ви не можете писати цьому користувачу.</value>
-  </data>
-  <data name="channels.confirm_part" xml:space="preserve">
-    <value>Ви хочете сховати цей канал? Ви все ще будете отримувати з нього повідомлення.</value>
-  </data>
-  <data name="channels.create" xml:space="preserve">
-    <value>створити оголошення</value>
-  </data>
-  <data name="channels.join" xml:space="preserve">
-    <value>приєднатися до каналу</value>
-  </data>
-  <data name="channels.none" xml:space="preserve">
-    <value>немає каналу</value>
-  </data>
   <data name="channels.list.title.announce" xml:space="preserve">
     <value>Анонси</value>
-  </data>
-  <data name="channels.list.title.group" xml:space="preserve">
-    <value>Групи</value>
   </data>
   <data name="channels.list.title.pm" xml:space="preserve">
     <value>Особисті повідомлення</value>
@@ -109,49 +79,7 @@
   <data name="channels.list.title.team" xml:space="preserve">
     <value>Команда</value>
   </data>
-  <data name="form.title.announcement" xml:space="preserve">
-    <value>Створити Нове Оголошення</value>
-  </data>
-  <data name="form.labels.description" xml:space="preserve">
-    <value>опис</value>
-  </data>
-  <data name="form.labels.message" xml:space="preserve">
-    <value>повідомлення</value>
-  </data>
-  <data name="form.labels.name" xml:space="preserve">
-    <value>назва кімнати</value>
-  </data>
-  <data name="form.labels.users" xml:space="preserve">
-    <value>додавання гравців</value>
-  </data>
-  <data name="not_found.message" xml:space="preserve">
-    <value>Тут нічого нема, можливо ви покинули канал або його не існує...</value>
-  </data>
-  <data name="not_found.title" xml:space="preserve">
-    <value>канал не знайдено</value>
-  </data>
-  <data name="not_joined.message" xml:space="preserve">
-    <value>Приєднайтеся до цього каналу, щоб побачити його повідомлення.</value>
-  </data>
-  <data name="not_joined.join" xml:space="preserve">
-    <value>Приєднатися до каналу</value>
-  </data>
-  <data name="input.create" xml:space="preserve">
-    <value>Створити</value>
-  </data>
-  <data name="input.disabled" xml:space="preserve">
-    <value>неможливо надіслати повідомлення...</value>
-  </data>
-  <data name="input.disconnected" xml:space="preserve">
-    <value>Розʼєднано</value>
-  </data>
   <data name="input.placeholder" xml:space="preserve">
     <value>введіть текст повідомлення...</value>
-  </data>
-  <data name="input.send" xml:space="preserve">
-    <value>Відправити</value>
-  </data>
-  <data name="join_channels.loading" xml:space="preserve">
-    <value>Завантаження списку каналів...</value>
   </data>
 </root>

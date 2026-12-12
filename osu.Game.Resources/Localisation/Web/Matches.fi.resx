@@ -58,118 +58,13 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="match.beatmap-deleted" xml:space="preserve">
-    <value>poistettu rytmikartta</value>
-  </data>
-  <data name="match.failed" xml:space="preserve">
-    <value>HÄVISI</value>
-  </data>
-  <data name="match.header" xml:space="preserve">
-    <value>Moninpelit</value>
-  </data>
-  <data name="match.in-progress" xml:space="preserve">
-    <value>(peli meneillään)</value>
-  </data>
-  <data name="match.in_progress_spinner_label" xml:space="preserve">
-    <value>peli meneillään</value>
-  </data>
-  <data name="match.loading-events" xml:space="preserve">
-    <value>Ladataan tapahtumia...</value>
-  </data>
-  <data name="match.winner" xml:space="preserve">
-    <value>{0} voitti</value>
-  </data>
-  <data name="match.winner_by" xml:space="preserve">
-    <value>{0} {1} pisteellä</value>
-  </data>
-  <data name="match.events.game_aborted" xml:space="preserve">
-    <value>peli peruutettiin</value>
-  </data>
-  <data name="match.events.game_aborted_no_user" xml:space="preserve">
-    <value>peli peruutettiin</value>
-  </data>
-  <data name="match.events.game_completed" xml:space="preserve">
-    <value>peli on päättynyt</value>
-  </data>
-  <data name="match.events.game_completed_no_user" xml:space="preserve">
-    <value>peli on päättynyt</value>
-  </data>
-  <data name="match.events.host_changed" xml:space="preserve">
-    <value>{0} on nyt isäntä</value>
-  </data>
-  <data name="match.events.host_changed_no_user" xml:space="preserve">
-    <value>isäntä vaihdettiin</value>
-  </data>
-  <data name="match.events.player_joined" xml:space="preserve">
-    <value>{0} liittyi peliin</value>
-  </data>
-  <data name="match.events.player_joined_no_user" xml:space="preserve">
-    <value>pelaaja liittyi peliin</value>
-  </data>
-  <data name="match.events.player_kicked" xml:space="preserve">
-    <value>{0} potkittiin pelistä</value>
-  </data>
-  <data name="match.events.player_kicked_no_user" xml:space="preserve">
-    <value>pelaaja potkittiin pelistä</value>
-  </data>
-  <data name="match.events.player_left" xml:space="preserve">
-    <value>{0} poistui pelistä</value>
-  </data>
-  <data name="match.events.player_left_no_user" xml:space="preserve">
-    <value>pelaaja poistui pelistä</value>
-  </data>
-  <data name="match.events.room_created" xml:space="preserve">
-    <value>{0} loi pelin</value>
-  </data>
-  <data name="match.events.room_created_no_user" xml:space="preserve">
-    <value>peli luotiin</value>
-  </data>
-  <data name="match.events.room_disbanded" xml:space="preserve">
-    <value>peli hajoitettiin</value>
-  </data>
-  <data name="match.events.room_disbanded_no_user" xml:space="preserve">
-    <value>peli hajoitettiin</value>
-  </data>
-  <data name="match.score.stats.accuracy" xml:space="preserve">
-    <value>Tarkkuus</value>
-  </data>
   <data name="match.score.stats.combo" xml:space="preserve">
     <value>Iskuputki</value>
-  </data>
-  <data name="match.score.stats.score" xml:space="preserve">
-    <value>Pisteet</value>
   </data>
   <data name="match.team_types.head_to_head" xml:space="preserve">
     <value>Kaikki vastakkain</value>
   </data>
-  <data name="match.team_types.tag_coop" xml:space="preserve">
-    <value>Yhteistyöpeli</value>
-  </data>
-  <data name="match.team_types.tag_team_versus" xml:space="preserve">
-    <value>Tiimi yhteistyöpeli VS</value>
-  </data>
   <data name="match.team_types.team_versus" xml:space="preserve">
     <value>Tiimi VS</value>
-  </data>
-  <data name="match.teams.blue" xml:space="preserve">
-    <value>Sininen joukkue</value>
-  </data>
-  <data name="match.teams.red" xml:space="preserve">
-    <value>Punainen joukkue</value>
-  </data>
-  <data name="game.freestyle" xml:space="preserve">
-    <value>Freestyle</value>
-  </data>
-  <data name="game.scoring-type.score" xml:space="preserve">
-    <value>Korkeimmat Pisteet</value>
-  </data>
-  <data name="game.scoring-type.accuracy" xml:space="preserve">
-    <value>Korkein tarkkuus</value>
-  </data>
-  <data name="game.scoring-type.combo" xml:space="preserve">
-    <value>Korkein iskuputki</value>
-  </data>
-  <data name="game.scoring-type.scorev2" xml:space="preserve">
-    <value>Pisteytys V2</value>
   </data>
 </root>

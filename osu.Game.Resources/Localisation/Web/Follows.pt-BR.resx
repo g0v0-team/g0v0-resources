@@ -58,49 +58,7 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="comment.empty" xml:space="preserve">
-    <value>Nenhum comentário encontrado.</value>
-  </data>
-  <data name="comment.page_title" xml:space="preserve">
-    <value>lista de comentários</value>
-  </data>
-  <data name="comment.title" xml:space="preserve">
-    <value>comentários</value>
-  </data>
-  <data name="comment.table.latest_comment_empty" xml:space="preserve">
-    <value>sem comentários</value>
-  </data>
-  <data name="comment.table.latest_comment_value" xml:space="preserve">
-    <value>{0} por {1}</value>
-  </data>
-  <data name="forum_topic.title" xml:space="preserve">
-    <value>tópicos de fórum</value>
-  </data>
-  <data name="index.title_compact" xml:space="preserve">
-    <value>listas de observação</value>
-  </data>
-  <data name="mapping.empty" xml:space="preserve">
-    <value>Nenhum mapper encontrado.</value>
-  </data>
   <data name="mapping.followers" xml:space="preserve">
     <value>inscritos de mapping</value>
-  </data>
-  <data name="mapping.page_title" xml:space="preserve">
-    <value>lista de observação de mapper</value>
-  </data>
-  <data name="mapping.title" xml:space="preserve">
-    <value>mapper</value>
-  </data>
-  <data name="mapping.to_0" xml:space="preserve">
-    <value>parar de me notificar quando este usuário criar um novo beatmap</value>
-  </data>
-  <data name="mapping.to_1" xml:space="preserve">
-    <value>notificar-me quando esse usuário criar um novo beatmap</value>
-  </data>
-  <data name="modding.title" xml:space="preserve">
-    <value>discussão do beatmap</value>
-  </data>
-  <data name="store.too_many" xml:space="preserve">
-    <value>Limite de seguimento alcançado.</value>
   </data>
 </root>

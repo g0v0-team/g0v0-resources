@@ -58,35 +58,8 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="countries.all" xml:space="preserve">
-    <value>Semua</value>
-  </data>
-  <data name="countries.title" xml:space="preserve">
-    <value>Negara</value>
-  </data>
-  <data name="daily_challenge.beatmap" xml:space="preserve">
-    <value>Tingkat Kesulitan</value>
-  </data>
-  <data name="daily_challenge.theme" xml:space="preserve">
-    <value>Tema</value>
-  </data>
-  <data name="daily_challenge.top_10p" xml:space="preserve">
-    <value>Skor 10% Teratas</value>
-  </data>
-  <data name="daily_challenge.top_50p" xml:space="preserve">
-    <value>Skor 50% Teratas</value>
-  </data>
-  <data name="daily_challenge.unavailable.future" xml:space="preserve">
-    <value>Tanggal yang dipilih belum memiliki tantangan harian!</value>
-  </data>
-  <data name="daily_challenge.unavailable.past" xml:space="preserve">
-    <value>Tidak ada tantangan harian pada tanggal yang dipilih!</value>
-  </data>
   <data name="filter.title" xml:space="preserve">
     <value>Tampilkan</value>
-  </data>
-  <data name="filter.variant.title" xml:space="preserve">
-    <value>Varian</value>
   </data>
   <data name="kudosu.total" xml:space="preserve">
     <value>Diperoleh</value>
@@ -100,83 +73,20 @@
   <data name="matchmaking.plays" xml:space="preserve">
     <value>Jumlah Permainan</value>
   </data>
-  <data name="matchmaking.points" xml:space="preserve">
-    <value>Poin</value>
-  </data>
-  <data name="matchmaking.provisional" xml:space="preserve">
-    <value>Jumlah permainan belum mencukupi untuk menentukan rating secara akurat</value>
-  </data>
   <data name="matchmaking.rating" xml:space="preserve">
     <value>Rating</value>
   </data>
   <data name="matchmaking.wins" xml:space="preserve">
     <value>Menang</value>
   </data>
-  <data name="multiplayer.room_name" xml:space="preserve">
-    <value>Nama Ruangan</value>
-  </data>
-  <data name="performance.insufficient_history" xml:space="preserve">
-    <value>Pengguna ini memiliki riwayat peringkat terkini yang kurang dari 30 hari.</value>
-  </data>
-  <data name="top_plays.empty" xml:space="preserve">
-    <value>Data sedang diproses...</value>
-  </data>
-  <data name="top_plays.last_updated" xml:space="preserve">
-    <value>Terakhir diperbarui</value>
-  </data>
-  <data name="playlists.charts" xml:space="preserve">
-    <value>spotlight (versi lawas)</value>
-  </data>
-  <data name="playlists.featured" xml:space="preserve">
-    <value>sorotan</value>
-  </data>
-  <data name="playlists.season_room" xml:space="preserve">
-    <value>ruangan musim</value>
-  </data>
-  <data name="playlists.seasons" xml:space="preserve">
-    <value>musim</value>
-  </data>
   <data name="type.country" xml:space="preserve">
     <value>negara</value>
-  </data>
-  <data name="type.daily_challenge" xml:space="preserve">
-    <value>tantangan harian</value>
-  </data>
-  <data name="type.global" xml:space="preserve">
-    <value>global</value>
   </data>
   <data name="type.kudosu" xml:space="preserve">
     <value>kudosu</value>
   </data>
-  <data name="type.matchmaking" xml:space="preserve">
-    <value>permainan kilat</value>
-  </data>
   <data name="type.playlists" xml:space="preserve">
     <value>playlist</value>
-  </data>
-  <data name="type.team" xml:space="preserve">
-    <value>tim</value>
-  </data>
-  <data name="type.top_plays" xml:space="preserve">
-    <value>permainan terbaik</value>
-  </data>
-  <data name="seasons.empty" xml:space="preserve">
-    <value>Musim ini belum memiliki ruangan.</value>
-  </data>
-  <data name="seasons.ongoing" xml:space="preserve">
-    <value>Musim ini sedang berlangsung (ke depannya, akan terdapat lebih banyak playlist untuk dimainkan)</value>
-  </data>
-  <data name="seasons.room_count" xml:space="preserve">
-    <value>Jumlah playlist</value>
-  </data>
-  <data name="seasons.summary" xml:space="preserve">
-    <value>Lihat Ringkasan Musim</value>
-  </data>
-  <data name="seasons.url" xml:space="preserve">
-    <value>Menampilkan informasi lebih lanjut seputar musim yang dipilih.</value>
-  </data>
-  <data name="seasons.validation.not_enough_factors" xml:space="preserve">
-    <value>faktor skor yang ada tidak cukup untuk perhitungan yang layak</value>
   </data>
   <data name="spotlight.end_date" xml:space="preserve">
     <value>Tanggal Berakhir</value>
@@ -195,15 +105,6 @@
   </data>
   <data name="stat.active_users" xml:space="preserve">
     <value>Pengguna Aktif</value>
-  </data>
-  <data name="stat.country" xml:space="preserve">
-    <value>Negara</value>
-  </data>
-  <data name="stat.division" xml:space="preserve">
-    <value>Divisi</value>
-  </data>
-  <data name="stat.members" xml:space="preserve">
-    <value>Anggota</value>
   </data>
   <data name="stat.play_count" xml:space="preserve">
     <value>Jml. Permainan</value>

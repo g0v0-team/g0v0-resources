@@ -58,29 +58,11 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="box.sent" xml:space="preserve">
-    <value>Un mail a été envoyé à {0} avec un code de vérification. Entrez le code.</value>
-  </data>
-  <data name="box.title" xml:space="preserve">
-    <value>Vérification du compte</value>
-  </data>
-  <data name="box.verifying" xml:space="preserve">
-    <value>Vérification...</value>
-  </data>
-  <data name="box.issuing" xml:space="preserve">
-    <value>Envoi d'un nouveau code...</value>
-  </data>
   <data name="box.info.check_spam" xml:space="preserve">
     <value>Veuillez vérifier votre dossier spam si vous ne voyez pas le mail.</value>
   </data>
-  <data name="box.info.recover" xml:space="preserve">
-    <value>Si vous ne pouvez pas accéder à votre boîte mail ou si vous ne savez plus laquelle vous avez utilisée, cliquez sur ce lien : {0}.</value>
-  </data>
   <data name="box.info.recover_link" xml:space="preserve">
     <value>processus de récupération d'e-mail ici</value>
-  </data>
-  <data name="box.info.reissue" xml:space="preserve">
-    <value>Vous pouvez {0} ou {1}.</value>
   </data>
   <data name="box.info.reissue_link" xml:space="preserve">
     <value>demander un autre code</value>
@@ -90,38 +72,5 @@
   </data>
   <data name="box_totp.heading" xml:space="preserve">
     <value>Veuillez saisir le code de votre application d'authentification.</value>
-  </data>
-  <data name="box_totp.info.logout._" xml:space="preserve">
-    <value>Vous pouvez également {0}.</value>
-  </data>
-  <data name="box_totp.info.logout.link" xml:space="preserve">
-    <value>vous déconnecter</value>
-  </data>
-  <data name="box_totp.info.mail_fallback._" xml:space="preserve">
-    <value>Si vous ne pouvez pas accéder à votre application, {0}.</value>
-  </data>
-  <data name="box_totp.info.mail_fallback.link" xml:space="preserve">
-    <value>vous pouvez vous authentifier à l'aide de votre adresse e-mail</value>
-  </data>
-  <data name="errors.expired" xml:space="preserve">
-    <value>Le code de vérification a expiré, un nouvel e-mail de vérification a été envoyé.</value>
-  </data>
-  <data name="errors.incorrect_key" xml:space="preserve">
-    <value>Code de vérification incorrect.</value>
-  </data>
-  <data name="errors.retries_exceeded" xml:space="preserve">
-    <value>Code de vérification incorrect. Limite de tentatives dépassées, envoi d'un nouvel e-mail de vérification.</value>
-  </data>
-  <data name="errors.reissued" xml:space="preserve">
-    <value>Un nouveau code de vérification a été généré et envoyé, merci de vérifier votre boîte mail.</value>
-  </data>
-  <data name="errors.totp_used_key" xml:space="preserve">
-    <value>Ce code d'authentification a déjà été utilisé. Veuillez patienter et en utiliser un nouveau.</value>
-  </data>
-  <data name="errors.totp_gone" xml:space="preserve">
-    <value>Le jeton d'authentification a été supprimé, vous devrez désormais vous authentifier par e-mail. Un e-mail de vérification vous a été envoyé.</value>
-  </data>
-  <data name="errors.unknown" xml:space="preserve">
-    <value>Un problème inconnu est survenu, nouvel e-mail de vérification envoyé.</value>
   </data>
 </root>
