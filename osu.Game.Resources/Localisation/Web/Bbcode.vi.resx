@@ -61,17 +61,11 @@
   <data name="bold" xml:space="preserve">
     <value>In đậm</value>
   </data>
-  <data name="heading" xml:space="preserve">
-    <value>Tiêu Đề</value>
-  </data>
   <data name="help" xml:space="preserve">
     <value>Trợ giúp</value>
   </data>
   <data name="image" xml:space="preserve">
     <value>Hình Ảnh</value>
-  </data>
-  <data name="imagemap" xml:space="preserve">
-    <value>Bản đồ hình ảnh</value>
   </data>
   <data name="italic" xml:space="preserve">
     <value>Nghiêng</value>
@@ -81,29 +75,5 @@
   </data>
   <data name="list" xml:space="preserve">
     <value>Danh Sách</value>
-  </data>
-  <data name="list_numbered" xml:space="preserve">
-    <value>Danh Sách Đánh Số</value>
-  </data>
-  <data name="size._" xml:space="preserve">
-    <value>Cỡ chữ</value>
-  </data>
-  <data name="size.tiny" xml:space="preserve">
-    <value>Rất Nhỏ</value>
-  </data>
-  <data name="size.small" xml:space="preserve">
-    <value>Nhỏ</value>
-  </data>
-  <data name="size.normal" xml:space="preserve">
-    <value>Vừa</value>
-  </data>
-  <data name="size.large" xml:space="preserve">
-    <value>Lớn</value>
-  </data>
-  <data name="spoilerbox" xml:space="preserve">
-    <value>Hộp Spoiler</value>
-  </data>
-  <data name="strikethrough" xml:space="preserve">
-    <value>Gạch Ngang</value>
   </data>
 </root>

@@ -61,17 +61,11 @@
   <data name="bold" xml:space="preserve">
     <value>Gras</value>
   </data>
-  <data name="heading" xml:space="preserve">
-    <value>En-tête</value>
-  </data>
   <data name="help" xml:space="preserve">
     <value>Aide</value>
   </data>
   <data name="image" xml:space="preserve">
     <value>Image</value>
-  </data>
-  <data name="imagemap" xml:space="preserve">
-    <value>Image Mappée</value>
   </data>
   <data name="italic" xml:space="preserve">
     <value>Italique</value>
@@ -81,29 +75,5 @@
   </data>
   <data name="list" xml:space="preserve">
     <value>Liste</value>
-  </data>
-  <data name="list_numbered" xml:space="preserve">
-    <value>Liste numérotée</value>
-  </data>
-  <data name="size._" xml:space="preserve">
-    <value>Taille de police</value>
-  </data>
-  <data name="size.tiny" xml:space="preserve">
-    <value>Très petite</value>
-  </data>
-  <data name="size.small" xml:space="preserve">
-    <value>Petite</value>
-  </data>
-  <data name="size.normal" xml:space="preserve">
-    <value>Normale</value>
-  </data>
-  <data name="size.large" xml:space="preserve">
-    <value>Grande</value>
-  </data>
-  <data name="spoilerbox" xml:space="preserve">
-    <value>Spoiler déroulant</value>
-  </data>
-  <data name="strikethrough" xml:space="preserve">
-    <value>Barré</value>
   </data>
 </root>

@@ -61,17 +61,11 @@
   <data name="bold" xml:space="preserve">
     <value>Fet</value>
   </data>
-  <data name="heading" xml:space="preserve">
-    <value>Overskrift</value>
-  </data>
   <data name="help" xml:space="preserve">
     <value>Hjelp</value>
   </data>
   <data name="image" xml:space="preserve">
     <value>Bilde</value>
-  </data>
-  <data name="imagemap" xml:space="preserve">
-    <value>Bildekart</value>
   </data>
   <data name="italic" xml:space="preserve">
     <value>Kursiv</value>
@@ -81,29 +75,5 @@
   </data>
   <data name="list" xml:space="preserve">
     <value>Liste</value>
-  </data>
-  <data name="list_numbered" xml:space="preserve">
-    <value>Nummerert liste</value>
-  </data>
-  <data name="size._" xml:space="preserve">
-    <value>Skriftstørrelse</value>
-  </data>
-  <data name="size.tiny" xml:space="preserve">
-    <value>Knøttliten</value>
-  </data>
-  <data name="size.small" xml:space="preserve">
-    <value>Liten</value>
-  </data>
-  <data name="size.normal" xml:space="preserve">
-    <value>Normal</value>
-  </data>
-  <data name="size.large" xml:space="preserve">
-    <value>Stor</value>
-  </data>
-  <data name="spoilerbox" xml:space="preserve">
-    <value>Spoilerboks</value>
-  </data>
-  <data name="strikethrough" xml:space="preserve">
-    <value>Gjennomstrek</value>
   </data>
 </root>

@@ -61,17 +61,11 @@
   <data name="bold" xml:space="preserve">
     <value>Тоўсты</value>
   </data>
-  <data name="heading" xml:space="preserve">
-    <value>Загаловак</value>
-  </data>
   <data name="help" xml:space="preserve">
     <value>Дапамога</value>
   </data>
   <data name="image" xml:space="preserve">
     <value>Выява</value>
-  </data>
-  <data name="imagemap" xml:space="preserve">
-    <value>Карта Спасылак</value>
   </data>
   <data name="italic" xml:space="preserve">
     <value>Курсіў</value>
@@ -81,29 +75,5 @@
   </data>
   <data name="list" xml:space="preserve">
     <value>Спіс</value>
-  </data>
-  <data name="list_numbered" xml:space="preserve">
-    <value>Нумараваны спіс</value>
-  </data>
-  <data name="size._" xml:space="preserve">
-    <value>Памер</value>
-  </data>
-  <data name="size.tiny" xml:space="preserve">
-    <value>Драбнюткі</value>
-  </data>
-  <data name="size.small" xml:space="preserve">
-    <value>Дробны</value>
-  </data>
-  <data name="size.normal" xml:space="preserve">
-    <value>Звычайны</value>
-  </data>
-  <data name="size.large" xml:space="preserve">
-    <value>Вялікі</value>
-  </data>
-  <data name="spoilerbox" xml:space="preserve">
-    <value>Спойлер</value>
-  </data>
-  <data name="strikethrough" xml:space="preserve">
-    <value>Закрэсліны</value>
   </data>
 </root>

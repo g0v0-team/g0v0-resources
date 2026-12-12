@@ -58,49 +58,7 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="index.title_page" xml:space="preserve">
-    <value>g0v0!jaunumi</value>
-  </data>
-  <data name="index.nav.newer" xml:space="preserve">
-    <value>Jaunākie raksti</value>
-  </data>
-  <data name="index.nav.older" xml:space="preserve">
-    <value>Vecāki raksti</value>
-  </data>
-  <data name="index.title._" xml:space="preserve">
-    <value>jaunumi</value>
-  </data>
   <data name="index.title.info" xml:space="preserve">
     <value>sākumlapa</value>
-  </data>
-  <data name="show.by" xml:space="preserve">
-    <value>no {0}</value>
-  </data>
-  <data name="show.nav.newer" xml:space="preserve">
-    <value>Jaunāks raksts</value>
-  </data>
-  <data name="show.nav.older" xml:space="preserve">
-    <value>Vecāks raksts</value>
-  </data>
-  <data name="show.title._" xml:space="preserve">
-    <value>jaunumi</value>
-  </data>
-  <data name="show.title.info" xml:space="preserve">
-    <value>raksts</value>
-  </data>
-  <data name="sidebar.archive" xml:space="preserve">
-    <value>Jaunumu Arhīvs</value>
-  </data>
-  <data name="store.button" xml:space="preserve">
-    <value>Atjauninājums</value>
-  </data>
-  <data name="store.ok" xml:space="preserve">
-    <value>Preču saraksts atjaunināts.</value>
-  </data>
-  <data name="update.button" xml:space="preserve">
-    <value>Atjaunināt</value>
-  </data>
-  <data name="update.ok" xml:space="preserve">
-    <value>Raksts atjaunināts.</value>
   </data>
 </root>

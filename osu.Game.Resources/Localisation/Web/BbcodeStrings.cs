@@ -15,11 +15,6 @@ namespace osu.Game.Resources.Localisation.Web
         public static LocalisableString Bold => new TranslatableString(getKey(@"bold"), @"Bold");
 
         /// <summary>
-        /// "Header"
-        /// </summary>
-        public static LocalisableString Heading => new TranslatableString(getKey(@"heading"), @"Header");
-
-        /// <summary>
         /// "Help"
         /// </summary>
         public static LocalisableString Help => new TranslatableString(getKey(@"help"), @"Help");
@@ -28,11 +23,6 @@ namespace osu.Game.Resources.Localisation.Web
         /// "Image"
         /// </summary>
         public static LocalisableString Image => new TranslatableString(getKey(@"image"), @"Image");
-
-        /// <summary>
-        /// "Image Map"
-        /// </summary>
-        public static LocalisableString Imagemap => new TranslatableString(getKey(@"imagemap"), @"Image Map");
 
         /// <summary>
         /// "Italic"
@@ -48,46 +38,6 @@ namespace osu.Game.Resources.Localisation.Web
         /// "List"
         /// </summary>
         public static LocalisableString List => new TranslatableString(getKey(@"list"), @"List");
-
-        /// <summary>
-        /// "Numbered List"
-        /// </summary>
-        public static LocalisableString ListNumbered => new TranslatableString(getKey(@"list_numbered"), @"Numbered List");
-
-        /// <summary>
-        /// "Font Size"
-        /// </summary>
-        public static LocalisableString SizeDefault => new TranslatableString(getKey(@"size._"), @"Font Size");
-
-        /// <summary>
-        /// "Tiny"
-        /// </summary>
-        public static LocalisableString SizeTiny => new TranslatableString(getKey(@"size.tiny"), @"Tiny");
-
-        /// <summary>
-        /// "Small"
-        /// </summary>
-        public static LocalisableString SizeSmall => new TranslatableString(getKey(@"size.small"), @"Small");
-
-        /// <summary>
-        /// "Normal"
-        /// </summary>
-        public static LocalisableString SizeNormal => new TranslatableString(getKey(@"size.normal"), @"Normal");
-
-        /// <summary>
-        /// "Large"
-        /// </summary>
-        public static LocalisableString SizeLarge => new TranslatableString(getKey(@"size.large"), @"Large");
-
-        /// <summary>
-        /// "Spoiler Box"
-        /// </summary>
-        public static LocalisableString Spoilerbox => new TranslatableString(getKey(@"spoilerbox"), @"Spoiler Box");
-
-        /// <summary>
-        /// "Strike Out"
-        /// </summary>
-        public static LocalisableString Strikethrough => new TranslatableString(getKey(@"strikethrough"), @"Strike Out");
 
         private static string getKey(string key) => $@"{prefix}:{key}";
     }

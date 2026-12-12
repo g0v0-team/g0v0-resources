@@ -64,20 +64,8 @@
   <data name="show.incomplete_or_outdated" xml:space="preserve">
     <value>محتوى هذه الصفحة غير مكتمل أو منتهي الصلاحية. إن كنت قادراً على المساعدة، فكر في تحديث المقالة!</value>
   </data>
-  <data name="show.missing" xml:space="preserve">
-    <value>يتعذر العثور على الصفحة المطلوبة "{0}".</value>
-  </data>
-  <data name="show.missing_title" xml:space="preserve">
-    <value>غير موجود</value>
-  </data>
-  <data name="show.missing_translation" xml:space="preserve">
-    <value>يتعذر العثور على الصفحة المطلوبة للغة المحددة حاليا.</value>
-  </data>
   <data name="show.needs_cleanup_or_rewrite" xml:space="preserve">
     <value>هذه الصفحة لا تفي بمعايير osu! وتحتاج الى ان تُمسَح او تعاد كتابتها. إن كنت قادراً على المساعدة، فكر في تحديث المقالة!</value>
-  </data>
-  <data name="show.search" xml:space="preserve">
-    <value>البحث عن الصفحات الموجودة لـ {0}.</value>
   </data>
   <data name="show.stub" xml:space="preserve">
     <value>هذه المقالة غير مكتملة وتنتظر شخصًا ما لتوسيعها.</value>
@@ -87,12 +75,6 @@
   </data>
   <data name="show.edit.link" xml:space="preserve">
     <value>أظهر على GitHub</value>
-  </data>
-  <data name="show.edit.refresh" xml:space="preserve">
-    <value>تحديث</value>
-  </data>
-  <data name="show.translation.legal" xml:space="preserve">
-    <value>هذه الترجمة موفرة للتسهيل فقط. النسخة الأصلية {0} هي النسخة الوحيدة الملزمة قانوناً من هذا النص.</value>
   </data>
   <data name="show.translation.outdated" xml:space="preserve">
     <value>تحتوي هذه الصفحة على ترجمة قديمة من المحتوى الأصلي. الرجاء التحقق من {0} لمعلومات أكثر دقة (والنظر إلى تحديث الترجمة اذا كنت قادراً على المساعدة)!</value>

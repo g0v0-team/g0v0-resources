@@ -58,32 +58,11 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="countries.all" xml:space="preserve">
-    <value>Vse</value>
-  </data>
-  <data name="countries.title" xml:space="preserve">
-    <value>Država</value>
-  </data>
   <data name="filter.title" xml:space="preserve">
     <value>Prikaži</value>
   </data>
-  <data name="filter.variant.title" xml:space="preserve">
-    <value>Različica</value>
-  </data>
   <data name="type.country" xml:space="preserve">
     <value>država</value>
-  </data>
-  <data name="seasons.empty" xml:space="preserve">
-    <value>V tej sezoni še ni nobenih sob.</value>
-  </data>
-  <data name="seasons.ongoing" xml:space="preserve">
-    <value>Trenutna sezona je še v teku (več seznamov bo dodanih kmalu).</value>
-  </data>
-  <data name="seasons.room_count" xml:space="preserve">
-    <value>Število seznamov</value>
-  </data>
-  <data name="seasons.url" xml:space="preserve">
-    <value>Prikaži več informacij o tej sezoni.</value>
   </data>
   <data name="spotlight.end_date" xml:space="preserve">
     <value>Datum konca</value>
@@ -102,9 +81,6 @@
   </data>
   <data name="stat.active_users" xml:space="preserve">
     <value>Aktivni igralci</value>
-  </data>
-  <data name="stat.country" xml:space="preserve">
-    <value>Država</value>
   </data>
   <data name="stat.play_count" xml:space="preserve">
     <value>Število igranj</value>

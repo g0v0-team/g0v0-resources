@@ -67,35 +67,11 @@
   <data name="availability.more-info" xml:space="preserve">
     <value>Lihat di sini untuk informasi lebih lanjut.</value>
   </data>
-  <data name="availability.rule_violation" xml:space="preserve">
-    <value>Sebagian aset yang terkandung dalam beatmap ini sudah dihapus setelah dinilai tidak layak untuk digunakan di g0v0!.</value>
-  </data>
-  <data name="cover.deleted" xml:space="preserve">
-    <value>Beatmap yang dihapus</value>
-  </data>
   <data name="download.limit_exceeded" xml:space="preserve">
     <value>Jangan terlalu bernafsu mengunduh. Mainkanlah beatmap yang sudah kamu punya terlebih dahulu.</value>
   </data>
-  <data name="download.no_mirrors" xml:space="preserve">
-    <value>Tidak ada server unduhan yang tersedia.</value>
-  </data>
   <data name="featured_artist_badge.label" xml:space="preserve">
     <value>Featured Artist</value>
-  </data>
-  <data name="index.title" xml:space="preserve">
-    <value>Daftar Beatmap</value>
-  </data>
-  <data name="index.guest_title" xml:space="preserve">
-    <value>Beatmap</value>
-  </data>
-  <data name="ogp.favourites" xml:space="preserve">
-    <value>{0} favorit|{0} favorit</value>
-  </data>
-  <data name="ogp.playcount" xml:space="preserve">
-    <value>{0} permainan|{0} permainan</value>
-  </data>
-  <data name="panel.empty" xml:space="preserve">
-    <value>tidak ada beatmap</value>
   </data>
   <data name="panel.download.all" xml:space="preserve">
     <value>unduh</value>
@@ -106,71 +82,8 @@
   <data name="panel.download.no_video" xml:space="preserve">
     <value>unduh tanpa video</value>
   </data>
-  <data name="panel.download.direct" xml:space="preserve">
-    <value>buka di osu!direct</value>
-  </data>
-  <data name="nominate.bng_limited_too_many_rulesets" xml:space="preserve">
-    <value>Nominator masa percobaan tidak bisa menominasikan lebih dari satu ruleset.</value>
-  </data>
-  <data name="nominate.full_nomination_required" xml:space="preserve">
-    <value>Kamu harus menjadi nominator penuh untuk memberikan nominasi terakhir pada suatu ruleset.</value>
-  </data>
-  <data name="nominate.hybrid_requires_modes" xml:space="preserve">
-    <value>Pada beatmap hybrid, kamu harus memilih setidaknya satu mode permainan untuk dinominasikan.</value>
-  </data>
-  <data name="nominate.incorrect_mode" xml:space="preserve">
-    <value>Kamu tidak memiliki izin untuk memberikan nominasi pada mode permainan: {0}</value>
-  </data>
-  <data name="nominate.invalid_limited_nomination" xml:space="preserve">
-    <value>Beatmap ini memiliki nominasi yang tidak valid dan tidak bisa dikualifikasikan dengan kondisi saat ini.</value>
-  </data>
-  <data name="nominate.invalid_ruleset" xml:space="preserve">
-    <value>Nominasi ini memiliki ruleset yang tidak valid.</value>
-  </data>
-  <data name="nominate.too_many" xml:space="preserve">
-    <value>Persyaratan nominasi sudah terpenuhi.</value>
-  </data>
-  <data name="nominate.too_many_non_main_ruleset" xml:space="preserve">
-    <value>Persyaratan nominasi untuk ruleset yang bukan ruleset utama sudah terpenuhi.</value>
-  </data>
-  <data name="nominate.dialog.confirmation" xml:space="preserve">
-    <value>Apakah kamu yakin untuk menominasikan beatmap ini?</value>
-  </data>
-  <data name="nominate.dialog.different_nominator_warning" xml:space="preserve">
-    <value>Mengkualifikasikan beatmap ini dengan nominator yang berbeda akan mengatur ulang posisi antrean kualifikasinya.</value>
-  </data>
-  <data name="nominate.dialog.header" xml:space="preserve">
-    <value>Nominasikan Beatmap</value>
-  </data>
-  <data name="nominate.dialog.hybrid_warning" xml:space="preserve">
-    <value>catatan: kamu hanya bisa memberikan nominasi satu kali, sehingga pastikan kamu memberikan nominasi pada mode permainan yang memang kamu kehendaki</value>
-  </data>
-  <data name="nominate.dialog.current_main_ruleset" xml:space="preserve">
-    <value>Ruleset utama saat ini: {0}</value>
-  </data>
-  <data name="nominate.dialog.which_modes" xml:space="preserve">
-    <value>Mode permainan mana yang ingin dinominasikan?</value>
-  </data>
   <data name="nsfw_badge.label" xml:space="preserve">
     <value>Eksplisit</value>
-  </data>
-  <data name="rate.invalid" xml:space="preserve">
-    <value>Nilai tidak valid.</value>
-  </data>
-  <data name="show.discussion" xml:space="preserve">
-    <value>Diskusi</value>
-  </data>
-  <data name="show.admin.full_size_cover" xml:space="preserve">
-    <value>Lihat gambar sampul ukuran penuh</value>
-  </data>
-  <data name="show.admin.page" xml:space="preserve">
-    <value>Lihat halaman admin</value>
-  </data>
-  <data name="show.deleted_banner.title" xml:space="preserve">
-    <value>Beatmap ini sudah dihapus.</value>
-  </data>
-  <data name="show.deleted_banner.message" xml:space="preserve">
-    <value>(hanya moderator yang bisa melihat pesan ini)</value>
   </data>
   <data name="show.details.by_artist" xml:space="preserve">
     <value>oleh {0}</value>
@@ -181,86 +94,20 @@
   <data name="show.details.favourite_login" xml:space="preserve">
     <value>silakan masuk untuk memfavoritkan beatmap ini</value>
   </data>
-  <data name="show.details.logged-out" xml:space="preserve">
-    <value>kamu harus masuk untuk mengunduh beatmap!</value>
-  </data>
   <data name="show.details.mapped_by" xml:space="preserve">
     <value>dibuat oleh {0}</value>
-  </data>
-  <data name="show.details.mapped_by_guest" xml:space="preserve">
-    <value>tingkat kesulitan tamu oleh {0}</value>
   </data>
   <data name="show.details.unfavourite" xml:space="preserve">
     <value>hapus beatmap ini dari daftar favorit</value>
   </data>
-  <data name="show.details.updated_timeago" xml:space="preserve">
-    <value>terakhir diperbarui {0}</value>
-  </data>
   <data name="show.details.download._" xml:space="preserve">
     <value>Unduh</value>
-  </data>
-  <data name="show.details.download.direct" xml:space="preserve">
-    <value>osu!direct</value>
   </data>
   <data name="show.details.download.no-video" xml:space="preserve">
     <value>tanpa Video</value>
   </data>
   <data name="show.details.download.video" xml:space="preserve">
     <value>dengan Video</value>
-  </data>
-  <data name="show.details.login_required.bottom" xml:space="preserve">
-    <value>untuk mengakses lebih banyak fitur</value>
-  </data>
-  <data name="show.details.login_required.top" xml:space="preserve">
-    <value>Masuk</value>
-  </data>
-  <data name="show.details_date.approved" xml:space="preserve">
-    <value>berstatus Approved sejak {0}</value>
-  </data>
-  <data name="show.details_date.loved" xml:space="preserve">
-    <value>berstatus Loved sejak {0}</value>
-  </data>
-  <data name="show.details_date.qualified" xml:space="preserve">
-    <value>berstatus Qualified sejak {0}</value>
-  </data>
-  <data name="show.details_date.ranked" xml:space="preserve">
-    <value>berstatus Ranked sejak {0}</value>
-  </data>
-  <data name="show.details_date.submitted" xml:space="preserve">
-    <value>diunggah pada {0}</value>
-  </data>
-  <data name="show.details_date.updated" xml:space="preserve">
-    <value>terakhir diperbarui {0}</value>
-  </data>
-  <data name="show.favourites.limit_reached" xml:space="preserve">
-    <value>Kamu memiliki terlalu banyak beatmap yang difavoritkan! Silakan hapus beberapa beatmap dari daftar favoritmu sebelum melanjutkan.</value>
-  </data>
-  <data name="show.hype.action" xml:space="preserve">
-    <value>Apabila kamu menyukai beatmap ini, berikanlah hype-mu agar beatmap ini bisa selangkah lebih dekat menuju status &lt;strong&gt;Ranked&lt;/strong&gt;.</value>
-  </data>
-  <data name="show.hype.current._" xml:space="preserve">
-    <value>Beatmap ini sedang berstatus {0}.</value>
-  </data>
-  <data name="show.hype.current.status.pending" xml:space="preserve">
-    <value>pending</value>
-  </data>
-  <data name="show.hype.current.status.qualified" xml:space="preserve">
-    <value>qualified</value>
-  </data>
-  <data name="show.hype.current.status.wip" xml:space="preserve">
-    <value>dalam pengerjaan (work-in-progress)</value>
-  </data>
-  <data name="show.hype.disqualify._" xml:space="preserve">
-    <value>Apabila kamu menemukan masalah dengan beatmap ini, mohon diskualifikasi beatmap ini melalui {0}.</value>
-  </data>
-  <data name="show.hype.report._" xml:space="preserve">
-    <value>Apabila kamu menemukan masalah dengan beatmap ini, mohon laporkan melalui {0} untuk memberitahukan tim kami.</value>
-  </data>
-  <data name="show.hype.report.button" xml:space="preserve">
-    <value>Laporkan Masalah</value>
-  </data>
-  <data name="show.hype.report.link" xml:space="preserve">
-    <value>tautan ini</value>
   </data>
   <data name="show.info.description" xml:space="preserve">
     <value>Deskripsi</value>
@@ -274,20 +121,8 @@
   <data name="show.info.mapper_tags" xml:space="preserve">
     <value>Tag Mapper</value>
   </data>
-  <data name="show.info.no_scores" xml:space="preserve">
-    <value>Data sedang diproses...</value>
-  </data>
   <data name="show.info.nominators" xml:space="preserve">
     <value>Nominator</value>
-  </data>
-  <data name="show.info.nsfw" xml:space="preserve">
-    <value>Konten eksplisit</value>
-  </data>
-  <data name="show.info.offset" xml:space="preserve">
-    <value>Offset online</value>
-  </data>
-  <data name="show.info.pack_tags" xml:space="preserve">
-    <value>Paket Beatmap</value>
   </data>
   <data name="show.info.points-of-failure" xml:space="preserve">
     <value>Titik-Titik Kegagalan</value>
@@ -301,50 +136,14 @@
   <data name="show.info.success-rate" xml:space="preserve">
     <value>Tingkat Keberhasilan</value>
   </data>
-  <data name="show.info.success_rate_plays" xml:space="preserve">
-    <value>{0} dari {1} permainan|{0} dari {1} permainan</value>
-  </data>
   <data name="show.info.user_tags" xml:space="preserve">
     <value>Tag Pengguna</value>
   </data>
   <data name="show.info.video" xml:space="preserve">
     <value>Beatmap ini menyertakan video</value>
   </data>
-  <data name="show.lazer_only.title" xml:space="preserve">
-    <value>Khusus Lazer</value>
-  </data>
-  <data name="show.lazer_only.description" xml:space="preserve">
-    <value>Karena mekanisme permainan tertentu, beatmap ini hanya bisa dimainkan di osu!lazer.</value>
-  </data>
-  <data name="show.lazer_only.scoreboard_switch_mode._" xml:space="preserve">
-    <value>{0} untuk melihat skor-skor yang diraih pada beatmap ini.</value>
-  </data>
-  <data name="show.lazer_only.scoreboard_switch_mode.enable_link" xml:space="preserve">
-    <value>Aktifkan mode lazer</value>
-  </data>
-  <data name="show.nsfw_warning.details" xml:space="preserve">
-    <value>Beatmap ini mengandung konten yang eksplisit, menyinggung, atau meresahkan. Apakah kamu tetap ingin menampilkan beatmap ini?</value>
-  </data>
-  <data name="show.nsfw_warning.title" xml:space="preserve">
-    <value>Konten Eksplisit</value>
-  </data>
-  <data name="show.nsfw_warning.buttons.disable" xml:space="preserve">
-    <value>Nonaktifkan peringatan</value>
-  </data>
-  <data name="show.nsfw_warning.buttons.listing" xml:space="preserve">
-    <value>Daftar beatmap</value>
-  </data>
-  <data name="show.nsfw_warning.buttons.show" xml:space="preserve">
-    <value>Tampilkan</value>
-  </data>
-  <data name="show.scoreboard.achieved" xml:space="preserve">
-    <value>diraih pada {0}</value>
-  </data>
   <data name="show.scoreboard.country" xml:space="preserve">
     <value>Peringkat Negara</value>
-  </data>
-  <data name="show.scoreboard.error" xml:space="preserve">
-    <value>Peringkat gagal dimuat</value>
   </data>
   <data name="show.scoreboard.friend" xml:space="preserve">
     <value>Peringkat Teman</value>
@@ -352,17 +151,8 @@
   <data name="show.scoreboard.global" xml:space="preserve">
     <value>Peringkat Global</value>
   </data>
-  <data name="show.scoreboard.supporter-link" xml:space="preserve">
-    <value>Klik &lt;a href="{0}"&gt;di sini&lt;/a&gt; untuk melihat semua fitur kece yang kamu dapatkan!</value>
-  </data>
-  <data name="show.scoreboard.supporter-only" xml:space="preserve">
-    <value>Kamu harus menjadi osu!supporter untuk mengakses papan peringkat teman, negara, atau mod!</value>
-  </data>
   <data name="show.scoreboard.team" xml:space="preserve">
     <value>Peringkat Tim</value>
-  </data>
-  <data name="show.scoreboard.title" xml:space="preserve">
-    <value>Papan Skor</value>
   </data>
   <data name="show.scoreboard.headers.accuracy" xml:space="preserve">
     <value>Akurasi</value>
@@ -370,14 +160,8 @@
   <data name="show.scoreboard.headers.combo" xml:space="preserve">
     <value>Kombo Maks</value>
   </data>
-  <data name="show.scoreboard.headers.miss" xml:space="preserve">
-    <value>Miss</value>
-  </data>
   <data name="show.scoreboard.headers.mods" xml:space="preserve">
     <value>Mod</value>
-  </data>
-  <data name="show.scoreboard.headers.pin" xml:space="preserve">
-    <value>Sematkan</value>
   </data>
   <data name="show.scoreboard.headers.player" xml:space="preserve">
     <value>Pemain</value>
@@ -406,26 +190,8 @@
   <data name="show.scoreboard.no_scores.global" xml:space="preserve">
     <value>Belum ada skor yang tercatat. Mungkin kamu tertarik untuk mencatatkan skor kamu sendiri?</value>
   </data>
-  <data name="show.scoreboard.no_scores.loading" xml:space="preserve">
-    <value>Memuat skor...</value>
-  </data>
   <data name="show.scoreboard.no_scores.team" xml:space="preserve">
     <value>Belum ada seorang pun dari tim kamu yang memiliki skor di map ini!</value>
-  </data>
-  <data name="show.scoreboard.no_scores.unranked" xml:space="preserve">
-    <value>Beatmap ini tidak berstatus Ranked.</value>
-  </data>
-  <data name="show.scoreboard.score.first" xml:space="preserve">
-    <value>Di Posisi Pertama</value>
-  </data>
-  <data name="show.scoreboard.score.own" xml:space="preserve">
-    <value>Skor Terbaikmu</value>
-  </data>
-  <data name="show.scoreboard.supporter_link._" xml:space="preserve">
-    <value>Klik {0} untuk melihat semua fitur kece yang kamu dapatkan!</value>
-  </data>
-  <data name="show.scoreboard.supporter_link.here" xml:space="preserve">
-    <value>di sini</value>
   </data>
   <data name="show.stats.cs" xml:space="preserve">
     <value>Circle Size</value>

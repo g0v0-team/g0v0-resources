@@ -58,55 +58,7 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="load_failed" xml:space="preserve">
-    <value>Impossibile caricare i dati.</value>
-  </data>
-  <data name="missing_route" xml:space="preserve">
-    <value>Url non valido o metodo di richiesta non corretto.</value>
-  </data>
-  <data name="no_restricted_access" xml:space="preserve">
-    <value>Non puoi fare questa azione mentre il tuo account è limitato.</value>
-  </data>
-  <data name="param_too_large" xml:space="preserve">
-    <value>il parametro {0} ha un massimo di {1} oggetti|il parametro {0} ha un massimo di {1} oggetti</value>
-  </data>
-  <data name="supporter_only" xml:space="preserve">
-    <value>Devi essere un supporter per poter usare questa funzionalità.</value>
-  </data>
   <data name="unknown" xml:space="preserve">
     <value>Si è verificato un errore sconosciuto.</value>
-  </data>
-  <data name="codes.http-401" xml:space="preserve">
-    <value>Effettua il login per poter continuare.</value>
-  </data>
-  <data name="codes.http-403" xml:space="preserve">
-    <value>Accesso Negato.</value>
-  </data>
-  <data name="codes.http-404" xml:space="preserve">
-    <value>Non trovato.</value>
-  </data>
-  <data name="codes.http-429" xml:space="preserve">
-    <value>Troppi tentativi. Riprova più tardi.</value>
-  </data>
-  <data name="account.profile-order.generic" xml:space="preserve">
-    <value>Si è verificato un errore. Prova a ricaricare la pagina.</value>
-  </data>
-  <data name="checkout.generic" xml:space="preserve">
-    <value>Si è verificato un errore durante la preparazione del tuo checkout.</value>
-  </data>
-  <data name="scores.invalid_id" xml:space="preserve">
-    <value>ID punteggio non valido.</value>
-  </data>
-  <data name="search.default" xml:space="preserve">
-    <value>Impossibile ottenere alcun risultato, riprova più tardi.</value>
-  </data>
-  <data name="search.invalid_cursor_exception" xml:space="preserve">
-    <value>Parametro del cursore specificato non valido.</value>
-  </data>
-  <data name="search.operation_timeout_exception" xml:space="preserve">
-    <value>Attualmente la ricerca è più occupata del solito, riprova più tardi.</value>
-  </data>
-  <data name="user_report.recently_reported" xml:space="preserve">
-    <value>L'hai già segnalato di recente.</value>
   </data>
 </root>

@@ -64,20 +64,8 @@
   <data name="show.incomplete_or_outdated" xml:space="preserve">
     <value>Сведения в этой статье неполны или уже устарели. Если вы можете помочь, пожалуйста, обновите её!</value>
   </data>
-  <data name="show.missing" xml:space="preserve">
-    <value>Запрашиваемая статья "{0}" не найдена.</value>
-  </data>
-  <data name="show.missing_title" xml:space="preserve">
-    <value>Статья не найдена</value>
-  </data>
-  <data name="show.missing_translation" xml:space="preserve">
-    <value>Статья не переведена на выбранный язык.</value>
-  </data>
   <data name="show.needs_cleanup_or_rewrite" xml:space="preserve">
     <value>Эта статья не соответствует стандартам osu! wiki и нуждается в доработке или переписывании. Если вы можете помочь, пожалуйста, обновите её!</value>
-  </data>
-  <data name="show.search" xml:space="preserve">
-    <value>Поищите {0} в существующих статьях.</value>
   </data>
   <data name="show.stub" xml:space="preserve">
     <value>Эта статья не завершена и нуждается в дописывании.</value>
@@ -87,12 +75,6 @@
   </data>
   <data name="show.edit.link" xml:space="preserve">
     <value>Открыть на GitHub</value>
-  </data>
-  <data name="show.edit.refresh" xml:space="preserve">
-    <value>Обновить</value>
-  </data>
-  <data name="show.translation.legal" xml:space="preserve">
-    <value>Этот перевод предоставлен для вашего удобства. Единственным и юридически действительным вариантом является оригинал {0}.</value>
   </data>
   <data name="show.translation.outdated" xml:space="preserve">
     <value>Этот перевод устарел. Откройте статью {0}, чтобы увидеть актуальные сведения (и помогите, пожалуйста, обновить перевод)!</value>

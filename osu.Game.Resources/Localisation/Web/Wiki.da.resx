@@ -64,20 +64,8 @@
   <data name="show.incomplete_or_outdated" xml:space="preserve">
     <value>Indholdet på denne side er ufuldstændigt eller forældet. Hvis du har mulighed for at hjælpe til, overvej venligst at opdatere artiklen!</value>
   </data>
-  <data name="show.missing" xml:space="preserve">
-    <value>Den anmodede side "{0}" kunne ikke blive fundet.</value>
-  </data>
-  <data name="show.missing_title" xml:space="preserve">
-    <value>Ikke fundet</value>
-  </data>
-  <data name="show.missing_translation" xml:space="preserve">
-    <value>Den anmodede side kunne ikke blive fundet på det valgte sprog.</value>
-  </data>
   <data name="show.needs_cleanup_or_rewrite" xml:space="preserve">
     <value>Denne side lever ikke op til standarderne for osu! wiki og har brug for oprydning og omskrivning. Hvis du har mulighed for at hjælpe til, overvej venligst at opdatere artiklen!</value>
-  </data>
-  <data name="show.search" xml:space="preserve">
-    <value>Søg eksisterende sider for {0}.</value>
   </data>
   <data name="show.stub" xml:space="preserve">
     <value>Denne artikel er ikke færdig og venter på nogen til at udvide det.</value>
@@ -87,12 +75,6 @@
   </data>
   <data name="show.edit.link" xml:space="preserve">
     <value>Vis på GitHub</value>
-  </data>
-  <data name="show.edit.refresh" xml:space="preserve">
-    <value>Genindlæs</value>
-  </data>
-  <data name="show.translation.legal" xml:space="preserve">
-    <value>Denne oversættelse er tilgængelig for nemheds skyld. Den oprindelige version {0} er den eneste juridisk bindende version af denne tekst.</value>
   </data>
   <data name="show.translation.outdated" xml:space="preserve">
     <value>Denne side indeholder en forældet oversættelse af det oprindelige indhold. Se venligst {0} for de mest nøjagtige oplysninger (og overvej at hjælpe til med at oversætte, hvis du har mulighed for det)!</value>

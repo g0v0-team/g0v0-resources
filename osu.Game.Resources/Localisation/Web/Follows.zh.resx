@@ -58,49 +58,7 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="comment.empty" xml:space="preserve">
-    <value>没有正在关注的评论</value>
-  </data>
-  <data name="comment.page_title" xml:space="preserve">
-    <value>评论关注列表</value>
-  </data>
-  <data name="comment.title" xml:space="preserve">
-    <value>评论</value>
-  </data>
-  <data name="comment.table.latest_comment_empty" xml:space="preserve">
-    <value>没有评论</value>
-  </data>
-  <data name="comment.table.latest_comment_value" xml:space="preserve">
-    <value>{0} 在 {1} 发出</value>
-  </data>
-  <data name="forum_topic.title" xml:space="preserve">
-    <value>论坛主题</value>
-  </data>
-  <data name="index.title_compact" xml:space="preserve">
-    <value>订阅</value>
-  </data>
-  <data name="mapping.empty" xml:space="preserve">
-    <value>没有正在关注的谱师</value>
-  </data>
   <data name="mapping.followers" xml:space="preserve">
     <value>作图关注者</value>
-  </data>
-  <data name="mapping.page_title" xml:space="preserve">
-    <value>谱师关注列表</value>
-  </data>
-  <data name="mapping.title" xml:space="preserve">
-    <value>谱师</value>
-  </data>
-  <data name="mapping.to_0" xml:space="preserve">
-    <value>该用户上传新谱面时不要再通知我</value>
-  </data>
-  <data name="mapping.to_1" xml:space="preserve">
-    <value>该用户上传新谱面时通知我</value>
-  </data>
-  <data name="modding.title" xml:space="preserve">
-    <value>谱面讨论</value>
-  </data>
-  <data name="store.too_many" xml:space="preserve">
-    <value>关注数量达到最大限制。</value>
   </data>
 </root>

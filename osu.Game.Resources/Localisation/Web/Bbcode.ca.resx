@@ -61,17 +61,11 @@
   <data name="bold" xml:space="preserve">
     <value>Negreta</value>
   </data>
-  <data name="heading" xml:space="preserve">
-    <value>Capçalera</value>
-  </data>
   <data name="help" xml:space="preserve">
     <value>Ajuda</value>
   </data>
   <data name="image" xml:space="preserve">
     <value>Imatge</value>
-  </data>
-  <data name="imagemap" xml:space="preserve">
-    <value>Mapa d'imatge</value>
   </data>
   <data name="italic" xml:space="preserve">
     <value>Cursiva</value>
@@ -81,29 +75,5 @@
   </data>
   <data name="list" xml:space="preserve">
     <value>Llista</value>
-  </data>
-  <data name="list_numbered" xml:space="preserve">
-    <value>Llista ordenada</value>
-  </data>
-  <data name="size._" xml:space="preserve">
-    <value>Mida de la lletra</value>
-  </data>
-  <data name="size.tiny" xml:space="preserve">
-    <value>Molt petita</value>
-  </data>
-  <data name="size.small" xml:space="preserve">
-    <value>Petita</value>
-  </data>
-  <data name="size.normal" xml:space="preserve">
-    <value>Normal</value>
-  </data>
-  <data name="size.large" xml:space="preserve">
-    <value>Gran</value>
-  </data>
-  <data name="spoilerbox" xml:space="preserve">
-    <value>Caixa Desvetllament</value>
-  </data>
-  <data name="strikethrough" xml:space="preserve">
-    <value>Barrat</value>
   </data>
 </root>

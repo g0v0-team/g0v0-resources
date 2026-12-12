@@ -61,25 +61,13 @@
   <data name="deleted" xml:space="preserve">
     <value>изтрито</value>
   </data>
-  <data name="deleted_by" xml:space="preserve">
-    <value>изтрито {0} от {1}</value>
-  </data>
-  <data name="deleted_by_system" xml:space="preserve">
-    <value>система</value>
-  </data>
   <data name="deleted_count" xml:space="preserve">
     <value>{0} изтрит коментар|{0} изтрити коментара</value>
-  </data>
-  <data name="edited" xml:space="preserve">
-    <value>редактирано {0} от {1}</value>
   </data>
   <data name="pinned" xml:space="preserve">
     <value>закачено</value>
   </data>
   <data name="empty" xml:space="preserve">
-    <value>Все още няма коментари.</value>
-  </data>
-  <data name="empty_other" xml:space="preserve">
     <value>Все още няма коментари.</value>
   </data>
   <data name="load_replies" xml:space="preserve">
@@ -91,58 +79,16 @@
   <data name="title" xml:space="preserve">
     <value>Коментари</value>
   </data>
-  <data name="commentable_name.beatmapset" xml:space="preserve">
-    <value>Бийтмап</value>
-  </data>
-  <data name="commentable_name.build" xml:space="preserve">
-    <value>Списък с промени</value>
-  </data>
-  <data name="commentable_name.news_post" xml:space="preserve">
-    <value>Новини</value>
-  </data>
-  <data name="commentable_name._deleted" xml:space="preserve">
-    <value>Изтрит елемент</value>
-  </data>
-  <data name="editor.textarea_hint._" xml:space="preserve">
-    <value>Натисни Enter за {0}. Използвай Shift + Enter за нов ред.</value>
-  </data>
-  <data name="editor.textarea_hint.edit" xml:space="preserve">
-    <value>запазване</value>
-  </data>
-  <data name="editor.textarea_hint.new" xml:space="preserve">
-    <value>публикуване</value>
-  </data>
-  <data name="editor.textarea_hint.reply" xml:space="preserve">
-    <value>отговор</value>
-  </data>
   <data name="guest_button.new" xml:space="preserve">
     <value>Влез, за да коментирате</value>
   </data>
   <data name="guest_button.reply" xml:space="preserve">
     <value>Влез, за да отговорите</value>
   </data>
-  <data name="index.nav_comments" xml:space="preserve">
-    <value>коментари</value>
-  </data>
-  <data name="index.nav_title" xml:space="preserve">
-    <value>последни коментари</value>
-  </data>
-  <data name="index.no_comments" xml:space="preserve">
-    <value>не са намерени коментари...</value>
-  </data>
-  <data name="ogp.title" xml:space="preserve">
-    <value>коментар от {0}</value>
-  </data>
-  <data name="placeholder.edit" xml:space="preserve">
-    <value>Промяна на този коментар</value>
-  </data>
   <data name="placeholder.new" xml:space="preserve">
     <value>Въведете вашия коментар тук</value>
   </data>
   <data name="placeholder.reply" xml:space="preserve">
     <value>Въведете вашия отговор тук</value>
-  </data>
-  <data name="show.nav_title" xml:space="preserve">
-    <value>коментари</value>
   </data>
 </root>

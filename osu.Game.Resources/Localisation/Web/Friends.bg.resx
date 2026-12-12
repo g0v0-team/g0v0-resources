@@ -61,9 +61,6 @@
   <data name="title_compact" xml:space="preserve">
     <value>приятели</value>
   </data>
-  <data name="too_many" xml:space="preserve">
-    <value>Достигнат е максималният брой приятели</value>
-  </data>
   <data name="buttons.add" xml:space="preserve">
     <value>добави приятел</value>
   </data>

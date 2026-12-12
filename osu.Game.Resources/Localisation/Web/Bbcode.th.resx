@@ -61,17 +61,11 @@
   <data name="bold" xml:space="preserve">
     <value>ตัวหนา</value>
   </data>
-  <data name="heading" xml:space="preserve">
-    <value>หัวข้อ</value>
-  </data>
   <data name="help" xml:space="preserve">
     <value>ช่วยเหลือ</value>
   </data>
   <data name="image" xml:space="preserve">
     <value>รูปภาพ</value>
-  </data>
-  <data name="imagemap" xml:space="preserve">
-    <value>แผนที่ภาพ</value>
   </data>
   <data name="italic" xml:space="preserve">
     <value>ตัวเอียง</value>
@@ -81,29 +75,5 @@
   </data>
   <data name="list" xml:space="preserve">
     <value>รายการ</value>
-  </data>
-  <data name="list_numbered" xml:space="preserve">
-    <value>รายการแบบลำดับเลข</value>
-  </data>
-  <data name="size._" xml:space="preserve">
-    <value>ขนาดตัวอักษร</value>
-  </data>
-  <data name="size.tiny" xml:space="preserve">
-    <value>เล็กมาก</value>
-  </data>
-  <data name="size.small" xml:space="preserve">
-    <value>เล็ก</value>
-  </data>
-  <data name="size.normal" xml:space="preserve">
-    <value>ปานกลาง</value>
-  </data>
-  <data name="size.large" xml:space="preserve">
-    <value>ใหญ่</value>
-  </data>
-  <data name="spoilerbox" xml:space="preserve">
-    <value>กล่องซ่อนข้อความ</value>
-  </data>
-  <data name="strikethrough" xml:space="preserve">
-    <value>ขีดฆ่า</value>
   </data>
 </root>

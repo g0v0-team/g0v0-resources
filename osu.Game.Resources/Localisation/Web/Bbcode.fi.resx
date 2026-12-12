@@ -61,17 +61,11 @@
   <data name="bold" xml:space="preserve">
     <value>Lihavoitu</value>
   </data>
-  <data name="heading" xml:space="preserve">
-    <value>Otsikko</value>
-  </data>
   <data name="help" xml:space="preserve">
     <value>Ohje</value>
   </data>
   <data name="image" xml:space="preserve">
     <value>Kuva</value>
-  </data>
-  <data name="imagemap" xml:space="preserve">
-    <value>Kuvakartta</value>
   </data>
   <data name="italic" xml:space="preserve">
     <value>Kursivoitu</value>
@@ -81,29 +75,5 @@
   </data>
   <data name="list" xml:space="preserve">
     <value>Luettelo</value>
-  </data>
-  <data name="list_numbered" xml:space="preserve">
-    <value>Numeroitu Luettelo</value>
-  </data>
-  <data name="size._" xml:space="preserve">
-    <value>Fonttikoko</value>
-  </data>
-  <data name="size.tiny" xml:space="preserve">
-    <value>Hyvin pieni</value>
-  </data>
-  <data name="size.small" xml:space="preserve">
-    <value>Pieni</value>
-  </data>
-  <data name="size.normal" xml:space="preserve">
-    <value>Normaali</value>
-  </data>
-  <data name="size.large" xml:space="preserve">
-    <value>Iso</value>
-  </data>
-  <data name="spoilerbox" xml:space="preserve">
-    <value>Spoiler Box</value>
-  </data>
-  <data name="strikethrough" xml:space="preserve">
-    <value>Yliviivaus</value>
   </data>
 </root>

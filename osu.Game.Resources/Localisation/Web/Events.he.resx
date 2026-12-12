@@ -58,58 +58,7 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="achievement" xml:space="preserve">
-    <value>&lt;strong&gt;&lt;em&gt;{0}&lt;/em&gt;&lt;/strong&gt; פתח את מדליית "&lt;strong&gt;{1}&lt;/strong&gt;"!</value>
-  </data>
-  <data name="beatmap_playcount" xml:space="preserve">
-    <value>{0} שוחקה {1} פעמים!</value>
-  </data>
-  <data name="beatmapset_approve" xml:space="preserve">
-    <value>{0} על-ידי &lt;strong&gt;{1}&lt;/strong&gt; {2}!</value>
-  </data>
-  <data name="beatmapset_delete" xml:space="preserve">
-    <value>{0} נמחקה.</value>
-  </data>
-  <data name="beatmapset_revive" xml:space="preserve">
-    <value>{0} הוקמה לתחיה משינה נצחית על-ידי &lt;strong&gt;{1}&lt;/strong&gt;.</value>
-  </data>
-  <data name="beatmapset_update" xml:space="preserve">
-    <value>&lt;strong&gt;&lt;em&gt;{0}&lt;/em&gt;&lt;/strong&gt; עדכן את המפה "&lt;em&gt;{1}&lt;/em&gt;"</value>
-  </data>
-  <data name="beatmapset_upload" xml:space="preserve">
-    <value>&lt;strong&gt;&lt;em&gt;{0}&lt;/em&gt;&lt;/strong&gt; שלח מפה חדשה "{1}"</value>
-  </data>
   <data name="empty" xml:space="preserve">
     <value>משתמש זה לא עשה משהו ראוי לציון לאחרונה!</value>
-  </data>
-  <data name="rank" xml:space="preserve">
-    <value>&lt;strong&gt;&lt;em&gt;{0}&lt;/em&gt;&lt;/strong&gt; השיג דירוג #{1} על &lt;em&gt;{2}&lt;/em&gt; ({3})</value>
-  </data>
-  <data name="rank_lost" xml:space="preserve">
-    <value>&lt;strong&gt;&lt;em&gt;{0}&lt;/em&gt;&lt;/strong&gt; הפסיד מקום ראשון על &lt;em&gt;{1}&lt;/em&gt; ({2})</value>
-  </data>
-  <data name="user_support_again" xml:space="preserve">
-    <value>&lt;strong&gt;{0}&lt;/strong&gt; בחר לתמוך ב g0v0! פעם נוספת - תודה על נדיבותך!</value>
-  </data>
-  <data name="user_support_first" xml:space="preserve">
-    <value>&lt;strong&gt;{0}&lt;/strong&gt; נהיה osu!supporter - תודה על נדיבותך!</value>
-  </data>
-  <data name="user_support_gift" xml:space="preserve">
-    <value>&lt;strong&gt;{0}&lt;/strong&gt; קיבל מתנה של osu!supporter!</value>
-  </data>
-  <data name="username_change" xml:space="preserve">
-    <value>&lt;strong&gt;{0}&lt;/strong&gt; שינה את שמו ל- &lt;strong&gt;&lt;em&gt;{1}&lt;/strong&gt;&lt;/em&gt;!</value>
-  </data>
-  <data name="beatmapset_status.approved" xml:space="preserve">
-    <value>אושר</value>
-  </data>
-  <data name="beatmapset_status.loved" xml:space="preserve">
-    <value>נאהב</value>
-  </data>
-  <data name="beatmapset_status.qualified" xml:space="preserve">
-    <value>מוסמך</value>
-  </data>
-  <data name="beatmapset_status.ranked" xml:space="preserve">
-    <value>מדורג</value>
   </data>
 </root>

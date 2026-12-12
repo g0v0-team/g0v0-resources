@@ -58,29 +58,11 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="box.sent" xml:space="preserve">
-    <value>На вашу почту {0} отправлено письмо с кодом подтверждения. Введите его ниже.</value>
-  </data>
-  <data name="box.title" xml:space="preserve">
-    <value>Подтверждение аккаунта</value>
-  </data>
-  <data name="box.verifying" xml:space="preserve">
-    <value>Проверка кода...</value>
-  </data>
-  <data name="box.issuing" xml:space="preserve">
-    <value>Отправка нового кода...</value>
-  </data>
   <data name="box.info.check_spam" xml:space="preserve">
     <value>Проверьте папку «Спам», если вы не можете найти письмо.</value>
   </data>
-  <data name="box.info.recover" xml:space="preserve">
-    <value>Если вы потеряли доступ к своей почте или забыли, какую использовали, пройдите {0}.</value>
-  </data>
   <data name="box.info.recover_link" xml:space="preserve">
     <value>процедуру восстановления</value>
-  </data>
-  <data name="box.info.reissue" xml:space="preserve">
-    <value>Также, вы можете {0} или {1}.</value>
   </data>
   <data name="box.info.reissue_link" xml:space="preserve">
     <value>запросить другой код</value>
@@ -90,38 +72,5 @@
   </data>
   <data name="box_totp.heading" xml:space="preserve">
     <value>Пожалуйста, введите одноразовый пароль из вашего приложения для аутентификации.</value>
-  </data>
-  <data name="box_totp.info.logout._" xml:space="preserve">
-    <value>Также, вы можете {0}.</value>
-  </data>
-  <data name="box_totp.info.logout.link" xml:space="preserve">
-    <value>выйти</value>
-  </data>
-  <data name="box_totp.info.mail_fallback._" xml:space="preserve">
-    <value>Если вы потеряли доступ к приложению, {0}.</value>
-  </data>
-  <data name="box_totp.info.mail_fallback.link" xml:space="preserve">
-    <value>запросите подтверждение входа по электронной почте</value>
-  </data>
-  <data name="errors.expired" xml:space="preserve">
-    <value>Код подтверждения устарел, отправлено новое письмо.</value>
-  </data>
-  <data name="errors.incorrect_key" xml:space="preserve">
-    <value>Неверный код.</value>
-  </data>
-  <data name="errors.retries_exceeded" xml:space="preserve">
-    <value>Неверный код. Вы превысили лимит попыток, поэтому вам отправлено новое письмо.</value>
-  </data>
-  <data name="errors.reissued" xml:space="preserve">
-    <value>Код подтверждения устарел, отправлено новое письмо.</value>
-  </data>
-  <data name="errors.totp_used_key" xml:space="preserve">
-    <value>Этот одноразовый пароль уже был использован. Пожалуйста, подождите немного и введите новый.</value>
-  </data>
-  <data name="errors.totp_gone" xml:space="preserve">
-    <value>Токен аутентификации был отозван, возвращено подтверждение входа по электронной почте. Вам уже отправлено письмо с кодом подтверждения.</value>
-  </data>
-  <data name="errors.unknown" xml:space="preserve">
-    <value>Произошла неизвестная ошибка, отправлено новое письмо.</value>
   </data>
 </root>

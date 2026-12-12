@@ -58,9 +58,6 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="loading_users" xml:space="preserve">
-    <value>зареждане на потребители...</value>
-  </data>
   <data name="talking_in" xml:space="preserve">
     <value>разговаряте в {0}</value>
   </data>
@@ -70,32 +67,8 @@
   <data name="title_compact" xml:space="preserve">
     <value>чат</value>
   </data>
-  <data name="unread_messages" xml:space="preserve">
-    <value>непрочетени съобщения</value>
-  </data>
-  <data name="cannot_send.channel" xml:space="preserve">
-    <value>Неуспешно изпращане на съобщение в дадения канал. Това може да се дължи на някоя от следните причини:</value>
-  </data>
-  <data name="cannot_send.user" xml:space="preserve">
-    <value>Неуспешно изпращане на съобщение до дадения потребител. Това може да се дължи на някоя от следните причини:</value>
-  </data>
-  <data name="channels.confirm_part" xml:space="preserve">
-    <value>Искате ли да скриете този канал? Ще продължите да получавате съобщения от канала.</value>
-  </data>
-  <data name="channels.create" xml:space="preserve">
-    <value>създаване на оповестяване</value>
-  </data>
-  <data name="channels.join" xml:space="preserve">
-    <value>присъединяване към канал</value>
-  </data>
-  <data name="channels.none" xml:space="preserve">
-    <value>няма канал</value>
-  </data>
   <data name="channels.list.title.announce" xml:space="preserve">
     <value>Известия</value>
-  </data>
-  <data name="channels.list.title.group" xml:space="preserve">
-    <value>Групи</value>
   </data>
   <data name="channels.list.title.pm" xml:space="preserve">
     <value>Лични съобщения</value>
@@ -106,43 +79,7 @@
   <data name="channels.list.title.team" xml:space="preserve">
     <value>Отбор</value>
   </data>
-  <data name="form.title.announcement" xml:space="preserve">
-    <value>Създаване на ново оповестяване</value>
-  </data>
-  <data name="form.labels.description" xml:space="preserve">
-    <value>описание</value>
-  </data>
-  <data name="form.labels.message" xml:space="preserve">
-    <value>съобщение</value>
-  </data>
-  <data name="form.labels.name" xml:space="preserve">
-    <value>име на стая</value>
-  </data>
-  <data name="form.labels.users" xml:space="preserve">
-    <value>добавяне на играчи</value>
-  </data>
-  <data name="not_found.message" xml:space="preserve">
-    <value>Тук няма нищо, може би сте напуснали канал или вече не съществува...</value>
-  </data>
-  <data name="not_found.title" xml:space="preserve">
-    <value>каналът не е намерен</value>
-  </data>
-  <data name="input.create" xml:space="preserve">
-    <value>Създаване</value>
-  </data>
-  <data name="input.disabled" xml:space="preserve">
-    <value>неуспешно изпратено съобщение...</value>
-  </data>
-  <data name="input.disconnected" xml:space="preserve">
-    <value>Връзката е прекъсната</value>
-  </data>
   <data name="input.placeholder" xml:space="preserve">
     <value>напиши своето съобщение...</value>
-  </data>
-  <data name="input.send" xml:space="preserve">
-    <value>Изпращане</value>
-  </data>
-  <data name="join_channels.loading" xml:space="preserve">
-    <value>Зареждане на списък с канали...</value>
   </data>
 </root>

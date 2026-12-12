@@ -58,35 +58,8 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="countries.all" xml:space="preserve">
-    <value>All</value>
-  </data>
-  <data name="countries.title" xml:space="preserve">
-    <value>Country</value>
-  </data>
-  <data name="daily_challenge.beatmap" xml:space="preserve">
-    <value>Difficulty</value>
-  </data>
-  <data name="daily_challenge.theme" xml:space="preserve">
-    <value>Theme</value>
-  </data>
-  <data name="daily_challenge.top_10p" xml:space="preserve">
-    <value>Top 10% Score</value>
-  </data>
-  <data name="daily_challenge.top_50p" xml:space="preserve">
-    <value>Top 50% Score</value>
-  </data>
-  <data name="daily_challenge.unavailable.future" xml:space="preserve">
-    <value>No daily challenge at the specified date yet!</value>
-  </data>
-  <data name="daily_challenge.unavailable.past" xml:space="preserve">
-    <value>No daily challenge at the specified date!</value>
-  </data>
   <data name="filter.title" xml:space="preserve">
     <value>Show</value>
-  </data>
-  <data name="filter.variant.title" xml:space="preserve">
-    <value>Variant</value>
   </data>
   <data name="kudosu.total" xml:space="preserve">
     <value>Earned</value>
@@ -100,83 +73,20 @@
   <data name="matchmaking.plays" xml:space="preserve">
     <value>Plays</value>
   </data>
-  <data name="matchmaking.points" xml:space="preserve">
-    <value>Points</value>
-  </data>
-  <data name="matchmaking.provisional" xml:space="preserve">
-    <value>Provisional rating due to an insufficient number of recent matches</value>
-  </data>
   <data name="matchmaking.rating" xml:space="preserve">
     <value>Rating</value>
   </data>
   <data name="matchmaking.wins" xml:space="preserve">
     <value>Wins</value>
   </data>
-  <data name="multiplayer.room_name" xml:space="preserve">
-    <value>Room Name</value>
-  </data>
-  <data name="performance.insufficient_history" xml:space="preserve">
-    <value>This user has less than 30 days of recent ranking history.</value>
-  </data>
-  <data name="top_plays.empty" xml:space="preserve">
-    <value>The data is being calculated...</value>
-  </data>
-  <data name="top_plays.last_updated" xml:space="preserve">
-    <value>Last updated</value>
-  </data>
-  <data name="playlists.charts" xml:space="preserve">
-    <value>spotlights (old)</value>
-  </data>
-  <data name="playlists.featured" xml:space="preserve">
-    <value>featured</value>
-  </data>
-  <data name="playlists.season_room" xml:space="preserve">
-    <value>season room</value>
-  </data>
-  <data name="playlists.seasons" xml:space="preserve">
-    <value>seasons</value>
-  </data>
   <data name="type.country" xml:space="preserve">
     <value>country</value>
-  </data>
-  <data name="type.daily_challenge" xml:space="preserve">
-    <value>daily challenge</value>
-  </data>
-  <data name="type.global" xml:space="preserve">
-    <value>global</value>
   </data>
   <data name="type.kudosu" xml:space="preserve">
     <value>kudosu</value>
   </data>
-  <data name="type.matchmaking" xml:space="preserve">
-    <value>ranked play</value>
-  </data>
   <data name="type.playlists" xml:space="preserve">
     <value>playlists</value>
-  </data>
-  <data name="type.team" xml:space="preserve">
-    <value>team</value>
-  </data>
-  <data name="type.top_plays" xml:space="preserve">
-    <value>top plays</value>
-  </data>
-  <data name="seasons.empty" xml:space="preserve">
-    <value>There are no rooms in this season yet.</value>
-  </data>
-  <data name="seasons.ongoing" xml:space="preserve">
-    <value>This season is still ongoing (there will be more playlists added).</value>
-  </data>
-  <data name="seasons.room_count" xml:space="preserve">
-    <value>Playlist count</value>
-  </data>
-  <data name="seasons.summary" xml:space="preserve">
-    <value>View Season Summary</value>
-  </data>
-  <data name="seasons.url" xml:space="preserve">
-    <value>Display more informations on that season.</value>
-  </data>
-  <data name="seasons.validation.not_enough_factors" xml:space="preserve">
-    <value>there is not enough score factors for proper calculation</value>
   </data>
   <data name="spotlight.end_date" xml:space="preserve">
     <value>End Date</value>
@@ -195,15 +105,6 @@
   </data>
   <data name="stat.active_users" xml:space="preserve">
     <value>Active Users</value>
-  </data>
-  <data name="stat.country" xml:space="preserve">
-    <value>Country</value>
-  </data>
-  <data name="stat.division" xml:space="preserve">
-    <value>Division</value>
-  </data>
-  <data name="stat.members" xml:space="preserve">
-    <value>Members</value>
   </data>
   <data name="stat.play_count" xml:space="preserve">
     <value>Play Count</value>

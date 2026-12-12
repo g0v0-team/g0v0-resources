@@ -58,67 +58,7 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="index.description" xml:space="preserve">
-    <value>Iepriekš sagatavotas ritma-karšu kolekcijas ar savstarpēji kopīgu tēmu.</value>
-  </data>
-  <data name="index.empty" xml:space="preserve">
-    <value>Drīzumā!</value>
-  </data>
-  <data name="index.nav_title" xml:space="preserve">
-    <value>saraksts</value>
-  </data>
-  <data name="index.title" xml:space="preserve">
-    <value>Ritma-Karšu Pakas</value>
-  </data>
-  <data name="index.blurb.important" xml:space="preserve">
-    <value>IZLASI ŠO PIRMS LEJUPIELĀDES</value>
-  </data>
-  <data name="index.blurb.install_instruction" xml:space="preserve">
-    <value>Instalācija: Kad paka ir lejupielādēta, izvelc tās saturu savā g0v0! Dziesmas direktorijā, un g0v0! izdarīs visu pārējo.</value>
-  </data>
   <data name="show.created_by" xml:space="preserve">
     <value>no {0}</value>
-  </data>
-  <data name="show.download" xml:space="preserve">
-    <value>Lejupielādēt</value>
-  </data>
-  <data name="show.item.cleared" xml:space="preserve">
-    <value>nokārtots</value>
-  </data>
-  <data name="show.item.not_cleared" xml:space="preserve">
-    <value>nav nokārtots</value>
-  </data>
-  <data name="show.no_diff_reduction._" xml:space="preserve">
-    <value>{0} nevar izmantot, lai nokārtotu šo paku.</value>
-  </data>
-  <data name="show.no_diff_reduction.link" xml:space="preserve">
-    <value>Grūtības samazināšanas modifikācijas</value>
-  </data>
-  <data name="mode.artist" xml:space="preserve">
-    <value>Mākslinieks/Albums</value>
-  </data>
-  <data name="mode.chart" xml:space="preserve">
-    <value>Uzmanības Centrā</value>
-  </data>
-  <data name="mode.featured" xml:space="preserve">
-    <value>Kontraktētais Mākslinieks</value>
-  </data>
-  <data name="mode.loved" xml:space="preserve">
-    <value>Iemīļoto Projekts</value>
-  </data>
-  <data name="mode.standard" xml:space="preserve">
-    <value>Standarta</value>
-  </data>
-  <data name="mode.theme" xml:space="preserve">
-    <value>Tēma</value>
-  </data>
-  <data name="mode.tournament" xml:space="preserve">
-    <value>Turnīrs</value>
-  </data>
-  <data name="require_login._" xml:space="preserve">
-    <value>Jums ir jābūt {0}, lai lejupielādētu</value>
-  </data>
-  <data name="require_login.link_text" xml:space="preserve">
-    <value>pierakstījies</value>
   </data>
 </root>

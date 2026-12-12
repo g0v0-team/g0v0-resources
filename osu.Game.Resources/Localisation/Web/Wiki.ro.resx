@@ -64,20 +64,8 @@
   <data name="show.incomplete_or_outdated" xml:space="preserve">
     <value>Conținutul acestei pagini este incomplet sau învechit. Daca poți să ajuti, te rog ia în considerare actualizare acestui articol!</value>
   </data>
-  <data name="show.missing" xml:space="preserve">
-    <value>Pagina solicitată "{0}" nu a putut fi găsită.</value>
-  </data>
-  <data name="show.missing_title" xml:space="preserve">
-    <value>Nu a fost găsit</value>
-  </data>
-  <data name="show.missing_translation" xml:space="preserve">
-    <value>Pagina solicitată nu a putut fi găsită pentru limba selectată momentan.</value>
-  </data>
   <data name="show.needs_cleanup_or_rewrite" xml:space="preserve">
     <value>Această pagină nu îndeplinește standardele wiki-ului osu! și trebuie curățată sau rescrisă. Daca puteți ajuta, vă rugăm să luați în considerare actualizarea articolului!</value>
-  </data>
-  <data name="show.search" xml:space="preserve">
-    <value>Căută pagini existente pentru {0}.</value>
   </data>
   <data name="show.stub" xml:space="preserve">
     <value>Acest articol este incomplet și momentan așteaptă pentru extinderea de către cineva.</value>
@@ -87,12 +75,6 @@
   </data>
   <data name="show.edit.link" xml:space="preserve">
     <value>Afișează pe GitHub</value>
-  </data>
-  <data name="show.edit.refresh" xml:space="preserve">
-    <value>Reîmprospătează</value>
-  </data>
-  <data name="show.translation.legal" xml:space="preserve">
-    <value>Această traducere este dată doar pentru comoditate. Originalul {0} este singura versiune din punct de vedere legal al acestui text.</value>
   </data>
   <data name="show.translation.outdated" xml:space="preserve">
     <value>Această pagină conține o traducere învechită a conținutului original. Te rugăm să verifici {0} pentru o informație cât mai exactă (ia în considerare actualizarea traducerii dacă ești în măsură să ajuți)!</value>

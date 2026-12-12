@@ -58,35 +58,8 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="show.non_preserved" xml:space="preserve">
-    <value>Tämä suoritus on merkitty poistettavaksi ja se katoaa pian.</value>
-  </data>
-  <data name="show.title" xml:space="preserve">
-    <value>{0}'n tulos: {1} [{2}]</value>
-  </data>
-  <data name="show.beatmap.by" xml:space="preserve">
-    <value>artisti: {0}</value>
-  </data>
   <data name="show.player.by" xml:space="preserve">
     <value>Pelaaja</value>
-  </data>
-  <data name="show.player.played_on" xml:space="preserve">
-    <value>Pelattu</value>
-  </data>
-  <data name="show.player.submitted_on" xml:space="preserve">
-    <value>Tulos lähetetty</value>
-  </data>
-  <data name="show.player.watched" xml:space="preserve">
-    <value>Katsottu</value>
-  </data>
-  <data name="show.player.watched_count" xml:space="preserve">
-    <value>{0} kerran|{0} kertaa</value>
-  </data>
-  <data name="show.player.rank.country" xml:space="preserve">
-    <value>Maakohtainen sijoitus</value>
-  </data>
-  <data name="show.player.rank.global" xml:space="preserve">
-    <value>Maailmanlaajuinen sijoitus</value>
   </data>
   <data name="status.non_best" xml:space="preserve">
     <value>Vain parhaat henkilökohtaiset tulokset myöntävät pp{0}ä</value>
@@ -96,8 +69,5 @@
   </data>
   <data name="status.processing" xml:space="preserve">
     <value>Pisteitä lasketaan ja ne näytetään pian</value>
-  </data>
-  <data name="status.no_rank" xml:space="preserve">
-    <value>Tällä tuloksella ei ole sijoitusta, koska se ei ole rankattu tai on merkitty poistettavaksi</value>
   </data>
 </root>

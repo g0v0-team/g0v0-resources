@@ -61,17 +61,11 @@
   <data name="bold" xml:space="preserve">
     <value>Pogrubienie</value>
   </data>
-  <data name="heading" xml:space="preserve">
-    <value>Nagłówek</value>
-  </data>
   <data name="help" xml:space="preserve">
     <value>Pomoc</value>
   </data>
   <data name="image" xml:space="preserve">
     <value>Obraz</value>
-  </data>
-  <data name="imagemap" xml:space="preserve">
-    <value>Mapa obrazu</value>
   </data>
   <data name="italic" xml:space="preserve">
     <value>Kursywa</value>
@@ -81,29 +75,5 @@
   </data>
   <data name="list" xml:space="preserve">
     <value>Lista punktowana</value>
-  </data>
-  <data name="list_numbered" xml:space="preserve">
-    <value>Lista numerowana</value>
-  </data>
-  <data name="size._" xml:space="preserve">
-    <value>Rozmiar czcionki</value>
-  </data>
-  <data name="size.tiny" xml:space="preserve">
-    <value>Malutka</value>
-  </data>
-  <data name="size.small" xml:space="preserve">
-    <value>Mała</value>
-  </data>
-  <data name="size.normal" xml:space="preserve">
-    <value>Normalna</value>
-  </data>
-  <data name="size.large" xml:space="preserve">
-    <value>Duża</value>
-  </data>
-  <data name="spoilerbox" xml:space="preserve">
-    <value>Blok ze spoilerem</value>
-  </data>
-  <data name="strikethrough" xml:space="preserve">
-    <value>Przekreślenie</value>
   </data>
 </root>

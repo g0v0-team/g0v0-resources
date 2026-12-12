@@ -58,26 +58,11 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="countries.all" xml:space="preserve">
-    <value>הכל</value>
-  </data>
-  <data name="countries.title" xml:space="preserve">
-    <value>מדינה</value>
-  </data>
-  <data name="daily_challenge.beatmap" xml:space="preserve">
-    <value>רמת קושי</value>
-  </data>
   <data name="filter.title" xml:space="preserve">
     <value>הצג</value>
   </data>
-  <data name="filter.variant.title" xml:space="preserve">
-    <value>אחר</value>
-  </data>
   <data name="type.country" xml:space="preserve">
     <value>מדינה</value>
-  </data>
-  <data name="type.global" xml:space="preserve">
-    <value>גלובלי</value>
   </data>
   <data name="spotlight.end_date" xml:space="preserve">
     <value>תאריך סיום</value>
@@ -96,9 +81,6 @@
   </data>
   <data name="stat.active_users" xml:space="preserve">
     <value>משתמשים פעילים</value>
-  </data>
-  <data name="stat.country" xml:space="preserve">
-    <value>מדינה</value>
   </data>
   <data name="stat.play_count" xml:space="preserve">
     <value>מספר משחקים</value>

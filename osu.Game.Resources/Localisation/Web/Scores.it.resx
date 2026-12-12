@@ -58,35 +58,8 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="show.non_preserved" xml:space="preserve">
-    <value>Questo punteggio è contrassegnato per la cancellazione e scomparirà presto.</value>
-  </data>
-  <data name="show.title" xml:space="preserve">
-    <value>{0} su {1} [{2}]</value>
-  </data>
-  <data name="show.beatmap.by" xml:space="preserve">
-    <value>di {0}</value>
-  </data>
   <data name="show.player.by" xml:space="preserve">
     <value>Giocata da</value>
-  </data>
-  <data name="show.player.played_on" xml:space="preserve">
-    <value>Giocato su</value>
-  </data>
-  <data name="show.player.submitted_on" xml:space="preserve">
-    <value>Inviato il</value>
-  </data>
-  <data name="show.player.watched" xml:space="preserve">
-    <value>Guardato</value>
-  </data>
-  <data name="show.player.watched_count" xml:space="preserve">
-    <value>{0} volta|{0} volte</value>
-  </data>
-  <data name="show.player.rank.country" xml:space="preserve">
-    <value> Classifica Nazionale</value>
-  </data>
-  <data name="show.player.rank.global" xml:space="preserve">
-    <value>Classifica Globale</value>
   </data>
   <data name="status.non_best" xml:space="preserve">
     <value>Solo i punteggi migliori conferiscono pp</value>
@@ -96,8 +69,5 @@
   </data>
   <data name="status.processing" xml:space="preserve">
     <value>Questo punteggio dev'essere ancora calcolato e verrà mostrato presto</value>
-  </data>
-  <data name="status.no_rank" xml:space="preserve">
-    <value>Questo punteggio non ha classifica in quanto non è classificato oppure è contrassegnato per la cancellazione</value>
   </data>
 </root>

@@ -61,17 +61,8 @@
   <data name="deleted" xml:space="preserve">
     <value>vymazaný</value>
   </data>
-  <data name="deleted_by" xml:space="preserve">
-    <value>vymazané {0} používateľom {1}</value>
-  </data>
-  <data name="deleted_by_system" xml:space="preserve">
-    <value>systém</value>
-  </data>
   <data name="deleted_count" xml:space="preserve">
     <value>{0} vymazaný komentár|{0} vymazané komentáre</value>
-  </data>
-  <data name="edited" xml:space="preserve">
-    <value>upravené {0} používateľom {1}</value>
   </data>
   <data name="pinned" xml:space="preserve">
     <value>pripnuté</value>
@@ -82,46 +73,16 @@
   <data name="title" xml:space="preserve">
     <value>Komentáre</value>
   </data>
-  <data name="commentable_name.beatmapset" xml:space="preserve">
-    <value>Beatmapa</value>
-  </data>
-  <data name="commentable_name.build" xml:space="preserve">
-    <value>Zoznam zmien</value>
-  </data>
-  <data name="commentable_name.news_post" xml:space="preserve">
-    <value>Novinky</value>
-  </data>
-  <data name="commentable_name._deleted" xml:space="preserve">
-    <value>Odstránená položka</value>
-  </data>
-  <data name="editor.textarea_hint._" xml:space="preserve">
-    <value>Stlačte klávesu enter na {0}. Použite klávesy shift+enter pre nový riadok.</value>
-  </data>
-  <data name="editor.textarea_hint.edit" xml:space="preserve">
-    <value>uložiť</value>
-  </data>
-  <data name="editor.textarea_hint.new" xml:space="preserve">
-    <value>príspevok</value>
-  </data>
-  <data name="editor.textarea_hint.reply" xml:space="preserve">
-    <value>odpovedať</value>
-  </data>
   <data name="guest_button.new" xml:space="preserve">
     <value>Prihláste sa, aby ste mohli pridať komentár</value>
   </data>
   <data name="guest_button.reply" xml:space="preserve">
     <value>Prihláste sa, aby ste mohli odpovedať</value>
   </data>
-  <data name="placeholder.edit" xml:space="preserve">
-    <value>Upravte komentár tu</value>
-  </data>
   <data name="placeholder.new" xml:space="preserve">
     <value>Sem napíš nový komentár</value>
   </data>
   <data name="placeholder.reply" xml:space="preserve">
     <value>Sem napíš tvoju odpoveď</value>
-  </data>
-  <data name="show.nav_title" xml:space="preserve">
-    <value>komentáre</value>
   </data>
 </root>

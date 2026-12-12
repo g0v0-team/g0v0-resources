@@ -58,29 +58,11 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="box.sent" xml:space="preserve">
-    <value>Na e-mail sme ti poslali overovací kód {0}. Prosím zadaj ho.</value>
-  </data>
-  <data name="box.title" xml:space="preserve">
-    <value>Overenie Účtu</value>
-  </data>
-  <data name="box.verifying" xml:space="preserve">
-    <value>Overovanie...</value>
-  </data>
-  <data name="box.issuing" xml:space="preserve">
-    <value>Vydávanie nového kódu...</value>
-  </data>
   <data name="box.info.check_spam" xml:space="preserve">
     <value>Pokiaľ nemôžeš nájsť e-mail skús sa pozrieť do zložky so spamom.</value>
   </data>
-  <data name="box.info.recover" xml:space="preserve">
-    <value>Pokiaľ nemáš prístup k svojmu e-mailu alebo si zabudol aký si použil, prosím postupuj podľa {0}.</value>
-  </data>
   <data name="box.info.recover_link" xml:space="preserve">
     <value>proces pre obnovu e-mailu tu</value>
-  </data>
-  <data name="box.info.reissue" xml:space="preserve">
-    <value>Taktiež môžeš {0} alebo {1}.</value>
   </data>
   <data name="box.info.reissue_link" xml:space="preserve">
     <value>vyžiadať ďalší kód</value>
@@ -90,38 +72,5 @@
   </data>
   <data name="box_totp.heading" xml:space="preserve">
     <value>Prosím zadaj kód z tvojej autentifikačnej aplikácie.</value>
-  </data>
-  <data name="box_totp.info.logout._" xml:space="preserve">
-    <value>Môžeš sa taktiež {0}.</value>
-  </data>
-  <data name="box_totp.info.logout.link" xml:space="preserve">
-    <value>odhlásiť</value>
-  </data>
-  <data name="box_totp.info.mail_fallback._" xml:space="preserve">
-    <value>Ak nemáš prístup do svojej aplikácie, {0}.</value>
-  </data>
-  <data name="box_totp.info.mail_fallback.link" xml:space="preserve">
-    <value>môžeš sa verifikovať pomocou mailu</value>
-  </data>
-  <data name="errors.expired" xml:space="preserve">
-    <value>Overovací kód vypršal, bol zaslaný nový overovací email.</value>
-  </data>
-  <data name="errors.incorrect_key" xml:space="preserve">
-    <value>Nesprávny overovací kód.</value>
-  </data>
-  <data name="errors.retries_exceeded" xml:space="preserve">
-    <value>Nesprávny overovací kód. Limit pokusov bol dosiahnutý, bol zaslaný nový overovací e-mail.</value>
-  </data>
-  <data name="errors.reissued" xml:space="preserve">
-    <value>Overovací kôd bol znovú vygenerovaný, bol zaslaný nový overovací email.</value>
-  </data>
-  <data name="errors.totp_used_key" xml:space="preserve">
-    <value>Verifikačný kód už bol použitý. Prosím počkaj a použi nový.</value>
-  </data>
-  <data name="errors.totp_gone" xml:space="preserve">
-    <value>Autentifikačný token bol odstránený, prepínam na overovanie mailom. Verifikačný mail bol poslaný.</value>
-  </data>
-  <data name="errors.unknown" xml:space="preserve">
-    <value>Naskytol sa neznámý problém, bol zaslaný nový overovací email.</value>
   </data>
 </root>

@@ -64,20 +64,8 @@
   <data name="show.incomplete_or_outdated" xml:space="preserve">
     <value>O conteúdo nesta página está incompleto ou desatualizado. Se consegue ajudar, considere atualizar o artigo!</value>
   </data>
-  <data name="show.missing" xml:space="preserve">
-    <value>A página requisitada "{0}" não pôde ser encontrada.</value>
-  </data>
-  <data name="show.missing_title" xml:space="preserve">
-    <value>Não encontrada</value>
-  </data>
-  <data name="show.missing_translation" xml:space="preserve">
-    <value>A página solicitada não pôde ser encontrada para o idioma selecionado.</value>
-  </data>
   <data name="show.needs_cleanup_or_rewrite" xml:space="preserve">
     <value>Esta página não cumpre os padrões da wiki do osu! e precisa de ser limpa ou rescrita. Se puder ajudar, considere atualizar o artigo!</value>
-  </data>
-  <data name="show.search" xml:space="preserve">
-    <value>Pesquisar páginas existentes para {0}.</value>
   </data>
   <data name="show.stub" xml:space="preserve">
     <value>Este artigo está incompleto e à espera de alguém para o expandir.</value>
@@ -87,12 +75,6 @@
   </data>
   <data name="show.edit.link" xml:space="preserve">
     <value>Mostrar no GitHub</value>
-  </data>
-  <data name="show.edit.refresh" xml:space="preserve">
-    <value>Recarregar</value>
-  </data>
-  <data name="show.translation.legal" xml:space="preserve">
-    <value>Esta tradução é fornecida apenas para conveniência. A original {0} será a única versão juridicamente vinculativa deste texto.</value>
   </data>
   <data name="show.translation.outdated" xml:space="preserve">
     <value>Esta página contém uma tradução desatualizada do conteúdo original. Consulte a {0} para ter as informações mais exatas (e considere atualizar a tradução, caso possa ajudar)!</value>

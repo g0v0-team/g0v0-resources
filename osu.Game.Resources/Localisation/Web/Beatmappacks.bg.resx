@@ -58,67 +58,7 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="index.description" xml:space="preserve">
-    <value>Предварително пакетирани колекции от бийтмапове, базирани на обща тема.</value>
-  </data>
-  <data name="index.empty" xml:space="preserve">
-    <value>Очаквайте скоро!</value>
-  </data>
-  <data name="index.nav_title" xml:space="preserve">
-    <value>пакети</value>
-  </data>
-  <data name="index.title" xml:space="preserve">
-    <value>Бийтмап пакети</value>
-  </data>
-  <data name="index.blurb.important" xml:space="preserve">
-    <value>ПРОЧЕТИ ТОВА ПРЕДИ ИЗТЕГЛЯНЕ</value>
-  </data>
-  <data name="index.blurb.install_instruction" xml:space="preserve">
-    <value>Инсталиране: след изтегляне на пакет с песни, разархивирайте съдържанието на файла във вашата g0v0! директория, папка Songs, и g0v0! ще свърши останалата работа. </value>
-  </data>
   <data name="show.created_by" xml:space="preserve">
     <value>от {0}</value>
-  </data>
-  <data name="show.download" xml:space="preserve">
-    <value>Изтегляне</value>
-  </data>
-  <data name="show.item.cleared" xml:space="preserve">
-    <value>преминат</value>
-  </data>
-  <data name="show.item.not_cleared" xml:space="preserve">
-    <value>не е преминат</value>
-  </data>
-  <data name="show.no_diff_reduction._" xml:space="preserve">
-    <value>{0} не се използват, за да бъде означен пакетът като преминат.</value>
-  </data>
-  <data name="show.no_diff_reduction.link" xml:space="preserve">
-    <value>Модове променящи трудност</value>
-  </data>
-  <data name="mode.artist" xml:space="preserve">
-    <value>Автор / Албум</value>
-  </data>
-  <data name="mode.chart" xml:space="preserve">
-    <value>Под прожекторите</value>
-  </data>
-  <data name="mode.featured" xml:space="preserve">
-    <value>Представени автори</value>
-  </data>
-  <data name="mode.loved" xml:space="preserve">
-    <value>Проект обичани</value>
-  </data>
-  <data name="mode.standard" xml:space="preserve">
-    <value>Стандартни</value>
-  </data>
-  <data name="mode.theme" xml:space="preserve">
-    <value>Тема</value>
-  </data>
-  <data name="mode.tournament" xml:space="preserve">
-    <value>Турнир</value>
-  </data>
-  <data name="require_login._" xml:space="preserve">
-    <value>Трябва да сте {0}, за да изтеглите</value>
-  </data>
-  <data name="require_login.link_text" xml:space="preserve">
-    <value>влезли в профила си</value>
   </data>
 </root>

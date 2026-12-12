@@ -58,32 +58,8 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="countries.all" xml:space="preserve">
-    <value>Всички</value>
-  </data>
-  <data name="countries.title" xml:space="preserve">
-    <value>Държавно</value>
-  </data>
-  <data name="daily_challenge.beatmap" xml:space="preserve">
-    <value>Трудност</value>
-  </data>
-  <data name="daily_challenge.top_10p" xml:space="preserve">
-    <value>Топ 10% резултати </value>
-  </data>
-  <data name="daily_challenge.top_50p" xml:space="preserve">
-    <value>Топ 50% резултати </value>
-  </data>
-  <data name="daily_challenge.unavailable.future" xml:space="preserve">
-    <value>Все още няма дневно предизвикателство на посочената дата!</value>
-  </data>
-  <data name="daily_challenge.unavailable.past" xml:space="preserve">
-    <value>Няма дневно предизвикателство на посочената дата!</value>
-  </data>
   <data name="filter.title" xml:space="preserve">
     <value>Покажи</value>
-  </data>
-  <data name="filter.variant.title" xml:space="preserve">
-    <value>Вариант</value>
   </data>
   <data name="kudosu.total" xml:space="preserve">
     <value>Спечелени</value>
@@ -94,38 +70,11 @@
   <data name="kudosu.used" xml:space="preserve">
     <value>Похарчени</value>
   </data>
-  <data name="performance.insufficient_history" xml:space="preserve">
-    <value>Потребителят има по-малко от 30 дни скорошна история в класирането.</value>
-  </data>
   <data name="type.country" xml:space="preserve">
     <value>държава</value>
   </data>
-  <data name="type.daily_challenge" xml:space="preserve">
-    <value>предизвикателство</value>
-  </data>
-  <data name="type.global" xml:space="preserve">
-    <value>Глобално</value>
-  </data>
   <data name="type.kudosu" xml:space="preserve">
     <value>kudosu</value>
-  </data>
-  <data name="type.team" xml:space="preserve">
-    <value>отбор</value>
-  </data>
-  <data name="seasons.empty" xml:space="preserve">
-    <value>Все още няма плейлисти за този сезон.</value>
-  </data>
-  <data name="seasons.ongoing" xml:space="preserve">
-    <value>Сезонът все още продължава (ще има повече плейлисти).</value>
-  </data>
-  <data name="seasons.room_count" xml:space="preserve">
-    <value>Брой плейлисти</value>
-  </data>
-  <data name="seasons.url" xml:space="preserve">
-    <value>Повече информация за текущия сезон.</value>
-  </data>
-  <data name="seasons.validation.not_enough_factors" xml:space="preserve">
-    <value>няма достатъчно фактори за оценка за правилно изчисление</value>
   </data>
   <data name="spotlight.end_date" xml:space="preserve">
     <value>Крайна дата</value>
@@ -144,15 +93,6 @@
   </data>
   <data name="stat.active_users" xml:space="preserve">
     <value>Активни потребители</value>
-  </data>
-  <data name="stat.country" xml:space="preserve">
-    <value>Държава</value>
-  </data>
-  <data name="stat.division" xml:space="preserve">
-    <value>Дивизия</value>
-  </data>
-  <data name="stat.members" xml:space="preserve">
-    <value>Членове</value>
   </data>
   <data name="stat.play_count" xml:space="preserve">
     <value>Брой игри</value>

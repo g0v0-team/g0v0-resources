@@ -61,9 +61,6 @@
   <data name="title_compact" xml:space="preserve">
     <value>достар</value>
   </data>
-  <data name="too_many" xml:space="preserve">
-    <value>Достар саны шегіне жетті</value>
-  </data>
   <data name="buttons.add" xml:space="preserve">
     <value>достарға қосу</value>
   </data>

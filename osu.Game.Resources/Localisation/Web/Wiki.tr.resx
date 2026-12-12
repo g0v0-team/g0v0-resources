@@ -64,20 +64,8 @@
   <data name="show.incomplete_or_outdated" xml:space="preserve">
     <value>Bu sayfadaki içerik tamamlanmamış veya güncel değil. Eğer yardım edebilecekseniz, lütfen makaleyi güncellemeyi bir düşünün!</value>
   </data>
-  <data name="show.missing" xml:space="preserve">
-    <value>İstenilen "{0}" sayfası bulunamadı.</value>
-  </data>
-  <data name="show.missing_title" xml:space="preserve">
-    <value>Bulunamadı</value>
-  </data>
-  <data name="show.missing_translation" xml:space="preserve">
-    <value>İstenilen sayfa seçilen dilde bulunamadı.</value>
-  </data>
   <data name="show.needs_cleanup_or_rewrite" xml:space="preserve">
     <value>Bu sayfa osu! wiki standartlarına uymamaktadır, bu nedenle düzenlenmeli veya yeniden yazılmalıdır. Eğer yardımcı olabilirseniz, lütfen makaleyi güncellemeyi bir düşünün!</value>
-  </data>
-  <data name="show.search" xml:space="preserve">
-    <value>{0} için mevcut sayfaları ara.</value>
   </data>
   <data name="show.stub" xml:space="preserve">
     <value>Bu makale henüz taslak halindedir ve birisi tarafından genişletilmeyi beklemektedir.</value>
@@ -87,12 +75,6 @@
   </data>
   <data name="show.edit.link" xml:space="preserve">
     <value>GitHub'da göster</value>
-  </data>
-  <data name="show.edit.refresh" xml:space="preserve">
-    <value>Yenile</value>
-  </data>
-  <data name="show.translation.legal" xml:space="preserve">
-    <value>Bu çeviri yalnızca kolaylık açısından eklenmiştir. Orijinal {0} bu metnin yasal olarak tek bağlayıcı versiyonu olacaktır.</value>
   </data>
   <data name="show.translation.outdated" xml:space="preserve">
     <value>Bu sayfa orijinal içeriğin güncel olmayan bir çevirisini barındırıyor. En doğru bilgi için {0} sayfasını ziyaret edin (ve eğer yardım edebiliyorsanız çeviriyi güncellemeyi bir düşünün)!</value>

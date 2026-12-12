@@ -58,46 +58,7 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="comment.empty" xml:space="preserve">
-    <value>Walang komentong naitala.</value>
-  </data>
-  <data name="comment.page_title" xml:space="preserve">
-    <value>listahang ng komento na naitala</value>
-  </data>
-  <data name="comment.title" xml:space="preserve">
-    <value>mga komento</value>
-  </data>
-  <data name="comment.table.latest_comment_empty" xml:space="preserve">
-    <value>walang mga komento</value>
-  </data>
-  <data name="comment.table.latest_comment_value" xml:space="preserve">
-    <value>{0} ni {1}</value>
-  </data>
-  <data name="forum_topic.title" xml:space="preserve">
-    <value>paksa</value>
-  </data>
-  <data name="index.title_compact" xml:space="preserve">
-    <value>listahan na naitala</value>
-  </data>
-  <data name="mapping.empty" xml:space="preserve">
-    <value>Walang pinapatnubay na mapper.</value>
-  </data>
   <data name="mapping.followers" xml:space="preserve">
     <value>tumatangkilik sa mapper</value>
-  </data>
-  <data name="mapping.page_title" xml:space="preserve">
-    <value>listahan ng mga mapper na naitala</value>
-  </data>
-  <data name="mapping.title" xml:space="preserve">
-    <value>mapper</value>
-  </data>
-  <data name="mapping.to_0" xml:space="preserve">
-    <value>huwag na ipagbigay-alam sakin kung ang user ay nag-upload ng panibagong beatmap</value>
-  </data>
-  <data name="mapping.to_1" xml:space="preserve">
-    <value>ipagbigay-alam sa akin kung ang user ay nag-upload ng panibagong beatmap</value>
-  </data>
-  <data name="modding.title" xml:space="preserve">
-    <value>talakayan ng beatmap</value>
   </data>
 </root>

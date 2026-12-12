@@ -61,9 +61,6 @@
   <data name="bold" xml:space="preserve">
     <value>מודגש</value>
   </data>
-  <data name="heading" xml:space="preserve">
-    <value>כותרת</value>
-  </data>
   <data name="help" xml:space="preserve">
     <value>עזרה</value>
   </data>
@@ -78,29 +75,5 @@
   </data>
   <data name="list" xml:space="preserve">
     <value>רשימה</value>
-  </data>
-  <data name="list_numbered" xml:space="preserve">
-    <value>רשימה ממוספרת</value>
-  </data>
-  <data name="size._" xml:space="preserve">
-    <value>גודל גופן</value>
-  </data>
-  <data name="size.tiny" xml:space="preserve">
-    <value>זעיר</value>
-  </data>
-  <data name="size.small" xml:space="preserve">
-    <value>קטן</value>
-  </data>
-  <data name="size.normal" xml:space="preserve">
-    <value>רגיל</value>
-  </data>
-  <data name="size.large" xml:space="preserve">
-    <value>גדול</value>
-  </data>
-  <data name="spoilerbox" xml:space="preserve">
-    <value>תיבת ספוילר</value>
-  </data>
-  <data name="strikethrough" xml:space="preserve">
-    <value>קו חוצה</value>
   </data>
 </root>

@@ -58,29 +58,11 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="box.sent" xml:space="preserve">
-    <value>Eine E-Mail mit einem Bestätigungscode wurde an {0} gesendet. Bitte gib diesen Code ein.</value>
-  </data>
-  <data name="box.title" xml:space="preserve">
-    <value>Accountverifizierung</value>
-  </data>
-  <data name="box.verifying" xml:space="preserve">
-    <value>Wird überprüft...</value>
-  </data>
-  <data name="box.issuing" xml:space="preserve">
-    <value>Erstelle einen neuen Code...</value>
-  </data>
   <data name="box.info.check_spam" xml:space="preserve">
     <value>Überprüfe auch deinen Spam-Ordner, wenn du die E-Mail nicht finden kannst.</value>
   </data>
-  <data name="box.info.recover" xml:space="preserve">
-    <value>Wenn du keinen Zugriff auf deine E-Mail hast oder nicht mehr weißt, welche du verwendest, dann gehe {0}.</value>
-  </data>
   <data name="box.info.recover_link" xml:space="preserve">
     <value>hier zur E-Mail-Wiederherstellung</value>
-  </data>
-  <data name="box.info.reissue" xml:space="preserve">
-    <value>Du kannst auch einen {0} oder dich {1}.</value>
   </data>
   <data name="box.info.reissue_link" xml:space="preserve">
     <value>neuen Code anfordern</value>
@@ -90,38 +72,5 @@
   </data>
   <data name="box_totp.heading" xml:space="preserve">
     <value>Bitte gib die PIN aus deiner Authentifizierungs-App ein.</value>
-  </data>
-  <data name="box_totp.info.logout._" xml:space="preserve">
-    <value>Du kannst dich auch {0}.</value>
-  </data>
-  <data name="box_totp.info.logout.link" xml:space="preserve">
-    <value>ausloggen</value>
-  </data>
-  <data name="box_totp.info.mail_fallback._" xml:space="preserve">
-    <value>Wenn du keinen Zugriff auf deine App hast, {0}.</value>
-  </data>
-  <data name="box_totp.info.mail_fallback.link" xml:space="preserve">
-    <value>kannst du dich auch per E-Mail authentifizieren</value>
-  </data>
-  <data name="errors.expired" xml:space="preserve">
-    <value>Der Bestätigungscode ist abgelaufen, eine neue E-Mail wurde gesendet.</value>
-  </data>
-  <data name="errors.incorrect_key" xml:space="preserve">
-    <value>Inkorrekter Bestätigungscode.</value>
-  </data>
-  <data name="errors.retries_exceeded" xml:space="preserve">
-    <value>Inkorrekter Bestätigungscode. Wiederholungslimit wurde überschritten, eine neue E-Mail wurde gesendet.</value>
-  </data>
-  <data name="errors.reissued" xml:space="preserve">
-    <value>Neuer Bestätigungscode wurde angefordert, eine neue E-Mail wurde gesendet.</value>
-  </data>
-  <data name="errors.totp_used_key" xml:space="preserve">
-    <value>Die PIN wurde bereits verwendet. Bitte warte und verwende eine neue.</value>
-  </data>
-  <data name="errors.totp_gone" xml:space="preserve">
-    <value>Die Zwei-Faktor-Authentifizierung wurde deaktiviert. Es wird auf die Authentifizierung per E-Mail gewechselt. Eine E-Mail mit einem PIN wurde bereits versendet.</value>
-  </data>
-  <data name="errors.unknown" xml:space="preserve">
-    <value>Ein unbekannter Fehler ist aufgetreten, eine neue E-Mail wurde gesendet.</value>
   </data>
 </root>

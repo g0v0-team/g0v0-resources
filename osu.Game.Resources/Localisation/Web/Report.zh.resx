@@ -58,47 +58,11 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="beatmapset.button" xml:space="preserve">
-    <value>举报</value>
-  </data>
-  <data name="beatmapset.title" xml:space="preserve">
-    <value>举报 {0} 的谱面？</value>
-  </data>
-  <data name="beatmapset_discussion_post.button" xml:space="preserve">
-    <value>举报</value>
-  </data>
-  <data name="beatmapset_discussion_post.title" xml:space="preserve">
-    <value>举报 {0} 的帖子？</value>
-  </data>
   <data name="comment.button" xml:space="preserve">
     <value>举报</value>
   </data>
   <data name="comment.title" xml:space="preserve">
     <value>举报 {0} 的评论？</value>
-  </data>
-  <data name="forum_post.button" xml:space="preserve">
-    <value>举报</value>
-  </data>
-  <data name="forum_post.title" xml:space="preserve">
-    <value>举报 {0} 的帖子？</value>
-  </data>
-  <data name="message.button" xml:space="preserve">
-    <value>举报消息</value>
-  </data>
-  <data name="message.title" xml:space="preserve">
-    <value>举报 {0} 的消息？</value>
-  </data>
-  <data name="scores.button" xml:space="preserve">
-    <value>举报成绩</value>
-  </data>
-  <data name="scores.title" xml:space="preserve">
-    <value>举报 {0} 的成绩？</value>
-  </data>
-  <data name="team.button" xml:space="preserve">
-    <value>举报战队</value>
-  </data>
-  <data name="team.title" xml:space="preserve">
-    <value>举报 {0} 的战队？</value>
   </data>
   <data name="user.button" xml:space="preserve">
     <value>举报</value>

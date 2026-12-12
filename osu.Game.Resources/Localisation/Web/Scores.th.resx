@@ -58,26 +58,8 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="show.non_preserved" xml:space="preserve">
-    <value>คะแนนนี้ถูกทำเครื่องหมายสำหรับการลบและจะหายไปในไม่ช้า</value>
-  </data>
-  <data name="show.title" xml:space="preserve">
-    <value>{0} บน {1} [{2}]</value>
-  </data>
-  <data name="show.beatmap.by" xml:space="preserve">
-    <value>โดย {0}</value>
-  </data>
   <data name="show.player.by" xml:space="preserve">
     <value>เล่นโดย</value>
-  </data>
-  <data name="show.player.submitted_on" xml:space="preserve">
-    <value>เล่นเมื่อ</value>
-  </data>
-  <data name="show.player.rank.country" xml:space="preserve">
-    <value>อันดับประเทศ</value>
-  </data>
-  <data name="show.player.rank.global" xml:space="preserve">
-    <value>อันดับโลก</value>
   </data>
   <data name="status.non_best" xml:space="preserve">
     <value>เฉพาะคะแนนที่ดีที่สุดของผู้เล่น จะให้ pp</value>
@@ -87,8 +69,5 @@
   </data>
   <data name="status.processing" xml:space="preserve">
     <value>คะแนนนี้กำลังถูกคำนวนอยู่ และจะถูกแสดงในไม่ช้า</value>
-  </data>
-  <data name="status.no_rank" xml:space="preserve">
-    <value>คะแนนนี้ไม่มีอันดับเนื่องจากยังไม่ได้รับการจัดอันดับหรือถูกทำเครื่องหมายสำหรับการลบ</value>
   </data>
 </root>

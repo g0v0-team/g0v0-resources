@@ -64,20 +64,8 @@
   <data name="show.incomplete_or_outdated" xml:space="preserve">
     <value>Zawartość tej strony jest niepełna lub przedawniona. Jeżeli chcesz pomóc, zaktualizuj informacje w artykule!</value>
   </data>
-  <data name="show.missing" xml:space="preserve">
-    <value>Poszukiwana strona „{0}” nie została odnaleziona.</value>
-  </data>
-  <data name="show.missing_title" xml:space="preserve">
-    <value>Nie znaleziono</value>
-  </data>
-  <data name="show.missing_translation" xml:space="preserve">
-    <value>Poszukiwana strona nie została odnaleziona dla aktualnie wybranego języka.</value>
-  </data>
   <data name="show.needs_cleanup_or_rewrite" xml:space="preserve">
     <value>Ta strona nie spełnia standardów wiki osu! i wymaga poprawek. Jeżeli chcesz pomóc, zaktualizuj informacje w artykule!</value>
-  </data>
-  <data name="show.search" xml:space="preserve">
-    <value>Przeszukaj istniejące strony, używając frazy {0}.</value>
   </data>
   <data name="show.stub" xml:space="preserve">
     <value>Zawartość tej strony jest niepełna. Jeżeli chcesz pomóc, zaktualizuj informacje w artykule!</value>
@@ -87,12 +75,6 @@
   </data>
   <data name="show.edit.link" xml:space="preserve">
     <value>Pokaż na GitHubie</value>
-  </data>
-  <data name="show.edit.refresh" xml:space="preserve">
-    <value>Odśwież</value>
-  </data>
-  <data name="show.translation.legal" xml:space="preserve">
-    <value>Niniejsze tłumaczenie zostało stworzone wyłącznie dla ułatwienia komunikacji. Jedynie {0} językową tego tekstu należy traktować jako prawnie wiążącą.</value>
   </data>
   <data name="show.translation.outdated" xml:space="preserve">
     <value>Tłumaczenie tego artykułu jest nieaktualne. Sprawdź {0} dla najdokładniejszych informacji (oraz zaktualizuj tłumaczenie samodzielnie, jeśli chcesz pomóc)!</value>

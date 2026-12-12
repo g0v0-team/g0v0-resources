@@ -58,100 +58,10 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="match.beatmap-deleted" xml:space="preserve">
-    <value>خريطة محذوفة</value>
-  </data>
-  <data name="match.failed" xml:space="preserve">
-    <value>فشل</value>
-  </data>
-  <data name="match.header" xml:space="preserve">
-    <value>الغرف الجماعية</value>
-  </data>
-  <data name="match.in-progress" xml:space="preserve">
-    <value>(مباراة في التقدم)</value>
-  </data>
-  <data name="match.in_progress_spinner_label" xml:space="preserve">
-    <value>مباراة في التقدم</value>
-  </data>
-  <data name="match.loading-events" xml:space="preserve">
-    <value>جارِ تحميل الأحداث...</value>
-  </data>
-  <data name="match.winner" xml:space="preserve">
-    <value>{0} فاز</value>
-  </data>
-  <data name="match.winner_by" xml:space="preserve">
-    <value>{0} فاز بفارق {1}</value>
-  </data>
-  <data name="match.events.game_aborted" xml:space="preserve">
-    <value>تم إلغاء اللعبة</value>
-  </data>
-  <data name="match.events.game_aborted_no_user" xml:space="preserve">
-    <value>تم إلغاء اللعبة</value>
-  </data>
-  <data name="match.events.game_completed" xml:space="preserve">
-    <value>انتهت اللعبة</value>
-  </data>
-  <data name="match.events.game_completed_no_user" xml:space="preserve">
-    <value>انتهت اللعبة</value>
-  </data>
-  <data name="match.events.host_changed" xml:space="preserve">
-    <value>أصبح {0} المضيف</value>
-  </data>
-  <data name="match.events.host_changed_no_user" xml:space="preserve">
-    <value>تم تغيير المضيف</value>
-  </data>
-  <data name="match.events.player_joined" xml:space="preserve">
-    <value>{0} انضم للغرفة</value>
-  </data>
-  <data name="match.events.player_joined_no_user" xml:space="preserve">
-    <value>انضم لاعب للغرفة</value>
-  </data>
-  <data name="match.events.player_kicked" xml:space="preserve">
-    <value>{0} تم طرده من الغرفة</value>
-  </data>
-  <data name="match.events.player_kicked_no_user" xml:space="preserve">
-    <value>تم طرد لاعب من الغرفة</value>
-  </data>
-  <data name="match.events.player_left" xml:space="preserve">
-    <value>{0} غادر الغرفة</value>
-  </data>
-  <data name="match.events.room_created_no_user" xml:space="preserve">
-    <value>تم إنشاء الغرفة</value>
-  </data>
-  <data name="match.events.room_disbanded" xml:space="preserve">
-    <value>تم إنهاء الغرفة</value>
-  </data>
-  <data name="match.events.room_disbanded_no_user" xml:space="preserve">
-    <value>تم إنهاء الغرفة</value>
-  </data>
-  <data name="match.score.stats.accuracy" xml:space="preserve">
-    <value>الدقة</value>
-  </data>
   <data name="match.score.stats.combo" xml:space="preserve">
     <value>كومبو</value>
   </data>
-  <data name="match.score.stats.score" xml:space="preserve">
-    <value>المجموع</value>
-  </data>
   <data name="match.team_types.head_to_head" xml:space="preserve">
     <value>مواجهة مباشرة</value>
-  </data>
-  <data name="match.teams.blue" xml:space="preserve">
-    <value>الفريق الازرق</value>
-  </data>
-  <data name="match.teams.red" xml:space="preserve">
-    <value>الفريق الاحمر</value>
-  </data>
-  <data name="game.scoring-type.score" xml:space="preserve">
-    <value>أعلى نتيجة</value>
-  </data>
-  <data name="game.scoring-type.accuracy" xml:space="preserve">
-    <value>اعلى دقة</value>
-  </data>
-  <data name="game.scoring-type.combo" xml:space="preserve">
-    <value>اعلى كومبو</value>
-  </data>
-  <data name="game.scoring-type.scorev2" xml:space="preserve">
-    <value>نظام النقاط V2</value>
   </data>
 </root>

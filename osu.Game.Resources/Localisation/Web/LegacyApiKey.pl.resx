@@ -61,34 +61,4 @@
   <data name="new" xml:space="preserve">
     <value>Nowy klucz API</value>
   </data>
-  <data name="none" xml:space="preserve">
-    <value>Brak klucza.</value>
-  </data>
-  <data name="docs._" xml:space="preserve">
-    <value>Dokumentacja jest dostępna na {0}.</value>
-  </data>
-  <data name="docs.github" xml:space="preserve">
-    <value>GitHubie</value>
-  </data>
-  <data name="form.create" xml:space="preserve">
-    <value>Utwórz klucz</value>
-  </data>
-  <data name="view.hide" xml:space="preserve">
-    <value>Ukryj klucz</value>
-  </data>
-  <data name="view.show" xml:space="preserve">
-    <value>Pokaż klucz</value>
-  </data>
-  <data name="view.delete" xml:space="preserve">
-    <value>Usuń</value>
-  </data>
-  <data name="warning.line1" xml:space="preserve">
-    <value>Nie udostępniaj tego innym użytkownikom.</value>
-  </data>
-  <data name="warning.line2" xml:space="preserve">
-    <value>Jest to równoznaczne z upublicznieniem swojego hasła.</value>
-  </data>
-  <data name="warning.line3" xml:space="preserve">
-    <value>Twoje konto może zostać przejęte.</value>
-  </data>
 </root>

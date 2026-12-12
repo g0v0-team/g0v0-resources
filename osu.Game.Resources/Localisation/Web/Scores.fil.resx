@@ -58,35 +58,8 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="show.non_preserved" xml:space="preserve">
-    <value>Ang markang ito ay minarkahan para sa pagtanggal at mawawala sa lalong madaling panahon.</value>
-  </data>
-  <data name="show.title" xml:space="preserve">
-    <value>{0} sa {1} [{2}]</value>
-  </data>
-  <data name="show.beatmap.by" xml:space="preserve">
-    <value>ni {0}</value>
-  </data>
   <data name="show.player.by" xml:space="preserve">
     <value>Nilaro ni</value>
-  </data>
-  <data name="show.player.played_on" xml:space="preserve">
-    <value>Nilaro sa</value>
-  </data>
-  <data name="show.player.submitted_on" xml:space="preserve">
-    <value>Sinumite noong</value>
-  </data>
-  <data name="show.player.watched" xml:space="preserve">
-    <value>Pinanood</value>
-  </data>
-  <data name="show.player.watched_count" xml:space="preserve">
-    <value>{0} beses|{0} beses</value>
-  </data>
-  <data name="show.player.rank.country" xml:space="preserve">
-    <value>Ranggong Pambansa</value>
-  </data>
-  <data name="show.player.rank.global" xml:space="preserve">
-    <value>Pandaigdigang Ranggo</value>
   </data>
   <data name="status.non_best" xml:space="preserve">
     <value>Ang laro na may pinakamataas na iskor lamang ang bibigyan ng pp</value>
@@ -96,8 +69,5 @@
   </data>
   <data name="status.processing" xml:space="preserve">
     <value>Ang iskor ay pinoproseso pa lamang at maipapakita sa mas madaling panahon</value>
-  </data>
-  <data name="status.no_rank" xml:space="preserve">
-    <value>Ang iskor na ito ay walang ranggo dahil ito ay unranked o minarkahan para sa pagbura</value>
   </data>
 </root>

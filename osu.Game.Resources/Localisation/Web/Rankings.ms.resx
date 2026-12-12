@@ -58,32 +58,8 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="countries.all" xml:space="preserve">
-    <value>Semua</value>
-  </data>
-  <data name="countries.title" xml:space="preserve">
-    <value>Negara</value>
-  </data>
-  <data name="daily_challenge.beatmap" xml:space="preserve">
-    <value>Kesukaran</value>
-  </data>
-  <data name="daily_challenge.top_10p" xml:space="preserve">
-    <value>Markah 10% Teratas</value>
-  </data>
-  <data name="daily_challenge.top_50p" xml:space="preserve">
-    <value>Markah 50% Teratas</value>
-  </data>
-  <data name="daily_challenge.unavailable.future" xml:space="preserve">
-    <value>Belum ada cabaran harian pada tarikh yang ditentukan!</value>
-  </data>
-  <data name="daily_challenge.unavailable.past" xml:space="preserve">
-    <value>Tiada cabaran harian pada tarikh yang ditentukan!</value>
-  </data>
   <data name="filter.title" xml:space="preserve">
     <value>Paparkan</value>
-  </data>
-  <data name="filter.variant.title" xml:space="preserve">
-    <value>Pelbagai</value>
   </data>
   <data name="kudosu.total" xml:space="preserve">
     <value>Diperoleh</value>
@@ -94,71 +70,14 @@
   <data name="kudosu.used" xml:space="preserve">
     <value>Digunakan</value>
   </data>
-  <data name="multiplayer.room_name" xml:space="preserve">
-    <value>Nama Bilik</value>
-  </data>
-  <data name="performance.insufficient_history" xml:space="preserve">
-    <value>Sejarah pangkat terkini pengguna ini kurang daripada 30 hari.</value>
-  </data>
-  <data name="top_plays.empty" xml:space="preserve">
-    <value>Data ini sedang dikira...</value>
-  </data>
-  <data name="top_plays.last_updated" xml:space="preserve">
-    <value>Terakhir dikemas kini</value>
-  </data>
-  <data name="playlists.charts" xml:space="preserve">
-    <value>lampu sorot (lama)</value>
-  </data>
-  <data name="playlists.featured" xml:space="preserve">
-    <value>dipaparkan</value>
-  </data>
-  <data name="playlists.season_room" xml:space="preserve">
-    <value>bilik musim</value>
-  </data>
-  <data name="playlists.seasons" xml:space="preserve">
-    <value>musim-musim</value>
-  </data>
   <data name="type.country" xml:space="preserve">
     <value>negara</value>
-  </data>
-  <data name="type.daily_challenge" xml:space="preserve">
-    <value>cabaran harian</value>
-  </data>
-  <data name="type.global" xml:space="preserve">
-    <value>sejagat</value>
   </data>
   <data name="type.kudosu" xml:space="preserve">
     <value>kudosu</value>
   </data>
-  <data name="type.matchmaking" xml:space="preserve">
-    <value>permainan berperingkat</value>
-  </data>
   <data name="type.playlists" xml:space="preserve">
     <value>senarai main</value>
-  </data>
-  <data name="type.team" xml:space="preserve">
-    <value>pasukan</value>
-  </data>
-  <data name="type.top_plays" xml:space="preserve">
-    <value>permainan terbaik</value>
-  </data>
-  <data name="seasons.empty" xml:space="preserve">
-    <value>Musim ini belum memiliki bilik.</value>
-  </data>
-  <data name="seasons.ongoing" xml:space="preserve">
-    <value>Musim ini masih berlangsung (lebih banyak senarai main akan ditambah).</value>
-  </data>
-  <data name="seasons.room_count" xml:space="preserve">
-    <value>Jumlah senarai main</value>
-  </data>
-  <data name="seasons.summary" xml:space="preserve">
-    <value>Lihat Ringkasan Musim</value>
-  </data>
-  <data name="seasons.url" xml:space="preserve">
-    <value>Paparkan lebih banyak maklumat tentang musim tersebut.</value>
-  </data>
-  <data name="seasons.validation.not_enough_factors" xml:space="preserve">
-    <value>faktor permarkahan tidak cukup untuk pengiraan sah</value>
   </data>
   <data name="spotlight.end_date" xml:space="preserve">
     <value>Tarikh Akhir</value>
@@ -177,15 +96,6 @@
   </data>
   <data name="stat.active_users" xml:space="preserve">
     <value>Pengguna Giat</value>
-  </data>
-  <data name="stat.country" xml:space="preserve">
-    <value>Negara</value>
-  </data>
-  <data name="stat.division" xml:space="preserve">
-    <value>Pembahagian</value>
-  </data>
-  <data name="stat.members" xml:space="preserve">
-    <value>Ahli</value>
   </data>
   <data name="stat.play_count" xml:space="preserve">
     <value>Jumlah Mainan</value>

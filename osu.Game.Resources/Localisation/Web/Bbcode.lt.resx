@@ -61,17 +61,11 @@
   <data name="bold" xml:space="preserve">
     <value>Paryškinti</value>
   </data>
-  <data name="heading" xml:space="preserve">
-    <value>Antraštė</value>
-  </data>
   <data name="help" xml:space="preserve">
     <value>Pagalba</value>
   </data>
   <data name="image" xml:space="preserve">
     <value>Paveikslėlis</value>
-  </data>
-  <data name="imagemap" xml:space="preserve">
-    <value>Paveikslėlio Planas</value>
   </data>
   <data name="italic" xml:space="preserve">
     <value>Pasviręs</value>
@@ -81,29 +75,5 @@
   </data>
   <data name="list" xml:space="preserve">
     <value>Sąrašas</value>
-  </data>
-  <data name="list_numbered" xml:space="preserve">
-    <value>Numeruotas sąrašas</value>
-  </data>
-  <data name="size._" xml:space="preserve">
-    <value>Šrifto dydis</value>
-  </data>
-  <data name="size.tiny" xml:space="preserve">
-    <value>Mažytis</value>
-  </data>
-  <data name="size.small" xml:space="preserve">
-    <value>Mažas</value>
-  </data>
-  <data name="size.normal" xml:space="preserve">
-    <value>Normalus</value>
-  </data>
-  <data name="size.large" xml:space="preserve">
-    <value>Didelis</value>
-  </data>
-  <data name="spoilerbox" xml:space="preserve">
-    <value>Spoilerio dėžutė</value>
-  </data>
-  <data name="strikethrough" xml:space="preserve">
-    <value>Perbraukti</value>
   </data>
 </root>

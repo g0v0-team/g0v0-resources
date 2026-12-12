@@ -58,49 +58,7 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="comment.empty" xml:space="preserve">
-    <value>Inga kommentarer bevakade.</value>
-  </data>
-  <data name="comment.page_title" xml:space="preserve">
-    <value>bevakningslista för kommentarer</value>
-  </data>
-  <data name="comment.title" xml:space="preserve">
-    <value>kommentar</value>
-  </data>
-  <data name="comment.table.latest_comment_empty" xml:space="preserve">
-    <value>inga kommentarer</value>
-  </data>
-  <data name="comment.table.latest_comment_value" xml:space="preserve">
-    <value>{0} av {1}</value>
-  </data>
-  <data name="forum_topic.title" xml:space="preserve">
-    <value>forumsämne</value>
-  </data>
-  <data name="index.title_compact" xml:space="preserve">
-    <value>bevakningslistor</value>
-  </data>
-  <data name="mapping.empty" xml:space="preserve">
-    <value>Inga mappare bevakade.</value>
-  </data>
   <data name="mapping.followers" xml:space="preserve">
     <value>mapping-prenumeranter</value>
-  </data>
-  <data name="mapping.page_title" xml:space="preserve">
-    <value>mappar-bevakningslista</value>
-  </data>
-  <data name="mapping.title" xml:space="preserve">
-    <value>mappare</value>
-  </data>
-  <data name="mapping.to_0" xml:space="preserve">
-    <value>sluta notifiera mig när denna användaren laddar upp en ny beatmap</value>
-  </data>
-  <data name="mapping.to_1" xml:space="preserve">
-    <value>notifiera mig när denna användaren laddar upp en ny beatmap</value>
-  </data>
-  <data name="modding.title" xml:space="preserve">
-    <value>beatmapdiskussion</value>
-  </data>
-  <data name="store.too_many" xml:space="preserve">
-    <value>Följgränsen har nåtts.</value>
   </data>
 </root>

@@ -58,47 +58,11 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="beatmapset.button" xml:space="preserve">
-    <value>Pranešti</value>
-  </data>
-  <data name="beatmapset.title" xml:space="preserve">
-    <value>Pranešti {0} beatmap'ą?</value>
-  </data>
-  <data name="beatmapset_discussion_post.button" xml:space="preserve">
-    <value>Pranešti</value>
-  </data>
-  <data name="beatmapset_discussion_post.title" xml:space="preserve">
-    <value>Pranešti {0} įrašą?</value>
-  </data>
   <data name="comment.button" xml:space="preserve">
     <value>Pranešti</value>
   </data>
   <data name="comment.title" xml:space="preserve">
     <value>Pranešti {0} komentarą?</value>
-  </data>
-  <data name="forum_post.button" xml:space="preserve">
-    <value>Pranešti</value>
-  </data>
-  <data name="forum_post.title" xml:space="preserve">
-    <value>Pranešti {0} įrašą?</value>
-  </data>
-  <data name="message.button" xml:space="preserve">
-    <value>Pranešti Žinutę</value>
-  </data>
-  <data name="message.title" xml:space="preserve">
-    <value>Pranešti {0}'o žinutę?</value>
-  </data>
-  <data name="scores.button" xml:space="preserve">
-    <value>Pranešti Rezultatą</value>
-  </data>
-  <data name="scores.title" xml:space="preserve">
-    <value>Pranešti {0} rezultatą?</value>
-  </data>
-  <data name="team.button" xml:space="preserve">
-    <value>Pranešti Komandą</value>
-  </data>
-  <data name="team.title" xml:space="preserve">
-    <value>Pranešti {0}'o komandą?</value>
   </data>
   <data name="user.button" xml:space="preserve">
     <value>Pranešti</value>
