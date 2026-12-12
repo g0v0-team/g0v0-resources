@@ -2,19 +2,22 @@
 
 For AI and automation agents working in this repository. The same rules apply to human contributors.
 
-This repository is **g0v0!resources**: a fork of the upstream resource repository that provides the textures,
-fonts, skins, samples, shaders and localisation strings used by the g0v0! client.
+This repository is **g0v0!resources**: it provides the textures, fonts, skins, samples, shaders and
+localisation strings used by the g0v0! client. Most of the content started as upstream material and has been
+modified since.
 
-That statement is a working premise that **most of the content here is upstream content that has been modified.**
-More than half of this document therefore deals with how to change upstream material without breaking it.
+The fork was **detached from upstream on 2026-12-13**, when the history was rewritten so that every binary
+asset is stored behind Git LFS. Upstream is reference material only now: §5 explains why it is no longer
+merged, how the LFS-backed repository is worked with, and what must never be done to this history.
 
 ---
 
 ## 1. Non-negotiable rules
 
 1. **Never introduce the string `osu!`** (trademark; see [README.md](README.md) and [LICENCE.md](LICENCE.md)). See §4.
-2. **Read §5 in full before merging or rebasing upstream.** A past bad conflict resolution lost work outright.
-   This is mandatory; don't judge changes solely by "CI is green".
+2. **Do not merge or rebase `upstream/*`.** History was rewritten for Git LFS on 2026-12-13, so a merge would
+   re-inject plain blobs into an LFS tree. Read §5 before touching history at all; a past bad conflict
+   resolution lost work outright, and "CI is green" is not a substitute for reading it.
 3. **Localisation lives in `.lang` tables, not in `.resx`.** English comes from the code and is regenerated;
    the other 45 locales are committed tables. Do not re-introduce resx. See §3.
 
@@ -122,8 +125,8 @@ supporter_first=\u0020已成为支持者，感谢你的慷慨支持！
 python -I tools/localisation/scan_strings.py osu.Game.Resources/Localisation/en.lang
 ```
 
-3. Remove or add the same key in the translations you maintain (`zh`, `zh-Hant`). Other locales follow in §5;
-   a missing key falls back to English, which is a legitimate state.
+3. Remove or add the same key in the translations you maintain (`zh`, `zh-Hant`). The other locales are no
+   longer fed automatically (§5.2); a missing key falls back to English, which is a legitimate state.
 4. `python -I tools/localisation/check_lang.py osu.Game.Resources/Localisation --code <client checkout>`.
 
 `scan_strings.py` reads `$G0V0_OSU_PATH` (default `../osu`) for the client tree and always includes
@@ -151,8 +154,8 @@ not a gate. `--strict` turns both into failures, `--all` lists every missing key
 - any other `osu!` → `g0v0!`.
 - a small `KEEP` set names the upstream project on purpose (the disclaimer) and is left alone.
 
-Do not hand-fix brand strings in a table: fix the code, or extend the rules, so the next sync applies the same
-rule instead of looking like a fork edit (§5.4).
+Do not hand-fix brand strings in a table: fix the code, or extend the rules, so any future import applies the
+same rule instead of looking like a fork edit (§5.6).
 
 ---
 
@@ -168,9 +171,9 @@ Where the boundary sits:
   no rule touches it.)
 - **The one nominative exception**: `Disclaimer.community_project_paragraph` names ppy and the upstream project;
   it is in `trademark.KEEP` and must stay.
-- **Upstream sync re-injects them.** Commit `49bb984a` exists precisely because an upstream translation sync
-  brought forbidden strings back. `trademark.py` runs on the sync path for exactly that reason (§5.4), and
-  `check_lang.py` is the gate.
+- **Sync used to re-inject them.** Commit `49bb984a` exists precisely because an upstream translation sync
+  brought forbidden strings back. `trademark.py` ran on that path for exactly that reason (§5.6). Upstream is
+  no longer merged (§5.2), but `check_lang.py` remains the gate for anything that does arrive.
 - `osu!` appearing in an upstream PR is read-only: make the change on the fork side.
 
 Self-check:
@@ -182,23 +185,58 @@ grep -rn "osu!" --include=*.lang osu.Game.Resources/Localisation                
 
 ---
 
-## 5. Upstream sync (mandatory procedure)
+## 5. History policy: Git LFS, and the retired upstream sync
 
-### 5.1 Why this is not a `git merge`
+### 5.1 The repository is LFS-backed, and history was rewritten on 2026-12-13
 
-`v2` carries the `.lang` tables and no resx. Merging a branch that still has resx into it would resolve into
-thousands of modify/delete conflicts and, in the best case, resurrect 5,000 deleted files. So the two histories
-are kept apart:
+Every binary asset — `*.png`, `*.wav`, `*.mp3`, `*.ogg`, `*.jpg`, `*.jpeg`, `*.ttf`, `*.otf`, `*.osz` — goes
+through Git LFS (the rules are in `.gitattributes`). The entire history was rewritten to achieve that
+(`git lfs migrate import --everything`), so **every commit hash from before 2026-12-13 is gone**. The old
+history survives only in the backup mirror and in clones made before that date.
+
+Working rules:
+
+- **Run `git lfs install` before cloning.** Without the filter registered, a checkout writes 130-byte pointer
+  files into the working tree, `dotnet build` packs them into the assembly, and the build still reports
+  success. That silent failure is what the rest of this section exists to prevent.
+- **See 130-byte files starting with `version https://git-lfs.github.com/spec/`?** That is a pointer, not an
+  asset. Run `git lfs install --local && git lfs checkout`.
+- **`git lfs pull`** fetches real content for the current checkout; `git lfs ls-files` lists what is tracked.
+- **Never `git lfs prune`.** It drops objects that no ref reaches, and the local cache is the only copy of
+  every historical revision. Pruning after a rewrite can lose versions that history still references.
+- **Never rewrite history again.** No `git filter-repo`, no second `migrate`, no `--amend` on pushed commits.
+  A second rewrite changes every hash again and strands every collaborator.
+- Local `.git` is deliberately larger than the clone it produces (446 MB of LFS objects against a 32 MiB
+  pack). That cache is what makes checking out an old revision work offline.
+
+### 5.2 Why `upstream/*` is no longer merged
+
+Three independent reasons, any one of which is enough:
+
+1. **LFS vs plain blobs.** Upstream stores the same assets as ordinary blobs. Merging it writes those blobs
+   back into the object graph, so a path ends up sometimes a blob and sometimes a pointer. Every diff then
+   shows the file as modified, and every asset conflict becomes "pointer vs binary".
+2. **Rewritten history.** Both sides descend from commits that no longer exist on this side, so `git merge`
+   sees unrelated histories for identical content.
+3. **resx vs `.lang`.** `v2` carries compressed `.lang` tables and no resx. Merging a resx-era branch into it
+   resolves into thousands of modify/delete conflicts and, in the best case, resurrects 5,000 deleted files.
+
+The fork was detached from upstream on purpose. Reading upstream for reference is fine; merging it is not.
+When a specific upstream asset is wanted, copy the file in as a normal commit — the `clean` filter turns it
+into an LFS pointer on `git add`, which is exactly what the rest of the tree looks like.
+
+### 5.3 Branch layout
 
 | Branch | Content | Role |
 |---|---|---|
-| `g0v0-master` | the resx-era tree, tracks `g0v0/master` | merge `upstream/*` here; never merge this into `v2` |
-| `v2` | `.lang` tables | the branch that is built, tagged and released |
-| `master` | upstream ppy mirror (`origin/master`) | untouched |
+| `v2` | `.lang` tables | the branch that is built, tagged and released; **all new work goes here** |
+| `g0v0-master` | the resx-era tree, tracks `g0v0/master` | historical; never merge this into `v2` |
+| `master` | upstream ppy mirror (`origin/master`) | historical, frozen |
 
-Translations move from one to the other **at the content level**: resx in, three-way merge, tables out.
+`g0v0-master` and `master` are kept only so older history stays reachable. Translations used to move between
+them **at the content level** (resx in, three-way merge, tables out); that path is retired with the rest of §5.
 
-### 5.2 Incident record (still applies on `g0v0-master`)
+### 5.4 Incident record (historical, still instructive)
 
 Two precedents, different causes, identical outcome — **fork work disappears inside a merge commit and is very
 hard to recover afterwards**:
@@ -220,7 +258,11 @@ resx files are the worst case: they are one file made of many small entries, so 
 on a single file is a bet on an entire language or an entire screen — and the usual loss is dozens of
 translations. **This is why `v2` no longer has them.**
 
-### 5.3 Merging upstream into `g0v0-master`
+### 5.5 Merging upstream into `g0v0-master` (retired — do not perform)
+
+Nothing below may be run today: every step assumes plain blobs and pre-rewrite hashes. It is kept because the
+conflict rules still describe exactly how fork work disappears, and that reasoning holds for any future
+three-way merge of asset trees.
 
 ```bash
 # 0. Three remotes: upstream=ppy/osu-resources, origin=personal fork, g0v0=GooGuTeam/g0v0-resources
@@ -252,9 +294,12 @@ comm -23 .git/pre-merge-files.txt .git/post-merge-files.txt   # must be empty
 git log --diff-filter=D --summary HEAD^1..HEAD                # every deletion must be explainable
 ```
 
-### 5.4 Moving the result into `v2`
+### 5.6 Moving the result into `v2` (retired)
 
-`.upstream-base` records the ref whose resx content the tables already contain. Everything after it is new.
+This described how the `.lang` tables were kept in step with the resx-era tree. It cannot run: `.upstream-base`
+records a ref whose commit no longer exists on this side. It is kept as the specification of the per-key merge
+semantics and its two guards — `en.lang` ordering, and `trademark.py` applied to both sides — which remain the
+right rules if a one-off import is ever needed.
 
 ```bash
 git switch v2
@@ -285,7 +330,7 @@ Afterwards:
 3. write the target commit into `.upstream-base` in the same commit;
 4. do not touch `en.lang` — English is code, not upstream (§3.1).
 
-### 5.5 After damage
+### 5.7 After damage
 
 - Do not `git reset --hard` or force-push pushed merge history; that discards work others have built on it.
 - Do what `b598e03f` did: **add a commit that restores the lost content**, with a message saying what was lost
@@ -303,12 +348,15 @@ Afterwards:
   the body whether keys were added or translations rewritten, and whether trademark wording was handled.
 - One PR, one thing. Do not mix localisation with asset or build changes.
 - CI:
+  - **Every workflow checks out with `lfs: true`.** Without it the working tree holds pointers, the packaged
+    assembly ships broken resources, and the build stays green (§5.1). A new workflow needs that option too.
   - `Build` — `dotnet build -c Release osu.Game.Resources` (push + PR).
   - `Localisation` — PR / push to `master` / manual. Checks out `osu.Game/Localisation` from `g0v0-team/g0v0@v2`
     and runs `scan_strings.py --check` plus `check_lang.py`. It goes red when strings change in the client and
     `en.lang` has not caught up — that is a real signal, not a false positive.
   - `Release` — triggered only by a `v*-g0v0` tag (or a manual dispatch with a version). The package version is
-    derived from the tag (`v2026.913.0-g0v0` → NuGet `2026.913.0`).
+    derived from the tag (`v2026.913.0-g0v0` → NuGet `2026.913.0`). A pointer-laden package published here
+    reaches NuGet.org permanently, so `lfs: true` is not optional on this one either.
 - Do not bump `<Version>` in the csproj by hand to release; the tag is the entry point.
 
 ---
@@ -317,6 +365,8 @@ Afterwards:
 
 - Do not commit `bin/`, `obj/`, generated medal output, or IDE/agent configuration.
 - Do not re-add `.resx` files, and do not merge `g0v0-master` into `v2`.
+- Do not merge or rebase `upstream/*`, and do not rewrite history again (§5.2, §5.1).
+- Do not run `git lfs prune` (§5.1), and do not commit a 130-byte pointer where an asset belongs.
 - Do not hand-edit `en.lang`; do not reorder or bulk-"format" a `.lang` file.
 - Do not translate keys that `en.lang` does not declare.
 - Do not "unify" the `osu.Game.Resources` namespace or the packaged assembly name.
