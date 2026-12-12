@@ -1,0 +1,790 @@
+# hr-HR. Keys must exist in en.lang; the English text lives in the code.
+
+[osu.Game.Resources.Localisation.AccountCreation]
+new_player_registration=Registacija novoga igrača
+lets_get_you_started=Hajdemo započeti
+lets_create_an_account=Kreirajmo račun!
+multi_account_warning_help=Ne mogu pristupiti svojem računu!
+multi_account_warning_accept=Razumijem. Ovaj račun nije za mene.
+username_description=Ovo je tvoja javna prisutnost. Bez vulgarnosti, bez lažnog predstavljanja. Izbjegavaj otkrivanje tvojih osobnih podataka, također!
+email_description_1=Adresa će biti korištena za obavijesti, verifikaciju računa i za slučaj da zaboraviš šifru.
+email_description_2=Učini to kako treba!
+
+[osu.Game.Resources.Localisation.AudioSettings]
+audio_section_header=Zvuk
+audio_devices_header=Uređaji
+volume_header=Glasnoća
+output_device=Izlazni uređaj
+positional_hitsound_audio_level=Hitsound stereo razdvajanje
+master_volume=Glavna glasnoća
+master_volume_inactive=Glavna glasnoća (prozor neaktivan)
+effect_volume=Efekti
+music_volume=Glazba\n
+offset_header=Podešavanje Pomaka\n
+audio_offset=Pomak zvuka
+offset_wizard=Čarobnjak za pomak
+
+[osu.Game.Resources.Localisation.BindingSettings]
+shortcut_and_gameplay_bindings=Povezivanje Prečica i igre
+configure=Podesi
+change_bindings_button=promijeniti globalne tipke prečaca i veza za igranje
+
+[osu.Game.Resources.Localisation.ButtonSystem]
+solo=sam
+multi=više igraća
+playlists=popisi za reprodukciju
+play=reproduciraj
+edit=uredi
+browse=pretraži
+settings=postavke
+back=natrag
+exit=izlaz
+
+[osu.Game.Resources.Localisation.Catch.Action]
+move_left=Micanje lijevo
+move_right=Micanje desno
+dash=Ubrzano micanje
+
+[osu.Game.Resources.Localisation.Catch.CatchEditor]
+fruit_tool=Voćka
+juice_stream_tool=Niz kapljica
+banana_shower_tool=Kiša banana
+
+[osu.Game.Resources.Localisation.Chat]
+header_title=razgovor
+header_description=pridruži se razgovoru uživo
+mention_user=Spomeni
+
+[osu.Game.Resources.Localisation.Common]
+back=Nazad
+next=Dalje
+finish=Završi
+enabled=Uključeno
+disabled=Isključeno
+default=Zadano
+width=Širina
+height=Visina
+downloading=Preuzimanje...
+importing=Unošenje...
+deselect_all=Poništi odabir svega
+select_all=Odaberi sve
+beatmaps=Beatmape
+scores=Rezultati
+skins=Skinovi
+collections=Kolekcije
+description=Opis
+menu_bar_edit=Uredi
+undo=Poništi
+redo=Ponovi
+cut=Izreži
+copy=Kopiraj
+paste=Zalijepi
+exit=Izlaz
+
+[osu.Game.Resources.Localisation.DebugSettings]
+import_files=Uvoz datoteka
+
+[osu.Game.Resources.Localisation.Editor]
+create_new_difficulty=Izradi novu težinu
+change_difficulty=Promjeni težinu
+delete_difficulty=Izbriši težinu
+setup_screen=postavljanje
+design_screen=dizajn
+verify_screen=potvrdi
+playback_speed=Brzina reprodukcije
+test_beatmap=Testiraj!
+
+[osu.Game.Resources.Localisation.FirstRunSetupBeatmapScreen]
+header=Dobivanje Beatmapa
+description="Beatmape" su ono što nazivamo levelima koje se mogu igrati. g0v0! ne dolazi s unaprijed učitanim beatmapom. Ovaj će vam korak pomoći da započnete sa svojom kolekcijom beatmapa.
+currently_loaded_beatmaps=Trenutno imate {0} beatmap(a) učitano!
+
+[osu.Game.Resources.Localisation.FirstRunSetupOverlay]
+get_started=Započni
+welcome_title=Dobrodošli
+behaviour=Ponašanje
+new_defaults=Nove zadane postavke
+classic_defaults=Klasične zadane postavke
+
+[osu.Game.Resources.Localisation.GameplaySettings]
+gameplay_section_header=Gameplay
+beatmap_header=Beatmapa
+audio=Zvuk
+h_u_d=HUD
+input=Unos
+background=Pozadina
+dim=Zatamnjivanje pozadine
+blur=Zamagljenje pozadine
+lighten_during_breaks=Osvijetli igralište tokom pauza
+hud_visibility_mode=Način vidljivosti HUD-a
+show_health_display_when_cant_fail=Pokaži prikaz healtha čak i kada ne možete umrijeti
+fade_playfield_when_health_low=Izblijedi igralište u crveno kada je health slab
+key_overlay=Uvijek prikazuj shemu tipka
+always_play_first_combo_break=Uvijek reproduciraj prvi zvuk prekidanja komboa
+score_display_mode=Tip pokazivača bodova
+disable_win_key=Onemoguće Windows tipku tijekom igranja
+mods_header=Modovi
+increase_first_object_visibility=Povećaj preglednost prvog objekta kad su uključeni modovi s vizualnim promjenama
+hide_during_gameplay=Sakrij tijekom igranja
+always_show_hud=Uvijek
+never_show_hud=Nikad
+standardised_score_display=Standardiziran
+classic_score_display=Klasičan
+
+[osu.Game.Resources.Localisation.GlobalActionKeyBinding]
+reset_input_settings=Resetiraj postavke inputa
+toggle_settings=Uključi/isključi postavke
+increase_volume=Pojačavanje glasnoće
+decrease_volume=Smanjivanje glasnoće
+skip_cutscene=Preskoči cutscene
+quick_retry=Brzi ponovni pokušaj (drži)
+take_screenshot=Snimi zaslon
+toggle_gameplay_mouse_buttons=Uključi/isključi tipke miša tijekom igre
+back=Natrag
+increase_scroll_speed=Povećaj brzinu pomicanja
+decrease_scroll_speed=Smanji brzinu pomicanja
+select=Odaberi
+quick_exit=Brzi izlaz (drži)
+music_next=Sljedeća pjesma
+music_prev=Prethodna pjesma
+music_play=Pokreni / zaustavi
+select_previous=Prethodni odabir
+select_next=Sljedeći odabir
+home=Početna
+toggle_notifications=Uključi/isključi obavijesti
+pause_gameplay=Pauziraj gameplay
+editor_test_gameplay=Testiraj gameplay
+hold_for_hud=Drži za HUD
+random_skin=\u0020Nasumičan skin
+toggle_pause_replay=Pauziraj / nastavi reprodukciju
+toggle_in_game_interface=Uključi/isključi sučelje u igri
+toggle_mod_selection=Uključi/isključi Odabir Modova
+deselect_all_mods=Poništi sve modove
+select_next_random=Slučajni
+select_previous_random=Premotaj
+toggle_beatmap_options=Opcije beatmape
+editor_flip_horizontally=Horizontalno okreni odabrano
+editor_flip_vertically=Vertikalno okreni odabrano
+editor_increase_distance_spacing=Povećaj razmak udaljenosti
+editor_decrease_distance_spacing=Smanji razmak udaljenosti
+toggle_skin_editor=Postavi uređivač skina
+toggle_fps_counter=Postavi brojač FPS-a
+previous_volume_meter=Prethodni mjerač zvuka
+next_volume_meter=Sljedeći mjerač zvuka
+
+[osu.Game.Resources.Localisation.HUD.SongProgress]
+show_graph=Prikaži graf težine
+show_graph_description=Je li graf koji prikazuje težinu prikazan prilikom cijelog beatmapa
+
+[osu.Game.Resources.Localisation.JoystickSettings]
+joystick_gamepad=Joystick / Gamepad
+deadzone_threshold=Mrtva zona
+
+[osu.Game.Resources.Localisation.Leaderboard]
+couldnt_fetch_scores=Nismo mogli dohvatiti rezultate!
+please_select_a_beatmap=Molimo odaberite beatmapu!
+leaderboards_are_not_available_for_this_ruleset=Leaderboardovi nisu dostupni za ovaj ruleset!
+leaderboards_are_not_available_for_this_beatmap=Leaderboardovi nisu dostupni za ovu beatmapu!
+no_records_yet=Još nema rekorda!
+please_sign_in_to_view_online_leaderboards=Molimo da se prijavite kako bi vidjeli online leaderboardove!
+
+[osu.Game.Resources.Localisation.LoginPanel]
+do_not_disturb=Ne ometaj
+appear_offline=Prikaži kao izvanmrežno
+signed_in=Prijavljen
+sign_out=Odjavi se
+account=Račun
+remember_username=Zapamti korisničko ime
+stay_signed_in=Ostani prijavljen
+register=Registracija
+
+[osu.Game.Resources.Localisation.ModSelectOverlay]
+mod_select_title=Odabir moda
+mod_select_description=Modovi pružaju različite načine da uživate u igri. Neki imaju efekat na vaš rezultat koji možete postići tokom rangirane igre. Drugi su samo za zabavu.
+mod_customisation=Prilagođavanje modova
+personal_presets=Osobni presetovi
+add_preset=Dodaj preset
+
+[osu.Game.Resources.Localisation.MouseSettings]
+mouse=Miš
+not_applicable_full_screen=Nije primjenjivo u načinu cijelog ekrana
+high_precision_mouse=Visoko precizan miš
+high_precision_mouse_tooltip=Pokušaji zaobići ubrzanje miša bilo kojeg operacijskog sustava. Na Windowsima je to jednako onome što je nekada bilo poznato kao "Neobrađeni unos".
+confine_mouse_mode=Ograničite pokazivač miša na prozor
+disable_mouse_wheel_volume_adjust=Onemogući podešavanje glasnoće koristeći kotačić miša tokom igre
+disable_mouse_wheel_volume_adjust_tooltip=Glasnoća se i dalje može podesiti koristeći kotačić miša držeči "Alt" dugme
+enable_high_precision_for_sensitivity_adjust=Omogući da visoko precizni miš podešava osjetljivost
+cursor_sensitivity=Osjetljivost kursora
+high_precision_platform_warning=Ova postavka ima poznate probleme na vašoj platformi. Ako naiđete na probleme, preporučuje se eksterna prilagodba osjetljivosti i za sada je onemogućeno.
+
+[osu.Game.Resources.Localisation.MultiplayerTeamResultsScreen]
+team_wins=Tim {0} pobjeđuje!
+the_teams_are_tied=Timovi su izjednačili!
+
+[osu.Game.Resources.Localisation.NamedOverlayComponent]
+beatmap_listing_description=traži nove mape
+changelog_description=traži nedavna dev-ažuriranja u g0v0! ekosustavu\n
+dashboard_description=prikaži prijatelje i druge informacije
+rankings_description=pronađi tko je trenutno najbolji
+news_description=dobij novosti o događanjima u zajednici
+wiki_description=baza znanja
+
+[osu.Game.Resources.Localisation.Notifications]
+header_title=obavijesti
+header_description=čekaju te!
+
+[osu.Game.Resources.Localisation.NowPlaying]
+header_title=sada igra
+header_description=upravljaj pjesmom koja se trenutno puštena
+
+[osu.Game.Resources.Localisation.OnlineSettings]
+online_section_header=Online
+alerts_and_privacy_header=Uzbune i Privatnost
+notify_on_mentioned=Pokaži notifikaciju kada Vas neko spomene
+notify_on_private_message=Pokaži notifikaciju kada dobijete privatnu poruku
+integrations_header=Integracije
+discord_rich_presence=Discord Rich Presence
+external_link_warning=Upozori na otvaranje vanjskih linkova
+prefer_no_video=Preuzimanja bez videa
+show_explicit_content=Prikaži eksplicitan sadržaj u rezultatima pretraživanja
+
+[osu.Game.Resources.Localisation.Osu.Action]
+left_button=Lijeva tipka
+right_button=Desna tipka
+smoke=Dim
+
+[osu.Game.Resources.Localisation.Osu.OsuEditor]
+hit_circle_tool=Krug
+slider_tool=Klizač
+spinner_tool=Okretač
+grid_from_points_tool=Mreža
+toggle_grid_snap=Uključi i isključi ravnanje s mrežom
+
+[osu.Game.Resources.Localisation.RulesetSettings]
+rulesets=Rulesetovi
+
+[osu.Game.Resources.Localisation.ScreenImportFromStable]
+header=Unesi
+description=Ako imate instalaciju prethodne verzije od g0v0!, možete odabrati da migrirate svoj postojeći sadržaj. Imajte na umu da će to stvoriti kopiju i neće utjecati na vašu postojeću instalaciju.
+import_button=Unesite sadržaj iz stare verzije
+import_in_progress=Vaš unešeni sadržaj će nastaviti da se unosi u pozadini. Provjerite njegov napredak na bočnoj traci s obavijestima!
+calculating=izračunavanje...
+
+[osu.Game.Resources.Localisation.Settings]
+header_title=postavke
+header_description=promjeni način na koji se g0v0! ponaša
+
+[osu.Game.Resources.Localisation.SkinComponents.BeatmapAttributeText]
+attribute=Atribut
+template=Šablona
+template_description=Podržava {{Label}} i {{Value}}, ali također sadrži proizvoljne atribute poput {{StarRating}} (pogledaj listu atributa za podržane vrijednosti).
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableComponentStrings]
+sprite_name=Ime sprita
+font=Font
+text_element_text=Tekst
+corner_radius=Radius kutova
+corner_radius_description=Kakvi bi zaobljeni kutovi trebali biti.
+show_label=Prikaži oznaku
+
+[osu.Game.Resources.Localisation.SkinEditor]
+components=Komponente
+song_select=Izbor pjesama
+
+[osu.Game.Resources.Localisation.SkinSettings]
+skin_section_header=Skin
+current_skin=Trenutni skin
+skin_layout_editor=Urednik izgleda skina
+gameplay_cursor_size=Veličina kursora u igri
+auto_cursor_size=Podesi veličinu kursora u igri na osnovu trenutne beatmape
+gameplay_cursor_during_touch=Prikaži gameplay kursor tijekom dodirnog ulaza
+beatmap_skins=Beatmap skinovi
+beatmap_colours=Beatmap boje
+beatmap_hitsounds=Beatmap hitsoundovi
+
+[osu.Game.Resources.Localisation.SongSelect]
+locally_modified=Lokalno
+locally_modified_tooltip=Je bila lokalno modificirana
+for_all_difficulties=Za sve težine
+for_selected_difficulty=Za odabranu težinu
+mark_as_played=Označi kao odigrano
+clear_all_local_scores=Obriši sve lokalne rezultate
+
+[osu.Game.Resources.Localisation.StorageErrorDialog]
+storage_error=g0v0! pogreška pohrane
+location_is_not_accessible=Specificirana g0v0! lokacija podataka ("{0}") nije pristupačna. Ako je na vanjskoj pohrani, molimo ponovo povežite uređaj i pokušajte ponovo.
+location_is_empty=Specificirana g0v0! lokacija podataka ("{0}") nije pristupačna. Ako ste pomaknuli podatke, molimo zatvorite g0v0! i vratite ih nazad.
+try_again=Pokušaj ponovo
+use_default_location=Koristi zadanu lokaciju do ponovnog pokretanja
+reset_to_default_location=Resetiraj na zadanu lokaciju
+start_fresh=Započni ponovno na zadanoj lokaciji
+
+[osu.Game.Resources.Localisation.TabletSettings]
+tablet=Tablet
+rotation=Rotacija
+aspect_ratio=Omjer
+lock_aspect_ratio=Zaključaj omjer
+
+[osu.Game.Resources.Localisation.Toast]
+no_key_bound=nema key bound
+music_playback=Reprodukcija Muzike
+pause_track=Pauziraj traku
+play_track=Pusti traku
+restart_track=Restartuj traku
+beatmap_saved=Spremljena beatmapa
+skin_saved=Spremljen skin
+
+[osu.Game.Resources.Localisation.UserInterface]
+user_interface_section_header=Korisničko sučelje
+cursor_rotation=Rotirajte kursor prilikom povlačenja
+menu_cursor_size=Veličina kursora u meniju
+parallax=Paralaksa
+hold_to_confirm_activation_time=Držite da potvrdite vrijeme aktivacije
+main_menu_header=Glavni Meni
+interface_voices=Glasovi sučelja
+osu_music_theme=g0v0! muzička tema
+intro_sequence=Uvodni slijed
+background_source=Izvor pozadine
+seasonal_backgrounds=Sezonske pozadine
+song_select_header=Izbor pjesama
+right_mouse_scroll=Povucite desnom tipkom tipkom do apsolutnog pomicanja
+show_converted_beatmaps=Pokaži pretvorene beatmape
+stars_minimum=Pokaži beatmape od
+stars_maximum=do
+random_selection_algorithm=Algoritam nasumičnog odabira
+no_limit=neograničeno
+
+[osu.Game.Resources.Localisation.Web.Accounts]
+notifications.title=Obavijesti
+privacy.friends_only=blokiraj privatne poruke od osoba koje nisu na tvojoj listi prijatelja
+
+[osu.Game.Resources.Localisation.Web.Artist]
+tracklist.length=dužina
+
+[osu.Game.Resources.Localisation.Web.Authorization]
+require_login=Molimo da se prijaviš kako bi nastavio/la.
+comment.store.disabled=Komentari su onemogućeni
+
+[osu.Game.Resources.Localisation.Web.Bbcode]
+bold=Podebljano
+help=Pomoc
+image=Fotografija
+italic=Ukošen
+link=Poveznica
+list=Lista
+
+[osu.Game.Resources.Localisation.Web.BeatmapDiscussions]
+index.form.beatmapset_status._=Status beatmape
+
+[osu.Game.Resources.Localisation.Web.Beatmappacks]
+show.created_by=od {0}
+
+[osu.Game.Resources.Localisation.Web.Beatmaps]
+hype.required_text=Hype: {0}/{1}
+nominations.required_text=Nominacije: {0}/{1}
+listing.search.prompt=upiši ključne riječi...
+listing.search.not-found-quote=... ne, ništa nije pronađeno.
+listing.search.filters.extra=Dodatno
+listing.search.filters.general=Općenito
+listing.search.filters.genre=Žanr
+listing.search.filters.language=Jezik
+listing.search.filters.mode=Mod
+listing.search.filters.nsfw=Eksplicitni sadržaj
+listing.search.filters.played=Igrano
+listing.search.filters.rank=Postignuti rang
+listing.search.filters.status=Kategorije
+listing.search.sorting.title=Naslov
+listing.search.sorting.artist=Umjetnik
+listing.search.sorting.difficulty=Težina
+listing.search.sorting.favourites=Omiljeni
+listing.search.sorting.updated=Ažurirano
+listing.search.sorting.ranked=Rangiran
+listing.search.sorting.rating=Ocjena
+listing.search.sorting.plays=Igranja
+listing.search.sorting.relevance=Relevantnost
+listing.search.sorting.nominations=Nominacije\u0020
+general.converts=Uključi pretvorene beatmape
+general.featured_artists=Istaknuti umjetnici
+general.follows=Pretplaćeni mapperi
+general.recommended=Preporučena težina\u0020
+general.spotlights=Spotlightirane beatmape
+mode.any=Bilo koji
+status.any=Bilo koji
+status.favourites=Omiljeni
+status.graveyard=Groblje
+status.leaderboard=Ima ljestvicu
+status.loved=Voljeno
+status.mine=Moje mape
+status.pending=Na čekanju
+status.wip=Rad u tijeku
+status.qualified=Kvalificiran
+status.ranked=Rangiran
+genre.any=Bilo koji
+genre.unspecified=Nespecificiran
+genre.video-game=Video igra
+genre.anime=Anime
+genre.rock=Rock
+genre.pop=Pop
+genre.other=Ostalo
+genre.novelty=Novela
+genre.hip-hop=Hip-hop
+genre.electronic=Elektronička
+genre.metal=Metal
+genre.classical=Klasična
+genre.folk=Narodna
+genre.jazz=Jazz
+language.any=Bilo koji
+language.english=Engleski
+language.chinese=Kineski
+language.french=Francuski
+language.german=Njemački
+language.italian=Italijanski
+language.japanese=Japanski
+language.korean=Korejski
+language.spanish=Španjolski
+language.swedish=Švedski
+language.russian=Ruski
+language.polish=Poljski
+language.instrumental=Instrumental
+language.other=Ostalo
+language.unspecified=Nespecificiran
+nsfw.exclude=Sakrij
+nsfw.include=Prikaži\n
+played.any=Bilo koji
+played.played=Igrano
+played.unplayed=Neodigrana
+extra.video=Ima video
+extra.storyboard=Ima storyboard
+rank.xh=Srebreni SS
+rank.sh=Srebreni S
+panel.playcount=Broj igranja: {0}
+panel.favourites=Omiljeni: {0}
+variant.mania.4k=4K
+variant.mania.7k=7K
+
+[osu.Game.Resources.Localisation.Web.Beatmapsets]
+availability.disabled=Ova beatmapa trenutno nije dostupna za preuzimanje.
+availability.parts-removed=Dijelovi ove beatmape su uklonjeni na zahtjev vlasnika ili nositelja prava treće strane.
+availability.more-info=Klikni ovdje za više informacija.
+download.limit_exceeded=Uspori, igraj više.
+featured_artist_badge.label=Istaknuti Izvođač
+panel.download.all=preuzmi
+panel.download.video=preuzmi uz video
+panel.download.no_video=preuzmi bez videa
+nsfw_badge.label=Eksplicitno
+show.details.by_artist=od {0}
+show.details.favourite=Označi beatmapu kao omiljenu
+show.details.favourite_login=Prijavi se kako bi označio/la ovu beatmapu kao omiljenu
+show.details.mapped_by=mapirano od {0}
+show.details.unfavourite=Ukloni beatmapu sa oznake omiljeno
+show.details.download._=Preuzmi
+show.details.download.no-video=bez videa
+show.details.download.video=sa videom
+show.info.description=Opis
+show.info.genre=Žanr
+show.info.language=Jezik
+show.info.mapper_tags=Maperske Oznake
+show.info.nominators=Nominatori
+show.info.points-of-failure=Točke neuspjeha
+show.info.source=Izvor
+show.info.storyboard=Ova beatmapa sadrži storyboard
+show.info.success-rate=Stopa uspjeha
+show.info.user_tags=Korisničke Oznake
+show.info.video=Ova beatmapa sadrži video
+show.scoreboard.country=Rang u državi
+show.scoreboard.friend=Rang prijatelja
+show.scoreboard.global=Globalni rang
+show.scoreboard.team=Timski Rang
+show.scoreboard.headers.accuracy=Preciznost
+show.scoreboard.headers.combo=Najveći combo
+show.scoreboard.headers.mods=Modovi
+show.scoreboard.headers.player=Igrač
+show.scoreboard.headers.rank=Rang
+show.scoreboard.headers.score=Bodovi
+show.scoreboard.headers.score_total=Ukupni Bodovi
+show.scoreboard.headers.time=Vrijeme
+show.scoreboard.no_scores.country=Nitko iz tvoje zemlje još nije postavio rezultat na ovoj mapi!
+show.scoreboard.no_scores.friend=Nitko od tvojih prijatelja još nije postavio rezultat na ovoj mapi!
+show.scoreboard.no_scores.global=Još nema rezultata. Možda bi trebao/la pokušati postaviti jednog?
+show.scoreboard.no_scores.team=Nitko iz tvog tima još nije postavio rezultat na ovoj mapi!
+show.stats.cs=Veličina krugova
+show.stats.cs-mania=Broj tipki
+show.stats.drain=HP trošak
+show.stats.accuracy=Preciznost
+show.stats.ar=Stopa približavanja
+show.stats.stars=Ocjena zvjezdicama
+show.stats.total_length=Duljina (duljina troška: {0})
+show.stats.bpm=BPM
+show.stats.count_circles=Broj krugova
+show.stats.count_sliders=Broj slidera
+show.stats.offset=Online razmak {0}
+show.stats.user-rating=Korisnička ocijena
+show.stats.rating-spread=Širenje ocjena
+show.stats.nominations=Nominacije\u0020
+show.stats.playcount=Broj igranja
+show.status.ranked=Rangirano
+show.status.approved=Odobreno
+show.status.loved=Voljeno
+show.status.qualified=Kvalificiran/a
+show.status.wip=Rad u tijeku
+show.status.pending=Na čekanju
+show.status.graveyard=Groblje
+spotlight_badge.label=Istaknuto
+
+[osu.Game.Resources.Localisation.Web.Chat]
+talking_in=razgovaranje u {0}
+talking_with=razgovaranje sa {0}
+title_compact=razgovor
+channels.list.title.announce=Obaveštenja
+channels.list.title.pm=Direktne Poruke
+channels.list.title.public=Kanali
+channels.list.title.team=Tim
+input.placeholder=upišite poruku...
+
+[osu.Game.Resources.Localisation.Web.Comments]
+deleted=izbrisano
+deleted_count={0} izbrisan komentar|{0} izbrisanih komentara
+pinned=prikvačeno
+empty=Još nema komentara.
+load_replies=učitaj odgovore
+replies_count={0} odgovor|{0} odgovora
+title=Komentari
+guest_button.new=Prijavi se da komentiraš
+guest_button.reply=Prijavi se da odgovoriš
+placeholder.new=Ovdje upiši novi komentar
+placeholder.reply=Upiši svoj odgovor ovdje
+
+[osu.Game.Resources.Localisation.Web.Common]
+saved=Spremljeno
+array_and.words_connector=,\u0020
+array_and.two_words_connector=\u0020i\u0020
+array_and.last_word_connector=, i\u0020
+buttons.back_to_previous=Vrati se na prethodni položaj
+buttons.back_to_top=Povratak na vrh
+buttons.cancel=Poništi
+buttons.clear=Očisti
+buttons.delete=Izbriši
+buttons.edit=Uredi
+buttons.post=Objavi
+buttons.reply=Odgovori
+buttons.see_more=pogledaj više
+buttons.show_deleted=Prikaži izbrisano
+buttons.show_more=prikaži više
+count.hours={0} sat|{0} sata
+count.minutes={0} minuta|{0} minute
+device.keyboard=Tipkovnica
+device.mouse=Miš
+device.tablet=Tablet
+device.touch=Ekran na dodir
+input.search=pretraži...
+pagination.previous=prethodno
+pagination.next=sljedeće
+time.days_ago=Prije {0} dan|Prije{0} dana
+time.now=sada
+
+[osu.Game.Resources.Localisation.Web.Errors]
+unknown=Došlo je do nepoznate greške.
+
+[osu.Game.Resources.Localisation.Web.Follows]
+mapping.followers=pretplatnici mapiranja
+
+[osu.Game.Resources.Localisation.Web.Friends]
+title_compact=prijatelji
+buttons.add=dodaj prijatelja
+buttons.disabled=pratitelji
+buttons.remove=ukloni prijatelja
+
+[osu.Game.Resources.Localisation.Web.GroupHistory]
+view=Prikaz povijesti grupe
+
+[osu.Game.Resources.Localisation.Web.Home]
+search.placeholder=unesite za pretraživanje
+user.beatmaps.new=Nove rangirane beatmape
+user.beatmaps.popular=Popularne beatmape
+
+[osu.Game.Resources.Localisation.Web.Layout]
+header.beatmapsets.show=informacije\n\n
+header.changelog.index=popis
+header.help.index=index
+header.users.modding=modificiranje
+header.users.show=informacije\n\n
+popup_login.login.forgot=Zaboravio/la sam svoje podatke
+
+[osu.Game.Resources.Localisation.Web.LegacyApiKey]
+new=Novi ključ od starijeg API
+
+[osu.Game.Resources.Localisation.Web.Matches]
+match.score.stats.combo=Combo
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Fulfillments]
+supporter_tag.insufficient_paid=Donacija je manja nego što je potrebno za poklon supporter oznake ({0} > {1})
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Store.Product]
+insufficient_stock=Nema dovoljno ovog artikla!
+must_separate=Ovaj artikl se mora kupiti odvojeno od ostalih artikala
+not_available=Ovaj artikl nije dostupan.
+too_many=Možete samo naručiti {0} ovog artikla po narudžbi.
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Token]
+invalid_scope.client_missing_owner=Ovom klijentu nedostaje vlasnik.
+invalid_scope.client_unauthorized=Ovaj klijent nije autoriziran.
+invalid_scope.bot_only=Ovaj scope je dostupan samo za tekstualne chat-botove ili tvoje vlastite klijente.
+
+[osu.Game.Resources.Localisation.Web.News]
+index.title.info=naslovna stranica
+
+[osu.Game.Resources.Localisation.Web.Notifications]
+delete=Izbriši {0}
+loading=Učitavanje nepročitanih notifikacija...
+item.channel.channel._=Nova poruka
+
+[osu.Game.Resources.Localisation.Web.Oauth]
+cancel=Poništi
+
+[osu.Game.Resources.Localisation.Web.PageTitle]
+main.beatmapsets_controller.index=popis beatmapa
+main.beatmapsets_controller.show=beatmap info
+main.changelog_controller._=popis promjena
+main.home_controller.index=kontrolna ploča
+main.news_controller._=vijesti
+main.ranking_controller._=ljestvice
+main.users_controller._=informacije o igraču
+main.wiki_controller._=wiki
+
+[osu.Game.Resources.Localisation.Web.Paypal.Errors]
+instrument_declined=Paypal je odbio odabran način plaćanja.
+invalid_resource_id=Podaci o plaćanju nisu pronađeni.
+invalid_token=Došlo je do pogreške pri dovršavanju plaćanja.
+old_format=Veza za plaćanje je istekla, pokušajte ponovo.
+resource_not_found=Podaci o plaćanju nisu pronađeni.
+unknown=Uplata je odbijena, ali nismo sigurni zašto.
+
+[osu.Game.Resources.Localisation.Web.Rankings]
+filter.title=Prikaži\n
+type.country=države
+spotlight.end_date=Datum Završetka
+spotlight.map_count=Broj Mapa
+spotlight.participants=Sudionici
+spotlight.start_date=Početni Datum
+stat.accuracy=Preciznost
+stat.active_users=Aktivni Korisnici
+stat.play_count=Broj Igranja
+stat.performance=Izvedba
+stat.total_score=Ukupni Bodovi
+stat.ranked_score=Rangirani Bodovi
+stat.average_score=Prosječni Bodovi
+stat.average_performance=Pro. Izv.
+
+[osu.Game.Resources.Localisation.Web.Report]
+comment.button=Prijavi
+comment.title=Prijavi {0} komentar?
+user.button=Prijavi
+user.title=Prijavi {0}?
+
+[osu.Game.Resources.Localisation.Web.Scores]
+show.player.by=Odigrao
+status.non_best=Samo najbolji osobni rezultati nagrađuju pp
+status.processing=Ovaj rezultat se još uvijek izračunava i uskoro će biti prikazan
+
+[osu.Game.Resources.Localisation.Web.Sort]
+_=Svrstaj po
+all=Svi
+friends=Prijatelji
+last_visit=Nedavno aktivan/na
+new=Nedavno
+old=Staro
+rank=Rang
+top=Najbolje
+username=Korisničko ime
+
+[osu.Game.Resources.Localisation.Web.UserVerification]
+box.info.check_spam=Provjeri svoju mapu neželjene pošte ako ne možeš pronaći e-poštu.
+box.info.recover_link=proces oporavka e-pošte ovdje
+box.info.reissue_link=zatražiti novi kȏd
+box.info.logout_link=odjaviti se
+
+[osu.Game.Resources.Localisation.Web.Users]
+blocks.button.block=Blokiraj
+blocks.button.unblock=Odblokiraj
+card.send_message=Pošalji poruku
+login.button=Prijava
+login.password=Lozinka
+login.username=Korisničko ime
+report.button_text=Prijavi
+report.comments=Komentari
+report.placeholder=Navedi sve informacije za koje smatraš da bi mogle biti korisne.
+report.reason=Razlog
+report.thanks=Hvala na tvojoj prijavi!
+report.actions.send=Pošalji prijavu
+report.options.cheating=Varanje
+report.options.insults=Vrijeđanje mene / drugih
+report.options.multiple_accounts=Korištenje više korisničkih profila
+report.options.nonsense=Gluposti
+report.options.other=Ostalo (navedite ispod)
+report.options.spam=Spamanje
+report.options.unwanted_content=Povezivanje neprikladnog sadržaja
+show.first_members=Ovdje od početka
+show.lastvisit_online=Trenutno online
+show.previous_usernames=prethodno znan kao
+show.cover.to_0=Sakrij naslovnicu
+show.cover.to_1=Prikaži naslovnicu
+show.edit.default_playmode.is_default_tooltip=zadani način igre
+show.extra.unranked=Nema nedavnih igranja
+show.extra.beatmaps.title=Beatmape
+show.extra.beatmaps.favourite.title=Omiljene beatmape
+show.extra.beatmaps.graveyard.title=Beatmape na groblju
+show.extra.beatmaps.guest.title=Beatmape sudjelovanja gostiju
+show.extra.beatmaps.loved.title=Voljene beatmape
+show.extra.beatmaps.nominated.title=Nove Rangirane Beatmape
+show.extra.beatmaps.pending.title=Beatmape na čekanju
+show.extra.beatmaps.ranked.title=Rangirane beatmape
+show.extra.historical.title=Povijesno
+show.extra.historical.monthly_playcounts.title=Povijest igranja
+show.extra.historical.monthly_playcounts.count_label=Igranja
+show.extra.historical.most_played.count=puta igrano
+show.extra.historical.most_played.title=Najigranije beatmape
+show.extra.historical.recent_plays.title=Nedavne igre (24h)
+show.extra.historical.replays_watched_counts.title=Povijest gledanja repriza
+show.extra.historical.replays_watched_counts.count_label=Repriza gledano
+show.extra.kudosu.title=Kudosu!
+show.extra.kudosu.total=Ukupno zarađeno Kudosua
+show.extra.kudosu.entry.empty=Ovaj korisnik nema nijedan kudosu!
+show.extra.me.title=ja!
+show.extra.medals.title=Medalje
+show.extra.recent_activity.title=Nedavno
+show.extra.top_ranks.not_ranked=Samo rangirane beatmape nagrađuju pp
+show.extra.top_ranks.pp_weight=procijenjen {0}
+show.extra.top_ranks.title=Rangovi
+show.extra.top_ranks.best.title=Najbolji nastup
+show.extra.top_ranks.first.title=Prva mjesta
+show.extra.top_ranks.pinned.title=Prikvačeni rezultati
+show.rank.country_simple=Rang u državi
+show.rank.global_simple=Globalni rang
+show.rank.highest=Najviši položaj: {0} na {1}
+show.stats.hit_accuracy=Preciznost pogodaka
+show.stats.level=Level {0}
+show.stats.level_progress=Napredak na sljedeću razinu
+show.stats.maximum_combo=Najveći combo
+show.stats.medals=Medalje
+show.stats.play_count=Broj Igranja
+show.stats.play_time=Ukupno vrijeme igranja
+show.stats.ranked_score=Rangirani bodovi
+show.stats.replays_watched_by_others=Reprize koje su gledali drugi
+show.stats.total_hits=Ukupno pogodaka
+show.stats.total_score=Ukupni Bodovi
+status.all=Svi
+status.online=Online
+status.offline=Offline
+view_mode.brick=Pogled cigli
+view_mode.card=Kartični pregled
+view_mode.list=Lista
+
+[osu.Game.Resources.Localisation.Web.Wiki]
+show.fallback_translation=Zatražena stranica još nije dostupna u odabranom jeziku ({0}). Prikazana engleska inačica.
+show.incomplete_or_outdated=Sadržaj na ovoj stranici je nepotpun ili zastario.  Ako možete pomoći, razmislite o ažuriranju članka!
+show.needs_cleanup_or_rewrite=Ova stranica ne zadovoljava standarde g0v0! wiki i treba ga očistiti ili ponovno napisati. Ako možete pomoći, razmislite o ažuriranju članka!
+show.stub=Ovaj članak je nepotpun i čeka da ga netko proširi.
+show.toc=Sadržaj
+show.edit.link=Pogledaj GitHub stranicu
+show.translation.outdated=Ova stranica sadrži zastarjeli prijevod izvornog sadržaja. Molimo provjerite {0} za najtočnije informacije (i razmislite o ažuriranju prijevoda ako možete pomoći)!
+show.translation.default=Engleska inačica

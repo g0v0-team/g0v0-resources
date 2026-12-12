@@ -1,0 +1,1894 @@
+# tr. Keys must exist in en.lang; the English text lives in the code.
+
+[osu.Game.Resources.Localisation.AccountCreation]
+new_player_registration=Yeni oyuncu kaydı
+lets_get_you_started=Hadi başlayalım
+lets_create_an_account=Haydi bir hesap oluşturalım!
+multi_account_warning_help=Yardım edin, hesabıma erişemiyorum!
+multi_account_warning_accept=Anladım. Bu hesap benim için değil.
+username_description=Bu sizin halka açık varlığınız olacak. Küfür yok, taklit yok. Kendi kişisel bilgilerinizi de ifşa etmekten kaçının!
+email_description_1=Bildirimler, hesap doğrulama ve şifrenizi unutmanız durumunda kullanılacaktır. Hiçbir zaman spam yok.
+email_description_2=\u0020Doğru yaptığınızdan emin olun!
+
+[osu.Game.Resources.Localisation.AudioSettings]
+audio_section_header=Ses
+audio_devices_header=Aygıtlar
+volume_header=Ses Düzeyi
+output_device=Çıkış aygıtı
+positional_hitsound_audio_level=Konumsal vuruş sesi seviyesi
+master_volume=Ana ses
+master_volume_inactive=Ana ses (pencere aktif değilken)
+effect_volume=Efekt
+music_volume=Müzik
+offset_header=Ofset ayarlaması
+audio_offset=Ses gecikmesi
+suggested_offset_note=Bir gecikme önerisi almak için birkaç harita oyna!
+suggested_offset_correct=Son {0} oynanışa göre, ofsetin doğru ayarlanmış!
+suggested_offset_value_received=Son {0} oynanışa göre, önerilen ofset {1} ms.
+apply_suggested_offset=Önerilen zamanlamayı uygula
+offset_wizard=Zamanlama sihirbazı
+adjust_beatmap_offset_automatically=Harita zamanlamasını otomatik ayarla
+adjust_beatmap_offset_automatically_tooltip=Etkinleştirildiğinde, son oynanan haritadan önerilen zamanlama uygulanacak.
+legacy_audio_label=Desteklenmeyen ses modunu kullan
+legacy_audio_tooltip=Ses sorunları yaşıyorsanız bunu kullanın. Bu özellik açıldığında ses gecikmesinin daha yüksek olacağını unutmayın.
+
+[osu.Game.Resources.Localisation.BeatmapCarouselFilterGrouping]
+never_played=Asla
+other_symbols=Diğer
+today=Bugün
+yesterday=Dün
+last_week=Geçen hafta
+last_month=Geçen ay
+months_ago={0} ay önce|{0} ay önce
+over_months_ago={0} aydan daha uzun bir süre önce|{0} aydan daha uzun bir süre önce
+unranked=Derecesiz
+under_bpm={0} BPM'in Aşağısında
+range_bpm={0} - {1} BPM
+over_bpm={0} BPM'den fazla
+below_stars={0} Yıldızın altında|{0} Yıldızın altında
+stars={0} yıldız|{0} yıldız
+over_stars={0} Yıldızın üstünde|{0} Yıldızın üstünde
+minutes_or_less={0} dakika ya da daha az|{0} dakika ya da daha az
+over_minutes={0} Dakikanın üstünde|{0} Dakikanın üstünde
+unsourced=Kaynağı yok
+not_in_collection=Koleksiyonda değil
+my_maps=Haritalarım
+unplayed=Oynanmamış
+favourites=Favoriler
+
+[osu.Game.Resources.Localisation.BeatmapLeaderboardWedge]
+scope=Kapsam
+local=Yerel
+global=Küresel
+country=Ülke
+friend=Arkadaş
+team=Takım
+sort=Sıralama
+score=Skor
+accuracy=İsabetlilik
+max_combo=Maksimum Kombo
+misses=Kaçırılanlar
+date=Tarih
+personal_best=Kişisel Rekor
+personal_best_with_position=Kişisel Rekor (#{0:N0} içinden {1:N0})
+
+[osu.Game.Resources.Localisation.BeatmapOffsetControl]
+beatmap_offset=Beatmap offseti
+previous_play=Önceki oynama:
+previous_play_too_short_to_use_for_calibration=Önceki oynama kalibre etmek için çok kısa
+calibrate_using_last_play=Son oynamayı kullanarak kalibre et
+hit_objects_appear_later=(nesneler daha geç görünür)
+hit_objects_appear_earlier=(nesneler daha erken görünür)
+beatmap_offset_was_adjusted_to=Beatmap ofseti {0} ms olarak ayarlandı.
+
+[osu.Game.Resources.Localisation.BeatmapOverlayStrings]
+understood=Anladım
+
+[osu.Game.Resources.Localisation.BeatmapStatisticStrings]
+circles=Daireler
+sliders=Sliderlar
+spinners=Spinnerlar
+hits=Vuruşlar
+drumrolls=Davul ruloları
+swells=Yükselme
+fruits=Meyveler
+juice_streams=Meyve Suyu Akışları
+banana_showers=Muz Duşları
+notes=Notalar
+hold_notes=Uzun Notalar
+
+[osu.Game.Resources.Localisation.BeatmapSubmission]
+beatmap_submission_title=\u0020Beatmap gönderimi
+beatmap_submission_description=Beatmapini dünya ile paylaş!
+content_permissions=İçerik izinleri
+content_permissions_acknowledgement=Anladım
+frequently_asked_questions=Sıkça sorulan sorular
+submission_settings=Gönderim ayarları
+confirm_submission=Beatmap'i gönder!
+exporting=Beatmap uyumluluk için dışa aktarılıyor...
+preparing=Yüklemeye hazırlanılıyor...
+uploading=Beatmap içerikleri yükleniyor...
+finishing=Bitiriliyor...
+content_permissions_disclaimer=Devam etmeden önce, yüklediğiniz içeriğin yüklemeye uygun olup olmadığını kontrol etmenizi rica ediyoruz. Yüklediğiniz içerikten sorumlu olduğunuzu unutmayın ve eğer emin değilseniz, yüklemeden önce içerik oluşturuculardan izin istemeniz gerektiğini unutmayın!
+check_content_usage_guidelines=Daha fazla bilgi için içerik kullanım yönergelerini kontrol edin
+beatmap_ranking_criteria=Beatmap derecelendirme kriterleri
+beatmap_ranking_criteria_description=Yönergeleri karşıladığınızdan emin değil misiniz? Listeyi kontrol edin ve derecelendirme sürecini hızlandırın!
+submission_process=Gönderim süreci
+submission_process_description=Gönderim süreci hakkında emin değil misiniz? Wiki girdisine göz atın!
+mapping_help_forum=Map oluşturma yardım forumu
+mapping_help_forum_description=Map oluşturma ve gönderimi hakkında sorularınız mı var? Forumlarda sor!
+modding_queues_forum=Denetleme sırası forumu
+modding_queues_forum_description=Geri bildirim almakta zorlanıyor musun? Neden bir denetim sırasında sormuyorsun!
+beatmap_submission_target_caption=Beatmap'inizi nerede paylaşmak istersiniz?
+beatmap_submission_target_wip=Yapım Aşamasında / Yardım (tamamlanmamış, derecelendirme için hazır değil)
+beatmap_submission_target_pending=Beklemede (tamamlanmış, derecelendirmeye hazır)
+notify_for_discussion_replies=Tartışma yanıtları için bildirim al
+load_in_browser_after_submission=Gönderim sonrası tarayıcıda aç
+legacy_export_disclaimer=Not: Tüm g0v0! sürümlerinin kullanıcılarının beatmap'inizin keyfini çıkarmasını mümkün kılmak için, beatmap geriye dönük uyumluluğa sahip bir biçimde dışa aktarılacaktır. Bu işlemin beatmapi amaçlanan biçimde oynanabilir tutmasını sağlamak için çaba sarf etmiş olsak da, önceki g0v0! sürümlerinin desteklemediği özelliklerle ilgili bazı veriler kaybolabilir.
+empty_beatmaps_cannot_be_submitted=Boş beatmapler gönderilemez.
+update_beatmap=Beatmap'i güncelle!
+upload_new_beatmap=YENİ beatmap yükle!
+
+[osu.Game.Resources.Localisation.BindingSettings]
+shortcut_and_gameplay_bindings=Kısayol ve oyun içi tuş atamaları
+configure=Yapılandır
+change_bindings_button=kısayol tuşlarını ve oyun kontrollerini değiştir
+
+[osu.Game.Resources.Localisation.BreakInfo]
+current_progress_title=Şu anki ilerleme
+show_info_grade=Derece
+
+[osu.Game.Resources.Localisation.ButtonSystem]
+solo=solo
+multi=çoklu
+playlists=çalma listeleri
+play=oyna
+edit=düzenle
+browse=göz at
+settings=ayarlar
+back=geri
+exit=çık
+daily_challenge=günlük meydan okuma
+lounge=oda
+quick_play=hızlı oyun
+ranked_play=dereceli
+mobile_disclaimer_header=Geliştirme ekibinden önemli mesaj!
+mobile_disclaimer_body=g0v0!yu oyunun tadını çıkartabilecek kişi sayısını en yükseğe çıkarmak için mobil platformlara da yayınlamış olsak da, odak noktamız hala bilgisayar sürümüdür.\n\nDeneyiminiz mükemmel olmayacaktır, ve hatta mobil odaklı yapılan oyunlar ile kıyaslayacak olursanız vasatın altında bir deneyim bile yaşayabilirsiniz.\n\nOyunu sizin için geliştirmeye devam ederken lütfen bize destek olun!
+mobile_disclaimer_ok_button=Anlaşıldı
+
+[osu.Game.Resources.Localisation.Catch.Action]
+move_left=Sola hareket et
+move_right=Sağa hareket et
+dash=Atıl
+
+[osu.Game.Resources.Localisation.Catch.CatchEditor]
+fruit_tool=Meyve
+juice_stream_tool=Meyve Suyu Akışları
+banana_shower_tool=Muz banyosu
+
+[osu.Game.Resources.Localisation.Catch.CatchRuleset]
+circle_size_description=Meyvelerin büyüklüğünü etkiler.
+fruit_radius=Meyve yarıçapı
+approach_rate_description=
+fade_in_time=Yavaşça belirme süresi
+
+[osu.Game.Resources.Localisation.Chat]
+header_title=sohbet
+header_description=gerçek zamanlı tartışmaya katıl
+mention_user=Bahset
+in_game_input_placeholder=sohbet etmek için {0} tuşuna bas...
+
+[osu.Game.Resources.Localisation.Collections]
+manage_collections_title=Koleksiyonları Yönet
+collection=Koleksiyon
+all_beatmaps=Tüm beatmapler
+manage_collections=Koleksiyonları yönet...
+create_new=Yeni bir koleksiyon oluştur
+remove_selected_beatmap=Seçilen beatmapi kaldır
+add_selected_beatmap=Seçilen beatmapi ekle
+
+[osu.Game.Resources.Localisation.Common]
+back=Geri
+next=Sonraki
+finish=Bitti
+enabled=Etkin
+disabled=Devre Dışı
+default=Varsayılan
+rename=Yeniden adlandır
+export=Dışa aktar
+width=Genişlik
+height=Yükseklik
+download=İndir
+downloading=İndiriliyor...
+importing=İçe aktarılıyor...
+deselect_all=Tüm Seçimleri Kaldır
+select_all=Hepsini Seç
+beatmaps=Beatmapler
+scores=Skorlar
+skins=Skinler
+collections=Koleksiyonlar
+mod_presets=Mod ön ayarları
+name=İsim
+description=Açıklama
+menu_bar_file=Dosya
+menu_bar_edit=Düzenle
+menu_bar_view=Görünüm
+undo=Geri al
+redo=Yinele
+cut=Kes
+copy=Kopyala
+paste=Yapıştır
+clone=Klonla
+exit=Çık
+caps_lock=Büyük Harf Kilidi
+caps_lock_is_active=Caps lock açık
+revert_to_default=Varsayılana döndür
+general=Genel
+open_link=Aç
+copy_link=Bağlantıyı kopyala
+manage=Yönet...
+details=Detaylar...
+mapper=Mapper
+delete_with_confrmation=Sil...
+go_to_beatmap=Haritaya git
+view_in_browser=Tarayıcıda Göster
+create_copy=Kopya Oluştur
+items_count={0} element|{0} element
+beatmaps_count={0} harita|{0} harita
+
+[osu.Game.Resources.Localisation.ContextMenu]
+view_profile=Profili görüntüle
+view_beatmap=Ritim haritasını görüntüle
+invite_player=Davet et
+spectate_player=İzle
+duel_player=Duello
+confirm_block_user={0} adlı kullanıcıyı engellemek istediğinize emin misiniz?
+confirm_unblock_user={0} adlı kullanıcının engelini kaldırmak istediğinize emin misiniz?
+
+[osu.Game.Resources.Localisation.DailyChallenge]
+todays_daily_challenge_has_concluded=Bugünün meydan okuması tamamlandı - oynadığınız için teşekkürler!\n\nYarının meydan okuması şu anda hazırlanıyor ve yakında gözükecektir.
+todays_daily_challenge_is_now=Günlük meydan okuması çıktı! Oynamak için tıkla.\u0020
+todays_challenge=Bugünün meydan okuması
+difficulty_info=Zorluk: {0}
+section_time_remaining=Kalan Süre
+section_score_breakdown=Puan dağılımı
+section_total_passes=Toplam pas sayısı
+section_cumulative_score=Kümülatif toplam skor
+section_events=Etkinlikler
+you=Sen
+score_breakdown_bar_tooltip={1:N0} - {2:N0} aralığında {0:N0} geçmeler
+
+[osu.Game.Resources.Localisation.DailyChallengeStatsDisplay]
+unit_day={0} g
+unit_week={0} h
+
+[osu.Game.Resources.Localisation.DebugSettings]
+import_files=Dosyaları içe aktar
+import_selected_file=Seçilen dosyayı içe aktar
+import_all_files_from_directory=Dizindeki dosyaları içe aktar
+import_all_files_from_directory_tooltip=Tüm g0v0! dosyalarını seçilen dizinden içe aktar
+select_file=Bir dosya seç
+run_latency_certifier=Gecikme sertifikatörünü çalıştır
+
+[osu.Game.Resources.Localisation.DefaultRankDisplay]
+play_samples_on_rank_change=Derece değişiminde örnekleri oynat
+
+[osu.Game.Resources.Localisation.DeleteConfirmationContent]
+beatmaps=Bütün haritalarını silmek istediğine emin misin?
+beatmap_videos=Bütün haritalarının video içeren arka planlarını silmek istediğine emin misin? Bu eylem geri alınamaz!
+offsets=Tüm yerel beatmap'lerin ofsetini sıfırlamak istiyor musunuz? Bu işlem geri alınamaz!
+skins=Bütün görünümlerini silmek istediğine emin misin? Bu eylem geri alınamaz!
+collections=Bütün koleksiyonlarını silmek istediğine emin misin? Bu eylem geri alınamaz!
+scores=Bütün skorlarını silmek istediğine emin misin? Bu eylem geri alınamaz!
+mod_presets=Bütün mod profillerini silmek istediğine emin misin?
+
+[osu.Game.Resources.Localisation.Dialog]
+header_text=Dikkat
+deletion_header_text=Bunu silmek istediğinden emin misin:
+confirm=Evet. Bunları uygula.
+cancel=Hayır! Görevi iptal et
+stable_directory_location_header_text=stable kurulum yeri otomatik olarak tespit edilemedi.
+stable_directory_location_body_text=Var olan bir kurulum tespit edilemedi. Eğer nerede olduğunu biliyorsanız yerini gösterebilirsiniz.
+stable_directory_location_ok_button=Elbette! Nerede olduğunu biliyorum!
+stable_directory_location_cancel_button=Aslında bende stable yüklü değil.
+beatmap_clear_scores_body_text={0} için tüm yerel skorlar
+close_playlist_header_text=Şu playlisti kapatmak istediğinden emin misin:
+confirm_abort_match_header_text=Maçı iptal etmek istediğinden emin misin?
+confirm_exit_header_text=g0v0!'dan çıkmak istediğinden emin misin?
+confirm_exit_body_text=Geri dönmek için son şans
+confirm_exit_body_text_ongoing_operations=Devam edersen şu anda arka planda çalışan bazı işlemler iptal edilecektir:\n\n{0}
+confirm_exit_body_text_other_ongoing_operations=Devam edersen şu anda arka planda çalışan bazı işlemler iptal edilecektir:\n\n{0}\n\nve {1} başka işlem(ler).
+confirm_exit_ok_button=Bırak çıkayım!
+confirm_exit_cancel_button=Azıcık daha...
+confirm_discard_changes_header_text=Geri gitmek istediğine emin misin?
+confirm_discard_changes_body_text=Bu işlem kaydedilmemiş tüm değişiklikleri silecektir
+confirm_discard_changes_cancel_button=Hayır, vazgeçtim
+external_link_body_text=Aşağıdaki bağlantıyı bir web tarayıcısında açmak istediğinden emin misin?\n\n{0}
+external_link_ok_button=Tarayıcıda aç
+delete_comment_body_text=Yorumunu gerçekten silmek istiyor musun?
+confirm_exit_multiplayer_match_body_text=Bu multiplayer maçından ayrılmak istediğinden emin misin?
+
+[osu.Game.Resources.Localisation.DrawableRoomPlaylistItem]
+completed_tooltip=Bu beatmap'i tamamladınız
+
+[osu.Game.Resources.Localisation.Editor]
+beatmap_editor=Beatmap düzenleyici
+waveform_opacity=Dalga biçimi opaklığı
+show_storyboard=Storyboardı göster
+show_hit_markers=İsabet işaretlerini göster
+auto_seek_on_placement=Obje yerleştirildikten sonra zaman çizgisini otomatik olarak üzerine getir
+timing=Zamanlama
+set_preview_point_to_current=Önizleme noktasını geçerli saate ayarla
+snap_all_notes_to_current_snap_divisor=Tüm notaları mevcut ızgara bölenine göre hizala
+adjust_existing_objects_on_timing_changes=Zamanlamayı değiştirirken yerleştirilmiş nesnelerin yerini de değiştir
+export_for_editing=Düzenlemek için (.olz)
+export_for_compatibility=Uyumluluk için (.osz)
+export_guest_difficulty=Konuk zorluk (.osu)
+create_new_difficulty=Yeni zorluk oluştur
+change_difficulty=Zorluğu değiştir
+delete_difficulty=Zorluğu sil
+edit_externally=Harici olarak düzenle
+submit_beatmap=Beatmap'i gönder
+setup_screen=kurulum
+compose_screen=bestele
+design_screen=tasarla
+timing_screen=zamanlama
+verify_screen=doğrula
+playback_speed=Oynatma hızı
+test_beatmap=Dene!
+rotation_unsnapped={0:0}°
+rotation_snapped={0:0}° (sabitlendi)
+limit_placement_to_current_time=Yerleştirmeyi şu anki zamana sınırla
+contract_sidebars=Kenar çubuklarını üzerine gelinmediğinde daraltın
+must_be_in_editor_to_handle_links=Düzenleyici linklerini açmak için düzenleyici modunda olmak gerekir
+failed_to_parse_edtior_link=Düzenleyici bağlantısını çözümleme başarısız
+timeline=Zaman çizgisi
+timeline_show_timing_changes=Zamanlama değişikliklerini göster
+Finish editing and import changes=Düzenlemeyi bitir ve değişiklikleri dışa aktar
+timeline_show_breaks=Molaları göster
+timeline_show_ticks=İşaretleri göster
+bookmarks=Yer işaretleri
+add_bookmark=Yer işareti ekle
+remove_closest_bookmark=En yakın yer imini kaldır
+seek_to_previous_bookmark=Önceki yer imine git
+seek_to_next_bookmark=Sonraki yer imine git
+reset_bookmarks...=Yer işaretlerini sıfırla...
+open_info_page=Beatmap bilgi sayfasını aç
+open_discussion_page=Beatmap tartışma sayfasını aç
+check_current_difficulty=Mevcut zorluk
+check_entire_beatmap_set=Tüm beatmap seti
+ruleset_not_support_saving=Bu kural seti için henüz kaydetme desteklenmiyor, özür dileriz!
+export_failed=Dışa aktarım başarısız!
+import_failed=İçe aktarma başarısız!
+open_folder=Dosyayı aç
+external_edit_cleaning_up=Temizleniyor...
+external_edit_exporting=Edit için dışa aktarılıyor...
+beatmap_mounted_externally=Beatmap harici olarak yüklendi
+external_edit_mounted_explanation=Dışa aktarılan klasör yapılan; dosya ekleme, modifikasyonlar, ve silmeler dahil bütün değişiklikler oyuna eklenecektir.
+new_combo=Yeni kombo
+bank=Kasa
+normal_bank=Normal kasa
+addition_bank=Ek kasa
+sample_volume=Ses Seviyesi
+sample=Örnek
+sample_set=Örnek seti
+select_tool=Seç
+synchronise=Senkronize et...
+seek_backwards=Geri sar
+seek_forwards=İleri sar
+seek_to_previous_timing_point=Önceki örnek noktasına git
+seek_to_next_timing_point=Sonraki örnek noktasına git
+seek_to_start=İlk nesneye / parça başlangıcına git
+play_from_start=Parça başlangıcından oynat
+toggle_pause=Duraklatmayı Aç/Kapat
+seek_to_end=Son nesneye / parça başlangıcına git
+toggle_new_combo=Yeni kombo aç/kapat
+toggle_whistle_sound=Düdük sesini aç/kapat
+toggle_finish_sound=Bitirme sesini aç/kapat
+toggle_clap_sound=Alkış sesini aç/kapat
+toggle_normal_auto_bank=Normal örnek bankasını otomatik olarak ayarla
+toggle_normal_normal_bank=Normal örnek bankasını normal olarak ayarla
+toggle_normal_soft_bank=Normal örnek bankasını yumuşak olarak ayarla
+toggle_normal_drum_bank=Normal örnek bankasını davul olarak ayarla
+toggle_addition_auto_bank=Ek örnek bankasını otomatik olarak ayarla
+toggle_addition_normal_bank=Ek örnek bankasını normal olarak ayarla
+toggle_addition_soft_bank=Ek örnek bankasını yumuşak olarak ayarla
+toggle_addition_drum_bank=Ek örnek bankasını davul olarak ayarla
+toggle_distance_snap=Mesafe hizalama ızgarasını aç/kapat
+
+[osu.Game.Resources.Localisation.EditorDialogs]
+new_difficulty_dialog_header=Boş bir zorluk oluşturmak ister misiniz?
+create_new=Evet, hadi sıfırdan başlayalım!
+create_copy=Hayır, bu zorluğun tam bir kopyasını oluştur
+keep_editing=Fikrimi değiştirdim, bu zorluğu düzenlemeye devam etmek istiyorum
+save_dialog_header=Değişikliklerinizi kaydetmeyi ister miydiniz?
+save=Şaheserimi kaydet!
+forget_all_changes=Tüm değişiklikleri unut
+continue_editing=Hay aksi, düzenlemeye devam
+editor_reload_dialog_header=Bu değişikliği uygulayabilmek için düzenleyicinin yeniden başlatılması gerekiyor. Harita kaydedilecek.
+discard_unsaved_changes_dialog_header=Kaydedilmemiş tüm değişikliklerden vazgeçmek istediğinize emin misiniz? Bu işlem geri alınamaz.
+save_required_dialog_header=Bu işleme devam edebilmek için beatmap kaydedilecek.
+sounds_good=Olur, hadi başlayalım!
+delete_difficulty_details={1} nesne içeren "{0}" zorluk seviyesi
+sync_metadata_confirmation_body=Bu işlem diğer tüm zorluk derecelerindeki sanatçı, başlık, kaynak ve etiketleri değiştirir. Bu işlem geri alınamaz.
+all_bookmarks=Tüm Yer İmleri
+snap_all_notes_confirmation_header=Tüm notaları mevcut ızgara bölenine göre hizala?
+snap_all_notes_confirmation_body=Bu zorluktaki her vuruş nesnesi, mevcut ızgara böleniniz için en yakın işarete taşınacaktır. Kaydırıcı ve basılı tutma süreleri değişebilir. Bu işlemi editör geçmişinden geri alabilirsiniz.
+sync_timing_confirmation_header=Zamanlama özelliklerini senkronize etmek?
+sync_timing_confirmation_body=Bu zorluk seviyesinden diğer tüm zorluk seviyelerine senkronize edilecek zamanlama özelliklerini seçin. Bu işlem geri alınamaz.
+sync_timing_option_bookmarks=Yer işaretleri
+sync_timing_option_preview_point=Önizleme noktası
+
+[osu.Game.Resources.Localisation.EditorSetup]
+beatmap_setup=Beatmap Durumu
+beatmap_setup_description=beatmap'inizin genel ayarlarını değiştirin
+colours_header=Renkler
+accent_colours_in_beatmap_background=Beatmap arka planındaki vurgu renkleri:
+hit_circle_slider_combos=Hit circle / Slider Komboları
+design_header=Tasarım
+enable_countdown=Geri sayımı aç
+countdown_description=Açıldığında, bir "Hazır mısın? 3, 2, 1, Haydi!" Geri sayımı beatmap'in başlangıcına eklenecek, bunu yapmak için yeterli zamanın olduğunu varsayarsak.\u0020
+countdown_speed=Geri sayım hızı
+countdown_offset_description=Geri sayımın temposu yanlış gibiyse, onu birkaç vuruş daha önce göstermek için bunu kullanın.
+countdown_offset=Geri sayım offseti
+widescreen_support=Geniş ekran desteği
+widescreen_support_description=Storyboard'ların 4:3 alan ile kısıtlanmak yerine tam ekran alanını kullanmalarına izin verir.
+epilepsy_warning=Epilepsi uyarısı
+epilepsy_warning_description=Storyboard ya da videoda hızla yanıp sönen renk içeren sahneler mevcut ise önerilir.
+letterbox_during_breaks=Mola sırasında letterbox görünümü
+letterbox_during_breaks_description=Mola sırasında sinematik bir görünüm için üst ve alta siyah şerit ekler.
+samples_match_playback_rate=Vuruş seslerini oynatım hızıyla eşle
+samples_match_playback_rate_description=Etkinleştirildiğinde, hız değiştiren modlar açıkken tüm vuruş sesleri hızlanır veya yavaşlar.
+circle_size_description=Tüm nesnelerin boyutu
+drain_rate_description=Oynanabilir süre boyunca canın kendiliğinden azalma hızı
+approach_rate_description=Nesnelerin oyuncuya sunulma hızı
+overall_difficulty_description=Ritim açıklığının sertliği ve özel nesnelerin zorluğu (örn. spinner'lar)
+tick_rate=Tık Oranı
+tick_rate_description=Uzun objelerde ne kadar "tık" oluşacağını belirler. Örneğin tık oranı 1 her ritimde bir tık, 2 ise her ritimde iki tık oluşturur.
+base_velocity=Ana Hız
+base_velocity_description=Beatmap'in ana hızı, bazı oyun türlerinde slider ve kaydırma hızı gibi istatistikleri etkiler.
+metadata_header=Metaveri
+romanised_artist=Sanatçı (Latin harfler)
+romanised_title=Başlık (Latin harfler)
+creator=Yaratıcı
+source=Kaynak
+difficulty_name=Zorluk Adı
+resources_header=Kaynaklar
+audio_track=Ses Parçası
+video=Video
+video_hint=Eğer varsa, statik arka plan yerine video kullanılacaktır. Beatmap yüklemeleri videolu ve videosuz olarak mevcuttur, bu yüzden video ekliyorsanız ona uygun bir arkaplan da tedarik edilmelidir.
+custom_sample_sets=Özel sample setleri
+click_to_select_track=Bir parça seçmek için tıklayın
+click_to_select_video=Video seçmek için dokun
+click_to_select_background=Arka plan resmi seçmek için tıkla
+application_scope_selection_title=Bu değişikliği bütün zorluklar için uygula?
+apply_to_all_difficulties=Bütün zorluklar için uygula
+apply_to_this_difficulty=Sadece bu zorluk için uygula
+sync_metadata_with_all_difficulties=Metada ile tüm zorlukları eşleştir
+sync_metadata_with_all_difficulties_tooltip=Sanatçı, başlık, kaynak ve etiketleri tüm zorluklara kopyalar.
+ruleset=Oyun türü ({0})
+combo_colour_prefix=Kombo
+artist=Sanatçı
+title=Başlık
+difficulty_header=Zorluk
+drag_to_set_background=Beatmap arka planını ayarlamak için buraya resim sürükleyin!
+drag_to_set_video=Beatmap videosu oluşturmak için videoyu buraya sürükle!
+
+[osu.Game.Resources.Localisation.FirstRunSetupBeatmapScreen]
+header=Beatmap'lere Sahip ol
+description="Beatmapler" oynanabilir seviyeler dediğimiz şeydir. g0v0! önceden yüklenmiş herhangi bir beatmap ile gelmiyor. Bu adım, beatmap koleksiyonunuza başlamanıza yardımcı olacaktır.
+bundled_description=Başlangıçta oynamanız için önerilen bazı beatmap'lerimiz var.
+bundled_button=Önerilen beatmap'leri al
+downloading_in_background=Haritalar arka planda indirilecek. Bu sırada ayarlarda değişiklik yapmaya devam edebilirsiniz!
+obtain_more_beatmaps=İstediğiniz zaman ana menüdeki "göz at" düğmesinden daha fazla beatmap elde edebilirsiniz.
+currently_loaded_beatmaps=Şu anda yüklü {0} beatmap var!
+
+[osu.Game.Resources.Localisation.FirstRunSetupOverlay]
+get_started=Hadi başlayın
+click_to_resume_first_run_setup_at_any_point=Kuruluma istediğiniz noktada devam etmek için tıklayın
+first_run_setup_title=İlk kurulum
+first_run_setup_description=g0v0!'yu kendinize göre ayarlayın
+welcome_title=Hoşgeldiniz
+welcome_description=İlk çalıştırma kurulum kılavuzuna hoş geldiniz!\n\n g0v0! çok yapılandırılabilir bir oyundur ve doğrudan ayarlara dalmak bazen bunaltıcı olabilir. Bu kılavuz, harika bir ilk deneyim sağlamak için önemli seçimleri aradan çıkarmanıza yardımcı olacak!
+ui_scale_description=g0v0! kullanıcı arayüzünün büyüklüğü kendi isteğinize göre ayarlanabilir.
+behaviour=Davranış
+behaviour_description=Oyun deneyimini geliştirmek ve herkes için daha erişilebilir kılmak amacıyla oyun davranışları için bazı yeni varsayılanlar uygulandı.\n\nYeni varsayılanları denemenizi öneririz, ancak daha çok g0v0!'nun klasik sürümlerini kullanıyor gibi hissetmek istiyorsanız, aşağıda bazı makul varsayılanları kolayca uygulayabilirsiniz.
+new_defaults=Yeni varsayılanlar
+classic_defaults=Klasik varsayılanlar
+
+[osu.Game.Resources.Localisation.GameplayMenuOverlay]
+continue=Devam et
+retry=Yeniden Dene
+quit=Çıkış
+failed_header=başarısız
+paused_header=duraklatıldı
+retry_count=Yeniden deneme sayısı:\u0020
+song_progress=Şarkı ilerlemesi:
+
+[osu.Game.Resources.Localisation.GameplaySettings]
+gameplay_section_header=Oynanış
+beatmap_header=Beatmap
+audio=Ses
+h_u_d=Arayüz
+input=Girdi
+background=Arka plan
+dim=Arka plan karartması
+blur=Arka plan bulanıklığı
+lighten_during_breaks=Mola esnasında oyun alanını aydınlat
+hud_visibility_mode=Oyun içi arayüz görünürlük modu
+show_health_display_when_cant_fail=Can göstergesini başarısız olamayacağım durumlarda dahi göster
+show_replay_settings_overlay=Tekrar oynatma ayarları katmanını göster
+fade_playfield_when_health_low=Can seviyesi düşükken oyun alanını kırmızıya çevir
+star_fountains=Yıldız çeşmeleri
+key_overlay=Her zaman tuş arayüzünü göster
+gameplay_leaderboard=Oyun içi lider tablosunu her zaman göster
+always_show_hold_for_menu_button=Menü düğmesi için her zaman basılı tutun
+require_holding_key_to_pause_gameplay=Oyunu durdurmak için tuşa basılı tutmayı gerektir
+always_play_first_combo_break=İlk kombo kırılma sesini her zaman oynat
+score_display_mode=Skor gösterim modu
+disable_win_key=Oyun esnasında Windows tuşunu devre dışı bırak
+mods_header=Modlar
+increase_first_object_visibility=Görüşü zayıflatan modlar açıkken ilk nesnenin görünürlüğünü arttır
+hide_during_gameplay=Oyun esnasında gizle
+always_show_hud=Her zaman
+never_show_hud=Asla
+standardised_score_display=Standartlaştırılmış
+classic_score_display=Klasik
+
+[osu.Game.Resources.Localisation.GeneralSettings]
+language_header=Dil
+language_dropdown=Dil
+prefer_original=Orijinal dildeki metaveriyi tercih et
+prefer_24_hour_time_display=24 saatlik zaman biçimini tercih et
+installation_header=Kurulum
+quick_actions_header=Hızlı Eylemler
+update_header=Güncellemeler
+release_stream=Şu anki sürüm
+check_update=Güncellemeleri denetle
+checking_for_updates=Güncellemeler denetleniyor
+open_osu_folder=g0v0! klasörünü aç
+export_logs=Günlükleri dışarı aktar
+change_folder_location=Klasör konumunu değiştir...
+change_folder_location_tooltip=Mevcut verilerinizi yeni bir klasöre taşıyın ya da g0v0! programını mevcut bir konumdaki yedeklenmiş verilere yönlendirin.
+run_setup_wizard=Kurulum sihirbazını çalıştır
+report_issue=Bir sorun bildir
+report_issue_tooltip=Oyun geliştiricileri hakkında bir sorun bildir.
+change_release_stream_package_warning=Diğer sürüm akışları için paket yöneticinize/sağlayıcınıza danışın.
+change_release_stream_confirmation=Oyunun potansiyel olarak kararsız bir sürümünü çalıştırmak istediğinize emin misiniz?
+change_release_stream_confirmation_info=Oyunu başlatırken sorun yaşıyorsanız genellikle resmi siteden kurulum sihirbazını kullanarak düzeltebilirsiniz.
+release_stream_non_stable_upgrade_information=Kararsız sürüm akışını kullanırken, daha yeni bir kararlı sürüm varsa oyunun yine de bu sürüme güncellenebileceğini unutmayın.
+running_latest_release=En son sürümü çalıştırıyorsunuz ({0})
+
+[osu.Game.Resources.Localisation.GlobalActionKeyBinding]
+toggle_chat=Sohbet arayüzünü aç/kapat
+toggle_social=Sosyal arayüzünü aç/kapa
+reset_input_settings=Giriş ayarlarını sıfırla
+toggle_toolbar=Araç çubuğunu aç/kapat
+toggle_settings=Ayarları aç/kapat
+toggle_beatmap_listing=Beatmap listesini aç/kapat
+increase_volume=Ses seviyesini arttır
+decrease_volume=Ses seviyesini azalt
+toggle_mute=Sesi aç/kapa
+skip_cutscene=Ara sahneyi atla
+quick_retry=Hızlı tekrarlama (basılı tut)
+take_screenshot=Ekran görüntüsü al
+toggle_gameplay_mouse_buttons=Oyun içi fare butonlarını aç/kapa
+back=Geri
+increase_scroll_speed=Kaydırma hızını arttır
+decrease_scroll_speed=Kaydırma hızını azalt
+select=Seç
+quick_exit=Hızlı çıkış (basılı tut)
+music_next=Sonraki parça
+music_prev=Önceki parça
+music_play=Oynat / duraklat
+toggle_now_playing=Şimdi oynatılıyor arayüzünü aç/kapa
+select_previous=Önceki seçim
+select_next=Sonraki seçim
+activate_previous_set=Önceki seti aktifleştir
+activate_next_set=Sonraki seti aktifleştir
+expand_previous_group=Önceki gruba genişlet
+expand_next_group=Sonraki gruba genişlet
+toggle_current_group=Seçili grubun genişletilmesini aç/kapat
+home=Ana Sayfa
+toggle_notifications=Bildirimleri aç/kapa
+toggle_profile=Profili aç
+pause_gameplay=Oyunu duraklat / devam ettir
+editor_setup_mode=Kurulum modu
+editor_compose_mode=Besteleme modu
+editor_design_mode=Tasarlama modu
+editor_timing_mode=Zamanlama modu
+editor_tap_for_bpm=BPM için dokunun
+editor_clone_selection=Seçimi klonla
+editor_cycle_grid_spacing=Izgara aralığı
+editor_cycle_grid_type=Izgara tipi
+editor_test_gameplay=Test et
+hold_for_hud=HUD için basılı tut
+random_skin=Rastgele skin
+previous_skin=Önceki skin
+next_skin=Sonraki skin
+toggle_pause_replay=Tekrarı duraklat / sürdür
+toggle_in_game_interface=Oyun içi arayüzü aç/kapa
+toggle_in_game_leaderboard=Oyun içi sıralama tablosunu aç/kapat
+toggle_mod_selection=Mod Seçimini aç/kapa
+deselect_all_mods=Tüm mod seçimlerini kaldır
+select_next_random=Rastgele
+select_previous_random=Geri sar
+toggle_beatmap_options=Beatmap Seçenekleri
+editor_verify_mode=Doğrulama modu
+editor_nudge_left=Soldaki seçimi hafifçe sürükle
+editor_nudge_right=Sağdaki seçimi hafifçe sürükle
+editor_flip_horizontally=Seçimi yatay olarak ters çevir
+editor_flip_vertically=Seçimi dikey olarak ters çevir
+editor_increase_distance_spacing=Mesafe aralığını artır
+editor_decrease_distance_spacing=Mesafe aralığını azalt
+editor_cycle_previous_beat_snap_divisor=Önceki beat snap bölenini değiştir
+editor_cycle_next_snap_divisor=Sonraki beat snap bölenini değiştir
+toggle_skin_editor=Skin editörünü aç/kapa
+toggle_fps_counter=FPS sayacını aç/kapat
+previous_volume_meter=Önceki ses düzeyi ölçer
+next_volume_meter=Sonraki ses düzeyi ölçer
+seek_replay_forward=Tekrarı ileri doğru oynat
+seek_replay_backward=Tekrarı geriye doğru oynat
+step_replay_forward=Tekrarda bir kare ileriye git
+step_replay_backward=Tekrarda bir kare geriye git
+fast_forward_replay=Yeniden oynatmayı ileri sar
+toggle_chat_focus=Sohbet odağını aç/kapa
+toggle_replay_settings=Tekrar oynatma ayarlarını aç/kapat
+save_replay=Tekrarı kaydet
+export_replay=Tekrarı dışa aktar
+increase_offset=Ofseti arttır
+decrease_offset=Ofseti azalt
+editor_toggle_rotate_control=Döndürme kontrolünü değiştir
+editor_toggle_scale_control=Ölçek moduna geçiş yap
+editor_test_play_toggle_autoplay=Oto-mod
+editor_test_play_toggle_quick_pause=Hızlı durdurmayı aç
+editor_test_play_quick_exit_to_initial_time=İlk zamana hızlı git
+editor_test_play_quick_exit_to_current_time=Şimdiki zamana hızlı git
+increase_mod_speed=Mod hızını arttır
+decrease_mod_speed=Mod hızını azalt
+editor_seek_to_previous_hit_object=Önceki tıklanan nesneye git
+editor_seek_to_next_hit_object=Sıradaki tıklanacak nesneye git
+editor_seek_to_previous_sample_point=Önceki örnek noktasına git
+editor_seek_to_next_sample_point=Sonraki örnek noktasına git
+editor_add_bookmark=Yer işareti ekle
+editor_remove_closest_bookmark=En yakın yer imini kaldır
+editor_seek_to_previous_bookmark=Önceki yer imine git
+editor_seek_to_next_bookmark=Sonraki yer imine git
+absolute_scroll_song_list=Şarkı listesinin çubuğunu kaydırma
+editor_toggle_move_control=Hareket kontrolünü aç/kapat
+editor_discard_unsaved_changes=Kaydedilmemiş değişiklikleri sil
+
+[osu.Game.Resources.Localisation.GraphicsSettings]
+graphics_section_header=Grafikler
+renderer_header=Grafik Motoru
+renderer=Grafik Motoru
+frame_limiter=Kare hızı sınırlayıcı
+threading_mode=İş Parçacığı modu
+show_fps=FPS sayacını göster
+layout_header=Yerleşim
+screen_mode=Ekran modu
+resolution=Çözünürlük
+display=Ekran
+ui_scaling=Arayüz ölçeği
+screen_scaling=Ekran ölçeği
+horizontal_position=Yatay pozisyon
+vertical_position=Dikey pozisyon
+horizontal_scale=Yatay ölçek
+vertical_scale=Dikey ölçek
+not_fullscreen_note=Tam ekran modunda oynamamak giriş gecikmesini artıracaktır!
+detail_settings_header=Detay Ayarları
+storyboard_video=Storyboard / video
+combo_colour_normalisation=Kombo renk normalizasyonu
+hit_lighting=Tıklama aydınlatması
+screenshots=Ekran görüntüleri
+screenshot_format=Ekran görüntüsü biçimi
+show_cursor_in_screenshots=Ekran görüntülerinde imleci göster
+video_header=Video
+use_hardware_acceleration=Donanım hızlandırması kullan
+jpg_web_friendly=JPG (internet-dostu)
+png_lossless=PNG (kayıpsız)
+change_renderer_configuration=Grafik motorunu değiştirmek için oyun kapanacak. Lütfen oyunu geri açın.
+minimise_on_focus_loss=Başka uygulamaya geçerken g0v0!'yu simge durumuna al
+shrink_game_to_safe_area=Kameralar ve çentiklerden kaçınmak için oyunu küçült
+
+[osu.Game.Resources.Localisation.HUD.AimErrorMeterStrings]
+hit_marker_size=Vuruş işareti boyutu
+hit_marker_size_description=Her vuruştan sonra görüntülenen işaretlerin boyutunu kontrol eder.
+hit_marker_style=Vuruş işareti stili
+hit_marker_style_description=Vuruş işaretlerinin görünüş stili.
+average_marker_size=Ortalama konum işareti boyutu
+average_marker_size_description=Ortalama vuruş pozisyonunu gösteren işaretin boyutunu kontrol eder.
+average_marker_style=Ortalama konum işareti stili
+average_marker_style_description=Ortalama konum işaretinin görünüş stili.
+position_style=Görüntüleme stili pozisyonu
+position_style_description=Metrede gösterilen konumların mutlak mı (ekranda görüldüğü gibi) yoksa normalleştirilmiş mi (önceki nesneden hareket yönüne göre göreli) olduğunu kontrol eder.
+absolute=Mutlak
+normalised=Normalleştirilmiş
+
+[osu.Game.Resources.Localisation.HUD.BarHitErrorMeter]
+judgement_line_thickness=Yargı çizgisi kalınlığı
+judgement_line_thickness_description=Bireysel çizgilerin ne kadar kalın olması gerektiği.
+colour_bar_visibility=Renk çubuklarını göster
+show_moving_average=Hareketli ortalama okunu göster
+show_moving_average_description=Ortalama hatayı gösteren çubuğun altında bir okun hareket edip etmeyeceği.
+centre_marker_style=Merkez işaretleyici stili
+centre_marker_style_description=Ekranın merkezi nasıl belirtilir
+centre_marker_styles_none=Hiçbiri
+centre_marker_styles_circle=Çember
+centre_marker_styles_line=Çizgi
+label_style=Etiket sitili
+label_style_description=Erken/geç ekstremiteler nasıl gösterilir
+label_styles_none=Hiçbiri
+label_styles_icons=Simgeler
+label_styles_text=Metin
+
+[osu.Game.Resources.Localisation.HUD.ColourHitError]
+judgement_count=Yargı sayısı
+judgement_count_description=Görüntülenen yargıların sayısı
+judgement_spacing=Yargı aralığı
+judgement_spacing_description=Görüntülenen her yargı arasındaki boşluk
+judgement_shape=Yargı şekli
+judgement_shape_description=Görüntülenen her yargının şekli
+shape_style_cricle=Çember
+shape_style_square=Kare
+
+[osu.Game.Resources.Localisation.HUD.GameplayAccuracyCounter]
+accuracy_display=Doğruluk görüntüleme modu
+accuracy_display_description=Hangi isabetlilik modunun görüntülenmesi gerek.
+accuracy_display_mode_standard=Standart
+accuracy_display_mode_max=Ulaşılabilir maksimum
+accuracy_display_mode_min=Ulaşılabilir minimum
+
+[osu.Game.Resources.Localisation.HUD.JudgementCounterDisplay]
+judgement_display_mode=Görüntü modu
+flow_direction=Sayaç yönü
+show_judgement_names=Yargı adlarını göster
+show_max_judgement=Maksimum yargıyı göster
+judgement_display_mode_simple=Basit
+judgement_display_mode_misses_only=Sadece ıskalar
+judgement_display_mode_normal=Normal
+judgement_display_mode_all=Tümü
+
+[osu.Game.Resources.Localisation.HUD.SongProgress]
+show_graph=Zorluk grafiğini göster
+show_graph_description=Beatmap boyunca zorluğu gösteren bir grafiğin gösterilip gösterilmeyeceği
+show_time=Süreyi göster
+show_time_description=Geçen ve kalan sürenin gösterilip gösterilmeyeceği
+
+[osu.Game.Resources.Localisation.HUD.SpectatorList]
+spectator_count=İzleyiciler ({0})
+
+[osu.Game.Resources.Localisation.InputSettings]
+input_section_header=Giriş
+device=Aygıt: {0}
+global_key_binding_header=Genel
+overlays_section=Arayüzler
+song_select_section=Şarkı Seçim Ekranı
+replay_section=Tekrar Oynat
+audio_section=Ses
+editor_section=Editör
+editor_test_play_section=Editör: Test et
+reset_section_button=Bu bölümdeki tüm atamaları sıfırla
+key_binding_panel_header=tuş yapılandırması
+key_binding_panel_description=Tuşlarınızı özelleştirin!
+key_binding_conflict_detected=Seçtiğiniz atama mevcut başka bir atamayla çakışıyor.
+keep_existing_binding=Mevcut atama kalsın
+apply_new_binding=Yeni atamayı uygula
+action_has_no_key_binding=(hiçbiri)
+press_akey_combination_to=Yeni bir atama oluşturmak için bir tuş kombinasyonuna bas...
+clear_binding_button=Tuş Atamasını kaldır
+
+[osu.Game.Resources.Localisation.JoystickSettings]
+joystick_gamepad=Joystick / Gamepad
+deadzone_threshold=Ölü bölge (Deadzone)
+
+[osu.Game.Resources.Localisation.LayoutSettings]
+checking_for_fullscreen_capabilities=Tam ekran kullanılıp kullanılamayacağı kontrol ediliyor...
+osu_is_running_exclusive_fullscreen=g0v0!, düşük gecikmeyi garantileyen özel tam erkanda çalışıyor!
+unable_to_run_exclusive_fullscreen=Özel tam erkan çalıştırılamadı. Biraz giriş gecikmesi yaşayacaksınız.
+fullscreen_macos_note=macOS işletim sisteminde tam erkan kullanmak menü çubuğu ve spaces bölümüyle etkileşiminizi bozar ve bir sistem diyaloğu sunulursa donmalara sebep verebilir. Borderless kullanmanız tavsiye edilir.
+scale_everything_excluding_overlays=Overlayler hariç
+scale_everything=Herşey
+scale_gameplay=Oynanış
+scaling_off=Kapalı
+
+[osu.Game.Resources.Localisation.Leaderboard]
+couldnt_fetch_scores=Skorlar getirilemedi!
+please_select_a_beatmap=Lütfen bir beatmap seçin!
+leaderboards_are_not_available_for_this_ruleset=Skor tabloları bu kural seti için kullanılamaz!
+leaderboards_are_not_available_for_this_beatmap=Skor tabloları bu beatmap için kullanılamaz!
+no_records_yet=Henüz kayıt yok!
+please_sign_in_to_view_online_leaderboards=Çevrimiçi skor tablosunu görebilmek için lütfen giriş yapın!
+no_team=Bir takımda değilsin. Belki birine katılmalısın!
+
+[osu.Game.Resources.Localisation.LoginPanel]
+do_not_disturb=Rahatsız etme
+appear_offline=Çevrimdışı görün
+signed_in=Giriş yapıldı
+sign_out=Çıkış yap
+account=Hesap
+remember_username=Kullanıcı adını hatırla
+stay_signed_in=Oturumu açık tut
+register=Kayıt ol
+code_sent=Sana doğrulama kodunu içeren bir e-posta gönderildi. Kodu gir.
+enter_code=Kodu gir
+
+[osu.Game.Resources.Localisation.LoungeSubScreen]
+room_filter_privacy_setting=Gizlilik ayarı
+room_filter_in_progress=Devam eden odaları göster
+room_filter_in_progress_description=Oyun devam ederken de çok oyunculu odalara katılabilir, ya izleyici olarak katılabilir ya da bir sonraki turu bekleyebilirsiniz.
+room_filter_full_rooms=Dolu odaları göster
+room_filter_full_rooms_description=Bazı odalarda, oda sahibinin belirlediği bir üst oyuncu sınırı olabilir.
+playlist_filter_category=Kategori
+room_filter_state=Durum
+
+[osu.Game.Resources.Localisation.MaintenanceSettings]
+maintenance_section_header=Bakım
+select_directory=Dizini seçin
+migration_in_progress=Aktarma devam ediyor
+migration_description=Disk(ler)inizin hızına bağlı olarak bu işlem birkaç dakika alabilir.
+prohibited_interact_during_migration=Lütfen oyunla etkileşimden uzak durun!
+select_new_location=Lütfen yeni bir konum seçin
+target_directory_already_installed_osu=Hedef klasörde zaten bir g0v0! kurulumu var gibi görünüyor. Bunun yerine oradaki veri kullanılsın mı?
+delete_all_beatmaps=TÜM beatmapleri sil
+delete_all_beatmap_videos=TÜM beatmap videolarını sil
+reset_all_offsets=TÜM beatmap ofsetlerini sıfırla
+delete_all_scores=TÜM skorları sil
+delete_all_skins=TÜM skinleri sil
+delete_all_collections=TÜM koleksiyonları sil
+restore_all_hidden_difficulties=Tüm gizlenmiş zorlukları geri yükle
+restore_all_recently_deleted_beatmaps=Yakın zamanda silinen tüm beatmapleri geri yükle
+delete_all_mod_presets=TÜM mod ön ayarlarını sil
+restore_all_recently_deleted_mod_presets=Yakın zamanda silinen tüm mod ön ayarlarını geri yükle
+deleted_all_collections=Tüm koleksiyonlar silindi!
+no_collections_found_to_delete=Silinecek bir koleksiyon bulunamadı!
+deleted_all_mod_presets=Tüm mod ön ayarları silindi!
+no_mod_presets_found_to_delete=Silinecek herhangi bir mod profili bulunamadı!
+restored_all_deleted_mod_presets=Silinen tüm mod ön ayarları geri yüklendi!
+no_mod_presets_found_to_restore=Geri yüklenecek/Onarılacak herhangi bir mod profili bulunamadı!
+stable_directory_select_header=Lütfen stable kurulum konumunuzu seçin
+all_offsets_reset=Bütün sapmalar sıfırlandı!
+no_videos_found_to_delete=Silinecek video bulunamadı!
+
+[osu.Game.Resources.Localisation.Mania.Action]
+key={0}. Tuş
+
+[osu.Game.Resources.Localisation.Mania.ManiaEditor]
+note_tool=Nota
+hold_note_tool=Uzun Nota
+
+[osu.Game.Resources.Localisation.Mania.ManiaRuleset]
+key_count_description=Oyun alanındaki tuş sütunlarının sayısını etkiler.
+accuracy_description=Notaların zamanlama gerekliliklerini etkiler.
+variant_description=Tuşlar
+
+[osu.Game.Resources.Localisation.MenuTip]
+toggle_toolbar_shortcut=Araç çubuğunu açıp kapatmak için oyunun herhangi bir yerinde Ctrl-T tuşlarına basın!
+game_settings_shortcut=Ayarlara erişmek için oyunun herhangi bir yerinde Ctrl-O tuşlarına basın!
+dynamic_settings=Tüm ayarlar dinamiktir ve gerçek zamanlı olarak etkilenir. Autoplayi izlerken skin değiştirmeyi deneyin!
+new_features_are_coming_online=Her güncellemede yeni özellikler yayınlanır. Güncel kaldığınıza emin olun!
+ui_scaling_settings=Kullanıcı Arayüzünü çok büyük ya da çok küçük mü buldunuz? Ayarlardan "Arayüz ölçeği"ni ayarlamayı deneyin!
+screen_scaling_settings=Tam ekranda bile oynanış ya da kullanıcı arayüzü bölgesini değiştirmek için "Ekran ölçeği" modunu değiştirmeyi deneyin!
+free_osu_direct=Eskiden "direct" olan şey şimdi web sitesinde olduğu gibi herkese açıktır. Herhangi bir yerde Ctrl-B yaparak ulaşabilirsiniz!
+replay_seeking=Replay içinde gezinmek için progressbarı sürükleyebilir veya sol ve sağ ok tuşlarını kullanabilirsiniz!
+try_new_mods=Bir sürü eğlenceli yeni mod bulmak için mod seçim ekranında sağa kaydırmayı deneyin!
+embedded_web_content=Web içeriğinin çoğu (profiller, sıralamalar, vb.) toolbardaki simgelerden oyun içinde kullanılabilir!
+beatmap_right_click=Bir beatmapin detayını görmek, beatmapi gizlemek veya silmek için beatmape sağ tıklayınca çıkan paneli kullanabilisiniz!
+discover_playlists=Kullanıcıların kendi kişisel ve kalıcı sıralamalar oluşturabildiği "playlist" sistemini deneyin!
+toggle_advanced_fps_counter=Detaylı kare / iş parçacığı istatistiklerini Ctrl-F11 ile açın/kapatın!
+replay_pausing=Replay izlerken Boşluk tuşuna basarak duraklatabilirsiniz!
+configurable_hotkeys=Oyundaki kısayol tuşlarının çoğu yapılandırılabilir ve istediğiniz herhangi bir şey olarak değiştirilebilir. Giriş ayarlarındaki oyun içi tuş atamaları bölümünü kontrol edin!
+skin_editor=Oyun arayüzünüz tasarım düzenleyici kullanılarak kişiselleştirilebilir. Herhangi bir zaman Ctrl-Shift-S yaparak açın!
+mod_presets=Favori mod kombinasyonlarını kolayca açmak/kapatmak için mod ön ayarları oluşturabilirsiniz!
+mod_customisation_settings=Birçok modun çalışma şeklini büyük ölçüde değiştiren özelleştirme ayarları vardır. Ayarları görüntülemek için mod seçim ekranında Özelleştir düğmesine basın!
+random_skin_shortcut=Rastgele bir skine geçmek için Ctrl-Shift-R basın!
+toggle_replay_settings_shortcut=Replay izlerken Ctrl-H basarak "replay ayarları"nı açıp kapatabilirsiniz!
+copy_mods_from_score=Sıralamadaki skorlara sağ tıklayarak o skorların modlarını kolayca kopyalayabilirsiniz!
+autoplay_beatmap_shortcut=Şarkı seçerken Ctrl-Enter basarsanız seçtiğiniz beatmap autoplay modunda başlar!
+multithreading_support=Multithreading desteği düşük "FPS"e sahip olsanız bile girdilerinizin doğru olacağı anlamına gelir!
+temporary_delete_operations=Tüm silme işlemleri oyundan çıkana kadar geçicidir. Yanlışlıkla sildiğiniz bir içeriği bakım ayarlarından geri getirebilirsiniz!
+global_statistics_shortcut=Performans sayaçlarına göz atmak ve ayrıntılı performans günlüğünü etkinleştirmek için Ctrl-F2 basın!
+peek_hud_when_hidden=Oyun arayüzü gizliyken Ctrl tuşuna basılı tutarak geçici olarak oyun arayüzünü görüntüleyebilirsiniz!
+drag_and_drop_image_in_skin_editor=Tasarım düzenleyiciye herhangi bir resmi sürükle-bırak yaparak hızlıca yükleyebilirsiniz!
+right_mouse_absolute_scroll=Belirli bir noktaya hızlıca kaydırmak için beatmap listesinin yakınında sağ fare tuşunu basılı tutmayı deneyin!
+shift_click_in_beatmap_overlay=Beatmap listesi arayüzünde beatmapi hızlıca indirmek veya şarkı seçiminde beatmapi görüntülemek için beatmap paneline Shift-Tıklama tuşlarına basın!
+menu_tip_title=size bir ipucu:
+
+[osu.Game.Resources.Localisation.ModSelectOverlay]
+mod_select_title=Mod Seçimi
+mods=modlar {0}
+all_mods=tüm modlar
+mod_select_description=Modlar, oyunun tadını çıkarmanın farklı yollarını sunar. Bazılarının dereceli oyun sırasında elde edebileceğiniz puan üzerinde etkisi vardır. Diğerleri sadece eğlence içindir.
+mod_customisation=Mod Özelleştirme
+personal_presets=Kişisel ön ayarlar
+add_preset=Ön ayar ekle
+use_current_mods=Mevcut modları kullan
+tab_to_search=aramak için tab'e bas...
+score_multiplier=Skor Çarpanı
+ranked=Dereceli
+ranked_explanation=Aktif modlar için performans puanları verilebilir.
+unranked=Derecesiz
+unranked_explanation=Şu an aktif olan modlardan dolayı herhangi bir pp elde edilemeyecek.
+customisation_panel_header=Özelleştir
+customisation_panel_disabled_reason=Özelleştirilebilecek hiçbir mod seçilmedi.
+
+[osu.Game.Resources.Localisation.MouseSettings]
+mouse=Fare
+not_applicable_full_screen=Tam ekran modunda uygulanamaz
+high_precision_mouse=Yüksek hassasiyetli fare
+high_precision_mouse_tooltip=İşletim sisteminin mouse ivmesini devre dışı bırakmaya çalışır. Windows'ta bu, eskiden "Raw Input" olarak adlandırılan işlevle aynıdır.
+confine_mouse_mode=Fare imlecini pencereyle sınırla
+disable_mouse_wheel_volume_adjust=Fare tekerleğinin oyun esnasında sesi ayarlamasını engelle
+disable_mouse_wheel_volume_adjust_tooltip="Alt" tuşunu basılı tutarak fare tekerleğiyle sesi hâlâ ayarlayabilirsiniz
+disable_clicks=Oyun esnasında tıklamaları devre dışı bırak
+enable_high_precision_for_sensitivity_adjust=Hassasiyeti ayarlayabilmek için yüksek hassasiyetli fare'yi etkinleştir
+cursor_sensitivity=İmleç hassasiyeti
+high_precision_platform_warning=Bu ayarın kullandığınız platformda bilinen sorunları var. Eğer sorunlarla karşılaşırsanız, şimdilik bu ayarı kapatıp hassasiyeti sistem ayarlarından ayarlamanızı öneririz.
+always_confine=Her zaman
+confine_during_gameplay=Oynanış sırasında
+never_confine=Hiçbir zaman
+cursor_sensitivity_for_tablets_elsewhere=Kalem tabletinin hassaslığıını değiştirmek mi istiyorsun? Bunun yerine kalem hassasiyeti olarak arat.
+
+[osu.Game.Resources.Localisation.MultiplayerMatchStrings]
+stop_countdown=Geri sayımı durdur
+countdown_settings=Geri sayım ayarları
+start_match_width_countdown=Maç {0} içinde başlıyor
+required_mods_button_tooltip=Bütün oyuncuların oynaması gereken modları seçin.
+free_mods_button_tooltip=Her oyuncu, tercih ettiği modları listeden seçebilir.
+freestyle_button_tooltip=Her oyuncu, tercih ettiği zorluğu, ruleseti ve modları seçebilir.
+searching_for_opponents=Rakip aranıyor...
+match_is_ready=Eşleşmen hazır! Katılmak için dokun.
+empty_slot=(boş yuva)
+move_to_slot=Yuvaya yerleştir
+give_host=Yöneticilik ver
+kick=At
+
+[osu.Game.Resources.Localisation.MultiplayerTeamResultsScreen]
+team_wins=Takım {0} kazandı!
+the_teams_are_tied=Takımlar berabere!
+
+[osu.Game.Resources.Localisation.NamedOverlayComponent]
+beatmap_listing_description=yeni beatmap'leri keşfet
+changelog_description=g0v0! ekosistemindeki en son geliştirme güncellemelerini takip et
+dashboard_description=arkadaşlarını görüntüle ve oyuncuları seyret
+rankings_description=kimin en iyi olduğunu öğren
+news_description=toplulukta olan bitenden haberdar ol
+wiki_description=bilgi bankası
+
+[osu.Game.Resources.Localisation.Notifications]
+header_title=bildirimler
+header_description=seni bekliyoruz
+running_tasks=Çalışan Görevler
+clear_all=Tümünü Temizle
+battery_low=Pil seviyeniz düşük! Oyun esnasında kesilmeleri önlemek için cihazınızı şarj edin.
+game_volume_too_low=Oyun ses düzeyiniz bir şey duymak için çok düşük! Geri yüklemek için buraya tıklayın.
+no_autoplay_mod=Mevcut kural setinde otomatik oynatma modu mevcut değil!
+audio_playback_issue=g0v0! sesi doğru şekilde çalamıyor gibi görünüyor.\\n\\nLütfen ses cihazınızı çalışan bir ayara değiştirmeyi deneyin.
+score_overlay_disabled=Skor arayüzü şu anda devre dışıdır. Bunu {0} tuşuna basarak değiştirebilirsiniz.
+unsupported_or_dangerous_url_protocol={0} URL'si desteklenmeyen veya tehlikeli bir protokole sahip ve açılmayacak.
+subsequent_messages_logged=Sonraki mesajlar günlüğe kaydedildi. Günlük dosyalarını görüntülemek için tıklayın.
+tablet_support_disabled_due_to_error=Şu hata nedeniyle tablet desteği devre dışı bırakılıyor: "{0}"
+encountered_tablet_warning=Tablet uyarısıyla karşılaşıldı, tabletiniz düzgün çalışmayabilir. Desteklenen tüm tabletlerin listesi için buraya tıklayın.
+unsupported_link_type=Bu bağlantı türü henüz desteklenmiyor!
+invited_you_to_the_multiplayer={0} sizi "{1}" çok oyunculu maçına davet etti! Katılmak için tıklayın.
+missing_beatmap_for_replay=Tekrar oynatım için beatmap'e sahip değilsiniz.
+downloading_beatmap_for_replay=Tekrar oynatım için eksik beatmapler indiriliyor...
+mismatching_beatmap_for_replay=Bu geri oynatım için olan beatmap'in yerel kopyası, beklenenden farklı çıktı. Güncellemeniz veya tekrar yüklemeniz gerekebilir.
+game_version_after_update=Şu anda g0v0!'nun {0} sürümündesin.\nYenilikleri görmek için tıkla!
+update_ready_to_install=Güncelleme kurulmaya hazır. Yeniden başlatmak için tıkla!
+not_official_build=Bu sürüm, oyunun resmi bir sürümü değildir. Skorların kaydedilmemesine ek olarak çevrim içi sistemler beklendiği gibi çalışmayabilir.
+downloading_update=Güncelleme indiriliyor...
+multiplayer_room_ended=Bu çok oyunculu oda sona erdi. Oda sonuçlarını görüntülemek için tıklayın.
+mention=Bahsetmek
+mention_details={1} de {0}
+friend_online=Çevrimiçi: {0}
+friend_offline=Çevrimdışı: {0}
+api_connection_interrupted=Çevrimiçi servislerde bağlantı kesildi. g0v0! sınırlı işlevlerle çalışacak.
+another_device_disconnect=Hesabınıza başka bir cihazdan giriş yapıldığı için bu cihazda hesabınızdan çıkış yapıldı.
+account_change_disconnect=Hesabınızda bir değişiklikten dolayı hesabınızdan çıkış yapıltı. Lütfen tekrar giriş yapın.
+downloading={0} indiriliyor
+collections_import_initialising=Koleksiyon içeri aktarımı başlatılıyor...
+reading_collections=Koleksiyonlar okunuyor...
+collections_import_progress={0} koleksiyon içeri aktarıldı
+collections_import_progress_total={1} koleksiyondan {0} içeri aktarıldı
+error_automatically_reported=Bu hata otomatik olarak geliştiricilere bildirildi.
+update_available=g0v0!'nun daha yeni bir sürümü bulundu ({0} → {1})
+update_available_manual_install=Yeni sürümü indirmek için tıklayın. Varolan yüklemenizin üzerine yüklenecektir.
+update_available_package_managed=g0v0!'yu güncellemek için paket yöneticisini / sağlayıcısını kontrol edin!
+action_interrupted_by_dialog=Bir diyalog görüntülendiği için bir işlem yarıda kesildi.
+file_export_ongoing=Dışa aktarılıyor {0}...
+file_export_finished=Dışa aktarıldı {0}! Görüntülemek için tıklayın.
+logs_export_ongoing=Günlükler dışarı aktarılıyor...
+logs_export_finished=Günlükler dışarı aktarıldı! Görüntülemek için tıklayın
+elevated_privileges=g0v0!'yu {0} olarak çalıştırmak performansı iyileştırmez, entegrasyonları bozabilir ve güvenlik riski oluşturur. Lütfen oyunu normal kullanıcı olarak çalıştırın.
+macos_app_location=macOS’ta g0v0!’yu /Applications veya {0}/Applications dışındaki bir dizine kurmak, oyunu güncellerken sorunlara yol açabilir. Lütfen oyun kurulumunu bu konumlardan birine taşı.
+screenshot_saved=Ekran görüntüsü kaydedildi! Görüntülemek için tıklayın.\n{0}
+multiplayer_server_shutting_down_immediately=Çok oyunculu sunucusu birazdan geri gelecek...
+multiplayer_server_shutting_down_remaining=Çok oyunculu sunucusu {0} içinde yeniden başlatılıyor.
+collection_created=Yeni koleksiyon "{0}" {1} beatmaple oluşturuldu.
+collection_beatmaps_added={0} beatmap koleksiyona eklendi "{1}".
+
+[osu.Game.Resources.Localisation.NowPlaying]
+header_title=şimdi oynatılıyor
+header_description=şu anda oynatılan parçayı yönet
+
+[osu.Game.Resources.Localisation.OnlinePlay]
+supporter_only_duration_notice=2 haftadan uzun oynatma listesi süreleri etkin bir supporter etiketi gerektirir.
+cant_invite_this_user_as=Sen onu ya da o seni engellediği için bu kullanıcıyı davet edemezsin.
+cant_invite_this_user_as1=Arkadaş dışı iletişimi kapattığı için bu kullanıcıyı davet edemezsin.
+footer_button_playlist_add=Oynatma listesine ekle
+footer_button_freemods=Serbest modlar
+footer_button_freestyle=Freestyle
+playlist_tray_description=Seçilenleri önceki ekranda düzenleyin
+multiplayer_beatmap_queue=Beatmap sırası
+playlist_progress=İlerleme
+playlist_leaderboard=Sıralama
+difficulty=Zorluk
+chat=Sohbet
+close_playlist=Playlist'i kapat
+
+[osu.Game.Resources.Localisation.OnlineSettings]
+online_section_header=Çevrimiçi
+alerts_and_privacy_header=Uyarılar ve Gizlilik
+notify_on_mentioned=Birisi adımı yazdığında bildirim göster
+notify_on_private_message=Özel mesaj geldiğinde bildirim göster
+notify_on_friend_presence_change=Arkadaşlar durum değiştirdiğinde bildirim popupları göster
+notify_on_friend_presence_change_tooltip=Arkadaşlar çevrimiçi/çevrimdışı olduğunda bildirimler gösterilecektir.
+integrations_header=Entegrasyonlar
+discord_rich_presence=Discord Rich Presence
+content_and_downloads=Dış içerik ve indirmeler
+external_link_warning=Harici linkleri açarken uyar
+prefer_no_video=Videosuz indirmeyi tercih et
+automatically_download_missing_beatmaps=Eksik beatmapleri otomatik olarak indir
+show_explicit_content=Arama sonuçlarında müstehcen içerikleri göster
+hide_identifiable_information=Tanımlanabilir bilgileri gizle
+discord_presence_full=Tam
+discord_presence_off=Kapalı
+hide_country_flags=Ülke bayraklarını gizle
+
+[osu.Game.Resources.Localisation.Osu.Action]
+left_button=Sol tuş
+right_button=Sağ tuş
+smoke=Sis
+
+[osu.Game.Resources.Localisation.Osu.OsuEditor]
+hit_circle_tool=Vuruş Daire
+slider_tool=Sürgü
+spinner_tool=Topaç
+grid_from_points_tool=Izgara
+toggle_grid_snap=Konum hizalama ızgarasını etkinleştir/devre dışı bırak
+
+[osu.Game.Resources.Localisation.Osu.OsuEditorSetupStrings]
+stack_leniency=Yığın Toleransı
+stack_leniency_description=Oyun modunda, g0v0! aynı konumda bulunan notaları otomatik olarak üst üste yerleştirir. Bu değerin artırılması, zaman açısından daha uzak mesafedeki notaların da birbirine yapışması olasılığını artırır.
+
+[osu.Game.Resources.Localisation.Osu.OsuRuleset]
+circle_size_description=Vuruş dairelerinin ve sürgülerin boyutunu etkiler.
+hit_circle_radius=Vuruş daire yarıçapı
+approach_rate_description=Nesnelerin, isabet zamanlarına göre ekranda ne kadar erken görüneceğini belirler.
+approach_time=Varış süresi
+accuracy_description=Vuruş dairelerinin zamanlama gerekliliklerini ve spin atışlarının spin hızı gerekliliklerini etkiler.
+rpm_required_to_clear_spinners=Topaçları temizlemek için gereken devir sayısı
+rpm_required_to_get_full_spinner_bonus=Topaç bonusunun tamamını almak için gereken devir sayısı
+
+[osu.Game.Resources.Localisation.PenSettings]
+tablet_external=Tablet (Harici)
+pen_sensitivity=Kalem hassasiyeti
+
+[osu.Game.Resources.Localisation.PlaybackSettings]
+step_backward_frame=Bir kare geriye git
+step_forward_frame=Bir kare ileriye git
+seek_backward_seconds={0} saniye geriye git
+seek_forward_seconds={0} saniye ileriye git
+playback_speed=Oynatma hızı
+show_click_markers=Tıklama işaretlerini göster
+show_frame_markers=Kare işaretlerini göster
+show_cursor_path=İmleç yolunu göster
+hide_gameplay_cursor=Oynayış imlecini gizle
+display_length=Gösterge uzunluğu
+playback_title=Oynatım
+visual_settings_title=Görsel ayarlar
+audio_settings_title=Ses ayarları
+input_settings_title=Giriş ayarları
+analysis_settings_title=Analiz ayarları
+
+[osu.Game.Resources.Localisation.PlayerLoader]
+epilepsy_warning_title=Bu harita hızlıca yanıp sönen bir takım sahneler içermektir
+epilepsy_warning_content=Eğer epilepsi teşhisiniz varsa lütfen dikkatli olun.
+loved_beatmap_disclaimer_title=Bu harita sevilen bir haritadır
+loved_beatmap_disclaimer_content=Herhangi bir performans puanı elde edilemeyecek.\nSkor Tablosu, harita yapımcısı tarafından sıfırlanabilir.
+qualified_beatmap_disclaimer_title=Bu harita aday olarak seçilmiştir
+qualified_beatmap_disclaimer_content=Herhangi bir performans puanı kazanılamayacak.\nSkor Tablosu, bu harita dereceli br harita olarak güncellendiğinde sıfırlanacaktır.
+loading_paused=Yüklenme duraklatıldı...
+
+[osu.Game.Resources.Localisation.PopupDialog]
+update_locally_modified_text=Bu beatmapi güncellemek istediğinizden emin misiniz?
+update_locally_modified_description=Bu, o beatmap'teki tüm yerel değişikliklerinizi silecektir.
+
+[osu.Game.Resources.Localisation.RankingStatisticsStrings]
+average_hit_error_title=Ortalama Vuruş Hatası
+unstable_rate_title=Tutarsızlık Oranı
+early={0:N2} ms erken
+late={0:N2} ms geç
+not_available=(mevcut değil)
+classic_scoring_always_used=Klasik skor modu bu istatistik için her zaman kullanılır.
+
+[osu.Game.Resources.Localisation.ReplayFailIndicator]
+replay_failed=Replay başarısız
+go_to_results=Sonuçlara git
+
+[osu.Game.Resources.Localisation.ResultsScreen]
+no_pp_for_unranked_beatmaps=Bu skor için herhangi bir performans puanı elde edilmedi, çünkü bu harita dereceli bir harita değil.
+no_pp_for_unranked_mods=Dereceli olarak kabul edilmeyen modlardan dolayı bu skor için herhangi bir performans puanı (pp) kazanılmayacak.
+no_pp_for_failed_scores=Başarısız skorlardan performans puanı kazanılmaz.
+
+[osu.Game.Resources.Localisation.RoomStatusPill]
+ended=Bitti
+playing=Oynanıyor
+open_private=Açık (özel)
+open=Açık
+
+[osu.Game.Resources.Localisation.RulesetSettings]
+rulesets=Kural setleri
+snaking_in_sliders=İçeri kayan sliderlar
+snaking_out_sliders=Dışarı kayan sliderlar
+cursor_trail=İmleç izi
+cursor_ripples=İmleç dalgaları
+playfield_border_style=Oyun alanı kenarlık stili
+no_borders=Hiçbiri
+corner_borders=Köşeler
+full_borders=Tam
+scrolling_direction=Kaydırma yönü
+scrolling_up=Yukarı
+scrolling_down=Aşağı
+scroll_speed=Kaydırma hızı
+Timing_based_colouring=Zamanlama tabanlı nota renklendirme
+rate_adjusted_hit_animation=Tempoya göre ayarlanmış vuruş animasyonları
+rate_adjusted_hit_animation_tooltip=Beatmap temposu modlardan ayarlandığında vuruşlar daha hızlı ya da yavaş olur.
+hit_animations=Vuruş animasyonları
+hit_animations_taiko_tooltip=Etkinleştirildiğinde, isabetler ekranın dışına uçacaktır. Devre dışı bırakıldığında ise isabetler anında kaybolacaktır.
+hit_animations_osu_tooltip=Etkinleştirildiğinde, vurulduğunda daireler bir animasyon gösterir. Devre dışı bırakıldığında ise neredeyse anında kaybolurlar.
+ruleset={0}ms (hız {1})
+touch_control_scheme=Dokunmatik kontrol düzeni
+mobile_layout=Mobil düzen
+portrait=Dikey
+landscape=Yatay
+landscape_expanded_columns=Yatay (genişletilmiş sütunlar)
+touch_overlay=Dokunma arayüzü
+
+[osu.Game.Resources.Localisation.ScreenImportFromStable]
+header=İçe aktar
+description=Bir önceki g0v0! sürümünden kurulumuz varsa, mevcut içeriğinizi taşımayı seçebilirsiniz. Bunun bir kopya oluşturacağını ve mevcut kurulumunuzu etkilemeyeceğini unutmayın.
+import_button=İçeriği önceki sürümden içe aktarın
+import_in_progress=İçe aktarma işleminiz arka planda devam edecek. Bildirimler kenar çubuğunda ilerlemeyi kontrol edin!
+calculating=hesaplanıyor...
+data_migration_no_extra_space=Veri aktarımı "sabit bağlantılar" kullanacak. Ekstra disk alanı kullanılmayacak, ve herhangi bir veri klasörünü diğer kurulumu etkilemeden istediğin zaman silebilirsin.
+learn_about_hard_links="Sabit bağlantılar" hakkında daha fazla bilgi edin
+lightweight_linking_not_supported=Dosyaların hafif bağlanması henüz işletim sisteminde desteklenmemekte, bu nedenle içe aktarma sırasında tüm dosyaların bir kopyası oluşturulacak.
+second_copy_will_be_made_windows=İçe aktarma sırasında tüm dosyaların ikinci bir kopyası oluşturulacak. Bunu önlemek için, lütfen g0v0 veri klasörünün önceki g0v0! kurulumunla aynı sürücüde olduğundan (ve dosya sisteminin NTFS olduğundan) emin ol.
+second_copy_will_be_made_other_platforms=İçe aktarma sırasında tüm dosyaların ikinci bir kopyası oluşturulacak. Bunu önlemek için, lütfen g0v0 veri klasörünün önceki g0v0! kurulumunla aynı sürücüde olduğundan (ve dosya sisteminin sabit bağlantıları desteklediğinden) emin ol.
+
+[osu.Game.Resources.Localisation.Settings]
+header_title=ayarlar
+header_description=g0v0!'nun davranış biçimini değiştir
+copy_version=Sürümü kopyala
+
+[osu.Game.Resources.Localisation.SkinComponents.BeatmapAttributeText]
+attribute=Özellik
+template=Şablon
+template_description={{Label}} ve {{Value}}'yı destekler, ancak aynı zamanda {{StarRating}} gibi isteğe bağlı özellikleri de içerir (desteklenen değerler için özellik listesine bakın).
+max_pp=Maksimum PP
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableComponentStrings]
+sprite_name=Sprite adı
+font=Yazı tipi
+text_element_text=Metin
+corner_radius=Köşe yarıçapı
+corner_radius_description=Köşeler ne kadar yuvarlak olmalı.
+show_label=Etiketi göster
+colour=Renk
+text_colour=Yazı rengi
+text_weight=Yazı kalınlığı
+use_relative_size=Göreceli büyüklüğü kullan
+collapse_during_gameplay=Oyun esnasında gizle
+if_enabled_the_leaderboard_will=Etkinleştirilirse, oynayış sırasında skor tablosu daha kompakt hale gelecektir.
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableModDisplay]
+show_extended_information=Detaylı bilgileri göster
+whether_to_show_extended_information=Her bir mod için detaylı bilgilerin gösterilip gösterilmeyeceği.
+display_direction=Görüntü yönü
+expansion_mode=Genişleme modu
+how_the_mod_display_expands=Mod görüntüsüyle etkileşime girildiğinde nasıl genişlediği.
+expand_on_hover=Üzerine gelince genişlet
+always_contracted=Her zaman küçültülmüş
+always_expanded=Her zaman genişletilmiş
+
+[osu.Game.Resources.Localisation.SkinEditor]
+skin_editor=Tasarım düzenleyici
+components=Bileşenler
+scene_library=Sahne kütüphanesi
+song_select=Şarkı Seçimi
+gameplay=Oyun İçi
+settings=Ayarlar ({0})
+currently_editing=Şu anda düzenleniyor
+revert_to_default_description=Şu anda ekrandaki katmanlardaki bütün elementler ilk şekillerine değiştirilecektir.
+closest=En yakın
+anchor=Tutturucu
+origin=Kaynak
+reset_position=Pozisyonu sıfırla
+reset_rotation=Döndürmeyi sıfırla
+reset_scale=Büyüklüğü sıfırla
+bring_to_front=Öne getir
+send_to_back=Geriye götür
+current_working_layer=Şu anki çalışma katmanı
+navigate_to_skinnable_screen=Lütfen sahne kütüphanesini kullanarak taranabilir bir ekrana geçin
+return_to_game=Oyuna dön
+skin_mounted_externally=Tasarım harici olarak yüklendi
+
+[osu.Game.Resources.Localisation.SkinSettings]
+skin_section_header=Skin
+current_skin=Mevcut skin
+skin_name=Skin adı
+skin_layout_editor=Skin düzeni editörü
+gameplay_cursor_size=Oyun içi imleç boyutu
+auto_cursor_size=Oyun içi imleç boyutunu mevcut beatmap'e göre ayarla
+gameplay_cursor_during_touch=Dokunmatik girdi sırasında oyun imlecini göster
+beatmap_skins=Beatmap skinleri
+beatmap_colours=Beatmap renkleri
+beatmap_hitsounds=Beatmap hit sesleri
+
+[osu.Game.Resources.Localisation.SoloSpectatorScreen]
+spectator_mode=İzleyici Modu
+start_watching=İzlemeye Başla
+
+[osu.Game.Resources.Localisation.SongSelect]
+mods=Modlar
+random=Rastgele
+rewind=Geri Al
+options=Seçenekler
+locally_modified=Yerel
+locally_modified_tooltip=Yerel olarak değiştirildi
+status_unknown=Bilinmiyor
+total_plays=Toplam Oynanma
+personal_plays=Kişisel Skorlar
+circle_size=Çember Boyutu
+key_count=Tuş Sayısı
+approach_rate=Yaklaşım oranı
+accuracy=İsabetlilik
+hit_result_window={0} vuruş penceresi
+hp_drain=HP Drain
+hp_drain_description=Sağlık kaybının şiddetini ve ıskalama durumunda uygulanan sağlık cezalarını etkiler.
+scroll_speed=Kaydırma Hızı
+submitted=Gönderildi
+ranked=Dereceli
+details=Detaylar
+ranking=Sıralama
+use_these_mods=Bu modları kullan
+watch_replay=Tekrarı izle
+for_all_difficulties=Bütün zorluklar için
+for_selected_difficulty=Seçili zorluklar için
+update_beatmap_tooltip=Beatmapi çevrimiçi değişiklerle güncelle
+mark_as_played=Oynanıldı olarak işaretle
+remove_from_played=Oynanmışlardan çıkar
+clear_all_local_scores=Bütün yerel skorları temizle
+restore_all_hidden=Gizlenmişleri geri al
+stars={0} yıldız
+sort=Sıralama
+group=Gruplandırma
+none=Hiçbiri
+title=Başlık
+artist=Sanatçı
+author=Yapımcı
+bpm=BPM
+date_submitted=Gönderilme Tarihi
+date_ranked=Dereceli Olma Tarihi
+date_added=Ekleme Tarihi
+last_played=Son Oynama
+difficulty=Zorluk
+length=Uzunluk
+favourites=Favoriler
+my_maps=Haritalarım
+collections=Koleksiyonlar
+rank_achieved=Alınan Derece
+ranked_status=Derecelendirme durumu
+source=Kaynak
+no_matching_beatmaps=Eşleşen beatmap yok
+no_matching_beatmaps_description=Arama kriterlerinizle eşleşen beatmap yok!
+mostly_bpm=çoğunlukla {0}
+matches_count={0:#,0} eşleşme|{0:#,0} eşleşmeler
+
+[osu.Game.Resources.Localisation.StorageErrorDialog]
+storage_error=g0v0! depolama hatası
+location_is_not_accessible=Belirtilen g0v0! veri konumuna ("{0}") erişilemiyor. Harici depolama alanındaysa, lütfen cihazı yeniden bağla ve tekrar dene.
+location_is_empty=Belirtilen g0v0! veri konumu ("{0}") boş. Eğer dosyaları taşıdıysan, lütfen g0v0!'yu kapat ve dosyaları geri taşı.
+try_again=Tekrar dene
+use_default_location=Yeniden başlatılana kadar varsayılan konumu kullan
+reset_to_default_location=Varsayılan konuma sıfırla
+start_fresh=Belirtilen konumda sıfırdan başla
+
+[osu.Game.Resources.Localisation.TabletSettings]
+tablet=Tablet
+no_tablet_detected=Tablet algılanmadı!
+no_tablet_detected_description=Tabletiniz algılanmazsa, sorun giderme adımları için lütfen [bu SSS'yi]({0}) okuyun.
+reset_to_full_area=Tablet alanını sıfırla
+conform_to_current_game_aspect_ratio=Oyunun mevcut en boy oranına göre uydur
+x_offset=X Ekseni
+y_offset=Y Ekseni
+rotation=Döndürme
+aspect_ratio=En Boy Oranı
+lock_aspect_ratio=En boy oranını sabitle
+tip_pressure_for_click=Tıklama için gereken basınç
+
+[osu.Game.Resources.Localisation.Taiko.Action]
+left_rim=Sol (kenar)
+left_centre=Sol (merkez)
+right_centre=Sağ (merkez)
+right_rim=Sağ (kenar)
+
+[osu.Game.Resources.Localisation.Taiko.TaikoEditor]
+hit_tool=Vuruş
+drum_roll_tool=Davul sesi
+swell_tool=Şişme
+
+[osu.Game.Resources.Localisation.Taiko.TaikoRuleset]
+accuracy_description=Vuruşların zamanlama gerekliliklerini ve şişmelerin yoğunluk oranına ilişkin gereklilikleri etkiler.
+hits_per_second_required_to_clear_swells=Şişmeleri temizlemek için gereken saniye başına vuruş sayısı
+scroll_speed_description=Oyun alanının temel kaydırma hızına uygulanan çarpan.
+
+[osu.Game.Resources.Localisation.Toast]
+no_key_bound=tuş atanmadı
+music_playback=Müzik Çalma
+pause_track=Parçayı duraklat
+play_track=Parçayı çal
+restart_track=Parçayı başa sar
+beatmap_saved=Beatmap kaydedildi
+skin_saved=Skin kaydedildi
+copied_to_clipboard=Panoya kopyalandı
+speed_changed=Hızı {0:N2}x olacak şekilde değiştir
+
+[osu.Game.Resources.Localisation.Toolbar]
+attempting_to_reconnect=Bağlantı kesintiye uğradı, yeniden bağlanmaya çalışılacak...
+connecting=Bağlanıyor...
+verification_required=Doğrulama gerekli
+home_header_title=ana sayfa
+home_header_description=ana menüye geri dön
+play_some_ruleset=biraz {0} oyna
+time_running=çalışıyor
+
+[osu.Game.Resources.Localisation.TouchSettings]
+touch=Dokunma
+disable_taps_during_gameplay=Oyun esnasında vuruşları devre dışı bırak
+
+[osu.Game.Resources.Localisation.UserInterface]
+user_interface_section_header=Kullanıcı Arayüzü
+cursor_rotation=Sürüklerken imleci döndür
+menu_cursor_size=Menü imleç boyutu
+show_menu_tips=Menü ipuçları
+parallax=Paralaks
+hold_to_confirm_activation_time=Basılı tutarak onaylama aktivasyon süresi
+main_menu_header=Ana Menü
+interface_voices=Arayüz sesleri
+osu_music_theme=g0v0! müzik teması
+intro_sequence=Açılış müziği
+intro_random=Rastgele
+background_source=Arka plan kaynağı
+seasonal_backgrounds=Dönemsel arka planlar
+song_select_header=Şarkı Seçimi
+right_mouse_scroll=Doğrudan kaydırmak için sağ fare butonu ile sürükle
+show_converts=Dönüşümleri göster
+show_converted_beatmaps=Dönüştürülmüş beatmap'leri göster
+stars_minimum=Beatmapleri şu zorluktan
+stars_maximum=şu zorluğa kadar göster
+random_selection_algorithm=Rastgele seçim algoritması
+mod_select_hotkey_style=Mod seçim tuşu stili
+mod_select_text_search_starts_active=Mod seçim ekranındaki arama kutusuna otomatik odaklan
+no_limit=sınırsız
+beatmap_with_storyboard=Beatmap (storyboard / video dahil)
+always_seasonal_backgrounds=Her zaman
+never_seasonal_backgrounds=Asla
+sometimes_seasonal_backgrounds=Bazen
+mods_sequential_hotkeys=Ardışık
+mods_classic_hotkeys=Klasik
+never_repeat_random=Asla tekrarlama
+true_random=Gerçek rastgele
+selected_mods=Seçili Modlar
+hold_for_menu=menü için basılı tut
+press_for_menu=menü için bas
+device=Cihaz
+show_hidden=Gizlenenleri göster
+currently_online=Şu anda çevrimiçi
+user_search=Kullanıcı ara
+
+[osu.Game.Resources.Localisation.Web.Accounts]
+notifications.title=Bildirimler
+privacy.friends_only=arkadaş listende olmayan kişilerden gelen mesajları engelle
+
+[osu.Game.Resources.Localisation.Web.Artist]
+tracklist.length=uzunluk
+
+[osu.Game.Resources.Localisation.Web.Authorization]
+require_login=Devam etmek için lütfen giriş yapın.
+comment.store.disabled=Yorumlar devre dışı
+
+[osu.Game.Resources.Localisation.Web.Bbcode]
+bold=Kalın
+help=Yardım
+image=Görüntü
+italic=İtalik
+link=Bağlantı
+list=Liste
+
+[osu.Game.Resources.Localisation.Web.BeatmapDiscussions]
+index.form.beatmapset_status._=Beatmap Durumu
+
+[osu.Game.Resources.Localisation.Web.Beatmappacks]
+show.created_by={0} tarafından
+
+[osu.Game.Resources.Localisation.Web.Beatmaps]
+hype.required_text=Gaz: {0}/{1}
+nominations.required_text=Aday Göstermeler: {0}/{1}
+listing.search.prompt=anahtar kelimeler yazın...
+listing.search.not-found-quote=... yok, bir şey bulunamadı.
+listing.search.filters.extra=ekstra
+listing.search.filters.general=Genel
+listing.search.filters.genre=Tür
+listing.search.filters.language=Dil
+listing.search.filters.mode=Mod
+listing.search.filters.nsfw=Müstehcen İçerik
+listing.search.filters.played=Oynanmışlık
+listing.search.filters.rank=Alınan Derece
+listing.search.filters.status=Kategoriler
+listing.search.sorting.title=Başlık
+listing.search.sorting.artist=Sanatçı
+listing.search.sorting.difficulty=Zorluk
+listing.search.sorting.favourites=Favoriler
+listing.search.sorting.updated=Güncellendi
+listing.search.sorting.ranked=Dereceli olma
+listing.search.sorting.rating=Reyting
+listing.search.sorting.plays=Oynamalar
+listing.search.sorting.relevance=Alaka düzeyi
+listing.search.sorting.nominations=Adaylıklar
+general.converts=Dönüştürülmüş beatmapleri dahil et
+general.featured_artists=Featured artist'ler
+general.follows=Abone olunan mapperlar
+general.recommended=Önerilen zorluk seviyesi
+general.spotlights=Öne çıkan beatmapler
+mode.any=Hepsi
+status.any=Hepsi
+status.favourites=Favoriler
+status.graveyard=Mezarlıkta
+status.leaderboard=Liderlik tablosu olanlar
+status.loved=Sevilen
+status.mine=Benim Maplerim
+status.pending=Beklemede & Yapım Aşamasında
+status.wip=Yapım Aşamasında
+status.qualified=Nitelikli
+status.ranked=Dereceli
+genre.any=Hepsi
+genre.unspecified=Belirtilmemiş
+genre.video-game=Bilgisayar Oyunu
+genre.anime=Anime
+genre.rock=Rock
+genre.pop=Pop
+genre.other=Diğer
+genre.novelty=Novelty
+genre.hip-hop=Hip Hop
+genre.electronic=Elektronik
+genre.metal=Metal
+genre.classical=Klasik
+genre.folk=Folk
+genre.jazz=Caz
+language.any=Herhangi biri
+language.english=İngilizce
+language.chinese=Çince
+language.french=Fransızca
+language.german=Almanca
+language.italian=İtalyanca
+language.japanese=Japonca
+language.korean=Korece
+language.spanish=İspanyolca
+language.swedish=İsveççe
+language.russian=Rusça
+language.polish=Lehçe
+language.instrumental=Enstrümantal
+language.other=Diğer
+language.unspecified=Belirtilmemiş
+nsfw.exclude=Gizle
+nsfw.include=Göster
+played.any=Hepsi
+played.played=Oynanmış
+played.unplayed=Oynanmamış
+extra.video=Videolu
+extra.storyboard=Storyboard'lu
+rank.xh=Gümüş SS
+rank.sh=Gümüş S
+panel.playcount=Oynanma sayısı: {0}
+panel.favourites=Favoriler: {0}
+variant.mania.4k=4K
+variant.mania.7k=7K
+
+[osu.Game.Resources.Localisation.Web.Beatmapsets]
+availability.disabled=Bu beatmap henüz indirilmeye açık değil.
+availability.parts-removed=Bu beatmapin bazı bölümleri içerik oluşturucunun ya da üçüncü parti hak sahibinin isteği üzerine kaldırılmıştır.
+availability.more-info=Daha fazla bilgi için buraya göz atın.
+download.limit_exceeded=Yavaş ol, daha çok oyna.
+featured_artist_badge.label=Featured artist
+panel.download.all=indir
+panel.download.video=video ile indir
+panel.download.no_video=videosuz indir
+nsfw_badge.label=Müstehcen
+show.details.by_artist={0} tarafından
+show.details.favourite=Beatmap setini favorilere ekle
+show.details.favourite_login=Beatmapi favorilere eklemek için giriş yap
+show.details.mapped_by={0} tarafından yapıldı
+show.details.unfavourite=Beatmap setini favorilerden çıkar
+show.details.download._=İndir
+show.details.download.no-video=Video olmadan
+show.details.download.video=Video ile
+show.info.description=Açıklama
+show.info.genre=Tür
+show.info.language=Dil
+show.info.mapper_tags=Mapper Etiketleri
+show.info.nominators=Nominator'ler
+show.info.points-of-failure=Başarısız Olunan Kısımlar
+show.info.source=Kaynak
+show.info.storyboard=Bu beatmap storyboard içeriyor
+show.info.success-rate=Başarı Oranı
+show.info.user_tags=Kullanıcı Etiketleri
+show.info.video=Bu beatmap video içeriyor
+show.scoreboard.country=Ülke Sıralaması
+show.scoreboard.friend=Arkadaş Sıralaması
+show.scoreboard.global=Dünya Sıralaması
+show.scoreboard.team=Takım Sıralaması
+show.scoreboard.headers.accuracy=İsabetlilik
+show.scoreboard.headers.combo=Maks Kombo
+show.scoreboard.headers.mods=Modlar
+show.scoreboard.headers.player=Oyuncu
+show.scoreboard.headers.rank=Sıralama
+show.scoreboard.headers.score=Skor
+show.scoreboard.headers.score_total=Toplam Skor
+show.scoreboard.headers.time=Zaman
+show.scoreboard.no_scores.country=Ülkenizde hiç kimse henüz bu mapte bir skora sahip değil!
+show.scoreboard.no_scores.friend=Hiçbir arkadaşın henüz bu mapte bir skora sahip değil!
+show.scoreboard.no_scores.global=Henüz skor yok. Biraz skor yapmaya ne dersin?
+show.scoreboard.no_scores.team=Takımınızdan hiç kimse henüz bu beatmapde bir skor elde etmedi!
+show.stats.cs=Daire Boyutu
+show.stats.cs-mania=Tuş Sayısı
+show.stats.drain=HP Drain
+show.stats.accuracy=İsabetlilik
+show.stats.ar=Yaklaşım Oranı
+show.stats.stars=Zorluk
+show.stats.total_length=Uzunluk
+show.stats.bpm=BPM
+show.stats.count_circles=Daire Sayısı
+show.stats.count_sliders=Slider Sayısı
+show.stats.offset=Çevrimiçi ofset: {0}
+show.stats.user-rating=Kullanıcı Reytingi
+show.stats.rating-spread=Reyting Dağılımı
+show.stats.nominations=Adaylıklar
+show.stats.playcount=Oynama sayısı
+show.stats.favourites=Favoriler
+show.stats.no_favourites=Henüz favori yok
+show.status.ranked=Dereceli
+show.status.approved=Onaylı
+show.status.loved=Sevilen
+show.status.qualified=Nitelikli
+show.status.wip=Yapım Aşamasında
+show.status.pending=Beklemede
+show.status.graveyard=Mezarlıkta
+spotlight_badge.label=Spotlight
+
+[osu.Game.Resources.Localisation.Web.Chat]
+talking_in={0} kanalında konuşuyorsunuz
+talking_with={0} ile konuşuyorsunuz
+title_compact=sohbet
+channels.list.title.announce=Duyurular
+channels.list.title.pm=Direkt mesajlar
+channels.list.title.public=Kanallar
+channels.list.title.team=Takım
+input.placeholder=mesaj yaz...
+
+[osu.Game.Resources.Localisation.Web.Comments]
+deleted=silinmiş
+deleted_count={0} tane silinmiş yorum|{0} tane silinmiş yorum
+pinned=sabitlenmiş
+empty=Henüz yorum yok.
+load_replies=yanıtları yükle
+replies_count={0} yanıt|{0} yanıt
+title=Yorumlar
+guest_button.new=Yorum yapmak için giriş yap
+guest_button.reply=Yanıtlamak için giriş yap
+placeholder.new=Buraya yeni yorum yaz
+placeholder.reply=Buraya yanıtını yaz
+
+[osu.Game.Resources.Localisation.Web.Common]
+saved=Kaydedildi
+array_and.words_connector=,\u0020
+array_and.two_words_connector=\u0020ve\u0020
+array_and.last_word_connector=, ve\u0020
+buttons.back_to_previous=Bir önceki pozisyona dön
+buttons.back_to_top=Yukarıya geri dön
+buttons.cancel=İptal
+buttons.clear=Temizle
+buttons.delete=Sil
+buttons.edit=Düzenle
+buttons.post=Gönder
+buttons.reply=Cevapla
+buttons.see_more=daha fazla
+buttons.show_deleted=Silinenleri göster
+buttons.show_more=daha fazla göster
+count.hours={0} saat|{0} saat
+count.minutes={0} dakika|{0} dakika
+device.keyboard=Klavye
+device.mouse=Fare
+device.tablet=Tablet
+device.touch=Dokunmatik Ekran
+input.search=ara...
+pagination.previous=önceki
+pagination.next=sonraki
+time.days_ago={0} gün önce|{0} gün önce
+time.now=şimdi
+
+[osu.Game.Resources.Localisation.Web.Errors]
+unknown=Bilinmeyen bir hata oluştu.
+
+[osu.Game.Resources.Localisation.Web.Events]
+empty=Bu kullanıcı son zamanlarda kayda değer bir şey yapmamış!
+
+[osu.Game.Resources.Localisation.Web.Follows]
+mapping.followers=mapping aboneleri
+
+[osu.Game.Resources.Localisation.Web.Forum]
+subforums=Alt forumlar
+
+[osu.Game.Resources.Localisation.Web.Friends]
+title_compact=arkadaşlar
+buttons.add=arkadaş ekle
+buttons.disabled=takipçiler
+buttons.remove=arkadaşlıktan çıkar
+
+[osu.Game.Resources.Localisation.Web.GroupHistory]
+view=Grup geçmişini görüntüle
+
+[osu.Game.Resources.Localisation.Web.Home]
+search.placeholder=aramak için yaz
+user.beatmaps.new=Yeni Dereceli Beatmapler
+user.beatmaps.popular=Popüler Beatmapler
+
+[osu.Game.Resources.Localisation.Web.Layout]
+header.beatmapsets.show=bilgi
+header.changelog.index=katalog
+header.help.index=dizin
+header.users.modding=modlama
+header.users.show=bilgi
+popup_login.login.forgot=Bilgilerimi unuttum
+
+[osu.Game.Resources.Localisation.Web.LegacyApiKey]
+new=Eski API Anahtarı Oluştur
+
+[osu.Game.Resources.Localisation.Web.LegacyIrcKey]
+new=Eski IRC Şifresi Oluştur
+
+[osu.Game.Resources.Localisation.Web.Matches]
+match.score.stats.combo=Kombo
+match.team_types.head_to_head=Bire bir
+match.team_types.team_versus=Takım VS
+
+[osu.Game.Resources.Localisation.Web.ModelValidation]
+invalid=Geçersiz {0} belirtildi.
+user.attributes.user_email=E-posta adresi
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Fulfillments]
+supporter_tag.insufficient_paid=Yapılan bağış, supporter etiketi hediyesi için yeterli miktarda değil. ({0} > {1})
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Store.Product]
+insufficient_stock=Bu üründen yeteri kadar kalmadı!
+must_separate=Bu ürünün ödemesi diğer ürünlerden ayrı olarak yapılmalı
+not_available=Bu ürün mevcut değil.
+too_many=Bu ürünü sipariş başına sadece {0} adet sipariş edebilirsiniz.
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Token]
+invalid_scope.all_scope_no_client_credentials=* İstemci Kimlik Bilgileri ile izin verilmez
+invalid_scope.all_scope_no_mix=* diğer kapsamlarla birlikte geçerli değildir
+invalid_scope.client_missing_owner=İstemci sahibi eksik
+invalid_scope.client_unauthorized=İstemci yetkilendirilmemiş.
+invalid_scope.delegate_bot_only=Müşteri Kimlik Bilgileriyle Yetkilendirme özelliği yalnızca botlar tarafından kullanılabilir.
+invalid_scope.client_credentials_only=Bu kapsam yalnızca client_credentials token'ları için geçerlidir.
+invalid_scope.delegate_invalid_combination=Bu kapsam kombinasyonu için yetki devri desteklenmemektedir.
+invalid_scope.delegate_required=temsilci scope gerekli.
+invalid_scope.empty=Scope olmayan tokenler geçerli değil.
+invalid_scope.bot_only=Bu scope sadece botlar veya sahip olduğun istemciler için mevcut.
+
+[osu.Game.Resources.Localisation.Web.News]
+index.title.info=anasayfa
+
+[osu.Game.Resources.Localisation.Web.Notifications]
+delete={0} sil
+loading=Okunmamış bildirimler yükleniyor...
+item.channel.channel._=Yeni mesaj
+
+[osu.Game.Resources.Localisation.Web.Oauth]
+cancel=İptal et
+
+[osu.Game.Resources.Localisation.Web.PageTitle]
+main.beatmapsets_controller.index=beatmap kataloğu
+main.beatmapsets_controller.show=beatmap bilgisi
+main.changelog_controller._=değişiklik kayıtları
+main.home_controller.index=kontrol paneli
+main.news_controller._=haberler
+main.ranking_controller._=sıralama
+main.users_controller._=oyuncu bilgisi
+main.wiki_controller._=wiki
+
+[osu.Game.Resources.Localisation.Web.Paypal.Errors]
+instrument_declined=Seçilen ödeme yöntemi Paypal tarafından reddedildi.
+invalid_resource_id=Ödeme bilgileri bulunamadı.
+invalid_token=Ödemeniz tamamlanırken bir hata gerçekleşti.
+old_format=Ödeme bağlantısının süresi doldu, lütfen tekrar deneyin.
+resource_not_found=Herhangi bir ödeme bilgisi bulunamadı.
+unknown=Ödeme reddedildi ama nedenini bilmiyoruz.
+
+[osu.Game.Resources.Localisation.Web.Rankings]
+filter.title=Göster
+kudosu.total=Kazanılan
+kudosu.available=Kullanılabilir
+kudosu.used=Harcanan
+matchmaking.plays=Oynamalar
+matchmaking.rating=Derece
+matchmaking.wins=Kazanmalar
+type.country=Ülke
+type.kudosu=kudosu
+type.playlists=çalma listeleri
+spotlight.end_date=Bitiş Tarihi
+spotlight.map_count=Map Sayısı
+spotlight.participants=Katılımcılar
+spotlight.start_date=Başlangıç Tarihi
+stat.accuracy=İsabetlilik
+stat.active_users=Aktif Kullanıcılar
+stat.play_count=Oynama Sayısı
+stat.performance=Performans
+stat.total_score=Toplam Skor
+stat.ranked_score=Dereceli Skor
+stat.average_score=Ort. Skor
+stat.average_performance=Ort. Perf.
+
+[osu.Game.Resources.Localisation.Web.Report]
+comment.button=Bildir
+comment.title={0} kullanıcısının yorumunu bildirilsin mi?
+user.button=Bildir
+user.title={0} kullanıcısı bildirilsin mi?
+
+[osu.Game.Resources.Localisation.Web.Scores]
+show.player.by=Oynayan:
+status.non_best=Yalnızca en iyi bireysel skorlar pp kazandırır
+status.no_pp=bu skor için herhangi bir pp kazanılmadı
+status.processing=Bu skor halen daha hesaplanıyor ve çok yakında gösterilecek
+
+[osu.Game.Resources.Localisation.Web.Sort]
+_=Sıralama ölçütü
+all=Tümü
+friends=Arkadaşlar
+last_visit=Son zamanlarda aktif
+new=En son
+old=En eski
+rank=Sıralama
+top=En çok oy
+username=Kullanıcı adı
+
+[osu.Game.Resources.Localisation.Web.UserVerification]
+box.info.check_spam=E-postayı bulamıyorsanız hesabınızın "spam" klasörüne baktığınızdan emin olun.
+box.info.recover_link=e-posta kurtarma işlemini
+box.info.reissue_link=yeni kod isteyebilir
+box.info.logout_link=çıkış yapabilirsiniz
+box_totp.heading=Doğrulama uygulamanızdaki kodu girin.
+
+[osu.Game.Resources.Localisation.Web.Users]
+blocks.button.block=engelle
+blocks.button.unblock=engellemeyi kaldır
+card.send_message=mesaj gönder
+login.button=Giriş Yap
+login.password=Şifre
+login.username=Kullanıcı adı
+report.button_text=şikayet et
+report.comments=Ek yorumlar
+report.placeholder=Lütfen kullanışlı olabileceğini düşündüğünüz her türlü bilgiyi iletin.
+report.reason=Gerekçe
+report.thanks=Bildirdiğiniz için teşekkürler!
+report.actions.send=Rapor Et
+report.options.cheating=Kuraldışı oyun / Hile
+report.options.inappropriate_chat=Uygunsuz sohbet davranışı
+report.options.insults=Bana / başkalarına hakaret
+report.options.multiple_accounts=Birden fazla hesap kullanımı
+report.options.nonsense=Saçmalık
+report.options.other=Diğer (aşağıda belirtin)
+report.options.spam=Spam yapmak
+report.options.unwanted_content=Uygunsuz içerik paylaşma
+show.first_members=Başlangıçtan beri burada
+show.lastvisit_online=Şu an çevrimiçi
+show.previous_usernames=nâm-ı diğer
+show.cover.to_0=Kapağı gizle
+show.cover.to_1=Kapağı göster
+show.daily_challenge.daily_streak_best=En İyi Günlük Seri
+show.daily_challenge.daily_streak_current=Mevcut Günlük Seri
+show.daily_challenge.playcount=Toplam Katılım
+show.daily_challenge.title=Günlük\\nMeydan Okuma
+show.daily_challenge.top_10p_placements=İlk %10 Sıralama
+show.daily_challenge.top_50p_placements=İlk %50 Sıralama
+show.daily_challenge.weekly_streak_best=En İyi Haftalık Seri
+show.daily_challenge.weekly_streak_current=Mevcut Haftalık Seri
+show.edit.default_playmode.is_default_tooltip=varsayılan oyun modu
+show.extra.unranked=Son zamanlarda oynamamış
+show.extra.beatmaps.title=Beatmapler
+show.extra.beatmaps.favourite.title=Favori Beatmapler
+show.extra.beatmaps.graveyard.title=Mezarlıktaki Beatmapler
+show.extra.beatmaps.guest.title=Konuk Olarak Katıldığı Beatmapler
+show.extra.beatmaps.loved.title=Sevilen Beatmapler
+show.extra.beatmaps.nominated.title=Aday Gösterilen Dereceli Beatmapler
+show.extra.beatmaps.pending.title=Beklemedeki Beatmapler
+show.extra.beatmaps.ranked.title=Dereceli & Onaylı Beatmapler
+show.extra.historical.title=Geçmiş
+show.extra.historical.monthly_playcounts.title=Oyun Geçmişi
+show.extra.historical.monthly_playcounts.count_label=Oynamalar
+show.extra.historical.most_played.count=oynama sayısı
+show.extra.historical.most_played.title=En Çok Oynanan Beatmapler
+show.extra.historical.recent_plays.title=Son Oynamalar (24s)
+show.extra.historical.replays_watched_counts.title=Tekrar İzlenme Geçmişi
+show.extra.historical.replays_watched_counts.count_label=Tekrar İzlendi
+show.extra.kudosu.title=Kudosu!
+show.extra.kudosu.total=Kazanılan Toplam Kudosu
+show.extra.kudosu.entry.empty=Bu kullanıcı henüz kudosu almamış!
+show.extra.me.title=ben!
+show.extra.medals.title=Madalyalar
+show.extra.recent_activity.title=Son
+show.extra.top_ranks.not_ranked=Sadece dereceli beatmapler pp verir.
+show.extra.top_ranks.pp_weight={0} ağırlıklı
+show.extra.top_ranks.title=Dereceler
+show.extra.top_ranks.best.title=En İyi Performans
+show.extra.top_ranks.first.title=Birincilikler
+show.extra.top_ranks.pinned.title=Sabitlenen Skorlar
+show.matchmaking.title=Quick Play
+show.rank.country_simple=Ülkesel Sıralama
+show.rank.global_simple=Küresel Sıralama
+show.rank.highest={0} tarihinde en yüksek rank: {1}
+show.score_processing.title=Yeni Yıldız Sıralaması / PP algoritması {0}.
+show.score_processing.title_link=sunucuya aktarılıyor
+show.score_processing.message=Yeni skorlar kullanıcı profilinde hemen görünmeyebilir.
+show.season_stats.division_top_percentage=İlk {0}
+show.season_stats.label=Öne Çıkanlar
+show.season_stats.total_score=Toplam skor
+show.solo.title=Tek Kişilik Oyun
+show.stats.hit_accuracy=Vuruş İsabeti
+show.stats.hits_per_play=Oyun Başı Vuruşlar
+show.stats.level={0} Seviye
+show.stats.level_progress=Sonraki seviyeye ilerle
+show.stats.maximum_combo=Maksimum Kombo
+show.stats.medals=Madalyalar
+show.stats.play_count=Toplam Oynama Sayısı
+show.stats.play_time=Toplam Oynama Süresi
+show.stats.ranked_score=Dereceli Skor
+show.stats.replays_watched_by_others=Başkaları Tarafından İzlenen Tekrarlar
+show.stats.total_hits=Toplam Vuruş
+show.stats.total_score=Toplam Skor
+status.all=Tümü
+status.online=Çevrimiçi
+status.offline=Çevrimdışı
+view_mode.brick=Tuğla görünümü
+view_mode.card=Kart Görünümü
+view_mode.list=Liste Görünümü
+
+[osu.Game.Resources.Localisation.Web.Wiki]
+show.fallback_translation=İstenilen sayfa, seçilen dile ({0}) henüz çevrilmedi. İngilizce sürümü gösteriliyor.
+show.incomplete_or_outdated=Bu sayfadaki içerik tamamlanmamış veya güncel değil. Eğer yardım edebilecekseniz, lütfen makaleyi güncellemeyi bir düşünün!
+show.needs_cleanup_or_rewrite=Bu sayfa g0v0! wiki standartlarına uymamaktadır, bu nedenle düzenlenmeli veya yeniden yazılmalıdır. Eğer yardımcı olabilirseniz, lütfen makaleyi güncellemeyi bir düşünün!
+show.stub=Bu makale henüz taslak halindedir ve birisi tarafından genişletilmeyi beklemektedir.
+show.toc=İçerik
+show.edit.link=GitHub'da göster
+show.translation.outdated=Bu sayfa orijinal içeriğin güncel olmayan bir çevirisini barındırıyor. En doğru bilgi için {0} sayfasını ziyaret edin (ve eğer yardım edebiliyorsanız çeviriyi güncellemeyi bir düşünün)!
+show.translation.default=İngilizce versiyonu
+
+[osu.Game.Resources.Localisation.WindowsAssociationManager]
+osu_beatmap=g0v0! Harita
+osu_replay=g0v0! Maç tekrarı
+osu_skin=g0v0! Görünümü
+osu_protocol=g0v0!
+osu_multiplayer=g0v0! Çok Oyunculu

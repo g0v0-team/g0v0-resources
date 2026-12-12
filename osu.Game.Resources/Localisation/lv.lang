@@ -1,0 +1,489 @@
+# lv. Keys must exist in en.lang; the English text lives in the code.
+
+[osu.Game.Resources.Localisation.Web.Accounts]
+notifications.title=Paziņojumi
+privacy.friends_only=bloķēt privātās ziņas no cilvēkiem, kuri nav jūsu draugu sarakstā
+privacy.friends_only_info=šis bloķējums attiecas arī uz lazer vairāku spēlētāju režīma uzaicinājumiem un novērtēto spēles dueļu pieprasījumiem
+
+[osu.Game.Resources.Localisation.Web.Artist]
+tracklist.length=garums
+
+[osu.Game.Resources.Localisation.Web.Authorization]
+require_login=Lūdzu, pieraksties, lai turpinātu.
+comment.store.disabled=Komentāri ir izslēgti
+
+[osu.Game.Resources.Localisation.Web.Bbcode]
+bold=Treknraksts
+help=Palīdzība
+image=Attēls
+italic=Slīpraksts
+link=Saite
+list=Saraksts
+
+[osu.Game.Resources.Localisation.Web.BeatmapDiscussions]
+index.form.beatmapset_status._=Ritma-Kartes Statuss
+
+[osu.Game.Resources.Localisation.Web.Beatmappacks]
+show.created_by=no {0}
+
+[osu.Game.Resources.Localisation.Web.Beatmaps]
+hype.required_text=Uzslava: {0}/{1}
+nominations.required_text=Nominācijas {0}/{1}
+listing.search.prompt=rakstiet atslēgas vārdus...
+listing.search.not-found-quote=... nē, nekas netika atrasts.
+listing.search.filters.extra=Papildus
+listing.search.filters.general=Vispārīgi
+listing.search.filters.genre=Žanrs
+listing.search.filters.language=Valoda
+listing.search.filters.mode=Režīms
+listing.search.filters.nsfw=Nepiemērots Saturs
+listing.search.filters.played=Spēlēts
+listing.search.filters.rank=Rangs Sasniegts
+listing.search.filters.status=Kategorijas
+listing.search.sorting.title=Nosaukums
+listing.search.sorting.artist=Mākslinieks
+listing.search.sorting.difficulty=Grūtība
+listing.search.sorting.favourites=Favorīti
+listing.search.sorting.updated=Atjaunināta
+listing.search.sorting.ranked=Novērtēta
+listing.search.sorting.rating=Reitingi
+listing.search.sorting.plays=Spēles
+listing.search.sorting.relevance=Aktualitāte
+listing.search.sorting.nominations=Nominācijas
+general.converts=Iekļaut pārveidotās ritma-kartes
+general.featured_artists=Sadarbības izpildītāji
+general.follows=Abonētie kartētāji
+general.recommended=Ieteiktais grūtības līmenis
+general.spotlights=Ritma-Kartes Uzmanības Centrā
+mode.any=Jebkurš
+status.any=Viss
+status.favourites=Favorīti
+status.graveyard=Pamesta
+status.leaderboard=Ir Līderu Saraksts
+status.loved=Iemīļots
+status.mine=Manas kartes
+status.pending=Procesā
+status.wip=WIP
+status.qualified=Kvalificēts
+status.ranked=Novērtēts
+genre.any=Viss
+genre.unspecified=Nenorādīts
+genre.video-game=Video Spēle
+genre.anime=Anime
+genre.rock=Roks
+genre.pop=Pop
+genre.other=Citi
+genre.novelty=Jaunums
+genre.hip-hop=Hip Hop
+genre.electronic=Elektroniskā
+genre.metal=Metāls
+genre.classical=Klasiskais
+genre.folk=Tautas
+genre.jazz=Džezs
+language.any=Jebkura
+language.english=Angļu
+language.chinese=Ķīniešu
+language.french=Franču
+language.german=Vāciešu
+language.italian=Itāļu
+language.japanese=Japāņu
+language.korean=Korejiešu
+language.spanish=Spāņu
+language.swedish=Zviedru
+language.russian=Krievu
+language.polish=Poļu
+language.instrumental=Instrumentālā
+language.other=Citi
+language.unspecified=Nenorādīts
+nsfw.exclude=Slēpt
+nsfw.include=Rādīt
+played.any=Viss
+played.played=Spēlēts
+played.unplayed=Nespēlēts
+extra.video=Ir Video
+extra.storyboard=Ir montāža
+rank.xh=Sudraba SS
+rank.sh=Sudraba S
+panel.playcount=Spēlējumu skaits: {0}
+panel.favourites=Iemīļotie: {0}
+variant.mania.4k=4K
+variant.mania.7k=7K
+
+[osu.Game.Resources.Localisation.Web.Beatmapsets]
+availability.disabled=Šīs ritma-kartes lejupielāde šobrīd nav iespējama.
+availability.parts-removed=Daļas no šīs ritma-mapes ir noņemtas pēc autora vai trešās puses tiesību īpašnieka pieprasījuma.
+availability.more-info=Lai iegūtu papildu informāciju, noklikšķiniet šeit.
+download.limit_exceeded=Piebremzējiet, spēlējiet vairāk.
+featured_artist_badge.label=Sadarbības izpildītājs
+panel.download.all=lejupielādēt
+panel.download.video=lejupielādēt ar video
+panel.download.no_video=lejupielādēt bez video
+nsfw_badge.label=Nepiemērota satura
+show.details.by_artist={0}
+show.details.favourite=iemīļot šo ritma-karti
+show.details.favourite_login=pierakstieties, lai iemīļotu šo ritma-karti
+show.details.mapped_by=kartēja {0}
+show.details.unfavourite=noņemt iemīļojumu šajai ritma-kartei
+show.details.download._=Lejupielādēt
+show.details.download.no-video=bez Video
+show.details.download.video=ar Video
+show.info.description=Apraksts
+show.info.genre=Žanrs
+show.info.language=Valoda
+show.info.mapper_tags=Ritma-karšu Izveidotāju Piekariņš
+show.info.nominators=Nominētāji
+show.info.points-of-failure=Izkrišanas punkti
+show.info.source=Avots
+show.info.storyboard=Šī ritma-mape satur vizuālo saturu
+show.info.success-rate=Sekmības rādītājs
+show.info.user_tags=Lietotāju Birkas
+show.info.video=Šī ritma-mape satur video
+show.scoreboard.country=Valsts rangi
+show.scoreboard.friend=Draugu rangi
+show.scoreboard.global=Pasaules rangi
+show.scoreboard.team=Komandas Rangs
+show.scoreboard.headers.accuracy=Precizitāte
+show.scoreboard.headers.combo=Maksimālā Kombinācija
+show.scoreboard.headers.mods=Modi
+show.scoreboard.headers.player=Spēlētājs
+show.scoreboard.headers.rank=Rangs
+show.scoreboard.headers.score=Rezultāts
+show.scoreboard.headers.score_total=Kopējie Punkti
+show.scoreboard.headers.time=Laiks
+show.scoreboard.no_scores.country=Neviens no jūsu valsts vēl nav uzstādījis rezultātu šajā mapē!
+show.scoreboard.no_scores.friend=Neviens no jūsu draugiem vēl nav uzstādījis rezultātu šajā mapē!
+show.scoreboard.no_scores.global=Pagaidām nav rezultātu. Varbūt pamēģināt kādu uzstādīt?
+show.scoreboard.no_scores.team=Neviens no tavas komandas pagaidām nav uzstādījis rezultātu uz šīs ritma-kartes!
+show.stats.cs=Apļu Lielums
+show.stats.cs-mania=Taustiņu Skaits
+show.stats.drain=HP zudums
+show.stats.accuracy=Precizitāte
+show.stats.ar=Pietuvināšanās Ātrums
+show.stats.stars=Grūtība Zvaigznēs
+show.stats.total_length=Garums (spēles ilgums: {0})
+show.stats.bpm=BPM
+show.stats.count_circles=Apļu Skaits
+show.stats.count_sliders=Slīdņu Skaits
+show.stats.offset=Tiešsaistes nobīde: {0}
+show.stats.user-rating=Lietotāju Vērtējums
+show.stats.rating-spread=Vērtējumu Diapazons
+show.stats.nominations=Nominācijas
+show.stats.playcount=Reizes spēlēts
+show.stats.favourites=Iecienītās
+show.stats.no_favourites=Pagaidām nav iemīļota
+show.status.ranked=Novērtēta
+show.status.approved=Apstiprināta
+show.status.loved=Iemīļota
+show.status.qualified=Kvalificēta
+show.status.wip=WIP
+show.status.pending=Procesā
+show.status.graveyard=Pamesta
+spotlight_badge.label=Izcelta
+
+[osu.Game.Resources.Localisation.Web.Chat]
+talking_in=runā {0}
+talking_with=runā ar {0}
+title_compact=čats
+channels.list.title.announce=Paziņojumi
+channels.list.title.pm=Privātās ziņas
+channels.list.title.public=Kanāli
+channels.list.title.team=Komanda
+input.placeholder=rakstīt ziņu...
+
+[osu.Game.Resources.Localisation.Web.Comments]
+deleted=dzēsts
+deleted_count={0} izdzēsts komentārs|{0} izdzēsti komentāri
+pinned=piesprausts
+empty=Pagaidām nav komentāru.
+load_replies=ielādēt atbildes
+replies_count={0} atbilde|{0} atbildes
+title=Komentāri
+guest_button.new=Pierakstieties, lai komentētu
+guest_button.reply=Pierakstieties, lai atbildētu
+placeholder.new=Rakstīt jaunu komentāru šeit
+placeholder.reply=Rakstīt savu atbildi šeit
+
+[osu.Game.Resources.Localisation.Web.Common]
+saved=Saglabāts
+array_and.words_connector=,\u0020
+array_and.two_words_connector=\u0020un\u0020
+array_and.last_word_connector=, un\u0020
+buttons.back_to_previous=Atgriezties iepriekšējā pozīcijā
+buttons.back_to_top=Atpakaļ uz augšu
+buttons.cancel=Atcelt
+buttons.clear=Notīrīt
+buttons.delete=Dzēst
+buttons.edit=Rediģēt
+buttons.post=Publicēt
+buttons.reply=Atbildēt
+buttons.see_more=skatīt vairāk
+buttons.show_deleted=Rādīt dzēstos
+buttons.show_more=rādīt vairāk
+count.hours={0} stunda|{0} stundas
+count.minutes={0} minūte|{0} minūtes
+device.keyboard=Tastatūra
+device.mouse=Pele
+device.tablet=Grafiskā planšete
+device.touch=Skārienjūtīgais ekrāns
+input.search=meklēt...
+pagination.previous=iepriekšējais
+pagination.next=nākamais
+time.days_ago=pirms {0} dienas|pirms {0} dienām
+time.now=tagad
+
+[osu.Game.Resources.Localisation.Web.Errors]
+unknown=Notika nezināma kļūda.
+
+[osu.Game.Resources.Localisation.Web.Events]
+empty=Šis lietotājs pēdējā laikā nav izdarījis neko ievērojamu!
+
+[osu.Game.Resources.Localisation.Web.Follows]
+mapping.followers=kartēšanas abonenti
+
+[osu.Game.Resources.Localisation.Web.Forum]
+subforums=Apakšforuma
+
+[osu.Game.Resources.Localisation.Web.Friends]
+title_compact=draugi
+buttons.add=pievienot kā draugu
+buttons.disabled=sekotāji
+buttons.remove=noņemt draugu
+
+[osu.Game.Resources.Localisation.Web.GroupHistory]
+view=Skatīt grupas vēsturi
+
+[osu.Game.Resources.Localisation.Web.Home]
+search.placeholder=rakstiet, lai meklētu
+user.beatmaps.new=Jaunās Novērtētās Ritma-kartes
+user.beatmaps.popular=Populārās Ritma-kartes
+
+[osu.Game.Resources.Localisation.Web.Layout]
+header.beatmapsets.show=info
+header.changelog.index=saraksts
+header.help.index=indekss
+header.users.modding=moderēšana
+header.users.show=info
+popup_login.login.forgot=Esmu aizmirsis/usi savus datus
+
+[osu.Game.Resources.Localisation.Web.LegacyApiKey]
+new=Jauna Legacy API Atslēga
+
+[osu.Game.Resources.Localisation.Web.LegacyIrcKey]
+new=Jauna Legacy IRC Parole
+
+[osu.Game.Resources.Localisation.Web.Matches]
+match.score.stats.combo=Kombinācija
+match.team_types.head_to_head=Viens-pret-vienu
+match.team_types.team_versus=Komanda VS
+
+[osu.Game.Resources.Localisation.Web.ModelValidation]
+invalid=Nepareiza {0} specificēta.
+user.attributes.user_email=E-pasta adrese
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Fulfillments]
+supporter_tag.insufficient_paid=Ziedojuma summa nav pietiekama, lai uzdāvinātu supporter birku ({0} > {1})
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Store.Product]
+insufficient_stock=Šīs preces vairs nav pietiekami daudz!
+must_separate=Šī prece ir jāreģistrē atsevišķi no citām precēm
+not_available=Šī prece nav pieejama.
+too_many=Vienā pasūtījumā jūs varat pasūtīt tikai {0} no šīs preces.
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Token]
+invalid_scope.all_scope_no_client_credentials=* nav atļauts ar Klienta Pilnvarām
+invalid_scope.all_scope_no_mix=* nav derīgs ar citām darbības jomām
+invalid_scope.client_missing_owner=Klientam trūkst īpašnieks.
+invalid_scope.client_unauthorized=Klients nav autorizēts.
+invalid_scope.delegate_bot_only=Deleģēšana ar klienta akreditācijas datiem ir pieejama tikai botiem.
+invalid_scope.client_credentials_only=Šis darbības tvērums ir derīgs tikai client_credentials tipa marķieriem.
+invalid_scope.delegate_invalid_combination=Šai darbības jomu kombinācijai deleģēšana netiek atbalstīta.
+invalid_scope.delegate_required=ir nepieciešama delegāta darbības joma.
+invalid_scope.empty=Žetoni bez darbības jomām nav derīgi.
+invalid_scope.bot_only=Šī darbības joma ir pieejama tikai botiem vai taviem klientiem.
+
+[osu.Game.Resources.Localisation.Web.News]
+index.title.info=sākumlapa
+
+[osu.Game.Resources.Localisation.Web.Notifications]
+delete=Izdzēst {0}
+loading=Ielādē neizlasītos paziņojumus...
+item.channel.channel._=Jauna ziņa
+
+[osu.Game.Resources.Localisation.Web.Oauth]
+cancel=Atcelt
+
+[osu.Game.Resources.Localisation.Web.PageTitle]
+main.beatmapsets_controller.index=ritma-mapju saraksts
+main.beatmapsets_controller.show=bītkartes info
+main.changelog_controller._=izmaiņu pieraksts
+main.home_controller.index=panelis
+main.news_controller._=jaunumi
+main.ranking_controller._=novietojums
+main.users_controller._=spēlētāja info
+main.wiki_controller._=vikipēdija
+
+[osu.Game.Resources.Localisation.Web.Paypal.Errors]
+instrument_declined=Paypal noraidīja izvēlēto maksājuma veidu.
+invalid_resource_id=Informācija par maksājumu netika atrasta.
+invalid_token=Maksājuma veikšanā tika pieļauta kļūda.
+old_format=Maksājuma saites lietošanas termiņš ir beidzies, lūdzu, mēģiniet vēlreiz.
+resource_not_found=Maksājuma informācija netika atrasta.
+unknown=Maksājums tika noraidīts, bet mēs nezinām, kāpēc.
+
+[osu.Game.Resources.Localisation.Web.Rankings]
+filter.title=Rādīt
+kudosu.total=Nopelnīts
+kudosu.available=Pieejams
+kudosu.used=Iztērēts
+matchmaking.plays=Izspēles
+matchmaking.rating=Reitings
+matchmaking.wins=Uzvaras
+type.country=valsts
+type.kudosu=kudosu
+type.playlists=atskaņošanas saraksti
+spotlight.end_date=Beigu datums
+spotlight.map_count=Izveidošanas? skaits
+spotlight.participants=Dalībnieki
+spotlight.start_date=Sākuma datums
+stat.accuracy=Precizitāte
+stat.active_users=Aktīvie lietotāji
+stat.play_count=Spēļu skaits
+stat.performance=Prasmes
+stat.total_score=Kopējais punktu skaits
+stat.ranked_score=Rangotie punkti
+stat.average_score=Vidējais punktu skaits
+stat.average_performance=Vid. Veik.
+
+[osu.Game.Resources.Localisation.Web.Report]
+comment.button=Nosūdzēt
+comment.title=Pasūdzēties par {0} komentāru?
+user.button=Nosūdzēt
+user.title=Pasūdzēties par {0}?
+
+[osu.Game.Resources.Localisation.Web.Scores]
+show.player.by=Spēlēja
+status.non_best=Tikai personīgie labākie rezultāti izsniedz pp
+status.no_pp=šim rezultātam pp netiks izsniegts
+status.processing=Šis rezultāts vēl kalkulējās un tiks parādīts drīz
+
+[osu.Game.Resources.Localisation.Web.Sort]
+_=Filtrēt pēc
+all=Visi
+friends=Draugi
+last_visit=Visnesenāk aktīvi
+new=Nesen
+old=Vecs
+rank=Novietojums
+top=Virsotne
+username=Lietotājvārds
+
+[osu.Game.Resources.Localisation.Web.UserVerification]
+box.info.check_spam=Pārliecinies ka esi arī pārbaudījis nevēlamajā sadaļā, ja tu nevari to atrast.
+box.info.recover_link=e-pasta atgūšanas process šeit
+box.info.reissue_link=pieprasīt vēl vienu kodu
+box.info.logout_link=izrakstīties
+box_totp.heading=Lūdzu, ievadi kodu no savas autentifikatora lietotnes.
+
+[osu.Game.Resources.Localisation.Web.Users]
+blocks.button.block=Bloķēt
+blocks.button.unblock=Atbloķēt
+card.send_message=nosūtīt ziņu
+login.button=Ienākt
+login.password=Parole
+login.username=Lietotājvārds
+report.button_text=Ziņot
+report.comments=Papildus Komentāri
+report.placeholder=Lūgums nodrošināt jebkādu informāciju, kas jūsuprāt būtu noderīga.
+report.reason=Iemesls
+report.thanks=Paldies par jūsu sūdzību!
+report.actions.send=Nosūtīt Sūdzību
+report.options.cheating=Netīra spēle / Krāpšanās
+report.options.inappropriate_chat=Nepiedienīga uzvedība tērzētavā
+report.options.insults=Mani / Citus aizvainoja
+report.options.multiple_accounts=Izmanto vairākus kontus
+report.options.nonsense=Bezsakars
+report.options.other=Cits (norādīt zemāk)
+report.options.spam=Spams
+report.options.unwanted_content=Pievieno neatbilstošu saturu
+show.first_members=Šeit kopš paša sākuma
+show.lastvisit_online=Pašlaik tiešsaistē
+show.previous_usernames=agrāk pazīstams kā
+show.cover.to_0=Paslēpt pārvalku
+show.cover.to_1=Rādīt pārvalku
+show.daily_challenge.daily_streak_best=Labākais Dienu\u0020
+show.daily_challenge.daily_streak_current=Pašreizējais Dienu\u0020
+show.daily_challenge.playcount=Kopējais piedalīšanās skaits
+show.daily_challenge.title=Ikdienas\\nIzaicinājums
+show.daily_challenge.top_10p_placements=Top 10% Novietojums
+show.daily_challenge.top_50p_placements=Top 50% Novietojums
+show.daily_challenge.weekly_streak_best=Labākais Nedēļu\u0020
+show.daily_challenge.weekly_streak_current=Pašreizējais Nedēļu\u0020
+show.edit.default_playmode.is_default_tooltip=noklusējuma spēles režīms
+show.extra.unranked=Nav pēdējo izspēļu
+show.extra.beatmaps.title=Bītkarte
+show.extra.beatmaps.favourite.title=Mīļākās Bītkartes
+show.extra.beatmaps.graveyard.title=Pamestās Bītkartes
+show.extra.beatmaps.guest.title=Viesautoru bītkartes
+show.extra.beatmaps.loved.title=Mīļākās Bītkartes
+show.extra.beatmaps.nominated.title=Nominētās Rangotās Bītkartes
+show.extra.beatmaps.pending.title=Gaidošās Bītkartes
+show.extra.beatmaps.ranked.title=Rangotās Bītkartes
+show.extra.historical.title=Vēsturiski
+show.extra.historical.monthly_playcounts.title=Spēļu Vēsture
+show.extra.historical.monthly_playcounts.count_label=Spēles
+show.extra.historical.most_played.count=reizes spēlēts
+show.extra.historical.most_played.title=Visspēlētākās Bītmapes
+show.extra.historical.recent_plays.title=Beidzamās Spēles (24h)
+show.extra.historical.replays_watched_counts.title=Skatīto ierakstu vēsture
+show.extra.historical.replays_watched_counts.count_label=Skatītie ieraksti
+show.extra.kudosu.title=Kudosu!
+show.extra.kudosu.total=Kopā Iegūtie Kudosu
+show.extra.kudosu.entry.empty=Šis lietotājs vēl nav saņēmis nevienu kudosu!
+show.extra.me.title=Es!
+show.extra.medals.title=Medaļas
+show.extra.recent_activity.title=Nesenie
+show.extra.top_ranks.not_ranked=Tikai rangotas bītkartes piešķir pp
+show.extra.top_ranks.pp_weight=nosvērti {0}
+show.extra.top_ranks.title=Ranki
+show.extra.top_ranks.best.title=Labākais Sniegums
+show.extra.top_ranks.first.title=Pirmās Vietas Ranki
+show.extra.top_ranks.pinned.title=Piespraustie Rezultāti
+show.matchmaking.title=Rangota spēle
+show.rank.country_simple=Valsts Pozīcijas
+show.rank.global_simple=Globālās Pozīcijas
+show.rank.highest=Augstākais novietojums: {0} {1}
+show.score_processing.title=Jauns zvaigžņu vērtējuma / PP algoritms ir {0}.
+show.score_processing.title_link=tiek ieviests
+show.score_processing.message=Jaunākie rezultāti var netikt uzreiz atspoguļoti lietotāju profilos.
+show.season_stats.division_top_percentage=Top {0}
+show.season_stats.label=Spotlights
+show.season_stats.total_score=Kopējais punktu skaits
+show.solo.title=Solo spēle
+show.stats.hit_accuracy=Trāpījuma Precizitāte
+show.stats.hits_per_play=Sitieni Katrā Mēģinājumā
+show.stats.level=Līmenis {0}
+show.stats.level_progress=progress uz nākamo līmeni
+show.stats.maximum_combo=Maksimālā Kombinācija
+show.stats.medals=Medaļas
+show.stats.play_count=Spēļu skaits
+show.stats.play_time=Kopējais Spēlēšanas Laiks
+show.stats.ranked_score=Rangotie Punkti
+show.stats.replays_watched_by_others=Citu skatītie ieraksti
+show.stats.total_hits=Totālie sitieni
+show.stats.total_score=Totālais Punktu Skaits
+status.all=Viss
+status.online=Pieslēdzies
+status.offline=Atslēdzies
+view_mode.brick=Ķieğeļa skats
+view_mode.card=Profila skats
+view_mode.list=Saraksta skats
+
+[osu.Game.Resources.Localisation.Web.Wiki]
+show.fallback_translation=Pieprasītā lapa vēl nav iztulkota izvēlētajā valodā ({0}). Tiek rādīta Angļu valodas versija.
+show.incomplete_or_outdated=Lapas saturs ir nepabeigts vai jau ir novecojis. Ja variet kā palīdzēt, lūdzu apsveriet raksta atjaunināšanu!
+show.needs_cleanup_or_rewrite=Šī lapa neatbilst g0v0! vikipēdijas standartiem, un to vajag nopulēt vai pārrakstīt. Ja tu vari izpalīdzēt, lūdzu apdomā atjaunināt artikulu!
+show.stub=Šis artikuls nav pabeigts, un kāds to drīz paplašinās.
+show.toc=Saturs
+show.edit.link=Parādīt caur GitHub
+show.translation.outdated=Šī lapa izmanto novecojušu tulkotāju ar tās oriģinālo saturu. Lūdzu pārbaudiet {0} precīzākai informācijai (un apsveriet domu atjaunināt tulkotāju, ja jūs variet sev ar to palīdzēt)!
+show.translation.default=Angļu valodas versija

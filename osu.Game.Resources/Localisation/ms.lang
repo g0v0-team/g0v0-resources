@@ -1,0 +1,479 @@
+# ms. Keys must exist in en.lang; the English text lives in the code.
+
+[osu.Game.Resources.Localisation.Web.Accounts]
+notifications.title=Pemberitahuan
+privacy.friends_only=sekat pesanan peribadi daripada orang yang tiada pada senarai kawan
+
+[osu.Game.Resources.Localisation.Web.Artist]
+tracklist.length=tempoh
+
+[osu.Game.Resources.Localisation.Web.Authorization]
+require_login=Sila daftar masuk untuk teruskan.
+comment.store.disabled=Pengomenan dilumpuhkan
+
+[osu.Game.Resources.Localisation.Web.Bbcode]
+bold=Tebal
+help=Bantuan
+image=Gambar
+italic=Condong
+link=Pautan
+list=Senarai
+
+[osu.Game.Resources.Localisation.Web.BeatmapDiscussions]
+index.form.beatmapset_status._=Taraf Peta Rentak
+
+[osu.Game.Resources.Localisation.Web.Beatmappacks]
+show.created_by=oleh {0}
+
+[osu.Game.Resources.Localisation.Web.Beatmaps]
+hype.required_text=Gembaran: {0}/{1}
+nominations.required_text=Pencalonan: {0}/{1}
+listing.search.prompt=taipkan kata kunci...
+listing.search.not-found-quote=... tak, tak jumpa apa-apa.
+listing.search.filters.extra=Tambahan
+listing.search.filters.general=Umum
+listing.search.filters.genre=Genre
+listing.search.filters.language=Bahasa
+listing.search.filters.mode=Mod
+listing.search.filters.nsfw=Kandungan Tidak Senonoh
+listing.search.filters.played=Dimain
+listing.search.filters.rank=Gred Dicapai
+listing.search.filters.status=Kategori
+listing.search.sorting.title=Judul
+listing.search.sorting.artist=Artis
+listing.search.sorting.difficulty=Kesukaran
+listing.search.sorting.favourites=Sukaan
+listing.search.sorting.updated=Kemas kini
+listing.search.sorting.ranked=Berpangkat
+listing.search.sorting.rating=Nilai
+listing.search.sorting.plays=Mainan
+listing.search.sorting.relevance=Kaitan
+listing.search.sorting.nominations=Pencalonan
+general.converts=Sertakan peta rentak yang ditukar
+general.featured_artists=Artis Sorotan
+general.follows=Pemeta ikutan
+general.recommended=Kesukaran saranan
+general.spotlights=Peta rentak sorotan
+mode.any=Semua
+status.any=Semua
+status.favourites=Sukaan
+status.graveyard=Kubur
+status.leaderboard=Berpapan Pendahulu
+status.loved=Kegemaran
+status.mine=Petaku
+status.pending=Tergantung
+status.wip=WIP
+status.qualified=Layak
+status.ranked=Berpangkat
+genre.any=Semua
+genre.unspecified=Tidak Tentu
+genre.video-game=Mainan Video
+genre.anime=Anime
+genre.rock=Rock
+genre.pop=Pop
+genre.other=Lain-Lain
+genre.novelty=Noveliti
+genre.hip-hop=Hip Hop
+genre.electronic=Elektronik
+genre.metal=Metal
+genre.classical=Klasik
+genre.folk=Rakyat
+genre.jazz=Jaz
+language.any=Semua
+language.english=Inggeris
+language.chinese=Cina
+language.french=Perancis
+language.german=German
+language.italian=Itali
+language.japanese=Jepun
+language.korean=Korea
+language.spanish=Sepanyol
+language.swedish=Sweden
+language.russian=Rusia
+language.polish=Poland
+language.instrumental=Instrumental
+language.other=Lain-Lain
+language.unspecified=Tidak Tentu
+nsfw.exclude=Sorok
+nsfw.include=Tunjuk
+played.any=Semua
+played.played=Telah Main
+played.unplayed=Belum Main
+extra.video=Ada Video
+extra.storyboard=Ada Papan Cerita
+rank.xh=SS Perak
+rank.sh=S Perak
+panel.playcount=Jumlah mainan: {0}
+panel.favourites=Sukaan: {0}
+variant.mania.4k=4k
+variant.mania.7k=7k
+
+[osu.Game.Resources.Localisation.Web.Beatmapsets]
+availability.disabled=Peta rentak ini kini tidak tersedia untuk dimuat turun.
+availability.parts-removed=Sebahagian peta rentak ini telah dipadam atas permintaan pencipta atau pemegang hak pihak ketiga.
+availability.more-info=Semak sini untuk maklumat lanjut.
+download.limit_exceeded=Sabar, main lagi dulu.
+featured_artist_badge.label=Artis Sorotan
+panel.download.all=muat turun
+panel.download.video=muat turun dengan video
+panel.download.no_video=muat turun tanpa video
+nsfw_badge.label=Tidak senonoh
+show.details.by_artist=oleh {0}
+show.details.favourite=suka peta rentak ini
+show.details.favourite_login=daftar masuk untuk menyukai peta rentak ini
+show.details.mapped_by=petaan {0}
+show.details.unfavourite=nyahsuka peta rentak ini
+show.details.download._=Muat Turun
+show.details.download.no-video=tanpa Video
+show.details.download.video=dengan Video
+show.info.description=Keterangan
+show.info.genre=Genre
+show.info.language=Bahasa
+show.info.mapper_tags=Tag Pemeta
+show.info.nominators=Pencalon
+show.info.points-of-failure=Titik Kegagalan
+show.info.source=Sumber
+show.info.storyboard=Papan rentak ini mengandungi papan cerita
+show.info.success-rate=Kadar Kejayaan
+show.info.user_tags=Tag Pengguna
+show.info.video=Peta rentak ini mengandungi video
+show.scoreboard.country=Pangkat Kebangsaan
+show.scoreboard.friend=Pangkat Kawan
+show.scoreboard.global=Pangkat Dunia
+show.scoreboard.team=Pangkat Pasukan
+show.scoreboard.headers.accuracy=Kejituan
+show.scoreboard.headers.combo=Gabungan Maks
+show.scoreboard.headers.mods=P'suai
+show.scoreboard.headers.player=Pemain
+show.scoreboard.headers.rank=Pangkat
+show.scoreboard.headers.score=Markah
+show.scoreboard.headers.score_total=Jumlah Markah
+show.scoreboard.headers.time=Masa
+show.scoreboard.no_scores.country=Pemain dari negara anda belum mencapai apa-apa markah pada peta ini lagi!
+show.scoreboard.no_scores.friend=Kawan-kawan anda belum mencapai apa-apa markah pada peta ini lagi!
+show.scoreboard.no_scores.global=Tiada markah lagi. Mungkin anda patut mencapai yang baharu!
+show.scoreboard.no_scores.team=Ahli pasukan anda belum mencapai apa-apa markah pada peta ini lagi!
+show.stats.cs=Ukuran Bulatan
+show.stats.cs-mania=Jumlah Kekunci
+show.stats.drain=Aliran Nyawa
+show.stats.accuracy=Ketepatan
+show.stats.ar=Kadar Mendekat
+show.stats.stars=Nilai Bintang
+show.stats.total_length=Tempoh (Tempoh Aliran: {0})
+show.stats.bpm=BPM
+show.stats.count_circles=Jumlah Bulatan
+show.stats.count_sliders=Jumlah Gelangsar
+show.stats.offset=Imbangan dalam talian: {0}
+show.stats.user-rating=Nilai Pengguna
+show.stats.rating-spread=Sebaran Nilai
+show.stats.nominations=Pencalonan
+show.stats.playcount=Jumlah Mainan
+show.stats.favourites=Kegemaran
+show.stats.no_favourites=Belum ada kegemaran
+show.status.ranked=Berpangkat
+show.status.approved=Lulus
+show.status.loved=Kegemaran
+show.status.qualified=Layak
+show.status.wip=WIP
+show.status.pending=Tergantung
+show.status.graveyard=Kubur
+spotlight_badge.label=Sorotan
+
+[osu.Game.Resources.Localisation.Web.Chat]
+talking_in=berbual dalam {0}
+talking_with=berbual dengan {0}
+title_compact=bualan
+channels.list.title.announce=Pengumuman
+channels.list.title.pm=Pesanan langsung
+channels.list.title.public=Saluran
+channels.list.title.team=Pasukan
+input.placeholder=taip pesanan...
+
+[osu.Game.Resources.Localisation.Web.Comments]
+deleted=dipadam
+deleted_count={0} komen dipadam
+pinned=disemat
+empty=Belum ada komen.
+load_replies=muatkan balasan
+replies_count={0} balasan
+title=Komen
+guest_button.new=Daftar masuk untuk mengomen
+guest_button.reply=Daftar Masuk untuk membalas
+placeholder.new=Taip komen baharu di sini
+placeholder.reply=Taip jawapan anda di sini
+
+[osu.Game.Resources.Localisation.Web.Common]
+saved=Disimpan
+array_and.words_connector=,\u0020
+array_and.two_words_connector=\u0020dan\u0020
+array_and.last_word_connector=, dan\u0020
+buttons.back_to_previous=Kembali ke kedudukan sebelumnya
+buttons.back_to_top=Kembali ke atas
+buttons.cancel=Batal
+buttons.clear=Padam
+buttons.delete=Padam
+buttons.edit=Sunting
+buttons.post=Hantar
+buttons.reply=Balas
+buttons.see_more=lihat lagi
+buttons.show_deleted=Tunjuk padaman
+buttons.show_more=tunjuk lagi
+count.hours={0} jam
+count.minutes={0} minit
+device.keyboard=Papan kekunci
+device.mouse=Tetikus
+device.tablet=Tablet
+device.touch=Layar Sentuh
+input.search=cari...
+pagination.previous=undur
+pagination.next=mara
+time.days_ago={0} hari lalu
+time.now=kini
+
+[osu.Game.Resources.Localisation.Web.Errors]
+unknown=Ralat tidak diketahui berlaku.
+
+[osu.Game.Resources.Localisation.Web.Events]
+empty=Pengguna ini tiada kegiatan penting yang terkini!
+
+[osu.Game.Resources.Localisation.Web.Follows]
+mapping.followers=pengikut pemetaan
+
+[osu.Game.Resources.Localisation.Web.Forum]
+subforums=Subforum
+
+[osu.Game.Resources.Localisation.Web.Friends]
+title_compact=kawan
+buttons.add=tambah kawan
+buttons.disabled=pengikut
+buttons.remove=keluarkan kawan
+
+[osu.Game.Resources.Localisation.Web.Home]
+search.placeholder=taip untuk mencari
+user.beatmaps.new=Peta Rentak Berpangkat Baharu
+user.beatmaps.popular=Peta Rentak Sohor Kini
+
+[osu.Game.Resources.Localisation.Web.Layout]
+header.beatmapsets.show=maklumat
+header.changelog.index=senarai
+header.help.index=indeks
+header.users.modding=penyelarasan
+header.users.show=maklumat
+popup_login.login.forgot=Saya terlupa butiran diri
+
+[osu.Game.Resources.Localisation.Web.LegacyApiKey]
+new=Kekunci API Legasi Baharu
+
+[osu.Game.Resources.Localisation.Web.LegacyIrcKey]
+new=Kata Laluan IRC Legasi Baharu
+
+[osu.Game.Resources.Localisation.Web.Matches]
+match.score.stats.combo=Gabungan
+match.team_types.head_to_head=Head-to-head
+match.team_types.team_versus=LWN Pasukan
+
+[osu.Game.Resources.Localisation.Web.ModelValidation]
+invalid={0} tidak sah ditentukan.
+user.attributes.user_email=Alamat e-mel
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Fulfillments]
+supporter_tag.insufficient_paid=Derma anda tidak mencukupi untuk hadiah tag supporter ({0} > {1})
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Store.Product]
+insufficient_stock=Jumlah yang diminta melebihi simpanan!
+must_separate=Barang ini perlu disemak keluar secara asing daripada barang lain
+not_available=Barang ini tidak tersedia.
+too_many=Anda hanya boleh memesan {0} barang ini setiap pesanan.
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Token]
+invalid_scope.all_scope_no_client_credentials=* tidak dibenarkan dengan Kelayakan Pelanggan
+invalid_scope.all_scope_no_mix=* tidak sah dengan lingkungan lain
+invalid_scope.client_missing_owner=Pelanggan tiada pemilik.
+invalid_scope.client_unauthorized=Pelanggan tak berizin.
+invalid_scope.delegate_bot_only=Perwakilan dengan Kelayakan Pelanggan hanya tersedia untuk bot sembang.
+invalid_scope.delegate_invalid_combination=Perwakilan tidak disokong untuk gabungan lingkungan ini.
+invalid_scope.delegate_required=lingkungan wakil diperlukan.
+invalid_scope.empty=Token tanpa lingkungan tidak sah.
+invalid_scope.bot_only=Lingkungan ini hanya tersedia untuk bot sembang atau pelanggan anda sendiri.
+
+[osu.Game.Resources.Localisation.Web.News]
+index.title.info=halaman utama
+
+[osu.Game.Resources.Localisation.Web.Notifications]
+delete=Padam {0}
+loading=Memuatkan pemberitahuan belum dibaca...
+item.channel.channel._=Pesanan baharu
+
+[osu.Game.Resources.Localisation.Web.Oauth]
+cancel=Batal
+
+[osu.Game.Resources.Localisation.Web.PageTitle]
+main.beatmapsets_controller.index=senarai peta rentak
+main.beatmapsets_controller.show=maklumat peta rentak
+main.changelog_controller._=log perubahan
+main.home_controller.index=papan pemuka
+main.news_controller._=berita
+main.ranking_controller._=pangkat
+main.users_controller._=maklumat pemain
+main.wiki_controller._=wiki
+
+[osu.Game.Resources.Localisation.Web.Paypal.Errors]
+instrument_declined=Kaedah bayaran pilihan ditolak oleh Paypal.
+invalid_resource_id=Tiada maklumat bayaran ditemui.
+invalid_token=Terdapat ralat ketika melengkapkan pembayaran.
+old_format=Pautan bayaran telah luput, sila cuba lagi.
+resource_not_found=Tiada maklumat bayaran ditemui.
+unknown=Bayaran ditolak tetapi kami tidak pasti mengapa.
+
+[osu.Game.Resources.Localisation.Web.Rankings]
+filter.title=Paparkan
+kudosu.total=Diperoleh
+kudosu.available=Tersedia
+kudosu.used=Digunakan
+type.country=negara
+type.kudosu=kudosu
+type.playlists=senarai main
+spotlight.end_date=Tarikh Akhir
+spotlight.map_count=Jumlah Peta
+spotlight.participants=Peserta
+spotlight.start_date=Tarikh Mula
+stat.accuracy=Kejituan
+stat.active_users=Pengguna Giat
+stat.play_count=Jumlah Mainan
+stat.performance=Prestasi
+stat.total_score=Jumlah Markah
+stat.ranked_score=Markah Berpangkat
+stat.average_score=Markah Purata
+stat.average_performance=Prestasi Purata
+
+[osu.Game.Resources.Localisation.Web.Report]
+comment.button=Laporkan
+comment.title=Laporkan komen {0}?
+user.button=Lapor
+user.title=Laporkan {0}?
+
+[osu.Game.Resources.Localisation.Web.Scores]
+show.player.by=Dimain oleh
+status.non_best=Hanya markah terbaik peribadi memberi pp
+status.no_pp=pp tidak diberi untuk markah ini
+status.processing=Markah ini masih dikira dan akan dipaparkan sebentar lagi
+
+[osu.Game.Resources.Localisation.Web.Sort]
+_=Susun menurut
+all=Semua
+friends=Kawan
+last_visit=Kegiatan terkini
+new=Terkini
+old=Terlama
+rank=Pangkat
+top=Sohor
+username=Nama pengguna
+
+[osu.Game.Resources.Localisation.Web.UserVerification]
+box.info.check_spam=Pastikan anda menyemak folder spam sekiranya anda tidak boleh mencari e-mel tersebut.
+box.info.recover_link=proses pemulihan e-mel di sini
+box.info.reissue_link=minta kod baharu
+box.info.logout_link=daftar keluar
+box_totp.heading=Sila masukkan kod daripada aplikasi pengesah anda.
+
+[osu.Game.Resources.Localisation.Web.Users]
+blocks.button.block=Sekat
+blocks.button.unblock=Nyahsekat
+card.send_message=Kirim pesanan
+login.button=Daftar masuk
+login.password=Kata Laluan
+login.username=Nama Pengguna
+report.button_text=Laporkan
+report.comments=Komen
+report.placeholder=Sila berikan mana-mana maklumat yang anda rasa bermanfaat.
+report.reason=Sebab
+report.thanks=Terima kasih atas laporan anda!
+report.actions.send=Kirim Laporan
+report.options.cheating=Menipu
+report.options.inappropriate_chat=Perilaku perbualan tidak senonoh
+report.options.insults=Menghina saya / orang lain
+report.options.multiple_accounts=Menggunakan lebih daripada satu akaun
+report.options.nonsense=Mengarut
+report.options.other=Lain-lain (taip di bawah)
+report.options.spam=Spam
+report.options.unwanted_content=Memaut kandungan tidak enak
+show.first_members=Di sini sejak permulaan
+show.lastvisit_online=Kini dalam talian
+show.previous_usernames=dahulu dikenali selaku
+show.cover.to_0=Sorok kulit
+show.cover.to_1=Tunjuk kulit
+show.daily_challenge.daily_streak_best=Turutan Harian Terbaik
+show.daily_challenge.daily_streak_current=Turutan Harian Terkini
+show.daily_challenge.playcount=Jumlah Pesertaan
+show.daily_challenge.title=Cabaran\\nHarian
+show.daily_challenge.top_10p_placements=Kedudukan 10% Teratas
+show.daily_challenge.top_50p_placements=Kedudukan 50% Teratas
+show.daily_challenge.weekly_streak_best=Turutan Mingguan Terbaik
+show.daily_challenge.weekly_streak_current=Turutan Mingguan Semasa
+show.edit.default_playmode.is_default_tooltip=mod mainan asal
+show.extra.unranked=Tiada mainan terkini
+show.extra.beatmaps.title=Peta Rentak
+show.extra.beatmaps.favourite.title=Peta Rentak Sukaan
+show.extra.beatmaps.graveyard.title=Peta Rentak di Kubur
+show.extra.beatmaps.guest.title=Peta Rentak Pesertaan Tamu
+show.extra.beatmaps.loved.title=Peta Rentak Kegemaran
+show.extra.beatmaps.nominated.title=Calon Peta Rentak Berpangkat
+show.extra.beatmaps.pending.title=Peta Rentak Tergantung
+show.extra.beatmaps.ranked.title=Peta Rentak Berpangkat
+show.extra.historical.title=Sejarah
+show.extra.historical.monthly_playcounts.title=Sejarah Mainan
+show.extra.historical.monthly_playcounts.count_label=Mainan
+show.extra.historical.most_played.count=kali dimain
+show.extra.historical.most_played.title=Peta Rentak Kerap
+show.extra.historical.recent_plays.title=Mainan Semasa (24 jam)
+show.extra.historical.replays_watched_counts.title=Sejarah Tontonan Ulangan
+show.extra.historical.replays_watched_counts.count_label=Tontonan Ulangan
+show.extra.kudosu.title=Kudosu!
+show.extra.kudosu.total=Jumlah Kudosu Diperoleh
+show.extra.kudosu.entry.empty=Pengguna ini belum pernah menerima kudosu!
+show.extra.me.title=saya!
+show.extra.medals.title=Pingat
+show.extra.recent_activity.title=Terkini
+show.extra.top_ranks.not_ranked=Hanya peta rentak berpangkat memberi pp
+show.extra.top_ranks.pp_weight=terwajar {0}
+show.extra.top_ranks.title=Gred
+show.extra.top_ranks.best.title=Prestasi Terbaik
+show.extra.top_ranks.first.title=Gred Pangkat Pertama
+show.extra.top_ranks.pinned.title=Markah yang Disemat
+show.matchmaking.title=Main Peringkat
+show.rank.country_simple=Pangkat Kebangsaan
+show.rank.global_simple=Pangkat Dunia
+show.rank.highest=Pangkat tertinggi: {0} pada {1}
+show.score_processing.title=Algoritma Penarafan Bintang / PP baharu {0}.
+show.score_processing.title_link=sedang dikerahkan
+show.score_processing.message=Skor terkini mungkin tidak serta-merta tercermin dalam profil pengguna.
+show.season_stats.division_top_percentage={0} tertinggi
+show.season_stats.total_score=Jumlah markah
+show.stats.hit_accuracy=Ketepatan Pukulan
+show.stats.hits_per_play=Pukulan Setiap Permainan
+show.stats.level=Level {0}
+show.stats.level_progress=kemajuan ke tahap seterusnya
+show.stats.maximum_combo=Gabungan Maksimum
+show.stats.medals=Pingat
+show.stats.play_count=Jumlah Mainan
+show.stats.play_time=Jumlah Masa Permainan
+show.stats.ranked_score=Markah Berpangkat
+show.stats.replays_watched_by_others=Ulangan Tontonan Orang Lain
+show.stats.total_hits=Jumlah Pukulan
+show.stats.total_score=Jumlah Markah
+status.all=Semua
+status.online=Dalam talian
+status.offline=Luar Talian
+view_mode.brick=Penampilan batu-bata
+view_mode.card=Penampilan kad
+view_mode.list=Penampilan senarai
+
+[osu.Game.Resources.Localisation.Web.Wiki]
+show.fallback_translation=Halaman pintaan belum lagi diterjemah kepada bahasa pilihan ({0}). Versi Bahasa Inggeris ditunjuk.
+show.incomplete_or_outdated=Kandungan pada halaman ini tidak lengkap atau usang. Sekiranya anda boleh membantu, sila kemas kini rencana ini!
+show.needs_cleanup_or_rewrite=Halaman ini tidak memenuhi piawaian wiki g0v0! dan perlu dibersihkan atau ditulis semula. Sekiranya anda boleh membantu, sila kemas kini rencana ini!
+show.stub=Rencana ini tidak lengkap dan perlu dikembangkan lagi.
+show.toc=Kandungan
+show.edit.link=Tunjuk di Github
+show.translation.outdated=Halaman ini mengandungi terjemahan kandungan asal yang usang. Sila semak {0} untuk maklumat terjitu (dan silalah juga bantu mengemas kini terjemahan sekiranya anda mampu)!
+show.translation.default=Versi Bahasa Inggeris

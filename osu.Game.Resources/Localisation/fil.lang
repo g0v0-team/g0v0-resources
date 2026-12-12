@@ -1,0 +1,1440 @@
+# fil. Keys must exist in en.lang; the English text lives in the code.
+
+[osu.Game.Resources.Localisation.AccountCreation]
+new_player_registration=Rehistrasyon ng Bagong Manlalaro
+lets_get_you_started=Simulan na natin
+lets_create_an_account=Lumikha tayo ng account!
+multi_account_warning_help=Tulong, hindi ko ma-access ang account ko!
+multi_account_warning_accept=Naiintindihan ko. Hindi para sa akin itong account.
+username_description=Ito ang magiging pampublikong representasyon mo. Walang pambabastos, walang panghuhuwad. Iwasan din ang pagbigay ng iyong sariling personal na mga detalye!
+email_description_1=Magagamit ito para sa mga notipikasyon, beripikasyon ng account, at kung sakaling makalimutan mo ang iyong password. Wala kang matatanggap na spam, kailanman.
+email_description_2=\u0020Siguraduhing tama ang iyong paglagay!
+
+[osu.Game.Resources.Localisation.AudioSettings]
+audio_section_header=Audio
+audio_devices_header=Mga aparato
+volume_header=Lakas
+output_device=Output device
+positional_hitsound_audio_level=Paghiwalay sa stereo ng hitsound
+master_volume=Master
+master_volume_inactive=Master (di aktibong window)
+effect_volume=Effect
+music_volume=Musika
+offset_header=Pagsasaayos sa offset
+audio_offset=Offset ng audio
+suggested_offset_note=Maglaro ng ilang mga beatmap para makatanggap ng inirerekomendang offset!
+suggested_offset_correct=Base sa huling {0} na (mga) laro, ang iyong offset ay naka-set ng maayos!
+suggested_offset_value_received=Batay sa huling {0} (mga) laro, ang inirerekomendang offset ay {1} ms.
+apply_suggested_offset=Ilapat ang inirerekomendang offset
+offset_wizard=Offset wizard
+adjust_beatmap_offset_automatically=Iayos ang beatmap offset nang kusa
+adjust_beatmap_offset_automatically_tooltip=Kapag naka-enable, ang offset na inirerekomenda ng huling laro ay kusang gagamitin.
+
+[osu.Game.Resources.Localisation.BeatmapLeaderboardWedge]
+scope=Saklaw
+local=Lokal
+global=Global
+country=Bansa
+friend=Kaibigan
+team=Team
+sort=Uri
+score=Iskor
+accuracy=Katumpakan
+max_combo=Pinakamahabang Combo
+misses=Mga Mali
+date=Petsa
+personal_best=Personal na Pinakamahusay
+personal_best_with_position=Personal na Pinakamahusay (#{0:N0} of {1:N0})
+
+[osu.Game.Resources.Localisation.BeatmapOffsetControl]
+beatmap_offset=Audio offset (nitong beatmap)
+previous_play=Huling paglaro:
+previous_play_too_short_to_use_for_calibration=Masyadong maiksi ang huling paglaro para magamit sa pag-calibrate
+calibrate_using_last_play=I-calibrate gamit ang huling paglaro
+hit_objects_appear_later=(mahuhuling lumabas ang mga hit object)
+hit_objects_appear_earlier=(maagang lalabas ang mga hit object)
+beatmap_offset_was_adjusted_to=Inayos ang beatmap offset at naging {0} ms.
+
+[osu.Game.Resources.Localisation.BeatmapOverlayStrings]
+understood=Naiintindihan ko
+
+[osu.Game.Resources.Localisation.BeatmapStatisticStrings]
+circles=Mga Bilog
+sliders=Mga Islayder
+spinners=Mga Ispiner
+hits=Mga Tama
+drumrolls=Mga Redoble
+swells=Mga Pamumukol
+fruits=Mga Prutas
+juice_streams=Mga Daloy-katas
+banana_showers=Mga Ulan-saging
+notes=Mga Nota
+hold_notes=Mga Hawak-nota
+
+[osu.Game.Resources.Localisation.BeatmapSubmission]
+beatmap_submission_title=Pagsusumite ng beatmap
+beatmap_submission_description=Ibahagi ang iyong beatmap sa mundo!
+content_permissions=Mga pahintulot sa nilalaman
+content_permissions_acknowledgement=Naiintindihan ko
+frequently_asked_questions=Mga madalas na tinatanong
+submission_settings=Mga setting sa pagsusumite
+confirm_submission=Ipasa ang beatmap!
+exporting=Ine-export ang beatmap para sa kompatibilidad...
+preparing=Inihahanda para sa pag-upload...
+uploading=Ina-upload ang laman ng beatmap...
+finishing=Tinatapos...
+content_permissions_disclaimer=Bago ka magpatuloy, hinihiling namin na mangyaring suriin kung naaprubahan na ang nilalaman ng iyong ina-upload. Mangyaring maunawaan na ikaw ang responsable sa nilalaman ng inia-upload mo sa plataporma at kung may pag-aalinlangan, marapat na humingi ng pahintulot mula sa mga lumikha bago i-upload!
+check_content_usage_guidelines=Suriin ang mga panununtunan sa paggamit ng nilalaman para sa karagdagang impormasyon
+beatmap_ranking_criteria=Pamantayan sa pagranggo ng beatmap
+beatmap_ranking_criteria_description=Hindi ka sigurado kung natutugunan ang mga panuntunan? Tignan ang listahan at pabilisin ang proseso ng pagranggo!
+submission_process=Proseso ng pagsusumite
+submission_process_description=Hindi sigurado tungkol sa proseso ng pagsusumite? Tignan ang entrada sa wiki!
+mapping_help_forum=Forum ng tulong sa pagmamapa
+mapping_help_forum_description=May tanong tungkol sa pagmamapa at pagsusumite? Itanong ito sa mga forum!
+modding_queues_forum=Forum ng modding queues
+modding_queues_forum_description=Nahihirapang makakuha ng suhestiyon? Bakit hindi ka magtanong sa isang mod queue!
+beatmap_submission_target_caption=Saan mo gustong i-post ang iyong beatmap?
+beatmap_submission_target_wip=Ginagawa pa Lamang / Tulong (hindi pa tapos, hindi handa para iranggo)
+beatmap_submission_target_pending=Nakabinbin (tapos na, handa para iranggo)
+notify_for_discussion_replies=Tumanggap ng mga notipikasyon para sa mga tugon sa diskusyon
+load_in_browser_after_submission=Buksan sa browser pagkatapos isumite
+legacy_export_disclaimer=Tandaan: Upang matiyak na mae-enjoy ng mga gumagamit ng lahat ng bersyon ng g0v0! ang iyong beatmap, ie-export ito sa isang format na compatible sa mga mas lumang bersyon. Bagama't sinikap naming mapanatiling nalalaro ang beatmap gaya ng nilalayon, ang ilang datos na nauugnay sa mga feature na hindi suportado ng mga mas lumang bersyon ng g0v0! ay maaaring mawala.
+empty_beatmaps_cannot_be_submitted=Bawal magsumite ng mga beatmap na walang laman.
+update_beatmap=I-update ang beatmap!
+upload_new_beatmap=Mag-upload ng BAGONG beatmap!
+
+[osu.Game.Resources.Localisation.BindingSettings]
+shortcut_and_gameplay_bindings=Shortcut at mga gameplay binding
+configure=Ayusin
+change_bindings_button=baguhin ang global shortcut keys at gameplay bindings
+
+[osu.Game.Resources.Localisation.BreakInfo]
+current_progress_title=Kasalukuyang Progreso
+show_info_grade=Grado
+
+[osu.Game.Resources.Localisation.ButtonSystem]
+solo=solo
+multi=multi
+playlists=mga playlist
+play=maglaro
+edit=mag-edit
+browse=mag-browse
+settings=mga setting
+back=balik
+exit=umalis
+daily_challenge=pang-araw-araw na challenge
+lounge=lounge
+quick_play=mabilis na laro
+ranked_play=nakaranggong laro
+mobile_disclaimer_header=Ilang mahahalagang salita mula sa inyong dev team!
+mobile_disclaimer_body=Kahit na nailabas na namin ang g0v0! sa mobile platforms para maparami ang mga taong makakapag-enjoy sa laro, ang PC version pa rin ang aming pinagtutuunan ng pansin.\n\nAng inyong karanasan ay hindi magiging perpekto, at maging malala kumpara sa mga laro na ginawa muna para sa mobile.\n\nMangyaring makisama sa amin habang patuloy naming pinapabuti ang laro para sa inyo!
+mobile_disclaimer_ok_button=Naiintindihan
+
+[osu.Game.Resources.Localisation.Catch.Action]
+move_left=Gumalaw sa kaliwa
+move_right=Gumalaw sa kanan
+dash=Pag-dash
+
+[osu.Game.Resources.Localisation.Catch.CatchEditor]
+fruit_tool=Prutas
+juice_stream_tool=Daloy ng katas
+banana_shower_tool=Ulan na saging
+
+[osu.Game.Resources.Localisation.Catch.CatchRuleset]
+circle_size_description=Nakakaapekto kung gaano kalaki ang prutas.
+fruit_radius=Laki ng prutas
+approach_rate_description=Nakakaapekto kung gaano kaaga mag fade-in sa screen
+fade_in_time=Oras ng pag fade-in
+
+[osu.Game.Resources.Localisation.Chat]
+header_title=usap
+header_description=sumali sa realtime na usapan
+mention_user=I-mention
+in_game_input_placeholder=pindutin ang {0} para makausap...
+report_confirmation=Ang mga chat moderators ay inalerto. Salamat sa iyong tulong.
+report_confirmation_pm=Ang mga chat moderators ay inalerto. Nag-report ka ng pribadong mensahe kaya hindi nila makikita ang chat history para mapanatili ang iyong pagiging pribado. Mangyaring ibigay ang lahat ng detalye hangga't maaari. \nPwede ka mag-submit ng pangalawang report kung kinakailangan, o kontakin ang g0v0! kapag ang user ay labis na nakakasakit o nambabastos.\nPwede karin mag-block ng user gamit ang block button sa profile nila, o sa pag right-click sa kanilang pangalan sa chat at i-select ang "Block".
+
+[osu.Game.Resources.Localisation.Collections]
+manage_collections_title=Pamahalaan ang mga Koleksyon
+collection=Koleksyon
+all_beatmaps=Lahat ng mga beatmap
+manage_collections=Pamahalaan ang mga koleksyon...
+create_new=Gumawa ng bagong koleksyon
+remove_selected_beatmap=Tanggalin ang piniling beatmap
+add_selected_beatmap=Idagdag ang piniling beatmap
+
+[osu.Game.Resources.Localisation.Common]
+back=Balik
+next=Sunod
+finish=Natapos
+enabled=Nakabukas
+disabled=Nakapatay
+default=Default
+rename=I-rename
+export=I-export
+width=Lapad
+height=Haba
+download=I-download
+downloading=Dina-download na...
+importing=Ini-import na...
+deselect_all=Alisin Lahat
+select_all=Piliin Lahat
+beatmaps=Mga Beatmap
+scores=Mga Iskor
+skins=Mga Skin
+collections=Mga Koleksyon
+mod_presets=Mga preset ng mod
+name=Pangalan
+description=Deskripsyon
+menu_bar_file=File
+menu_bar_edit=I-edit
+menu_bar_view=Tingnan
+undo=Ibalik sa dati
+redo=Ulitin
+cut=Gupitin
+copy=Kopyahin
+paste=I-paste
+clone=Clone
+exit=Umalis
+caps_lock=Caps Lock
+caps_lock_is_active=Ang caps lock ay naka-active
+revert_to_default=Ibalik sa dati
+general=Pangkalahatan
+open_link=Buksan
+copy_link=I-kopya ang link
+manage=Pamahalaan...
+details=Mga detalye...
+mapper=Mapper
+delete_with_confrmation=I-delete...
+go_to_beatmap=Pumunta sa beatmap
+view_in_browser=Tingnan sa browser
+create_copy=Gumawa ng kopya
+items_count={0} bagay|{0} mga bagay
+beatmaps_count={0} beatmap|{0} mga beatmaps
+
+[osu.Game.Resources.Localisation.ContextMenu]
+view_profile=Tingnan ang profile
+view_beatmap=Tingnan ang beatmap
+invite_player=Imbitahan sa room
+spectate_player=Panoorin
+duel_player=Labanan
+confirm_block_user=Gusto mo talaga i-block si {0}?
+confirm_unblock_user=Gusto mo talaga i-unblock si {0}?
+
+[osu.Game.Resources.Localisation.DailyChallengeStatsDisplay]
+unit_day={0}d
+unit_week={0}w
+
+[osu.Game.Resources.Localisation.DebugSettings]
+import_files=I-import ang mga file
+run_latency_certifier=Patakbuhin ang latency certifier
+
+[osu.Game.Resources.Localisation.DefaultRankDisplay]
+play_samples_on_rank_change=Patugtugin ang mga sample kapag nag-iba ang ranggo
+
+[osu.Game.Resources.Localisation.DeleteConfirmationContent]
+beatmaps=Sigurado ka bang gusto mo burahin lahat ng mga beatmap?
+beatmap_videos=Sigurado ka bang gusto mo burahin lahat ng mga bidyo sa mga beatmap? Hindi ito maaaring bawiin!
+offsets=Sigurado ka bang gusto mo i-reset lahat ng mga offset ng mga lokal na beatmap? Hindi ito maaaring bawiin!
+skins=Sigurado ka bang gusto mo burahin lahat ng mga skin? Hindi ito maaaring bawiin!
+collections=Sigurado ka bang gusto mo burahin lahat ng mga koleksyon? Hindi ito maaaring bawiin!
+scores=Sigurado ka bang gusto mo burahin lahat ng mga iskor? Hindi ito maaaring bawiin!
+mod_presets=Sigurado ka bang gusto mo burahin lahat ng mga mod preset?
+
+[osu.Game.Resources.Localisation.Dialog]
+header_text=Babala
+deletion_header_text=Sigurado ka ba sa pagbura ng mga sumusunod:
+confirm=Oo. Gawin natin.
+cancel=Hindi! Bawiin ang misyon
+stable_directory_location_header_text=Hindi nahanap ng awtomatiko ang stable installation.
+stable_directory_location_body_text=Hindi mahanap ang install. Kung alam mo kung nasaan ito, maaari mo itong hanapin.
+stable_directory_location_ok_button=Sige! Alam ko kung nasaan ito!
+stable_directory_location_cancel_button=Sa totoo lang wala akong stable na naka-install.
+beatmap_clear_scores_body_text=Lahat ng local score sa {0}
+close_playlist_header_text=Sigurado ka bang gusto mo isara ang mga sumusunod na playlist:
+confirm_abort_match_header_text=Sigurado ka bang gusto mo itigil ang match na ito?
+confirm_exit_header_text=Sigurado ka bang gusto mo umalis sa g0v0!?
+confirm_exit_body_text=Huling pagkakataon para bumalik
+confirm_exit_body_text_ongoing_operations=May mga background na operasyon na mahihinto kapag tumuloy ka:\n\n{0}
+confirm_exit_body_text_other_ongoing_operations=May mga background na operasyon na mahihinto kapag tumuloy ka:\n\n{0}\n\nat {0} iba pang operasyon.
+confirm_exit_ok_button=Palabasin mo ako!
+confirm_exit_cancel_button=Konti na lang...
+confirm_discard_changes_header_text=Sigurado ka bang gusto mo bumalik?
+confirm_discard_changes_body_text=Itatapon ang mga hindi na-save na pagbabago
+confirm_discard_changes_cancel_button=Hindi ko sinasadya
+external_link_body_text=Sigurado ka bang gusto mo buksan ang link na ito sa web browser?\n\n{0}
+external_link_ok_button=Buksan sa browser
+delete_comment_body_text=Gusto mo ba talaga na tanggalin ang iyong komento?
+confirm_exit_multiplayer_match_body_text=Sigurado ka bang gusto mo umalis sa multiplayer match na ito?
+
+[osu.Game.Resources.Localisation.DrawableRoomPlaylistItem]
+completed_tooltip=Nakumpleto mo na ang beatmap na ito
+
+[osu.Game.Resources.Localisation.Editor]
+beatmap_editor=Editor ng Beatmap
+waveform_opacity=Opasidad ng Waveform
+show_storyboard=Ipakita ang storyboard
+show_hit_markers=Ipakita ang mga Tanda ng Tama
+auto_seek_on_placement=Awtomatikong mag-seek pagkatapos maglagay ng mga bagay
+timing=Timing
+set_preview_point_to_current=Itakda ang Punto ng Preview sa Kasalukuyang Oras
+adjust_existing_objects_on_timing_changes=Ilipat ang mga nilagay na bagay pag iniba ang timing
+export_for_editing=Para sa pag-edit (.olz)
+export_for_compatibility=Para sa kompatibilidad (.osz)
+export_guest_difficulty=Guest difficulty (.osu)
+create_new_difficulty=Lumikha ng bagong kahirapan
+change_difficulty=Baguhin ang kahirapan
+delete_difficulty=Tanggalin ang kahirapan
+edit_externally=I-edit sa labas
+submit_beatmap=Ipasa ang beatmap
+setup_screen=pag-setup
+compose_screen=compose
+design_screen=disenyo
+timing_screen=timing
+verify_screen=patunayan
+playback_speed=Bilis ng pag-playback
+test_beatmap=I-test!
+rotation_unsnapped={0:0}°
+rotation_snapped={0:0}° (na-snap)
+contract_sidebars=Paliitin ang mga sidebar kapag hindi naka-hover
+must_be_in_editor_to_handle_links=Dapat ay nasa edit mode upang pangasiwaan ang mga link ng editor
+failed_to_parse_edtior_link=Nabigong i-parse ang link ng editor
+timeline=Timeline
+timeline_show_timing_changes=Ipakita ang pag-iiba ng timing
+Finish editing and import changes=Tapusin ang pag-edit at ilagay ang pagbabago
+timeline_show_breaks=Ipakita ang breaks
+timeline_show_ticks=Ipakita ang ticks
+bookmarks=Bookmarks
+add_bookmark=Magdagdag ng bookmark
+remove_closest_bookmark=Tanggalin ang pinakamalapit na bookmark
+seek_to_previous_bookmark=Pumunta sa dating bookmark
+seek_to_next_bookmark=Pumunta sa susunod na bookmark
+open_info_page=Buksan ang beatmap info page
+open_discussion_page=Buksan ang beatmap discussion page
+check_current_difficulty=Kasalukuyang difficulty
+check_entire_beatmap_set=Lahat ng beatmap set
+
+[osu.Game.Resources.Localisation.EditorDialogs]
+new_difficulty_dialog_header=Gusto mo bang gumawa ng blangkong difficulty?
+create_new=Sige, mag-simula ulit tayo!
+create_copy=Hindi, gumawa ng eksaktong kopya ng mapa neto
+keep_editing=Nagbago isip ako, gusto ko ituloy ang pag-edit ng difficulty na ito
+save_dialog_header=Gusto mo bang i-save ang iyong mga pinagbago?
+save=I-save ang aking obra maestra!
+forget_all_changes=Kalimutan na ang lahat ng pagbabago
+continue_editing=Ay, tuloy lang sa pag-edit
+editor_reload_dialog_header=Kailangan i-reload ang editor para mailagay itong pagbabago. Ang beatmap ay i s-save.
+discard_unsaved_changes_dialog_header=Balewalain ang hindi pa na s-save na pagbabago? Hindi ito maibabalik ulit.
+save_required_dialog_header=Ang beatmap na ito ay i s-save para tumuloy sa operasyon na ito.
+sounds_good=Ayos yan, tara!
+delete_difficulty_details=Difficulty "{0}" na mayroong {1} mga bagay
+all_bookmarks=Lahat ng Bookmark
+
+[osu.Game.Resources.Localisation.EditorSetup]
+beatmap_setup=Pag-setup ng Beatmap
+beatmap_setup_description=baguhin ang pangkalahatang mga setting ng iyong beatmap
+colours_header=Mga kulay
+hit_circle_slider_combos=Hit circle / Slider Combos
+design_header=Disenyo
+enable_countdown=Paganahin ang pababang pagbilang
+countdown_description=Kung pinagana, isang "Handa ka na ba? 3, 2, 1, GO!" Ang pababang pagbilang ay ilalagay sa panimula ng beatmap, sa pag-aakalang may sapat na oras para gawin ito.
+countdown_speed=Bilis ng Pababang pagbilang
+countdown_offset_description=Kung ang pababang pagbilang ay parang off-time, gamitin ito para lumabas ito ng isa o higit pang mga beat nang maaga.
+countdown_offset=Offset ng Pababang pagbilang
+widescreen_support=Suporta sa widescreen
+widescreen_support_description=Nagbibigay-daan sa mga storyboard na gamitin ang buong espasyo ng screen, sa halip na makulong sa isang 4:3 na lugar.
+epilepsy_warning=Babala sa epilepsy
+epilepsy_warning_description=Inirerekomenda kung ang storyboard o video ay naglalaman ng mga eksenang may mabilis na kumikislap na mga kulay.
+letterbox_during_breaks=Letterbox kapag nasa mga break
+letterbox_during_breaks_description=Nagdaragdag ng pahalang na letterboxing upang magbigay ng sinematikong hitsura kapag nasa mga break.
+samples_match_playback_rate=Rate ng playback sa Mga sample na tugma
+samples_match_playback_rate_description=Kapag naka-enable, ang lahat ng mga sample ay bibilis o babagal kapag pinagana ang mga mod na nagbabago ng rate.
+circle_size_description=Ang laki ng lahat ng mga bagay na tamaan
+drain_rate_description=Ang rate ng passive health drain sa buong puwedeng laruin na oras
+approach_rate_description=Ang bilis kung saan ang mga bagay ay ipinakita sa player
+overall_difficulty_description=Gaano ka lupit ang mga hit window at kahirapan ng mga espesyal na bagay (hal. spinners)
+tick_rate=Rate ng Tik
+tick_rate_description=Tinutukoy kung gaano karaming "mga tik" ang nabuo sa loob ng mga bagay na matagal nang natamaan. Ang rate ng tik na 1 ay bubuo ng mga tik sa bawat tibok, 2 ay magiging dalawang beses bawat tibok, atbp.
+base_velocity=Batayan ng Velocity
+base_velocity_description=Ang batayang bilis ng beatmap, na nakakaapekto sa mga bagay tulad ng bilis ng slider at bilis ng pag-scroll sa ilang mga ruleset.
+metadata_header=Metadata
+romanised_artist=Romanised na Artist
+romanised_title=Romanised na Pamagat
+creator=Tagapaglikha
+source=Pinagmulan
+difficulty_name=Difficulty Name
+resources_header=Resources
+audio_track=Audio Track
+custom_sample_sets=Custom na sample sets
+click_to_select_track=I-click upang makapili ng isang track
+click_to_select_background=I-click upang makapili ng isang larawan sa background
+application_scope_selection_title=I-apply ang pagbabagong ito sa lahat ng kahirapan?
+apply_to_all_difficulties=I-apply sa lahat ng kahirapan
+apply_to_this_difficulty=I-apply lang sa kahirapan na ito
+ruleset=Ruleset ({0})
+combo_colour_prefix=Combo\n
+artist=Artist
+title=Pamagat
+difficulty_header=Kahirapan
+drag_to_set_background=I-drag ang larawan dito para itakda ang background ng beatmap!
+
+[osu.Game.Resources.Localisation.FirstRunSetupBeatmapScreen]
+header=Nag-oobtain ng mga Beatmap
+description=Ang "Mga Beatmap" ay tinatawag nating playable na mga level. g0v0! ay hindi nagsama ng anumang mga beatmap na pre-loaded. Ang hakbang na ito ay makakatulong sa iyo na makapagsimula sa iyong koleksyon ng beatmap.
+bundled_description=Upang makapagsimula ka, mayroon kaming ilang inirerekomendang mga beatmap.
+bundled_button=Kumuha ng inirerekumenda na mga beatmap
+downloading_in_background=Ang mga beatmap ay i-dodownload sa background. Pwede mo ipagpatuloy ang pag-setup habang nangyayari ito!
+obtain_more_beatmaps=Maaari ka ring makakuha ng higit pang mga beatmap mula sa main menu sa "browse" na button sa anumang oras.
+currently_loaded_beatmaps=Ikaw sa ngayon ay may {0} na (mga) beatmap na na-load!
+
+[osu.Game.Resources.Localisation.FirstRunSetupOverlay]
+get_started=Magsimula
+click_to_resume_first_run_setup_at_any_point=I-click upang ipagpatuloy ang first-run setup sa anumang punto
+first_run_setup_title=First-run setup
+first_run_setup_description=Set up g0v0! para maging angkop sa iyo
+welcome_title=Maligayang pagdating
+welcome_description=Maligayang pagdating sa first-run setup na patnubay!\n\ng0v0! ay isang napaka-configurable na laro, at ang pag-dive ng diretso sa mga setting ay minsan ay nakakapanghina. Ang gabay na ito ay tutulong sa iyo na makuha ang mahahalagang pagpipilian upang matiyak ang isang mahusay na unang karanasan!
+ui_scale_description=Ang laki ng g0v0! user interface ay maaaring iakma ayon sa gusto mo.
+behaviour=Pag-uugali
+behaviour_description=Ang ilang mga bagong default para sa mga gawi ng laro ay ipinatupad, na may layuning pahusayin ang karanasan sa laro at gawin itong mas naa-access sa lahat.\n\nInirerekomenda namin na subukan mo ang mga bagong default, ngunit kung gusto mong magkaroon ng mga bagay na parang mga klasikong bersyon ng g0v0!, madali kang makakapaglapat ng ilang matinong mga default sa ibaba.
+new_defaults=Bagong mga default
+classic_defaults=Klasikong mga default
+
+[osu.Game.Resources.Localisation.GameplayMenuOverlay]
+continue=Ipagpatuloy
+retry=Ulitin
+quit=Itigil
+failed_header=nabigo
+paused_header=naka-pause
+retry_count=Bilang ng muling pagsubok:
+song_progress=Progreso ng kanta:
+
+[osu.Game.Resources.Localisation.GameplaySettings]
+gameplay_section_header=Gameplay
+beatmap_header=Beatmap
+audio=Audio
+h_u_d=HUD
+input=Input
+background=Background
+dim=Dilim ng background
+blur=Labo ng background
+lighten_during_breaks=Paliwanagin ang playfield habang may pahinga
+hud_visibility_mode=Bisibilidad ng HUD overlay
+show_health_display_when_cant_fail=Laging ipakita ang health display kahit hindi ka maaaring magbigo
+show_replay_settings_overlay=Ipakita ang overlay ng mga setting ng replay
+fade_playfield_when_health_low=Ikupas ang playfield ng pula kapag mababa ang health
+star_fountains=Mga bukal na bituin
+key_overlay=Lagi ipakita ang key overlay
+gameplay_leaderboard=Palaging ipakita ang leaderboard ng gameplay
+always_show_hold_for_menu_button=Laging ipakita ang pindutan ng hold for menu
+require_holding_key_to_pause_gameplay=Kailanganin i-hold ang key para i-pause ang gameplay
+always_play_first_combo_break=Lagi ipatunog ang unang combo break
+score_display_mode=Paraan ng pagpapakita ng iskor
+disable_win_key=I-disable ang Windows key habang naglalaro
+mods_header=Mga mod
+increase_first_object_visibility=Dagdagan ang visibility ng unang bagay tuwing gumagamit ng visual impairment na mga mod
+hide_during_gameplay=Itago habang nasa gameplay
+always_show_hud=Palagi
+never_show_hud=Hindi kailanman
+standardised_score_display=Standardised
+classic_score_display=Klasiko
+
+[osu.Game.Resources.Localisation.GeneralSettings]
+language_header=Wika
+language_dropdown=Wika
+prefer_original=Ipakita ang metadata sa orihinal na wika
+prefer_24_hour_time_display=Ipakita ang oras sa 24-hour na pormat
+installation_header=Pag-install
+quick_actions_header=Mabilis na aksyon
+update_header=Mga update
+release_stream=Release stream
+check_update=Maghanap ng mga updates
+checking_for_updates=Pag check ng mga update
+open_osu_folder=Buksan ang g0v0! folder
+export_logs=I-export ang mga log
+change_folder_location=Baguhin ang lokasyon ng folder...
+run_setup_wizard=Patakbuhin ang setup wizard
+report_issue=Mag-report ng isyu
+report_issue_tooltip=Mag-report ng problema sa laro sa mga game developers.
+change_release_stream_package_warning=Siguraduhin sa iyong package manager / provider sa iba pang mga release streams.
+change_release_stream_confirmation=Sigurado ka bang gusto mong mag-run ng maaring hindi stable na bersyon ng laro?
+change_release_stream_confirmation_info=Kapag nagka-issue sa pagsimula ng laro, pwede mo i-run ang installer sa official website para maka-recover.
+running_latest_release=Ikaw ay tumatakbosa pinakabagong release ({0})
+
+[osu.Game.Resources.Localisation.GlobalActionKeyBinding]
+toggle_chat=I-toggle ang chat overlay
+toggle_social=I-toggle ang social overlay
+reset_input_settings=I-reset ang input settings
+toggle_toolbar=I-toggle ang toolbar
+toggle_settings=I-toggle ang mga setting
+toggle_beatmap_listing=I-toggle ang listahan ng beatmap
+increase_volume=Itaas ang volume
+decrease_volume=Ibaba ang volume
+toggle_mute=I-toggle ang mute
+skip_cutscene=Laktawan ang cutscene
+quick_retry=Mabilis na pag-ulit (hold)
+take_screenshot=Kumuha ng screenshot
+toggle_gameplay_mouse_buttons=I-toggle ang mga mouse button ng gameplay
+back=Bumalik
+increase_scroll_speed=Itaas ang scroll speed
+decrease_scroll_speed=Ibaba ang scroll speed
+select=Pumili
+quick_exit=Mabilis na pag-exit (hold)
+music_next=Sunod na track
+music_prev=Nakaraang track
+music_play=Play / pause
+toggle_now_playing=I-toggle ang now playing na overlay
+select_previous=Nakaraang pili
+select_next=Sumusunod na pili
+home=Home
+toggle_notifications=I-toggle ang mga notipikasyon
+toggle_profile=I-toggle ang profile
+pause_gameplay=I-pause / ipagpatuloy ang laro
+editor_setup_mode=Setup mode
+editor_compose_mode=Compose mode
+editor_design_mode=Design mode
+editor_timing_mode=Timing mode
+editor_tap_for_bpm=I-tap para sa BPM
+editor_clone_selection=I-clone ang pinili
+editor_test_gameplay=Test gameplay
+hold_for_hud=Hold for HUD
+random_skin=Random skin
+toggle_pause_replay=I-hinto / I-tuloy ang replay
+toggle_in_game_interface=I-toggle ang in-game na interface
+toggle_in_game_leaderboard=I-toggle ang in-game na leaderboard
+toggle_mod_selection=I-toggle ang mod select
+deselect_all_mods=Alisin lahat ng mga mod
+select_next_random=Random
+select_previous_random=Mag-rewind
+toggle_beatmap_options=Mga Opsyon ng Beatmap
+editor_verify_mode=Verify mode
+editor_nudge_left=Pagnudge ng pinili sa kaliwa
+editor_nudge_right=Pagnudge ng pinili sa kanan
+editor_flip_horizontally=I-flip ang pinili nang pahalang
+editor_flip_vertically=I-flip ang pinili nang patayo
+editor_increase_distance_spacing=Itaas ang distance spacing
+editor_decrease_distance_spacing=Ibaba ang distance spacing
+editor_cycle_previous_beat_snap_divisor=I-ikot ang nakaraang divisor ng beat snap\u0020
+editor_cycle_next_snap_divisor=I-ikot ang susunod na divisor ng beat snap\u0020
+toggle_skin_editor=Ipakita/Itago ang skin editor
+toggle_fps_counter=I-toggle ang FPS counter
+previous_volume_meter=Nakaraang volume meter
+next_volume_meter=Sunod na volume meter
+seek_replay_forward=Seek replay forward
+seek_replay_backward=Seek replay backward
+step_replay_forward=Tumuntong nang pasulong ng isang frame
+step_replay_backward=Tumuntong nang paatras ng isang frame
+toggle_chat_focus=Ipakita/Itago ang chat focus
+toggle_replay_settings=I-toggle ang mga setting ng replay
+save_replay=I-save ang replay
+export_replay=I-export ang replay
+increase_offset=Taasan ang offset
+decrease_offset=Babaan ang offset
+editor_toggle_rotate_control=I-toggle ang kontrol sa pag-ikot
+
+[osu.Game.Resources.Localisation.GraphicsSettings]
+graphics_section_header=Grapiks
+renderer_header=Renderer
+renderer=Renderer
+frame_limiter=Frame limiter
+threading_mode=Paraan ng threading
+show_fps=Ipakita ang FPS
+layout_header=Pagkakaayos
+screen_mode=Screen mode
+resolution=Resolusyon
+display=Display
+ui_scaling=Laki ng UI
+screen_scaling=Laki ng screen
+horizontal_position=Pahalang na posisyon
+vertical_position=Patayong posisyon
+horizontal_scale=Pahalang na laki
+vertical_scale=Patayo na laki
+not_fullscreen_note=Ang pagpapatakbo nang walang fullscreen mode ay magpapataas ng iyong input latency!
+detail_settings_header=Detail Settings
+storyboard_video=Storyboard / bidyo
+combo_colour_normalisation=Normalisasyon sa kulay ng combo
+hit_lighting=Ilaw sa bawat tama
+screenshots=Screenshots
+screenshot_format=Pormat ng screenshot
+show_cursor_in_screenshots=Ipakita ang menu cursor sa mga screenshot
+video_header=Video
+use_hardware_acceleration=Gamitin ang hardware acceleration
+jpg_web_friendly=JPG (web-friendly)
+png_lossless=PNG (lossless)
+change_renderer_configuration=Upang mapalitan ang renderer, magsasara ang laro. Pakibuksan ito muli.
+minimise_on_focus_loss=I-minimize ang g0v0! kapag lumilipat sa ibang app
+shrink_game_to_safe_area=Paliitin ang laro upang maiwasan ang mga camera at bingot
+
+[osu.Game.Resources.Localisation.HUD.AimErrorMeterStrings]
+hit_marker_size=Laki ng hit marker
+hit_marker_size_description=Kinokontrol ang laki ng mga marker na ipapakita pagkatapos ng bawat tama.
+hit_marker_style=Estilo ng hit marker
+hit_marker_style_description=Ang biswal na estilo ng mga hit markers.
+average_marker_size=Laki ng average position marker
+average_marker_size_description=Kinokontrol ang laki ng marker na nagpapakita ng average hit position.
+average_marker_style=Estilo ng average position marker
+average_marker_style_description=Ang biswal na estilo ng average position marker.
+position_style=Estilo ng ipapakitang posisyon
+position_style_description=Kinokontrol kung ang mga posisyong ipapakita sa metro ay ganap (kung paano nakikita sa screen) o naka-normalize (relatibo sa direksiyon ng galaw mula sa kaninang object).
+absolute=Ganap
+normalised=Naka-normalize
+
+[osu.Game.Resources.Localisation.HUD.BarHitErrorMeter]
+judgement_line_thickness=Lapad ng linya ng paghatol
+judgement_line_thickness_description=Gaano kakapal ang bawat linya dapat.
+colour_bar_visibility=Ipakita ang mga kulay ng bar
+show_moving_average=Ipakita ang gumagalaw na average arrow
+show_moving_average_description=Kung dapat bang puma-ilalim ang arrow sa bar na nagpapakita ng average error.
+centre_marker_style=Estilo ng gitnang marker
+centre_marker_style_description=Paano ipapakita ang gitna ng display
+centre_marker_styles_none=Wala
+centre_marker_styles_circle=Bilog
+centre_marker_styles_line=Linya
+label_style=Estilo ng label
+label_style_description=Paano ipapakita ang mga maaga/huling ekstremo
+label_styles_none=Wala
+label_styles_icons=Mga icon
+label_styles_text=Teksto
+
+[osu.Game.Resources.Localisation.HUD.ColourHitError]
+judgement_count=Bilang ng paghatol
+judgement_count_description=Ang bilang ng mga ipapakitang paghatol
+judgement_spacing=Espasyo sa paghatol
+judgement_spacing_description=Ang espasyo sa pagitan ng bawat ipapakitang paghatol
+judgement_shape=Hugis ng paghatol
+judgement_shape_description=Ang hugis ng bawat ipapakitang paghatol
+shape_style_cricle=Bilog
+shape_style_square=Parisukat
+
+[osu.Game.Resources.Localisation.HUD.GameplayAccuracyCounter]
+accuracy_display=Paraan ng pagpapakita ng katumpakan
+accuracy_display_description=Aling paraan ng pagpapakita ng katumpakan ang dapat ipakita.
+accuracy_display_mode_standard=Istandard
+accuracy_display_mode_max=Pinakamataas na maaabot
+accuracy_display_mode_min=Pinakamababang maaabot
+
+[osu.Game.Resources.Localisation.HUD.JudgementCounterDisplay]
+judgement_display_mode=Paraan ng pag-display
+flow_direction=Direksyon ng counter
+show_judgement_names=Ipakita ang mga antas ng paghatol
+show_max_judgement=Ipakita ang pinakamataas na antas ng paghatol
+judgement_display_mode_simple=Simple
+judgement_display_mode_misses_only=Mga na-miss lamang
+judgement_display_mode_normal=Normal
+judgement_display_mode_all=Lahat
+
+[osu.Game.Resources.Localisation.HUD.SongProgress]
+show_graph=Ipakita ang difficulty graph
+show_graph_description=Kung ipapakita ba ang graph na nagpapakita ng difficulty sa buong beatmap
+show_time=Ipakita ang oras
+show_time_description=Kung ipapakita ba ang tapos at tirang oras
+
+[osu.Game.Resources.Localisation.HUD.SpectatorList]
+spectator_count=Manonood ({0})
+
+[osu.Game.Resources.Localisation.InputSettings]
+input_section_header=Input
+global_key_binding_header=Global
+overlays_section=Mga overlay
+song_select_section=Song Select
+replay_section=Replay
+audio_section=Audio
+editor_section=Editor
+editor_test_play_section=Editor: pagsubok ng laro
+reset_section_button=I-reset ang lahat ng mga binding sa seksyon na ito
+key_binding_panel_header=key configuration
+key_binding_panel_description=I-customize ang iyong mga key!
+key_binding_conflict_detected=Ang pagbubuklod na iyong pinili ay sumasalungat sa isa pang umiiral na pagbubuklod.
+keep_existing_binding=Panatilihin ang umiiral
+apply_new_binding=I-apply ang bago
+action_has_no_key_binding=(wala)
+
+[osu.Game.Resources.Localisation.JoystickSettings]
+joystick_gamepad=Joystick / Gamepad
+deadzone_threshold=Deadzone
+
+[osu.Game.Resources.Localisation.LayoutSettings]
+checking_for_fullscreen_capabilities=Sinusuri para sa mga kakayahan ng fullscreen...
+osu_is_running_exclusive_fullscreen=g0v0! ay tumatakbo sa eksklusibong fullscreen, ginagarantiya na mababa ang latency!
+unable_to_run_exclusive_fullscreen=Hindi magawang tumakbo sa eksklusibong fullscreen. Maaari kang makaranas ng ilang input latency.
+fullscreen_macos_note=Ang paggamit ng fullscreen sa macOS ay ginagawang hindi na gagana ang pakikipag-ugnayan sa menu bar at mga espasyo, at maaaring humantong sa pag-freeze kung may ipapakitang sistemang diyalogo. Ang paggamit ng walang border ay inirerekomenda.
+scale_everything_excluding_overlays=Hindi kasamang mga overlay
+scale_everything=Lahat ng bagay
+scale_gameplay=Gameplay
+scaling_off=I-off
+
+[osu.Game.Resources.Localisation.Leaderboard]
+couldnt_fetch_scores=Hindi makuha ang mga iskor!
+please_select_a_beatmap=Pakipili ng isang beatmap!
+leaderboards_are_not_available_for_this_ruleset=Ang mga leaderboard ay hindi available para sa ruleset na ito!
+leaderboards_are_not_available_for_this_beatmap=Ang mga leaderboard ay hindi available para sa beatmap na ito!
+no_records_yet=Wala pang mga record!
+please_sign_in_to_view_online_leaderboards=Paki-sign-in upang makita ang mga online na leaderboard!
+no_team=Wala ka sa team. Siguro dapat kang sumali sa isa!
+
+[osu.Game.Resources.Localisation.LoginPanel]
+do_not_disturb=Huwag Istorbohin
+appear_offline=Lumitaw nang naka-offline
+signed_in=Naka-sign in
+sign_out=Mag-sign out
+account=Account
+remember_username=Alalahanin ang username
+stay_signed_in=Manatiling naka-sign in
+register=Magrehistro
+code_sent=May pinadala na email sa iyo na mayroong verification code. Ilagay ang code dito.
+enter_code=Ilagay ang code
+
+[osu.Game.Resources.Localisation.MaintenanceSettings]
+maintenance_section_header=Pagpapanatili
+select_directory=Pumili ng direktoryo
+migration_in_progress=Nasa progreso ng migrasyon
+migration_description=Maaaring tumagal ito ng ilang minuto depende sa bilis ng iyong (mga) disk.
+prohibited_interact_during_migration=Mangyaring iwasan ang pakikipag-ugnayan sa laro!
+select_new_location=Mangyaring pumili ng bagong lokasyon
+target_directory_already_installed_osu=Mukhang may g0v0! na ang target na direktoryo! na i-install. Gamitin ang data na iyon sa halip?
+delete_all_beatmaps=Burahin LAHAT ng mga beatmap
+delete_all_beatmap_videos=Burahin LAHAT ng mga video ng beatmap
+reset_all_offsets=I-reset LAHAT ng mga offset sa mga beatmap
+delete_all_scores=Burahin LAHAT ng mga iskor
+delete_all_skins=Burahin LAHAT ng mga skin
+delete_all_collections=Burahin LAHAT ng mga koleksyon
+restore_all_hidden_difficulties=Ibalik lahat ng mga nakatagong mga difficulty
+restore_all_recently_deleted_beatmaps=Ibalik lahat ng mga naburang beatmap kamakailan lamang
+delete_all_mod_presets=Tanggalin ang LAHAT ng mga preset ng mod
+restore_all_recently_deleted_mod_presets=Ibalik ang lahat ng kamakailang tinanggal na mga preset ng mod
+deleted_all_collections=Tinanggal ang lahat ng mga koleksyon!
+no_collections_found_to_delete=Walang koleksyong nahanap para burahin!
+deleted_all_mod_presets=Tinanggal lahat ang mga preset ng mod!
+no_mod_presets_found_to_delete=Walang mod preset nahanap para burahin!
+restored_all_deleted_mod_presets=Ibinalik ang lahat ng tinanggal na mga preset ng mod!
+no_mod_presets_found_to_restore=Walang mod preset nahanap para bawiin!
+stable_directory_select_header=Mangyaring piliin ang iyong stable na lokasyon ng pag-install
+
+[osu.Game.Resources.Localisation.Mania.Action]
+key=Key {0}
+
+[osu.Game.Resources.Localisation.ModSelectOverlay]
+mod_select_title=Magselect ng Mod
+mods={0} na mga mod
+mod_select_description=Ang mga mod ay nagbibigay ng ibang mga paraan para ma-enjoy ang gameplay. Ang ilan ay may epekto sa iskor na maaari mong makamit sa ranked na laro. Ang iba ay katuwaan lang.
+mod_customisation=Pag-customize ng Mod
+personal_presets=Mga preset na Personal
+add_preset=Magdagdag ng preset
+use_current_mods=Gumamit ng kasalukuyang mga mod
+tab_to_search=tab upang mag-search...
+score_multiplier=Multiplier ng Iskor
+ranked=Nakaranggo
+ranked_explanation=Ang mga performance point ay maaaring mapagbigyan para sa aktibong mga  mod.
+unranked=Hindi nakaranggo
+unranked_explanation=Ang performance points ay hindi pagbibigyan dahil sa mga aktibong mod.
+customisation_panel_header=Ipasadya
+customisation_panel_disabled_reason=Walang mod ang napili na maaaring ipasadya.
+
+[osu.Game.Resources.Localisation.MouseSettings]
+mouse=Mouse
+not_applicable_full_screen=Hindi naaangkop sa full screen mode
+high_precision_mouse=High precision mouse
+high_precision_mouse_tooltip=Tangkaing i-bypass sa alinmang operasyon sa mouse acceleration. Sa windows,  katumbas nito ang dating tinatawang na "Raw Input".
+confine_mouse_mode=Panatilihin sa loob ng window ang cursor ng mouse
+disable_mouse_wheel_volume_adjust=I-disable ang pag-adjust ng volume ng mouse wheel habang naglalaro
+disable_mouse_wheel_volume_adjust_tooltip=Ang volume ay maaari pa ring iakma gamit ang mouse wheel sa pamamagitan ng pagpindot sa "Alt"
+disable_clicks=Huwag paganahin ang mga pag-click habang naglalaro
+enable_high_precision_for_sensitivity_adjust=I-enable ang pag-adjust ng sensitivity ng high precision mouse
+cursor_sensitivity=Sensitivity ng cursor
+high_precision_platform_warning=Ang setting na ito ay may mga napag-alamang isyu sa iyong platform. Kung makatagpo ka ng mga problema, inirerekomendang isaayos ang sensitivity sa labas at panatilihin itong naka-disable sa ngayon.
+always_confine=Palagi
+confine_during_gameplay=Habang nasa Gameplay
+never_confine=Hindi kailanman
+
+[osu.Game.Resources.Localisation.MultiplayerMatchStrings]
+stop_countdown=Itigil and countdown
+countdown_settings=Countdown settings
+start_match_width_countdown=Simula na ang match in {0}
+required_mods_button_tooltip=Piliin ang mga mods na dapat laruin ng lahat ng manlalaro.
+free_mods_button_tooltip=Bawat manlalaro ay maaaring pumili ng gusto nilang mods mula sa napiling listahan.
+freestyle_button_tooltip=Bawat manlalaro ay maaaring pumili ng gusto nilang difficulty, ruleset at mods.
+
+[osu.Game.Resources.Localisation.MultiplayerTeamResultsScreen]
+team_wins=Team {0} ay nanalo!
+the_teams_are_tied=Ang mga team ay naka-tie!
+
+[osu.Game.Resources.Localisation.NamedOverlayComponent]
+beatmap_listing_description=maghanap ng mga bagong beatmap
+changelog_description=subaybayan ang mga bagong pagbabago sa ecosystem ng g0v0!
+dashboard_description=ipakita ang mga kaibigan mo at iba pang impormasyon
+rankings_description=alamin kung sino ang pinakamahusay ngayon
+news_description=alamin ang mga napapanahong pangyayari sa komunidad
+wiki_description=knowledge base
+
+[osu.Game.Resources.Localisation.Notifications]
+header_title=mga notipikasyon
+header_description=naghihintay sa'yo
+running_tasks=Mga nagaganap na gawain
+clear_all=Alisin lahat
+battery_low=Ikaw ay low bat na. I-charge ang iyong gamit para maiwasan ang pagka-abala habang nasa gameplay.
+game_volume_too_low=Ang iyong game volume ay masyadong mababa para marinig ang laro. Pindutin dito para ibalik sa orihinal na volume.
+no_autoplay_mod=Ang kasalukuyang ruleset ay walang magagamit na autoplay na mod!
+audio_playback_issue=Ang g0v0! ay mukhang hindi nakakapag-tugtog ng audio ng tama.\n\nPakisubukang baguhin ang iyong audio device sa isang gumaganang setting.
+score_overlay_disabled=Kasalukuyang hindi pinagana ang overlay ng iskor. Maari mo itong i-toggle sa pamamagitan ng pagpindot sa {0}.
+unsupported_or_dangerous_url_protocol=Ang URL na {0} ay may hindi suportado o mapanganib na protocol at hindi bubuksan.
+subsequent_messages_logged=Ang mga kasunod na mensahe ay nai-log. I-click upang tingnan ang log na mga file.
+tablet_support_disabled_due_to_error=Hindi pinapagana ang pagsuporta sa tablet dahil sa error: "{0}"
+encountered_tablet_warning=Nakatagpo ng babala sa tablet, maaaring hindi gumana nang tama ang iyong tablet. Mag-click dito para sa isang listahan ng lahat ng mga tablet na sinusuportahan.
+unsupported_link_type=Ang uri ng link na ito ay hindi pa suportado!
+invited_you_to_the_multiplayer=Inimbitahan ka ni {0} sa multiplayer na laban na "{1}"! I-click para sumali.
+missing_beatmap_for_replay=Wala kang beatmap para sa replay na ito.
+downloading_beatmap_for_replay=Nagda-download ng nawawalang beatmap para sa replay na ito...
+mismatching_beatmap_for_replay=Ang iyong lokal na kopya ng beatmap para sa replay na ito ay mukhang iba kaysa sa inaasahan. Maaaring kailanganin mong i-update o muling i-download ito.
+game_version_after_update=Tumatakbo ka na ngayon sa g0v0! {0}.\nI-click para makita kung ano ang bago!
+update_ready_to_install=Ang update ay handa nang i-install. I-click upang i-restart!
+not_official_build=Hindi ito ang opisyal na build ng laro. Ang mga iskor ay hindi maisusumite at ang mga ibang online na mga sistema ay maaaring hindi gumana ayon sa nilalayon.
+downloading_update=Nagda-download ng update...
+
+[osu.Game.Resources.Localisation.NowPlaying]
+header_title=nagpe-play ngayon
+header_description=ikontrol ang kasalukuyang tumutugtog na trak
+
+[osu.Game.Resources.Localisation.OnlinePlay]
+supporter_only_duration_notice=Ang mga tagal ng playlist na mas mahaba sa 2 linggo ay nangangailangan ng aktibong tag ng supporter.
+cant_invite_this_user_as=Hindi maimbitahan ang user na ito dahil na-block mo sila o na-block ka nila.
+cant_invite_this_user_as1=Hindi maimbitahan ang user na ito dahil nag-opt out sila sa mga pakikipag-ugnayan sa hindi nila kaibigan.
+
+[osu.Game.Resources.Localisation.OnlineSettings]
+online_section_header=Online
+alerts_and_privacy_header=Mga Alerto at Privacy
+notify_on_mentioned=Magpakita ng notipikasyon kapag may nagbanggit ng iyong username
+notify_on_private_message=Magpakita ng notipikasyon sa tuwing tatanggap ng pribadong mensahe
+integrations_header=Mga Integration
+discord_rich_presence=Discord Rich Presence
+external_link_warning=Magbabala kapag bubukas ng external na mga link
+prefer_no_video=Mabutihing i-download ng walang bidyo
+automatically_download_missing_beatmaps=Awtomatikong i-download ang mga nawawalang beatmap
+show_explicit_content=Magpakita ng mga maselang nilalaman sa resulta ng search
+hide_identifiable_information=Itago ang nakakapagpakilalang impormasyon
+discord_presence_full=Puno
+discord_presence_off=I-off
+
+[osu.Game.Resources.Localisation.PlaybackSettings]
+step_backward_frame=Tumuntong nang paatras ng isang frame
+step_forward_frame=Tumuntong nang pasulong ng isang frame
+seek_backward_seconds=Magseek paatras ng {0} ka mga segundo
+seek_forward_seconds=Pasulong mag-seek ng {0} ka mga segundo
+
+[osu.Game.Resources.Localisation.PopupDialog]
+update_locally_modified_text=Sigurado ka bang gusto mong i-update ang beatmap na ito?
+update_locally_modified_description=Itatapon nito ang lahat ng lokal na mga pagbabago na mayroon ka sa beatmap na iyon.
+
+[osu.Game.Resources.Localisation.RoomStatusPill]
+ended=Natapos na
+playing=Naglalaro
+open_private=Bukas (Pribado)
+open=Bukas
+
+[osu.Game.Resources.Localisation.RulesetSettings]
+rulesets=Mga ruleset
+snaking_in_sliders=Snaking na paloob sa mga slider
+snaking_out_sliders=Snaking na palabas sa mga slider
+cursor_trail=Landas ng Cursor
+cursor_ripples=Mga ripple ng Cursor
+playfield_border_style=Estilo ng hangganan ng palaruan
+no_borders=Wala
+corner_borders=Mga sulok
+full_borders=Puno
+scrolling_direction=Direksyon sa pag-scroll
+scrolling_up=Pataas
+scrolling_down=Pababa
+scroll_speed=Bilis ng Pag-scroll
+Timing_based_colouring=Pagkulay sa nota batay sa oras
+ruleset={0}ms (bilis {1})
+touch_control_scheme=Control scheme sa pagpindot
+
+[osu.Game.Resources.Localisation.ScreenImportFromStable]
+header=Mag-import
+description=Kung mayroon kang installation ng isang nakaraang g0v0! bersyon, maaari mong piliing i-migrate ang iyong kasalukuyang nilalaman. Tandaan na lilikha ito ng kopya, at hindi makakaapekto sa iyong kasalukuyang installation.
+import_button=Mag-import ng nilalaman mula sa nakaraang bersyon
+import_in_progress=Ang iyong pag-import ay magpapatuloy sa background. Tingnan ang progreso nito sa sidebar ng mga notipikasyon!
+calculating=nagkalkula...
+data_migration_no_extra_space=Ang paglilipat ng data ay gagamit ng "mga hard link." Walang dagdag na espasyo sa disk ang gagamitin, at maaari mong tanggalin ang alinmang folder ng data sa anumang punto nang hindi naaapektuhan ang ibang pag-install.
+learn_about_hard_links=Matuto nang higit pa tungkol sa kung paano gumagana ang "mga hard link."
+lightweight_linking_not_supported=Ang magaan na pag-link ng mga file ay hindi pa sinusuportahan sa iyong operating system, kaya isang kopya ng lahat ng mga file ay gagawin sa panahon ng pag-import.
+second_copy_will_be_made_windows=Ang pangalawang kopya ng lahat ng mga file ay gagawin habang nag-i-import. Upang maiwasan ito, pakitiyak na ang folder ng data ng g0v0 ay nasa parehong drive ng iyong nakaraang install ng g0v0! (at ang file system ay NTFS).
+second_copy_will_be_made_other_platforms=Ang pangalawang kopya ng lahat ng mga file ay gagawin habang nag-i-import. Upang maiwasan ito, pakitiyak na ang folder ng data ng g0v0 ay nasa parehong drive ng iyong nakaraang install ng g0v0! (at ang file system ay sumusuporta sa mga hard link).
+
+[osu.Game.Resources.Localisation.Settings]
+header_title=mga setting
+header_description=baguhin paano kumilos ang g0v0!
+
+[osu.Game.Resources.Localisation.SkinComponents.BeatmapAttributeText]
+attribute=Katangian
+template=Template
+template_description=Sinusuportahan ang {{Label}} at {{Value}}, ngunit kasama rin ang mga arbitraryong katangian tulad ng {{StarRating}} (tingnan ang listahan ng katangian para sa mga sinusuportahang halaga).
+max_pp=Max PP
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableComponentStrings]
+sprite_name=Pangalan ng sprite
+font=Font
+text_element_text=Teksto
+corner_radius=Radius ng sulok
+corner_radius_description=Kung gaano kabilog ang mga sulok.
+show_label=Ipakita ang label
+colour=Kulay
+text_colour=Kulay ng teksto
+text_weight=Timbang ng teksto
+use_relative_size=Gamitin ang kaugnay na laki
+collapse_during_gameplay=Itago habang naglalaro
+if_enabled_the_leaderboard_will=Kung nakabukas, ang leaderboard ay magiging mas siksik habang aktibong naglalaro.
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableModDisplay]
+show_extended_information=Ipakita ang karagdagang impormasyon
+whether_to_show_extended_information=Kung ipapakita ba ang karagdagang impormasyon sa bawat mod.
+display_direction=Direksyong ipapakita
+expansion_mode=Paraan ng paglaladlad
+how_the_mod_display_expands=Paano maglaladlad ang mod display tuwing ito ay ginagamit.
+expand_on_hover=Iladlad kapag itinuturo
+always_contracted=Palaging nakasiksik
+always_expanded=Palaging nakaladlad
+
+[osu.Game.Resources.Localisation.SkinEditor]
+skin_editor=Skin Editor
+components=Mga Komponent
+scene_library=Librarya ng eksena
+song_select=Pagpili ng Kanta
+gameplay=Gameplay
+settings=Mga setting ({0})
+currently_editing=Nag-eedit ngayon
+revert_to_default_description=Lahat ng pang-layout na mga elemento para sa mga layer sa kasalukuyang screen ay ire-reset sa mga default.
+
+[osu.Game.Resources.Localisation.SkinSettings]
+skin_section_header=Skin
+current_skin=Kasalukuyang skin
+skin_layout_editor=Skin layout editor
+gameplay_cursor_size=Laki ng cursor sa gameplay
+auto_cursor_size=I-angkop ang laki ng cursor sa gameplay base sa kasalukuyang beatmap
+gameplay_cursor_during_touch=Ipakita ang gameplay cursor habang may touch input
+beatmap_skins=Mga skin ng beatmap
+beatmap_colours=Mga kulay ng beatmap
+beatmap_hitsounds=Mga hitsound ng beatmap
+
+[osu.Game.Resources.Localisation.SongSelect]
+locally_modified=Lokal
+locally_modified_tooltip=Nabago nang lokal
+for_all_difficulties=Para sa lahat ng mga difficulty
+for_selected_difficulty=Para sa napiling kahirapan
+mark_as_played=Markahan bilang nilalaro
+clear_all_local_scores=I-clear ang lahat ng lokal na mga iskor
+
+[osu.Game.Resources.Localisation.TabletSettings]
+tablet=Tableta
+no_tablet_detected=Walang nahanap na tableta!
+no_tablet_detected_description=Kung hindi natukoy ang iyong tablet, pakibasa ang [FAQ na ito]({0}) para sa mga hakbang sa pag-troubleshoot.
+reset_to_full_area=Ibalik sa full area
+conform_to_current_game_aspect_ratio=Sumunod sa kasalukuyang aspect ratio ng laro
+x_offset=X Offset
+y_offset=Y Offset
+rotation=Rotasyon
+aspect_ratio=Aspect Ratio
+lock_aspect_ratio=I-lock ang aspect ratio
+
+[osu.Game.Resources.Localisation.Toast]
+no_key_bound=no key bound
+music_playback=Music Playback
+pause_track=I-hinto ang track
+play_track=Play track
+restart_track=Ulitin ang track
+beatmap_saved=Na-save ang beatmap
+skin_saved=Na-save ang skin
+copied_to_clipboard=Kinopya sa clipboard
+speed_changed=Ang bilis ay naging {0:N2}x
+
+[osu.Game.Resources.Localisation.Toolbar]
+attempting_to_reconnect=Naantala ang koneksyon, susubukang muling kumonekta...
+connecting=Nagkokonekta...
+verification_required=Kailangan ng beripikasyon
+home_header_title=home
+home_header_description=bumalik sa main menu
+play_some_ruleset=maglaro ng ilang {0}
+
+[osu.Game.Resources.Localisation.TouchSettings]
+touch=Touch
+disable_taps_during_gameplay=I-disable ang taps habang naglalaro
+
+[osu.Game.Resources.Localisation.UserInterface]
+user_interface_section_header=User Interface
+cursor_rotation=Paikutin ang cursor habang dinadrag
+menu_cursor_size=Laki ng cursor sa menu
+show_menu_tips=Menu tips
+parallax=Paralaks
+hold_to_confirm_activation_time=Hold-to-confirm activation time
+main_menu_header=Main Menu
+interface_voices=Mga boses sa interface
+osu_music_theme=g0v0! music theme
+intro_sequence=Panimulang sekwensya
+background_source=Pinagmulan ng background
+seasonal_backgrounds=Napapanahong background
+song_select_header=Song Select
+right_mouse_scroll=Right mouse drag to absolute scroll
+show_converted_beatmaps=Ipakita ang mga beatmap na naconvert
+stars_minimum=Ipakita ang mga beatmap mula
+stars_maximum=hanggang sa
+random_selection_algorithm=Random selection algorithm
+mod_select_hotkey_style=Mod select hotkey style
+mod_select_text_search_starts_active=Awtomatikong ituon ang box ng search text sa pagpipilian ng mod
+no_limit=walang limit
+beatmap_with_storyboard=Beatmap (may storyboard / video)
+always_seasonal_backgrounds=Palagi
+never_seasonal_backgrounds=Hindi kailanman
+sometimes_seasonal_backgrounds=Minsan
+mods_sequential_hotkeys=Sunod-sunod
+mods_classic_hotkeys=Klasiko
+never_repeat_random=Huwag kailanman ulitin
+true_random=Totoong Random
+
+[osu.Game.Resources.Localisation.Web.Accounts]
+notifications.title=Mga notipikasyon
+privacy.friends_only=i-block ang mga pribadong mensahe mula sa mga taong hindi nasa iyong listahan ng mga kaibigan
+
+[osu.Game.Resources.Localisation.Web.Artist]
+tracklist.length=haba
+
+[osu.Game.Resources.Localisation.Web.Authorization]
+require_login=Paki-sign-in para tumuloy.
+comment.store.disabled=Ang mga comment ay naka-disable
+
+[osu.Game.Resources.Localisation.Web.Bbcode]
+bold=Bold
+help=Tulong
+image=Larawan
+italic=Italiko
+link=Link
+list=Listahan
+
+[osu.Game.Resources.Localisation.Web.BeatmapDiscussions]
+index.form.beatmapset_status._=Estado ng beatmap
+
+[osu.Game.Resources.Localisation.Web.Beatmaps]
+hype.required_text=Hype: {0}/{1}
+nominations.required_text=Nominasyon: {0}/{1}
+listing.search.prompt=magtype ng keywords...
+listing.search.not-found-quote=... nope, walang nahanap.
+listing.search.filters.extra=extra
+listing.search.filters.general=Pangkalahatan
+listing.search.filters.genre=Genre
+listing.search.filters.language=Wika
+listing.search.filters.mode=Mode
+listing.search.filters.nsfw=Maselang Nilalaman
+listing.search.filters.played=Nalaro
+listing.search.filters.rank=Naabot na Rank
+listing.search.filters.status=Mga Kategorya
+listing.search.sorting.title=Pamagat
+listing.search.sorting.artist=Artist
+listing.search.sorting.difficulty=Difficulty
+listing.search.sorting.favourites=Mga Paborito
+listing.search.sorting.updated=Na-update
+listing.search.sorting.ranked=Ranked
+listing.search.sorting.rating=Rating
+listing.search.sorting.plays=Plays
+listing.search.sorting.relevance=Relevance
+listing.search.sorting.nominations=Mga Nominasyon
+general.converts=Kasamang converted beatmaps
+general.featured_artists=Mga tampok na artista
+general.follows=Mga naka-subscribe na mappers
+general.recommended=Nirerekomenda na difficulty
+general.spotlights=Spotlighted na mga beatmap
+mode.any=Kahit Ano
+status.any=Kahit Ano
+status.favourites=Mga Paborito
+status.graveyard=Graveyard
+status.leaderboard=May leaderboard
+status.loved=Loved
+status.mine=Aking mga Mapa
+status.pending=Pending & WIP
+status.wip=WIP
+status.qualified=Qualified
+status.ranked=Nakaranggo
+genre.any=Kahit Ano
+genre.unspecified=Hindi matukoy
+genre.video-game=Video Game
+genre.anime=Anime
+genre.rock=Rock
+genre.pop=Pop
+genre.other=Iba
+genre.novelty=Novelty
+genre.hip-hop=Hip Hop
+genre.electronic=Elektronik
+genre.metal=Metal
+genre.classical=Klasikal
+genre.folk=Folk
+genre.jazz=Jazz
+language.any=Kahit Ano
+language.english=Ingles
+language.chinese=Intsik
+language.french=Pranses
+language.german=German
+language.italian=Italyano
+language.japanese=Hapon
+language.korean=Koreano
+language.spanish=Espanyol
+language.swedish=Swedish
+language.russian=Russian
+language.polish=Polish
+language.instrumental=Instrumental
+language.other=Iba pa
+language.unspecified=Hindi matukoy
+nsfw.exclude=Itago
+nsfw.include=Ipakita
+played.any=Kahit Ano
+played.played=Nalaro
+played.unplayed=Di pa nalalaro
+extra.video=May video
+extra.storyboard=May Storyboard
+rank.xh=Pilak na SS
+rank.sh=Pilak na S
+panel.playcount=Playcount: {0}
+panel.favourites=Favourites: {0}
+variant.mania.4k=4K
+variant.mania.7k=7K
+
+[osu.Game.Resources.Localisation.Web.Beatmapsets]
+availability.disabled=Ang beatmap na ito ay hindi maaaring i-download sa kasalukuyan.
+availability.parts-removed=Tinanggal ang mga bahagi ng beatmap na ito sa kahilingan ng lumikha nito o ng isang ikatlong panig na mayhawak ng karapatan.
+availability.more-info=Tignan dito para sa karagdagang impormasyon.
+download.limit_exceeded=Hinay lang, maglaro ka muna.
+featured_artist_badge.label=Itinatampok na artista
+panel.download.all=mag-download
+panel.download.video=i-download nang may bidyo
+panel.download.no_video=i-download nang walang bidyo
+nsfw_badge.label=Maselan
+show.details.by_artist=ni/nina {0}
+show.details.favourite=I-paborito ang beatmapset na ito
+show.details.favourite_login=Mag-sign in para i-favourite ang beatmap na ito
+show.details.mapped_by=minapa ni {0}
+show.details.unfavourite=I-unfavorite ang beatmap na ito
+show.details.download._=I-download
+show.details.download.no-video=walang Video
+show.details.download.video=may Video
+show.info.description=Deskripsyon
+show.info.genre=Dyanre
+show.info.language=Wika
+show.info.mapper_tags=Mga Mapper Tags
+show.info.nominators=Mga nominador
+show.info.points-of-failure=Mga punto ng pagkabigo
+show.info.source=Pinagmulan
+show.info.storyboard=Ang beatmap na ito ay may storyboard
+show.info.success-rate=Rate ng Pagkakapasa
+show.info.user_tags=Mga User Tags
+show.info.video=Ang beatmap na ito ay may bidyo
+show.scoreboard.country=Ranggong Pambansa
+show.scoreboard.friend=Ranggo sa Kaibigan
+show.scoreboard.global=Pandaigdigang Ranggo
+show.scoreboard.team=Team Ranking
+show.scoreboard.headers.accuracy=Katumpakan
+show.scoreboard.headers.combo=Pinakamahabang Combo
+show.scoreboard.headers.mods=Mods
+show.scoreboard.headers.player=Manlalaro
+show.scoreboard.headers.rank=Rank
+show.scoreboard.headers.score=Puntos
+show.scoreboard.headers.score_total=Kabuuang Puntos
+show.scoreboard.headers.time=Oras
+show.scoreboard.no_scores.country=Wala pa sa iyong bansa ang nakatala ng iskor sa mapang ito!
+show.scoreboard.no_scores.friend=Wala pa sa iyong mga kaibigan ang nakatala ng iskor sa mapang ito!
+show.scoreboard.no_scores.global=Wala pang mga iskor. Nais mo bang maglagay dito?
+show.scoreboard.no_scores.team=Wala pa sa iyong team ang nagka-iskor sa map na ito!
+show.stats.cs=Laki ng Bilog
+show.stats.cs-mania=Bilang ng Key
+show.stats.drain=Pagubos ng HP
+show.stats.accuracy=Katumpakan
+show.stats.ar=Approach Rate
+show.stats.stars=Star Difficulty
+show.stats.total_length=Haba
+show.stats.bpm=BPM
+show.stats.count_circles=Bilang ng Bilog
+show.stats.count_sliders=Bilang ng Slider
+show.stats.offset=Online na offset: {0}
+show.stats.user-rating=Rating ng mga User
+show.stats.rating-spread=Pagkakalatag ng Rating
+show.stats.nominations=Mga Nominasyon
+show.stats.playcount=Bilang ng Paglaro
+show.stats.favourites=Mga Paborito
+show.stats.no_favourites=Wala pang paborito
+show.status.ranked=Ranked
+show.status.approved=Aprubado
+show.status.loved=Loved
+show.status.qualified=Kwalipikado
+show.status.wip=Ginagawa pa lang
+show.status.pending=Nakabinbin
+show.status.graveyard=Abandunado
+spotlight_badge.label=Ang Spotlight
+
+[osu.Game.Resources.Localisation.Web.Chat]
+talking_in=nakikipag-usap sa {0}
+talking_with=kausap si {0}
+title_compact=chat
+channels.list.title.announce=Mga Anunsyo
+channels.list.title.pm=Mga direktang mensahe
+channels.list.title.public=Mga Channel
+input.placeholder=mag-type ng mensahe...
+
+[osu.Game.Resources.Localisation.Web.Comments]
+deleted=tinanggal
+deleted_count={0} tinanggal na komento|{0} tinanggal na mga komento
+pinned=nakabaral
+empty=Walang pang kumento.
+load_replies=ipakita ang mga tugon
+replies_count={0} tugon|{0} mga tugon
+title=Mga komento
+guest_button.new=Mag-sign in upang mag-komento
+guest_button.reply=Mag-sign in upang tumugon
+placeholder.new=I-type and bagong komento dito
+placeholder.reply=I-type ang mensahe dito
+
+[osu.Game.Resources.Localisation.Web.Common]
+saved=Na-save
+array_and.words_connector=,\u0020
+array_and.two_words_connector=\u0020at\u0020
+array_and.last_word_connector=, at\u0020
+buttons.back_to_previous=Bumalik sa nakaraang posisyon
+buttons.back_to_top=Balik sa itaas
+buttons.cancel=Kansel
+buttons.clear=Burahin
+buttons.delete=Tanggalin
+buttons.edit=I-edit
+buttons.post=Post
+buttons.reply=Sumagot
+buttons.see_more=tingnan pa
+buttons.show_deleted=Ipakita ang mga tinanggal
+buttons.show_more=ipakita pa
+count.hours={0} oras|{0} mga oras
+count.minutes={0} minuto|{0} mga minuto
+device.keyboard=Keyboard
+device.mouse=Mouse
+device.tablet=Tablet
+device.touch=Touch Screen
+input.search=maghanap...
+pagination.previous=nakaraan
+pagination.next=sumunod
+time.days_ago={0} nakaraang araw|{0} mga nakaraang araw
+time.now=ngayon
+
+[osu.Game.Resources.Localisation.Web.Errors]
+unknown=May hindi kilalang error na naganap.
+
+[osu.Game.Resources.Localisation.Web.Events]
+empty=Wala pang nagagawang kamangha-magha ang user na ito kamakailan lamang!
+
+[osu.Game.Resources.Localisation.Web.Follows]
+mapping.followers=tumatangkilik sa mapper
+
+[osu.Game.Resources.Localisation.Web.Forum]
+subforums=Mga subforum
+
+[osu.Game.Resources.Localisation.Web.Friends]
+title_compact=mga kaibigan
+buttons.add=magdagdag ng kaibigan
+buttons.disabled=mga tagasunod
+buttons.remove=magtanggal ng kaibigan
+
+[osu.Game.Resources.Localisation.Web.Home]
+search.placeholder=mag-type para makapag-search
+user.beatmaps.new=Mga bagong na-rank na Beatmap
+user.beatmaps.popular=Popular na mga Beatmap
+
+[osu.Game.Resources.Localisation.Web.Layout]
+header.beatmapsets.show=info
+header.changelog.index=listahan
+header.help.index=indeks
+header.users.modding=modding
+header.users.show=info
+popup_login.login.forgot=Nalimutan ko ang aking mga detalye
+
+[osu.Game.Resources.Localisation.Web.LegacyApiKey]
+new=Bagong Legacy API Key
+
+[osu.Game.Resources.Localisation.Web.LegacyIrcKey]
+new=Bagong Legacy IRC Password
+
+[osu.Game.Resources.Localisation.Web.Matches]
+match.score.stats.combo=Combo
+
+[osu.Game.Resources.Localisation.Web.ModelValidation]
+invalid=Imbalido ang nakasaad na {0}.
+user.attributes.user_email=Email Address
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Fulfillments]
+supporter_tag.insufficient_paid=Mas mababa ang donasyon kaysa sa kinakailangan para sa inireregalong supporter tag ({0} > {1})
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Store.Product]
+insufficient_stock=Ubos na ang aytem na ito!
+must_separate=Ang aytem na ito ay kailangang i-check out nang pahiwalay sa iba pang mga aytem
+not_available=Ang aytem na ito ay hindi available.
+too_many={0} lamang ang maa-ari mong i-order.
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Token]
+invalid_scope.client_missing_owner=Ang client ay may nawawalang owner.
+invalid_scope.client_unauthorized=Ang client ay hindi ina-awtorisa.
+invalid_scope.delegate_bot_only=Ang Delegation with Client Credentials ay magagamit lang sa bots.
+invalid_scope.delegate_required=kailangan ang delegate scope.
+invalid_scope.empty=Ang tokens na walang scopes ay hindi pwede.
+
+[osu.Game.Resources.Localisation.Web.News]
+index.title.info=unang pahina
+
+[osu.Game.Resources.Localisation.Web.Notifications]
+delete=Alisin {0}
+loading=Nagloload ang mga hindi pa nababasang notification...
+item.channel.channel._=Bagong mensahe
+
+[osu.Game.Resources.Localisation.Web.Oauth]
+cancel=Ikansel
+
+[osu.Game.Resources.Localisation.Web.PageTitle]
+main.beatmapsets_controller.index=beatmap listing
+main.beatmapsets_controller.show=beatmap info
+main.changelog_controller._=changelog
+main.home_controller.index=dashboard
+main.news_controller._=news
+main.ranking_controller._=ranking
+main.users_controller._=player info
+main.wiki_controller._=knowledge base
+
+[osu.Game.Resources.Localisation.Web.Paypal.Errors]
+instrument_declined=Ang napiling paraan ng pagbabayad ay hindi tinanggap ng Paypal.
+invalid_resource_id=Walang nakitang pamamaraan ng pagbayad.
+invalid_token=Nagkaroon ng error sa pagkumpleto ng iyong pagbabayad.
+old_format=Ang link sa pagbabayad ay nag-expire na, pakisubukan muli sa ibang pagkakataon.
+resource_not_found=Walang nakitang pamamaraan ng pagbayad.
+unknown=Ang pagbabayad ay tinanggihan, ngunit hindi kami sigurado kung bakit.
+
+[osu.Game.Resources.Localisation.Web.Rankings]
+filter.title=Ipakita
+kudosu.total=Nakuha
+kudosu.available=Magagamit
+kudosu.used=Nagastos
+type.country=bansa
+type.kudosu=kudosu
+spotlight.end_date=Katapusang Petsa
+spotlight.map_count=Bilang ng Beses ng Paglaro
+spotlight.participants=Mga kalahok
+spotlight.start_date=Simulang Petsa
+stat.accuracy=Accuracy
+stat.active_users=Mga Aktibong User
+stat.play_count=Bilang ng Beses na Naglaro
+stat.performance=Performance
+stat.total_score=Kabuuang Puntos
+stat.ranked_score=Naka-rank na Iskor
+stat.average_score=Avg. na Iskor
+stat.average_performance=Avg. na Perf.
+
+[osu.Game.Resources.Localisation.Web.Report]
+comment.button=Isumbong
+comment.title=Isumbong ang komento ni {0}?
+user.button=Isumbong
+user.title=Isumbong si {0}?
+
+[osu.Game.Resources.Localisation.Web.Scores]
+show.player.by=Nilaro ni
+status.non_best=Ang laro na may pinakamataas na iskor lamang ang bibigyan ng pp
+status.no_pp=pp ay hindi iginawad para sa iskor na ito
+status.processing=Ang iskor ay pinoproseso pa lamang at maipapakita sa mas madaling panahon
+
+[osu.Game.Resources.Localisation.Web.Sort]
+_=Suriin ayon sa
+all=Lahat
+friends=Mga Kaibigan
+last_visit=Kamakailang aktibo
+new=Kamakailan
+old=Luma
+rank=Ranggo
+top=Pinakamataas
+username=Username
+
+[osu.Game.Resources.Localisation.Web.UserVerification]
+box.info.check_spam=Siguraduhin na suriin ang iyong spam folder kung hindi mo makita ang email.
+box.info.recover_link=proseso ng pagbawi ng email dito
+box.info.reissue_link=humingi ng isa pang code
+box.info.logout_link=mag-sign out
+
+[osu.Game.Resources.Localisation.Web.Users]
+blocks.button.block=Harangan
+blocks.button.unblock=Tanggalin ang harang
+card.send_message=Ipadala ang mensahe
+login.button=Mag-sign in
+login.password=Password
+login.username=Username
+report.button_text=I-report
+report.comments=Mga Karagdagang Komento
+report.placeholder=Maari pong mag bigay ng information na magiging kapakipakinabang,.
+report.reason=Dahilan
+report.thanks=Salamat sa iyong ulat!
+report.actions.send=Magpadala ng Report
+report.options.cheating=Hindi tamang gawain / Pandaraya
+report.options.insults=Iniinsulto ako o ang iba
+report.options.multiple_accounts=Gumagamit ng maraming account
+report.options.nonsense=Bagay na walang kapararakan
+report.options.other=Iba( i type sa baba)
+report.options.spam=Nag-iispam
+report.options.unwanted_content=Paglink ng hindi pwedeng content
+show.first_members=Nandito galing sa simula
+show.lastvisit_online=Kasalukuyang online
+show.previous_usernames=dating kilala bilang
+show.cover.to_0=Itago ang cover
+show.cover.to_1=Ipakita ang cover
+show.edit.default_playmode.is_default_tooltip=default na game mode
+show.extra.unranked=Walang nilaro kamakailan lamang
+show.extra.beatmaps.title=Mga Beatmap
+show.extra.beatmaps.favourite.title=Mga Paboritong Beatmaps
+show.extra.beatmaps.graveyard.title=Mga Inilibing na Beatmap
+show.extra.beatmaps.guest.title=Guest Participation na mga Beatmap
+show.extra.beatmaps.loved.title=Mga Minamahal na Beatmap
+show.extra.beatmaps.nominated.title=Mga nominadong Na-rank na Mga beatmap
+show.extra.beatmaps.pending.title=Pending na mga Beatmap
+show.extra.beatmaps.ranked.title=Ranked na mga Beatmap
+show.extra.historical.title=Kasaysayan
+show.extra.historical.monthly_playcounts.title=Kasaysayan ng Laro
+show.extra.historical.monthly_playcounts.count_label=Mga Nilaro
+show.extra.historical.most_played.count=beses ng paglaro
+show.extra.historical.most_played.title=Pinakamaraming nilaro na Beatmaps
+show.extra.historical.recent_plays.title=Mga kamakailang nilaro (24h)
+show.extra.historical.replays_watched_counts.title=Kasaysayan sa Panooran ng Replay
+show.extra.historical.replays_watched_counts.count_label=Beses na Napanooran ng Replay
+show.extra.kudosu.title=Kudosu!
+show.extra.kudosu.total=Suma total ng Nakamit na Kudosu
+show.extra.kudosu.entry.empty=Ang user na ito ay hindi pa nakatatanggap ng kudosu!
+show.extra.me.title=ako!
+show.extra.medals.title=Mga Medalya
+show.extra.recent_activity.title=Kamakailan
+show.extra.top_ranks.not_ranked=Mga ranggong beatmap lamang nagbibigay ng pp
+show.extra.top_ranks.pp_weight=nagkakahalagang {0}
+show.extra.top_ranks.title=Ranggo
+show.extra.top_ranks.best.title=Pinakamahusay na Pagganap
+show.extra.top_ranks.first.title=Nangungunang Ranggo
+show.extra.top_ranks.pinned.title=Mga na-pin na scores
+show.rank.country_simple=Pambansang Ranggo
+show.rank.global_simple=Pandaigdigang Ranggo
+show.rank.highest=Pinakamataas na ranggo: {0} sa {1}
+show.stats.hit_accuracy=Katumpakan sa Pagtama
+show.stats.level=Antas {0}
+show.stats.level_progress=Progreso sa susunod na antas
+show.stats.maximum_combo=Pinakamataas na Combo
+show.stats.medals=Medalya
+show.stats.play_count=Bilang ng Beses na Naglaro
+show.stats.play_time=Kabuuang Oras ng Paglaro
+show.stats.ranked_score=Ranked na Iskor
+show.stats.replays_watched_by_others=Beses na Pinanood ng Iba ang Replay
+show.stats.total_hits=Kabuuang Tama
+show.stats.total_score=Kabuuang Puntos
+status.all=Lahat
+status.online=Online
+status.offline=Offline
+view_mode.brick=Pa-bloke na view
+view_mode.card=Kard na view
+view_mode.list=Talaang view
+
+[osu.Game.Resources.Localisation.Web.Wiki]
+show.fallback_translation=Ang hiniling na pahina ay hindi pa nasasalin sa napiling wika ({0}). Ipinapakita ang bersyong Ingles.
+show.incomplete_or_outdated=Ang nilalaman ng pahina na ito ay hindi kumpleto o hindi napapanahon. Kung ikaw ay maaaring makatulong, mangyaring isaalang-alang ang pag-update ng artikulo!
+show.needs_cleanup_or_rewrite=Ang pahina na ito ay hindi natutugunan ang pamantayan ng g0v0! wiki at kailangang ayusin o isulat muli. Kung nais mo na tumulong, mangyari lamang na i-update ang artikulo!
+show.stub=Ang artikulo na ito ay hindi pa tapos at naghihintay ng kahit sino upang palawakin ito.
+show.toc=Mga Nilalaman
+show.edit.link=Ipakita sa GitHub
+show.translation.outdated=Ang pahina na ito ay may lumang salin ng orihinal na nilalaman. Tignan ang {0} para sa pinaka tamang information (At isipin ang pag update ng salin pag kaya mong makatulong)!
+show.translation.default=Ingles na bersyon

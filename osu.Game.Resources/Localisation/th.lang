@@ -1,0 +1,1538 @@
+# th. Keys must exist in en.lang; the English text lives in the code.
+
+[osu.Game.Resources.Localisation.AccountCreation]
+new_player_registration=การลงทะเบียนผู้เล่นใหม่
+lets_get_you_started=มาเริ่มต้นกันเลย
+lets_create_an_account=มาเริ่มสร้างบัญชีของคุณกัน
+multi_account_warning_help=ช่วยด้วย, ฉันไม่สามารถเข้าถึงบัญชีของฉันได้!
+multi_account_warning_accept=ฉันรับทราบ นี่ไม่ใช่บัญชีของฉัน
+username_description=นี่จะเป็นการปรากฏตัวต่อสาธารณะของคุณ ไม่มีคำหยาบคายไม่มีการแอบอ้าง หลีกเลี่ยงการเปิดเผยข้อมูลส่วนตัวของคุณเองด้วย!
+email_description_1=จะใช้สำหรับการแจ้งเตือน การยืนยันบัญชี และในกรณีที่คุณลืมรหัสผ่าน ไม่มีสแปมเช่นเคย
+email_description_2=\u0020ตรวจสอบให้แน่ใจว่าถูกต้อง!
+
+[osu.Game.Resources.Localisation.AudioSettings]
+audio_section_header=เสียง
+audio_devices_header=อุปกรณ์
+volume_header=ระดับเสียง
+output_device=อุปกรณ์เอาต์พุต​
+positional_hitsound_audio_level=การแยกเสียงกดแบบสเตอริโอ
+master_volume=ระดับเสียงหลัก
+master_volume_inactive=ระดับเสียงหลัก (ขณะไม่ได้อยู่ในตัวเกม)
+effect_volume=เสียงเอฟเฟ็กต์
+music_volume=เสียงเพลง
+offset_header=การแก้ไขความคลาดเคลื่อน
+audio_offset=ออฟเซ็ตเสียง
+suggested_offset_note=เล่นบีทแมพสักสองสามอันเพื่อรับค่าออฟเซ็ตที่แนะนำ!
+suggested_offset_correct=ดูจาก {0} ครั้งก่อนที่คุณเล่น ออฟเซ็ตของคุณถูกต้องแล้ว!
+suggested_offset_value_received=อิงตามการเล่นครั้งล่าสุด {0} ครั้ง, ค่าออฟเซ็ตที่แนะนำคือ {1} มิลลิวินาที.
+apply_suggested_offset=ใช้ค่าออฟเซ็ตที่แนะนำ
+offset_wizard=ตัวช่วยปรับออฟเซ็ต
+adjust_beatmap_offset_automatically=ปรับออฟเซ็ตบีทแมพอัตโนมัติ
+adjust_beatmap_offset_automatically_tooltip=หากเปิด ออฟเซ็ตที่แนะนำจากการเล่นครั้งก่อนของบีทแมพนั้นๆ จะถูกใช้งานโดยอัตโนมัติ
+
+[osu.Game.Resources.Localisation.BeatmapLeaderboardWedge]
+scope=ขอบเขต
+local=ภายในเครื่อง
+global=โดยรวม
+country=ประเทศ
+friend=เพื่อน
+team=ทีม
+sort=จัดเรียง
+score=คะแนน
+accuracy=ความแม่นยำ
+max_combo=คอมโบสูงสุด
+misses=จำนวน Miss
+date=วันที่
+personal_best=สถิติส่วนตัว
+personal_best_with_position=สถิติส่วนตัว (#{0:N0}/{1:N0})
+
+[osu.Game.Resources.Localisation.BeatmapOffsetControl]
+beatmap_offset=ออฟเซ็ตบีทแมพ
+previous_play=การเล่นครั้งก่อนหน้า:
+previous_play_too_short_to_use_for_calibration=การเล่นครั้งก่อนหน้าของคุณสั้นเกินกว่าที่จะนำมาปรับตั้งได้
+calibrate_using_last_play=ปรับตั้งโดยใช้การเล่นครั้งก่อนหน้า
+hit_objects_appear_later=(วัตถุฮิตปรากฎช้าลง)
+hit_objects_appear_earlier=(วัตถุปรากฎเร็วขึ้น)
+beatmap_offset_was_adjusted_to=ออฟเซ็ตบีทแมพปรับเป็น {0} มิลลิวินาทีแล้ว
+
+[osu.Game.Resources.Localisation.BeatmapOverlayStrings]
+understood=ฉันเข้าใจแล้ว
+
+[osu.Game.Resources.Localisation.BeatmapStatisticStrings]
+circles=เซอร์เคิล
+sliders=สไลเดอร์
+spinners=สปินเนอร์
+hits=ฮิต
+drumrolls=ดรัมโรล
+swells=สเวล
+fruits=ฟรุ๊ต
+juice_streams=จุ๊ยสตรีม
+banana_showers=บานาน่าชาวเวอร์
+notes=โน้ต
+hold_notes=โฮลด์โน้ต
+
+[osu.Game.Resources.Localisation.BindingSettings]
+shortcut_and_gameplay_bindings=ปุ่มและปุ่มลัด
+configure=แก้ไข
+change_bindings_button=แก้ไขปุ่มที่ใช้และปุ่มลัดที่ใช้งานในเกม
+
+[osu.Game.Resources.Localisation.BreakInfo]
+current_progress_title=ความคืบหน้าปัจจุบัน
+show_info_grade=เกรด
+
+[osu.Game.Resources.Localisation.ButtonSystem]
+solo=เล่นคนเดียว
+multi=เล่นหลายคน
+playlists=รายการเพลง
+play=เล่น
+edit=แก้ไขเพลง
+browse=ค้นหาเพลง
+settings=การตั้งค่า
+back=ย้อนกลับ
+exit=ออกจากเกม
+daily_challenge=ชาเลนจ์ประจำวัน
+
+[osu.Game.Resources.Localisation.Chat]
+header_title=แชท
+header_description=เข้าร่วมการสนทนาแบบเรียลไทม์
+mention_user=กล่าวถึง
+in_game_input_placeholder=กด Enter เพื่อแชท
+
+[osu.Game.Resources.Localisation.Collections]
+manage_collections_title=จัดการคอลเล็กชัน
+collection=คอลเล็กชัน
+all_beatmaps=บีทแมพทั้งหมด
+manage_collections=จัดการคอลเล็กชัน...
+create_new=สร้างคอลเล็กชันใหม่
+remove_selected_beatmap=ลบบีทแมพที่เลือก
+add_selected_beatmap=เพิ่มบีทแมพที่เลือก
+
+[osu.Game.Resources.Localisation.Common]
+back=ย้อนกลับ
+next=ถัดไป
+finish=เสร็จสิ้น
+enabled=เปิดการใช้งาน
+disabled=ปิดการใช้งาน
+default=ค่าเริ่มต้น
+rename=เปลี่ยนชื่อ
+export=ส่งออก
+width=ความกว้าง
+height=ความสูง
+downloading=กำลังดาวน์โหลด...
+importing=กำลังนำเข้า...
+deselect_all=ยกเลิกการเลือกทั้งหมด
+select_all=เลือกทั้งหมด
+beatmaps=บีทแมพ
+scores=คะแนน
+skins=สกิน
+collections=คอลเลกชัน
+mod_presets=ม็อดที่ตั้งล่วงหน้า
+name=ชื่อ
+description=รายละเอียด
+menu_bar_file=ไฟล์
+menu_bar_edit=แก้ไข
+menu_bar_view=ดู
+undo=ย้อนกลับ
+redo=ทำซ้ำ
+cut=ตัด
+copy=คัดลอก
+paste=วาง
+clone=โคลน
+exit=ออก
+caps_lock_is_active=Caps lock ทำงานอยู่
+revert_to_default=เปลี่ยนกลับเป็นค่าเริ่มต้น
+general=ทั่วไป
+copy_link=คัดลอกลิงค์
+manage=จัดการ...
+details=ราย​ละเอียด...
+mapper=ผู้สร้างบีทแมพ
+delete_with_confrmation=ลบ...
+
+[osu.Game.Resources.Localisation.ContextMenu]
+view_profile=ดูโปรไฟล์
+view_beatmap=ดูบีทแมพ
+invite_player=เชิญผู้เล่น
+spectate_player=ชมเกม
+confirm_block_user=คุณแน่ใจหรือไม่ว่าคุณต้องการบล็อก {0}?
+confirm_unblock_user=คุณแน่ใจหรือไม่ว่าคุณต้องการเลิกบล็อก {0}?
+
+[osu.Game.Resources.Localisation.DailyChallenge]
+todays_daily_challenge_has_concluded=ชาเลนจ์ประจำวันของวันนี้ได้จบลงแล้ว – ขอบคุณที่ร่วมเล่น!\n\nชาเลนจ์ของวันพรุ่งนี้กำลังถูกเตรียมการและจะมาเร็วๆ นี้
+todays_daily_challenge_is_now=ชาเลนจ์ประจำวันของวันนี้พร้อมให้เล่นแล้ว! คลิกที่นี่เพื่อเล่น
+
+[osu.Game.Resources.Localisation.DailyChallengeStatsDisplay]
+unit_day={0}ว
+unit_week={0}สัปด.
+
+[osu.Game.Resources.Localisation.DebugSettings]
+import_files=นำเข้าไฟล์
+run_latency_certifier=รัน latency certifier
+
+[osu.Game.Resources.Localisation.DefaultRankDisplay]
+play_samples_on_rank_change=เล่นเสียงเมื่อเกรดเปลี่ยน
+
+[osu.Game.Resources.Localisation.DeleteConfirmationContent]
+beatmaps=คุณแน่ใจหรือไม่ว่าต้องการลบบีทเมพทั้งหมด?
+beatmap_videos=คุณแน่ใจหรือว่าต้องการลบวิดีโอของบีทแบพทั้งหมด? การกระทำนี้ไม่สามารถกู้คืนได้!
+offsets=คุณแน่ใจว่าคุณอยากรีเซ็ตออฟเซ๊ตบีทแมพท้องถิ่นทั้งหมด? การกระทำนี้ไม่สามารถกู้คืนได้!
+skins=คุณแน่ใจหรือว่าต้องการลบสกินทั้งหมด? การกระทำนี้ไม่สามารถกู้คืนได้!
+collections=คุณแน่ใจหรือว่าต้องการลบคอลเลกชันทั้งหมด? การกระทำนี้ไม่สามารถกู้คืนได้!
+scores=คุณแน่ใจหรือว่าต้องการลบคะแนนทั้งหมด? การกระทำนี้ไม่สามารถกู้คืนได้!
+mod_presets=คุณแน่ใจหรือว่าต้องการลบพรีเซ็ตม็อดทั้งหมด?
+
+[osu.Game.Resources.Localisation.Dialog]
+header_text=คำเตือน
+confirm=ใช่ เอาเลย
+cancel=ไม่ ถอยก่อน
+
+[osu.Game.Resources.Localisation.DrawableRoomPlaylistItem]
+completed_tooltip=คุณผ่านบีทแมพนี้แล้ว
+
+[osu.Game.Resources.Localisation.Editor]
+beatmap_editor=\u0020ตัวแก้ไขบีทแมพ
+waveform_opacity=ความทึบของรูปคลื่น
+show_hit_markers=แสดงเครื่องหมายตี
+auto_seek_on_placement=ค้นหาโดยอัตโนมัติหลังจากวางวัตถุ
+timing=เวลา
+set_preview_point_to_current=ตั้งจุดแสดงตัวอย่างเป็นเวลาปัจจุบัน
+export_for_editing=สำหรับการแก้ไข (.olz)
+export_for_compatibility=สำหรับความเข้ากันได้ (.osz)
+create_new_difficulty=สร้างระดับความยากใหม่
+change_difficulty=เปลี่ยนระดับความยาก
+delete_difficulty=ลบระดับความยาก
+setup_screen=ติดตั้ง
+compose_screen=เขียน
+design_screen=ออกแบบ
+timing_screen=เวลา
+verify_screen=ตรวจสอบ
+playback_speed=ความเร็วในการเล่น
+test_beatmap=ทดสอบ!
+rotation_unsnapped={0:0.0}°
+rotation_snapped={0:0.0}° (สแนป)
+must_be_in_editor_to_handle_links=ต้องอยู่ในโหมดแก้ไขจึงจะจัดการลิงก์ของตัวแก้ไขได้
+failed_to_parse_edtior_link=ไม่สามารถแยกแยะลิงก์ตัวแก้ไขได้
+timeline=ไทม์ไลน์
+timeline_show_timing_changes=แสดงการเปลี่ยนแปลงของจังหวะ
+timeline_show_ticks=แสดงติ๊ก
+
+[osu.Game.Resources.Localisation.EditorDialogs]
+new_difficulty_dialog_header=คุณต้องการสร้างระดับความยากว่างเปล่าหรือไม่?
+create_new=ใช่, มาเริ่มกันใหม่!
+create_copy=ไม่, สร้างสำเนาที่แน่นอนของความยากนี้
+keep_editing=ฉันเปลี่ยนใจ, ฉันต้องการแก้ไขระดับความยากนี้
+save_dialog_header=คุณต้องการบันทึกการเปลี่ยนแปลงของคุณหรือไม่
+save=บันทึกผลงานชิ้นเอกของฉัน!
+forget_all_changes=ลืมการเปลี่ยนแปลงทั้งหมด
+continue_editing=อ๊ะ, แก้ไขต่อไป
+editor_reload_dialog_header=ต้องรีโหลดเอดิเตอร์เพื่อใช้การเปลี่ยนแปลงนี้. บีทแบพจะถูกบันทึก.
+
+[osu.Game.Resources.Localisation.EditorSetup]
+beatmap_setup=ตั้งค่าบีทแมพ
+beatmap_setup_description=เปลี่ยนการตั้งค่าทั่วไปของบีทแมพของคุณ
+colours_header=สี
+hit_circle_slider_combos=ฮิตเซอร์เคิล / สไลเดอร์คอมโบ
+design_header=ออกแบบ
+enable_countdown=เปิดใช้งานการนับถอยหลัง
+countdown_description=หากเปิดใช้งาน ข้อความ "Are you ready? 3, 2, 1, GO!" การนับถอยหลังจะถูกแทรกที่จุดเริ่มต้นของบีทแมพ หากมีเวลาเพียงพอในการแทรกเข้าไป
+countdown_speed=ความเร็วนับถอยหลัง
+countdown_offset_description=หากเสียงนับถอยหลังมาไม่ตรงเวลา ให้ใช้สิ่งนี้เพื่อทำให้มันมาเร็วขึ้น
+countdown_offset=Offset การนับถอยหลัง
+widescreen_support=รองรับจอไวด์สกรีน
+widescreen_support_description=อนุญาตให้สตอรีบอร์ดใช้พื้นที่เต็มหน้าจอ แทนที่จะจำกัดอยู่ในพื้นที่ 4:3
+epilepsy_warning=คำเตือนโรคลมชัก
+epilepsy_warning_description=แนะนำหากสตอรีบอร์ดหรือวิดีโอมีฉากที่มีสีกะพริบถี่ๆ
+letterbox_during_breaks=แถบดำในช่วงพัก
+letterbox_during_breaks_description=เพิ่มแถบดำแนวนอนเพื่อให้ดู Cinematic ในช่วงพัก
+samples_match_playback_rate=แซมเปิลตรงกับอัตราการเล่น
+samples_match_playback_rate_description=เมื่อเปิดใช้งาน แซมเปิลทั้งหมดจะเพิ่มความเร็วหรือช้าลงเมื่อมีการใช้ม็อดเปลี่ยนแปลงความเร็ว
+circle_size_description=ขนาดของวัตถุฮิตทั้งหมด
+drain_rate_description=อัตราการลดพลังชีวิต
+approach_rate_description=ความเร็วในการนำเสนอวัตถุต่อผู้เล่น
+overall_difficulty_description=ฮิตวินโดวและความยากของออบเจ็กต์พิเศษ (เช่น สปินเนอร์)
+tick_rate=Tick Rate
+tick_rate_description=กำหนดจำนวน "Tick" ที่สร้างขึ้นภายในฮิตแบบยาว — Tick Rate 1 จะสร้าง Tick ในแต่ละจังหวะ และ Tick Rate 2 จะสร้างสองเท่า เป็นต้น
+base_velocity=ความเร็วพื้นฐาน
+base_velocity_description=ความเร็วพื้นฐานของบีทแมพ ซึ่งส่งผลต่อสิ่งต่างๆ เช่น ความเร็วแถบเลื่อนและความเร็วในการเลื่อนในเกมโหมดบางอัน
+metadata_header=Metadata
+romanised_artist=ชื่อศิลปินแบบโรมัน
+romanised_title=ชื่อแบบโรมัน
+creator=ผู้สร้าง
+source=แหล่งที่มา
+difficulty_name=ชื่อระดับความยาก
+resources_header=ทรัพยากร
+audio_track=แทร็กเสียง
+custom_sample_sets=เซ็ตแซมเปิลแบบกำหนดเอง
+click_to_select_track=คลิกเพื่อเลือกแทร็ก
+click_to_select_background=คลิกเพื่อเลือกภาพพื้นหลัง
+application_scope_selection_title=ใช้กับทุกระดับความยากหรือไม่?
+apply_to_all_difficulties=ใช้กับทุกระดับความยาก
+apply_to_this_difficulty=ใช้กับระดับความยากนี้เท่านั้น
+ruleset=รูลเซ็ต ({0})
+combo_colour_prefix=คอมโบ
+artist=ชื่อศิลปิน
+title=ชื่อเพลง
+difficulty_header=ระดับความยาก
+drag_to_set_background=ลากภาพมาที่นี่เพื่อตั้งค่าพื้นหลังบีทแมพ!
+
+[osu.Game.Resources.Localisation.FirstRunSetupBeatmapScreen]
+header=ดาวน์โหลดบีทแมพ
+description="บีทแมพ" คือด่านที่มีไว้สำหรับการเล่น g0v0! จะไม่มีบีทแมพมาให้พร้อมกัยตัวเกม ขั้นตอนนี้จึงจะช่วยให้คุณเริ่มเก็บบีทแมพเข้าคอลเล็กชั่นของคุณ
+bundled_description=ก่อนที่จะเริ่มเล่น พวกเรามีบีทแมพมาแนะนำให้คุณ
+bundled_button=ค้นหาบีทแมพที่แนะนำ
+downloading_in_background=Beatmaps จะถูกดาวน์โหลดในพื้นหลัง คุณสามารถดำเนินการ setup ต่อไปในระหว่างที่ดาวน์โหลดเสร็จสิ้น!
+obtain_more_beatmaps=คุณสามารถดาวน์โหลดบีทแมพเพิ่มเติมได้ที่หน้าเมนูหลัก โดยการกดปุ่ม "ค้นหา" ได้ทุกเมื่อ
+currently_loaded_beatmaps=ตอนนี้คุณมีบีทแมพที่โหลดแล้ว {0} บีทแมพ!
+
+[osu.Game.Resources.Localisation.FirstRunSetupOverlay]
+get_started=มาเริ่มกันเลย
+click_to_resume_first_run_setup_at_any_point=คลิกเพื่อกลับไปยังหน้าการตั้งค่าครั้งแรกได้ทุกเมื่อ
+first_run_setup_title=การตั้งค่าครั้งแรก
+first_run_setup_description=ตั้งค่า g0v0! ให้เหมาะสำหรับคุณ
+welcome_title=ยินดีต้อนรับ
+welcome_description=ยินดีต้อนรับสู่ตัวช่วยการตั้งค่าครั้งแรก\n\ng0v0! เป็นเกมที่สามารถปรับแต่งได้อย่างหลากหลาย และการเข้าไปที่หน้าการตั้งค่าทันทีตั้งแต่เปิดเกมอาจทำให้คุณท้อได้ เราจะช่วยให้คุณจัดการตัวเลือกที่สำคัญ ๆ ก่อน เพื่อให้มั่นใจได้ว่าประสบการณ์ครั้งแรกของคุณนั้นเป็นไปอย่างราบลื่น
+ui_scale_description=ขนาดของเมนูสามารถปรับได้ตามที่คุณต้องการ
+behaviour=พฤติกรรม
+behaviour_description=ค่าเริ่มต้นแบบใหม่ได้ถูกเพิ่มเข้าใน g0v0! เพื่อพัฒนาประสบการณ์ของผู้เล่นและทำให้ g0v0! เข้าถึงง่ายสำหรับทุกคน\n\nพวกเราขอแนะนำให้ลองค่าเริ่มต้นแบบใหม่นี้ แต่ถ้าคุณถนัดกับเวอร์ชั่นดั้งเดิมของ g0v0! ล่ะก็ คุณก็สามารถเปลี่ยนไปใช้แบบเดิมได้ทุกเมื่อ
+new_defaults=ค่าเริ่มต้นแบบใหม่
+classic_defaults=ค่าเริ่มต้นแบบดั้งเดิม
+
+[osu.Game.Resources.Localisation.GameplayMenuOverlay]
+continue=เล่นต่อ
+retry=เริ่มใหม่
+quit=ออก
+failed_header=ล้มเหลว
+paused_header=หยุดชั่วคราว
+retry_count=จำนวนการลองใหม่:\u0020
+song_progress=ความคืบหน้าของเพลง:\u0020
+
+[osu.Game.Resources.Localisation.GameplaySettings]
+gameplay_section_header=เกมเพลย์
+beatmap_header=บีทแมพ
+audio=เสียง
+h_u_d=HUD
+input=อินพุต
+background=ภาพพื้นหลัง
+dim=ความสว่างพื้นหลัง
+blur=ความเบลอพื้นหลัง
+lighten_during_breaks=ทำให้พื้นที่การเล่นจางลงในช่วงพัก
+hud_visibility_mode=โหมดการมองเห็นหน้าต่าง HUD
+show_health_display_when_cant_fail=แสดงหลอดเลือดแม้ว่าคุณจะไม่สามารถแพ้ได้
+show_replay_settings_overlay=แสดงหน้าต่างการตั้งค่ารีเพลย์
+fade_playfield_when_health_low=ทำให้พื้นที่การเล่นเป็นสีแดงเมื่อเลือดเหลือน้อย
+star_fountains=พุดาว
+key_overlay=แสดงไอคอนปุ่มกดตลอดเวลา
+gameplay_leaderboard=แสดงอันดับระหว่างการเล่นทุกครั้ง
+always_show_hold_for_menu_button=แสดงปุ่มเมนูเสมอเมื่อกดค้าง
+require_holding_key_to_pause_gameplay=ต้องการการกดค้างเพื่อหยุดพัก
+always_play_first_combo_break=เล่นเสียงคอมโบเบรกครั้งแรกเสมอ
+score_display_mode=โหมดการแสดงคะแนน
+disable_win_key=ปิดการใช้งานปุ่ม Windows ระหว่างการเล่น
+mods_header=ม็อด
+increase_first_object_visibility=เพิ่มระดับการมองเห็นของวัตถุแรกเมื่อเปิดม็อดแก้ไขการมองเห็น
+hide_during_gameplay=ซ่อนระหว่างการเล่น
+always_show_hud=แสดงทุกครั้ง
+never_show_hud=ไม่แสดงอีก
+standardised_score_display=Standardized
+classic_score_display=คลาสสิก
+
+[osu.Game.Resources.Localisation.GeneralSettings]
+language_header=ภาษา
+language_dropdown=ภาษา
+prefer_original=แสดงรายละเอียดในภาษาต้นฉบับ
+prefer_24_hour_time_display=แสดงเวลาเป็นแบบ 24 ชั่วโมง
+installation_header=การติดตั้ง
+quick_actions_header=ควิกแอคชั่น
+update_header=อัปเดต
+release_stream=เวอร์ชันของเกม
+check_update=ตรวจสอบการอัปเดต
+checking_for_updates=กำลังตรวจหาอัปเดต
+open_osu_folder=เปิดโฟลเดอร์ g0v0!
+export_logs=ส่งออก log
+change_folder_location=ย้ายตำแหน่งโฟลเดอร์...
+run_setup_wizard=เปิดตัวช่วยการตั้งค่า
+report_issue=รายงานปัญหา
+report_issue_tooltip=รายงานปัญหากับผู้พัฒนา
+change_release_stream_package_warning=โหลด g0v0! เวอร์ชั่นอื่นผ่านที่ที่คุณโหลดมา!
+change_release_stream_confirmation=คุณแน่ใจหรือไม่ว่าจะใช้เวอร์ชั่นของเกมที่อาจจะไม่เสถียร?
+change_release_stream_confirmation_info=หากคุณเข้าเกมไม่ได้ ลองดาวน์โหลดใหม่จากเว็บไซต์
+running_latest_release=คุณกำลังใช้เวอร์ชันล่าสุด ({0})
+
+[osu.Game.Resources.Localisation.GlobalActionKeyBinding]
+toggle_chat=เปิด/ปิดโอเวอร์เลย์แชท
+toggle_social=เปิด/ปิดโอเวอร์เลย์โซเชียล
+reset_input_settings=รีเซ็ตการตั้งค่าอินพุต
+toggle_toolbar=เปิด/ปิดแถบเครื่องมือ
+toggle_settings=เปิด/ปิดการตั้งค่า
+toggle_beatmap_listing=เปิด/ปิดรายการบีทแมพ
+increase_volume=เพิ่มเสียง
+decrease_volume=ลดเสียง
+toggle_mute=เปิด/ปิดเสียง
+skip_cutscene=ข้ามคัตซีน
+quick_retry=ลองใหม่อย่างรวดเร็ว (กดค้างไว้)
+take_screenshot=ถ่ายภาพหน้าจอ
+toggle_gameplay_mouse_buttons=เปิด/ปิดปุ่มเมาส์ระหว่างเล่น
+back=กลับ
+increase_scroll_speed=เพิ่มความเร็วในการเลื่อน
+decrease_scroll_speed=ลดความเร็วในการเลื่อน
+select=เลือก
+quick_exit=ออกด่วน (กดค้างไว้)
+music_next=เพลงถัดไป
+music_prev=เพลงก่อนหน้า
+music_play=เล่น/พัก
+toggle_now_playing=เปิด/ปิดการเล่นโอเวอร์เลย์
+select_previous=เลือกอันก่อนหน้า
+select_next=เลือกอันถัดไป
+activate_previous_set=บีทแมพก่อนหน้า
+activate_next_set=บีทแมพถัดไป
+expand_previous_group=ขยายกลุ่มก่อนหน้า
+expand_next_group=ขยายกลุ่มถัดไป
+toggle_current_group=เปิด/ปิดการขยายของกลุ่มปัจจุบัน
+home=หน้าแรก
+toggle_notifications=เปิด/ปิดการแจ้งเตือน
+toggle_profile=เปิด/ปิดโปรไฟล์
+pause_gameplay=หยุดชั่วคราว / เล่นต่อ
+editor_setup_mode=โหมดตั้งค่า
+editor_compose_mode=โหมดแก้ไข
+editor_design_mode=โหมดออกแบบ
+editor_timing_mode=โหมดจับเวลา
+editor_tap_for_bpm=แตะเพื่อวัด BPM
+editor_clone_selection=เลือกซ้ำ
+editor_cycle_grid_spacing=การเว้นระยะห่างตารางเซอร์เคิล
+editor_cycle_grid_type=ประเภทตารางเซอร์เคิล
+editor_test_gameplay=ทดสอบการเล่น
+hold_for_hud=กดค้างเพื่อเปิด/ปิด HUD
+random_skin=สุ่มสกิน
+previous_skin=สกินก่อน
+next_skin=สกินถัดไป
+toggle_pause_replay=หยุดรีเพลย์ชั่วคราว/เล่นต่อ
+toggle_in_game_interface=เปิด/ปิดหน้าต่างในเกม
+toggle_in_game_leaderboard=เปิด/ปิดกระดานอันดับในเกม
+toggle_mod_selection=เปิด/ปิดการเลือกม็อด
+deselect_all_mods=ยกเลิกการเลือกม็อตทั้งหมด
+select_next_random=สุ่ม
+select_previous_random=Undo การสุ่ม
+toggle_beatmap_options=ตัวเลือกบีทแมพ
+editor_verify_mode=โหมดตรวจสอบ
+editor_nudge_left=เขยิบไปทางซ้าย
+editor_nudge_right=เขยิบไปทางขวา
+editor_flip_horizontally=พลิกการเลือกแบบแนวนอน
+editor_flip_vertically=พลิกในตั้ง
+editor_increase_distance_spacing=เพิ่มระยะห่างระหว่างกัน
+editor_decrease_distance_spacing=ลดระยะห่างระหว่างกัน
+editor_cycle_previous_beat_snap_divisor=วนรอบตัวหาร snap จังหวะก่อนหน้า
+editor_cycle_next_snap_divisor=วนรอบตัวหาร snap จังหวะถัดไป
+toggle_skin_editor=เปิด/ปิดตัวแก้ไขสกิน
+toggle_fps_counter=เปิด/ปิดตัวนับ FPS
+previous_volume_meter=ระดับเสียงก่อนหน้า
+next_volume_meter=ระดับเสียงถัดไป
+seek_replay_forward=เลื่อนรีเพลย์ไปข้างหน้า
+seek_replay_backward=เลื่อนรีเพลย์ย้อนหลัง
+step_replay_forward=เลื่อนรีเพลย์ไปข้างหน้า 1 เฟรม
+step_replay_backward=เลื่อนรีเพลย์ถอยหลัง 1 เฟรม
+toggle_chat_focus=เปิด/ปิดโฟกัสการสนทนา
+toggle_replay_settings=เปิด/ปิดการตั้งค่ารีเพลย์
+save_replay=บันทึกรีเพลย์
+export_replay=ส่งออกรีเพลย์
+increase_offset=เพิ่มออฟเซต
+decrease_offset=ลดออฟเซต
+editor_toggle_rotate_control=เปิด/ปิดตัวควบคุมการหมุน
+editor_toggle_scale_control=เปิด/ปิดการควบคุมขนาด
+editor_test_play_toggle_autoplay=เปิด/ปิดการเล่นอัตโนมัติ
+editor_test_play_toggle_quick_pause=เปิด/ปิดการพักอย่างรวดเร็ว
+editor_test_play_quick_exit_to_initial_time=ออกอย่างรวดเร็วสู่เวลาเริ่มต้น
+editor_test_play_quick_exit_to_current_time=ออกอย่างรวดเร็วสู่เวลาปัจจุบัน
+increase_mod_speed=เพิ่มความเร็วของม็อด
+decrease_mod_speed=ลดความเร็วของม็อด
+editor_seek_to_previous_hit_object=เลื่อนไปยังฮิตออบเจ็กต์ก่อนหน้า
+editor_seek_to_next_hit_object=เลื่อนไปยังฮิตออบเจ็กต์ถัดไป
+editor_seek_to_previous_sample_point=เลื่อนไปยังจุดแซมเปิลก่อนหน้า
+editor_seek_to_next_sample_point=เลื่อนไปยังจุดแซมเพิลถัดไป
+editor_add_bookmark=เพิ่มบุ๊กมาร์ก
+editor_remove_closest_bookmark=ลบบุ๊คมาร์กที่ใกล้ที่สุด
+editor_seek_to_previous_bookmark=ไปที่บุ๊คมาร์กก่อนหน้านี้
+editor_seek_to_next_bookmark=ไปที่บุ๊คมาร์กถัดไป
+absolute_scroll_song_list=เลื่อนเลือกเพลงแบบแม่นยำ
+editor_toggle_move_control=เปลี่ยนการควบคุมการเคลื่อนไหว
+editor_discard_unsaved_changes=ทิ้งการเปลี่ยนแปลงที่ยังไม่ได้บันทึก
+
+[osu.Game.Resources.Localisation.GraphicsSettings]
+graphics_section_header=กราฟิก
+renderer_header=การเรนเดอร์
+renderer=เรนเดอเรอร์
+frame_limiter=ตัวจำกัดเฟรม
+threading_mode=การใช้เธรด
+show_fps=แสดง FPS
+layout_header=การจัดวาง
+screen_mode=โหมดหน้าจอ
+resolution=ความละเอียด
+display=การแสดงผล
+ui_scaling=ขนาด UI
+screen_scaling=ปรับขนาดสเกลหน้าจอ
+horizontal_position=ตำแหน่งแนวนอน
+vertical_position=ตำแหน่งแนวตั้ง
+horizontal_scale=ขนาดแนวนอน
+vertical_scale=ขนาดแนวตั้ง
+not_fullscreen_note=การเล่นแบบไม่เต็มหน้าจอจะทำให้เวลาแฝงของอินพุตเพิ่มมากขึ้น
+detail_settings_header=การตั้งค่าขั้นสูง
+storyboard_video=กระดาน / วิดีโอ
+combo_colour_normalisation=ปรับสีตามคอมโบมาตรฐาน
+hit_lighting=เอฟเฟ็กต์แสงฮิต
+screenshots=ภาพหน้าจอ
+screenshot_format=รูปแบบไฟล์ภาพหน้าจอ
+show_cursor_in_screenshots=แสดงเคอร์เซอร์ในภาพหน้าจอ
+video_header=วิดีโอ
+use_hardware_acceleration=ใช้การเร่งความเร็วจากฮาร์ดแวร์
+jpg_web_friendly=JPG (ไฟล์เล็กกว่า)
+png_lossless=PNG (คมชัดกว่า)
+change_renderer_configuration=หากต้องการเปลี่ยนเรนเดอเรอร์ เกมจะปิดลง กรุณาเปิดอีกครั้ง
+minimise_on_focus_loss=ย่อ g0v0! ลงเมื่อสลับไปแอพอื่น
+shrink_game_to_safe_area=ปรับเกมเพื่อหลีกเลี่ยงกล้องหน้า
+
+[osu.Game.Resources.Localisation.HUD.AimErrorMeterStrings]
+hit_marker_size=ขนาดมาร์กเกอร์ฮิต
+hit_marker_size_description=ควบคุมขนาดของมาร์กเกอร์ที่แสดงทุกฮิต
+hit_marker_style=รูปแบบมาร์กเกอร์ฮิต
+hit_marker_style_description=รูปแบบของมาร์กเกอร์ฮิต
+average_marker_size=ขนาดมาร์คเกอร์ตำแหน่งโดยเฉลี่ย
+average_marker_size_description=ควบคุมขนาดของมาร์กเกอร์ที่แสดงตำแหน่งเฉลี่ยของฮิต
+average_marker_style=รูปแบบมาร์คเกอร์ตำแหน่งโดยเฉลี่ย
+average_marker_style_description=รูปแบบมาร์คเกอร์ตำแหน่งโดยเฉลี่ย
+position_style=รูปแบบการแสดงตำแหน่ง
+position_style_description=ปรับให้ตำแหน่งบนมิเตอร์เป็นแบบ Absolute (อย่างที่เห็นบนจอ) หรือ Normalized (ขึ้นอยู่กับทิศทางการเคลื่อนไหวจากวัตถุก่อนหน้านี้)
+absolute=Absolute
+normalised=Normalized
+
+[osu.Game.Resources.Localisation.HUD.BarHitErrorMeter]
+judgement_line_thickness=ความหนาของเส้นตัดสิน
+judgement_line_thickness_description=แต่ละเส้นควรมีความหนาเท่าใด
+colour_bar_visibility=แสดงแถบสี
+show_moving_average=แสดงค่าเฉลี่ยการเคลื่อนที่ของลูกศร
+show_moving_average_description=ลูกศรควรเลื่อนไปใต้แถบแสดงข้อผิดพลาดโดยเฉลี่ยหรือไม่
+centre_marker_style=รูปแบบของเครื่องหมายกึ่งกลาง
+centre_marker_style_description=How to signify the centre of the display
+centre_marker_styles_none=ไม่มี
+centre_marker_styles_circle=เซอร์เคิล
+centre_marker_styles_line=เส้น
+label_style=รูปแบบของป้าย
+label_style_description=วิธีที่จะแสดงป้ายที่ตอนต้น/ปลาย
+label_styles_none=ไม่มี
+label_styles_icons=ไอคอน
+label_styles_text=ข้อความ
+
+[osu.Game.Resources.Localisation.HUD.ColourHitError]
+judgement_count=นับคำตัดสิน
+judgement_count_description=จำนวนของคำตัดสินที่แสดง
+judgement_spacing=ระยะห่างของคำตัดสิน
+judgement_spacing_description=ช่องว่างระหว่างแต่ละคำตัดสิน
+judgement_shape=รูปร่างของคำตัดสิน
+judgement_shape_description=รูปร่างของแต่ละคำตัดสินที่แสดง
+shape_style_cricle=เซอร์เคิล
+shape_style_square=สี่เหลี่ยม
+
+[osu.Game.Resources.Localisation.HUD.GameplayAccuracyCounter]
+accuracy_display=โหมดการแสดงความแม่นยำ
+accuracy_display_description=โหมดความแม่นยำควรแสดงเมื่อใด
+accuracy_display_mode_standard=มาตรฐาน
+accuracy_display_mode_max=ทำได้สูงสุด
+accuracy_display_mode_min=ขั้นต่ำที่ทำได้
+
+[osu.Game.Resources.Localisation.HUD.JudgementCounterDisplay]
+judgement_display_mode=โหมดการแสดงผล
+flow_direction=ทิศทางของตัวนับ
+show_judgement_names=แสดงชื่อคำตัดสิน
+show_max_judgement=แสดงคำตัดสินสูงสุด
+judgement_display_mode_simple=เรียบง่าย
+judgement_display_mode_normal=ปกติ
+judgement_display_mode_all=ทั้งหมด
+
+[osu.Game.Resources.Localisation.HUD.SongProgress]
+show_graph=แสดงกราฟความยาก
+show_graph_description=ควรแสดงกราฟที่แสดงความยากตลอดบีทแมพ
+show_time=แสดงเวลา
+show_time_description=เวลาที่ผ่านไปและเวลาที่เหลือควรถูกแสดง
+
+[osu.Game.Resources.Localisation.HUD.SpectatorList]
+spectator_count=จำนวนผู้รับชม ({0})
+
+[osu.Game.Resources.Localisation.InputSettings]
+input_section_header=อินพุต
+device=อุปกรณ์: {0}
+global_key_binding_header=โดยรวม
+overlays_section=ซ้อนทับ
+song_select_section=หน้าเลือกเพลง
+replay_section=เล่นซ้ำ
+audio_section=เสียง
+editor_section=ตัวแก้ไข
+editor_test_play_section=เอดิเตอร์: ทดสอบเล่น
+reset_section_button=คืนค่าปุ่มทั้งหมดในส่วนนี้
+key_binding_panel_header=การตั้งค่าปุ่ม
+key_binding_panel_description=ตั้งค่าปุ่มของคุณ!
+key_binding_conflict_detected=การเชื่อมโยงที่คุณเลือกขัดแย้งกับการเชื่อมโยงอื่นที่มีอยู่
+keep_existing_binding=เก็บไว้
+apply_new_binding=นำไปใช้ใหม่
+action_has_no_key_binding=(ไม่มี)
+
+[osu.Game.Resources.Localisation.JoystickSettings]
+joystick_gamepad=จอยสติ๊ก / เกมแพด
+deadzone_threshold=บริเวณไร้การตอบสนอง
+
+[osu.Game.Resources.Localisation.LayoutSettings]
+checking_for_fullscreen_capabilities=กำลังตรวจสอบความสามารถในการปรับให้เต็มหน้าจอ...
+osu_is_running_exclusive_fullscreen=g0v0! กำลังทำงานแบบเต็มหน้าจอพิเศษ รับประกันความหน่วงต่ำ!
+unable_to_run_exclusive_fullscreen=ไม่สามารถทำงานในแบบเต็มหน้าจอพิเศษ คุณอาจพบความหน่วงในการป้อนข้อมูล
+fullscreen_macos_note=การใช้โหมดเต็มหน้าจอบน macOS ทำให้การโต้ตอบกับแถบเมนูและช่องว่างไม่ทำงานอีกต่อไป และอาจนำไปสู่การค้างหากมีการแสดงกล่องโต้ตอบระบบ ขอแนะนำให้ใช้แบบไร้ขอบ
+scale_everything_excluding_overlays=ไม่รวมการซ้อนทับ
+scale_everything=ทั้งหมด
+scale_gameplay=การเล่นเกม
+scaling_off=ปิด
+
+[osu.Game.Resources.Localisation.Leaderboard]
+couldnt_fetch_scores=ไม่สามารถเรียกคะแนนได้
+please_select_a_beatmap=กรุณาเลือกบีทแมพ
+leaderboards_are_not_available_for_this_ruleset=ตารางอันดับไม่พร้อมใช้งานสำหรับรูลเซ็ตนี้!
+leaderboards_are_not_available_for_this_beatmap=ตารางอันดับไม่พร้อมใช้งานสำหรับบีทแมพนี้!
+no_records_yet=ยังไม่มีบันทึก!
+please_sign_in_to_view_online_leaderboards=โปรดลงชื่อเข้าใช้เพื่อดูตารางอันดับออนไลน์!
+no_team=คุณยังไม่มีทีม หาทีมเข้าก็ดีนะ!
+
+[osu.Game.Resources.Localisation.LoginPanel]
+do_not_disturb=ห้ามรบกวน
+appear_offline=ออฟไลน์
+signed_in=ลงชื่อเข้าใช้
+sign_out=ออกจากระบบ
+account=บัญชี
+remember_username=จดจำชื่อผู้ใช้
+stay_signed_in=ยังอยู่ในระบบ
+register=สมัครสมาชิก
+
+[osu.Game.Resources.Localisation.MaintenanceSettings]
+maintenance_section_header=บำรุงรักษา
+select_directory=เลือกไดเร็กทอรี
+migration_in_progress=กำลังดำเนินการย้ายข้อมูล
+migration_description=การดำเนินการนี้อาจใช้เวลาสักครู่ขึ้นอยู่กับความเร็วของดิสก์ของคุณ
+prohibited_interact_during_migration=โปรดหลีกเลี่ยงการโต้ตอบกับเกม!
+select_new_location=กรุณาเลือกตำแหน่งใหม่
+target_directory_already_installed_osu=ไดเร็กทอรีที่เลือกดูเหมือนจะมี g0v0! ติดตั้งอยู่แล้ว. ใช้ข้อมูลนั้นแทนหรือไม่
+delete_all_beatmaps=ลบบีทแมพทั้งหมด
+delete_all_beatmap_videos=ลบวีดีโอของบีทแมพทั้งหมด
+reset_all_offsets=รีเซ็ตบีทแมพทั้งหมด
+delete_all_scores=ลบคะแนนทั้งหมด
+delete_all_skins=ลบสกินทั้งหมด
+delete_all_collections=ลบคอลเลคชั่นทั้งหมด
+restore_all_hidden_difficulties=กู้คืนความยากที่ซ่อนอยู่ทั้งหมด
+restore_all_recently_deleted_beatmaps=กู้คืนบีทแมพที่ถูกลบล่าสุดทั้งหมด
+delete_all_mod_presets=ลบม็อดที่ตั้งล่วงหน้าทั้งหมด
+restore_all_recently_deleted_mod_presets=คืนค่าม็อดที่ตั้งล่วงหน้าที่เพิ่งลบทั้งหมด
+deleted_all_collections=ลบคอลเลกชั่นทั้งหมดแล้ว!
+no_collections_found_to_delete=ไม่พบคอลเลกชันที่สามารถลบได้!
+deleted_all_mod_presets=ลบม็อดที่ตั้งล่วงหน้าทั้งหมดแล้ว!
+no_mod_presets_found_to_delete=ไม่พบพรีเซ็ตม็อดที่สามารถลบได้!
+restored_all_deleted_mod_presets=คืนค่าม็อดที่ตั้งล่วงหน้าทั้งหมดแล้ว!
+no_mod_presets_found_to_restore=ไม่พบพรีเซ็ตม็อดที่สามารถกู้คืนได้!
+stable_directory_select_header=โปรดเลือกตำแหน่งติดตั้ง stable ของคุณ
+
+[osu.Game.Resources.Localisation.MenuTip]
+toggle_toolbar_shortcut=กด {0} ที่ไหนก็ได้เพื่อเปิด/ปิดแถบเครื่องมือ!
+game_settings_shortcut=กด {0} ที่ไหนก็ได้ในเกมเพื่อเปิดการตั้งค่า!
+dynamic_settings=ทุกตั้งค่าใช้ได้ทันทีไม่มีลีลา ลองเปลี่ยนสกินตอนดูการเล่นอัตโนมัติสิ!
+new_features_are_coming_online=ฟีเจอร์ใหม่มากมายเพิ่มมาทุกอัปเดต! อย่าลืมอัปเดตนะ!
+ui_scaling_settings=ถ้า UI ขนาดไม่ถูกใจ ก็ปรับได้ในตั้งค่า!
+screen_scaling_settings=ลองเปลี่ยนโหมดปรับขนาดสเกลหน้าจอดูสิ แม้จะใช้ Fullscreen ก็เถอะ!
+free_osu_direct=direct ตอนนี้ใช้ฟรีได้แล้วนะ จะโหลดแมพกด {0} ที่ไหนก็ได้!
+replay_seeking=ตอนนี้กรอตอนดูรีเพลย์ได้นะ
+try_new_mods=ลองเลื่อนๆ ดูในหน้าเลือกม็อด จะเจอม็อดสนุกๆ มากมาย!
+embedded_web_content=เนื้อหาในเว็บเกือบทั้งหมด เช่นโปรไฟล์ แรงค์ และอื่นๆ มีให้ดูในเกมบนแถบเครื่องมือ!
+beatmap_right_click=จะดูข้อมูล ซ่อน หรือลบ ก็กดคลิกขวาที่บีทแมพได้ในหน้าเลือกเพลง!
+discover_playlists="เพลย์ลิสต์" เป็นระบบที่ให้ผู้เล่นสร้างกระดานคะแนนได้ด้วยตนเอง!
+toggle_advanced_fps_counter=เปิด/ปิดการแสดงผลสถิติเฟรมและเธรดขั้นสูงด้วย Ctrl+F11!
+replay_pausing=หยุดพักรีเพลย์ได้โดยการกด {0}!
+configurable_hotkeys=คีย์ลัดเกือบทั้งหมดสามารถปรับได้ตามใจในการตั้งค่า!
+skin_editor=ตั้งค่า HUD ระหว่างเล่นได้ตามใจชอบโดยใช้ตัวแก้ไขเลย์เอาต์สกิน กด {0} จะเปิดตอนไหนก็ได้!
+mod_presets=สร้างพรีเซ็ตม็อดเพื่อเลือกม็อดโปรดของคุณได้อย่างง่ายดาย!
+mod_customisation_settings=คุณสามารถปรับพฤติกรรมของหลาย ๆ ม็อดได้ด้วยการ "ปรับแต่ง"
+random_skin_shortcut=สุ่มสกินกด {0}! หรือจะเปลี่ยนไปมาก็ได้ด้วย {1} กับ {2}
+toggle_replay_settings_shortcut=ตอนดูรีเพลย์ กด {0} เปิด/ปิดการตั้งค่ารีเพลย์!
+copy_mods_from_score=ก็อปม็อดจากกระดานคะแนนได้ด้วยการคลิกขวา!
+autoplay_beatmap_shortcut=การกด Ctrl+Enter ในหน้าเลือกเพลงจะเป็นการเล่นบีทแมพอัตโนมัติ!
+multithreading_support=มัลติเธรดทำให้อินพุตของคุณแม่นยำ แม้ FPS จะน้อย!
+temporary_delete_operations=ถ้ายังไม่ได้ออกเกม เผลอลบอะไรไปก็กู้คืนได้จาก การตั้งค่า > บำรุงรักษา!
+global_statistics_shortcut=กด Ctrl+F2 ดูสถิติระบบและเปิด Verbose Performance Log ได้!
+peek_hud_when_hidden=ซ่อน HUD ไว้ก็กด {0} ดูได้!
+drag_and_drop_image_in_skin_editor=เอารูปมาใส่แบบไว ๆ ในตัวแก้ไขสกินด้วยการลาก!
+right_mouse_absolute_scroll=ลองเลื่อนโดยคลิกขวาค้างข้าง ๆ บีทแมพสิ!
+shift_click_in_beatmap_overlay=โหลดบีทแมพได้โดยการกด Shift+คลิกซ้าย ถ้าโหลดไปแล้วจะเป็นการเลือกบีทแมพในหน้าเลือกเพลง!
+menu_tip_title=จะแนะนำนะ:
+
+[osu.Game.Resources.Localisation.ModSelectOverlay]
+mod_select_title=เลือกม็อด
+mods={0} ม็อด
+all_mods=ม็อดทั้งหมด
+mod_select_description=ม็อดให้วิธีต่างๆ ในการเพลิดเพลินกับการเล่นเกม บางอย่างมีผลกับคะแนนที่คุณทำได้ระหว่างการเล่นแบบจัดอันดับ อย่างอื่นเป็นเพียงเพื่อความสนุกสนาน
+mod_customisation=การปรับแต่งม็อด
+personal_presets=การตั้งค่าล่วงหน้าส่วนตัว
+add_preset=เพิ่มการตั้งค่าล่วงหน้า
+use_current_mods=ใช้ม็อดปัจจุบัน
+tab_to_search=แตะเพื่อค้นหา...
+score_multiplier=ตัวคูณคะแนน
+ranked=จัดอันดับ
+ranked_explanation=สามารถให้ Performance points ได้จากม็อดที่ใช้อยู่
+unranked=ไม่จัดอันดับ
+unranked_explanation=\u0020ไม่สามารถรับ Performance points ได้เนื่องจากม็อดที่ใช้อยู่
+customisation_panel_header=ปรับแต่ง
+customisation_panel_disabled_reason=ไม่มีม็อดที่เลือกสามารถปรับแต่งได้
+
+[osu.Game.Resources.Localisation.MouseSettings]
+mouse=เมาส์
+not_applicable_full_screen=ไม่สามารถใช้งานได้ในโหมดเต็มหน้าจอ
+high_precision_mouse=เมาส์ที่มีความแม่นยำสูง
+high_precision_mouse_tooltip=พยายามข้ามการเร่งความเร็วเมาส์ของระบบปฏิบัติการใดๆ บน windows นี่เทียบเท่ากับที่เคยเรียกว่า "Raw Input"
+confine_mouse_mode=จำกัดเคอร์เซอร์ของเมาส์ไปที่หน้าต่าง
+disable_mouse_wheel_volume_adjust=ปิดการปรับเสียงโดยใช้ลูกกลิ้งเมาส์ระหว่างเล่น
+disable_mouse_wheel_volume_adjust_tooltip=คุณยังคงสามารถปรับเสียงด้วยลูกกลิ้งเมาส์ได้โดยการกด Alt ค้างไว้
+disable_clicks=ปิดการใช้งานการคลิกระหว่างการเล่นเกม
+enable_high_precision_for_sensitivity_adjust=เปิดใช้งานเมาส์ความแม่นยำสูงเพื่อปรับความไว
+cursor_sensitivity=ความไวของเมาส์
+high_precision_platform_warning=การตั้งค่านี้มีปัญหาที่ทราบบนแพลตฟอร์มของคุณ หากคุณพบปัญหา ขอแนะนำให้ปรับความไวจากภายนอกและปิดใช้งานไว้ก่อน
+always_confine=เสมอ
+confine_during_gameplay=ระหว่างการเล่นเกม
+never_confine=ไม่เลย
+
+[osu.Game.Resources.Localisation.MultiplayerMatchStrings]
+stop_countdown=หยุดการนับถอยหลัง
+countdown_settings=การตั้งค่าการนับถอยหลัง
+start_match_width_countdown=เริ่มแมตช์ใน {0}
+required_mods_button_tooltip=เลือกม็อดที่ผู้เล่นทุกคนต้องใช้
+free_mods_button_tooltip=ผู้เล่นสามารถเลือกม็อดได้อย่างอิสระ
+freestyle_button_tooltip=ผู้เล่นสามารถเลือกความยาก รูลเซ็ต และม็อดได้อย่างอิสระ
+
+[osu.Game.Resources.Localisation.MultiplayerTeamResultsScreen]
+team_wins=ทีม {0} ชนะ
+the_teams_are_tied=ทีมเสมอกัน
+
+[osu.Game.Resources.Localisation.NamedOverlayComponent]
+beatmap_listing_description=ค้นหาบีตแม็ปใหม่ ๆ
+changelog_description=ติดตามการอัปเดตล่าสุดของ dev ใน g0v0!\u0020
+dashboard_description=ดูเพื่อนและรายละเอียดเพิ่มเติม
+rankings_description=ค้นหาว่าใครดีที่สุดในขณะนี้
+news_description=รับข่าวสารล่าสุดเกี่ยวกับเหตุการณ์ที่เกิดขึ้นในชุมชน
+wiki_description=คลังความรู้
+
+[osu.Game.Resources.Localisation.Notifications]
+header_title=การแจ้งเตือน
+header_description=รออยู่นะ
+running_tasks=กำลังรันงาน
+clear_all=ลบทั้ง​หมด
+battery_low=แบตเตอรี่ของคุณต่ำแล้ว! โปรดชาร์จแบตเพื่อรักษาประสิทธิภาพระหว่างการเล่น
+game_volume_too_low=เสียงเกมของคุณเบาเกินไป! กดที่นี่เพื่อคืนค่าเดิม
+no_autoplay_mod=ชุดกฎปัจจุบันไม่มีม็อดเล่นอัตโนมัติ!
+audio_playback_issue=g0v0! ดูเหมือนจะไม่สามารถเล่นเสียงได้อย่างถูกต้อง\n\nโปรดลองเปลี่ยนอุปกรณ์เสียงของคุณเป็นการตั้งค่าการทำงาน
+score_overlay_disabled=การซ้อนทับคะแนนถูกปิดใช้งานอยู่ในขณะนี้ คุณสามารถสลับได้โดยกด {0}
+unsupported_or_dangerous_url_protocol=URL {0} มีโปรโตคอลที่ไม่รองรับหรืออันตรายและจะไม่ถูกเปิดขึ้นมา
+subsequent_messages_logged=ข้อความที่ตามมาได้รับการบันทึกแล้ว คลิกเพื่อดูไฟล์บันทึก
+tablet_support_disabled_due_to_error=ปิดใช้งานการสนับสนุนแท็บเล็ตเนื่องจากข้อผิดพลาด: "{0}"
+encountered_tablet_warning=พบการคำเตือนจากแท็บเล็ต แท็บเล็ตของคุณอาจทำงานไม่ถูกต้อง คลิกที่นี่เพื่อดูรายการแท็บเล็ตทั้งหมดที่รองรับ
+unsupported_link_type=ยังไม่รองรับลิงค์ประเภทนี้!
+invited_you_to_the_multiplayer={0} เชิญคุณเข้าร่วมการแข่งขันแบบผู้เล่นหลายคน "{1}"! คลิกเพื่อเข้าร่วม
+missing_beatmap_for_replay=คุณไม่มีบีทแมพสำหรับรีเพลย์นี้
+downloading_beatmap_for_replay=กำลังดาวน์โหลดบีทแมพที่ไม่มีสำหรับรีเพลย์นี้...
+mismatching_beatmap_for_replay=บีทแมพสำหรับรีเพลย์บนเครื่องของคุณต่างจากที่คาดไว้ อาจจำเป็นที่จะต้องอัพเดท หรือดาวน์โหลดใหม่
+game_version_after_update=ตอนนี้คุณกำลังใช้งาน g0v0!{0}.\nกดเพื่อดูว่ามีอะไรใหม่
+update_ready_to_install=อัปเดตพร้อมติดตั้ง. กดเพื่อรีสตาร์ท
+not_official_build=เกมนี้ไม่ใช่รุ่นอย่างเป็นทางการ. คะแนนจะไม่ถูกส่งและระบบออนไลน์อื่นๆอาจไม่ทำงานตามที่คาดไว้
+downloading_update=กำลังดาวน์โหลดอัปเดต...
+
+[osu.Game.Resources.Localisation.NowPlaying]
+header_title=กำลังเล่น
+header_description=จัดการเพลงที่กำลังเล่นอยู่
+
+[osu.Game.Resources.Localisation.OnlinePlay]
+supporter_only_duration_notice=เพลย์ลิสต์ที่มีระยะเวลานานกว่า 2 สัปดาห์จำเป็นต้องมีแท็ก supporter ที่ใช้งานอยู่
+cant_invite_this_user_as=Can't invite this user as you have blocked them or they have blocked you.
+cant_invite_this_user_as1=ไม่สามารถเชิญผู้ใช้รายนี้ได้เนื่องจากพวกเขาได้เลือกไม่รับการสื่อสารที่ไม่ใช่เพื่อน
+
+[osu.Game.Resources.Localisation.OnlineSettings]
+online_section_header=ออนไลน์
+alerts_and_privacy_header=การแจ้งเตือนและความเป็นส่วนตัว
+notify_on_mentioned=แสดงการแจ้งเตือนเมื่อมีใครกล่าวถึงคุณ
+notify_on_private_message=แสดงการแจ้งเตือนเมื่อคุณได้รับข้อความส่วนตัว
+notify_on_friend_presence_change=แจ้งเตือนเมื่อเพื่อนเปลี่ยนสถานะ
+notify_on_friend_presence_change_tooltip=แจ้งเตือนเมื่อเพื่อนออนไลน์ และเพื่อนออฟไลน์
+integrations_header=การเชื่อมโยง
+discord_rich_presence=แสดงสถานะ Discord
+external_link_warning=เตือนเรื่องการเปิดลิงค์ภายนอก
+prefer_no_video=ต้องการดาวน์โหลดโดยไม่มีวิดีโอ
+automatically_download_missing_beatmaps=ดาวน์โหลดบีทแมพที่ไม่มีโดยอัตโนมัติ
+show_explicit_content=แสดงเนื้อหาล่อแหลมในผลการค้นหา
+hide_identifiable_information=ซ่อนข้อมูลที่ระบุตัวตนได้
+discord_presence_full=เต็ม
+discord_presence_off=ปิด
+hide_country_flags=ซ่อนธงประเทศ
+
+[osu.Game.Resources.Localisation.PlaybackSettings]
+step_backward_frame=เลื่อนถอยหลัง 1 เฟรม
+step_forward_frame=เลื่อนไปข้างหน้า 1 เฟรม
+seek_backward_seconds=ย้อนไปข้างหลัง {0} วินาที
+seek_forward_seconds=กรอไปข้างหน้า {0} วินาที
+playback_speed=ความเร็วในการเล่น
+show_click_markers=แสดงมาร์คเกอร์คลิก
+show_frame_markers=แสดงมาร์คเกอร์เฟรม
+show_cursor_path=แสดงเส้นทางเคอร์เซอร์
+hide_gameplay_cursor=ซ่อนเคอร์เซอร์
+display_length=ระยะเวลาแสดงผล
+playback_title=การเล่น
+visual_settings_title=ตั้งค่าภาพ
+audio_settings_title=การตั้งค่าเสียง
+input_settings_title=การตั้งค่าอินพุต
+analysis_settings_title=ตั้งค่าการวิเคราะห์
+
+[osu.Game.Resources.Localisation.PlayerLoader]
+epilepsy_warning_title=บีทแมพนี้มีฉากที่มีแสงและสีที่กระพริบอย่างรวดเร็ว
+epilepsy_warning_content=โปรดระวังหากคุณมีโรคลมชัก
+loved_beatmap_disclaimer_title=บีทแมพนี้เป็นแบบ Loved
+loved_beatmap_disclaimer_content=จะไม่มีการได้รับ performance points\nอันดับอาจถูกรีเซ็ตโดยผู้สร้างบีทแมพ
+qualified_beatmap_disclaimer_title=บีทแมพนี้ได้รับการคัดเลือก
+qualified_beatmap_disclaimer_content=จะไม่มีการได้รับ performance points\nอันดับจะถูกรีเซ็ตเมื่อบีทแมพ ได้รับการจัดอันดับ
+
+[osu.Game.Resources.Localisation.PopupDialog]
+update_locally_modified_text=คุณแน่ใจหรือไม่ว่าต้องการอัปเดตบีทแมพนี้?
+update_locally_modified_description=การดำเนินการนี้จะยกเลิกการเปลี่ยนแปลงในเครื่องทั้งหมดที่คุณมีในบีทแมพนั้น
+
+[osu.Game.Resources.Localisation.RankingStatisticsStrings]
+average_hit_error_title=ค่าเฉลี่ยการพลาด
+unstable_rate_title=ความไม่คงที่ (UR)
+early=เร็วเกินไป {0:N2} มิลลิวินาที
+late=ช้าเกินไป {0:N2} มิลลิวินาที
+not_available=(ไม่มีข้อมูล)
+classic_scoring_always_used=สถิตินี้จะใช้การให้คะแนนแบบคลาสสิคเสมอ
+
+[osu.Game.Resources.Localisation.ReplayFailIndicator]
+replay_failed=รีเพลย์ล้มเหลว
+go_to_results=ไปที่ผลลัพธ์
+
+[osu.Game.Resources.Localisation.ResultsScreen]
+no_pp_for_unranked_beatmaps=จะไม่ได้รับ Performance Points สำหรับคะแนนนี้เนื่องจากบีทแมพนี้ยังไม่ได้รับการจัดอันดับ
+no_pp_for_unranked_mods=จะไม่ได้รับ Performance Points สำหรับคะแนนนี้เนื่องจากม็อดที่ไม่จัดอันดับ
+no_pp_for_failed_scores=การเล่นเฟลจะไม่ได้รับเพอร์ฟอแมนซ์พอยต์ (PP)
+
+[osu.Game.Resources.Localisation.RoomStatusPill]
+ended=จบแล้ว
+playing=กำลังเล่น
+open_private=เปิด (ส่วนตัว)
+open=เปิด
+
+[osu.Game.Resources.Localisation.RulesetSettings]
+rulesets=รูลเซ็ต
+snaking_in_sliders=เลื่อนสไลเดอร์เข้า
+snaking_out_sliders=เลื่อนสไลเดอร์ออก
+cursor_trail=หางเคอร์เซอร์
+cursor_ripples=คลื่นนํ้าตอนกดปุ่ม
+playfield_border_style=สไตล์เส้นขอบของพื้นที่
+no_borders=ไม่มี
+corner_borders=มุม
+full_borders=เต็ม
+scrolling_direction=ทิศทางการเลื่อน
+scrolling_up=ขึ้น
+scrolling_down=ลง
+scroll_speed=ความเร็วในการเลื่อน
+Timing_based_colouring=การระบายสีโน้ตตามเวลา
+ruleset={0}ms (ความเร็ว {1})
+touch_control_scheme=แผนผังการควบคุมด้วยการสัมผัส
+mobile_layout=เลย์เอาต์มือถือ
+portrait=แนวตั้ง
+landscape=แนวนอน
+landscape_expanded_columns=แนวนอน (ขยายคอลัม)
+touch_overlay=โอเวอร์เลย์การสัมผัส
+
+[osu.Game.Resources.Localisation.ScreenImportFromStable]
+header=นำเข้า
+description=หากคุณมีการติดตั้งของ g0v0! เวอร์ชันก่อนหน้า คุณสามารถเลือกที่จะโอนเนื้อหาที่มีอยู่แล้วของคุณเข้า g0v0! เวอร์ชั่นนี้ได้ โดนการโอนเนื้อหานี้จะไม่ส่งผลกระทบต่อ g0v0! เวอร์ชั่นก่อนหน้าแต่อย่างใด
+import_button=นำเข้าเนื้อหาจากเวอร์ชันก่อนหน้า
+import_in_progress=การนำเข้าจะดำเนินการต่อในพื้นหลัง ตรวจสอบความคืบหน้าได้ในแถบการแจ้งเตือน
+calculating=กำลังคำนวณ...
+data_migration_no_extra_space=การโยกย้ายข้อมูลจะใช้ "hard links". จะไม่มีการใช้พื้นที่ดิสก์เพิ่มเติม และคุณสามารถลบโฟลเดอร์ข้อมูลใดๆก็ได้โดยไม่กระทบต่อการติดตั้งอื่น.
+learn_about_hard_links=เรียนรู้เพิ่มเติมเกี่ยวกับวิธีการทำงานของ 'hard links
+lightweight_linking_not_supported=การเชื่อมโยงไฟล์แบบเบาไม่ได้รับการสนับสนุนบนระบบปฏิบัติการของคุณในขณะนี้ ดังนั้นจะมีการสร้างสำเนาของไฟล์ทั้งหมดในระหว่างการนำเข้า
+second_copy_will_be_made_windows=จะมีสำเนาสำรองของไฟล์ทั้งหมดถูกสร้างขึ้นระหว่างการนำเข้า. เพื่อหลีกเลี่ยงปัญหานี้ โปรดตรวจสอบให้แน่ใจว่าโฟลเดอร์ g0v0 อยู่บนไดรฟ์เดียวกับการติดตั้ง g0v0! ก่อนหน้านี้ของคุณ (และระบบไฟล์เป็น NTFS)
+second_copy_will_be_made_other_platforms=จะมีสำเนาสำรองของไฟล์ทั้งหมดถูกสร้างขึ้นระหว่างการนำเข้า. เพื่อหลีกเลี่ยงปัญหานี้ โปรดตรวจสอบให้แน่ใจว่าโฟลเดอร์ g0v0 อยู่บนไดรฟ์เดียวกับการติดตั้ง g0v0! ก่อนหน้านี้ของคุณ (และระบบไฟล์ต้องรองรับแบบ hard links)
+
+[osu.Game.Resources.Localisation.Settings]
+header_title=การตั้งค่า
+header_description=เปลี่ยนพฤติกรรมของ g0v0!
+copy_version=คัดลอกเวอร์ชัน
+
+[osu.Game.Resources.Localisation.SkinComponents.BeatmapAttributeText]
+attribute=คุณลักษณะ
+template=เทมเพลต
+template_description=รองรับ {{Label}} และ {{Value}} แต่ยังรวมถึงแอตทริบิวต์ที่กำหนดเอง เช่น {{StarRating}} (ดูรายการแอตทริบิวต์สำหรับค่าที่รองรับ)
+max_pp=PP สูงสุด
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableComponentStrings]
+sprite_name=ชื่อ Sprite
+font=ฟอนต์
+text_element_text=ข้อความ
+corner_radius=ความมนของมุม
+corner_radius_description=มุมควรโค้งมนแค่ไหน
+show_label=แสดงป้ายกำกับ
+colour=สี
+text_colour=สีข้อความ
+text_weight=ความหนาตัวอักษร
+use_relative_size=ใช้ขนาดแบบ Relative
+collapse_during_gameplay=หดระหว่างการเล่น
+if_enabled_the_leaderboard_will=หากเปิด กระดานคะแนนจะหดในระหว่างการเล่น
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableModDisplay]
+show_extended_information=แสดงข้อมูลเพิ่มเติม
+whether_to_show_extended_information=แสดงข้อมูลเพิ่มเติมสำหรับม็อดต่างๆ
+display_direction=ทิศทางแสดงผล
+expansion_mode=โหมดขยาย
+how_the_mod_display_expands=รูปแบบที่การแสดงม็อดจะขยายเมื่อมีการใช้งาน
+expand_on_hover=กางเมื่อเลื่อนเมาส์มาหา
+always_contracted=ย่อเสมอ
+always_expanded=ขยายเสมอ
+
+[osu.Game.Resources.Localisation.SkinEditor]
+skin_editor=โหมดแก้ไขสกิน
+components=ส่วนประกอบ
+scene_library=ไลบราลี่ฉาก
+song_select=หน้าเลือกเพลง
+gameplay=เกมเพลย์
+settings=การตั้งค่า ({0})
+currently_editing=กำลังแก้ไข
+revert_to_default_description=องค์ประกอบเลย์เอาต์ทั้งหมดสำหรับเลเยอร์ในหน้าจอปัจจุบันจะถูกรีเซ็ตเป็นค่าเริ่มต้น
+closest=ใกล้สุด
+anchor=Anchor
+origin=Origin
+reset_position=รีเซ็ตตำแหน่ง
+reset_rotation=รีเซ็ตการหมุน
+reset_scale=รีเซ็ตขนาด
+bring_to_front=นำไปไว้ด้านหน้าสุด
+send_to_back=นำไปไว้ด้านหลังสุด
+current_working_layer=เลเยอร์ที่กำลังแก้ไข
+
+[osu.Game.Resources.Localisation.SkinSettings]
+skin_section_header=สกิน
+current_skin=สกินปัจจุบัน
+skin_name=ชื่อสกิน
+skin_layout_editor=ตัวแก้ไขรูปแบบสกิน
+gameplay_cursor_size=ขนาดเคอร์เซอร์ในเกม
+auto_cursor_size=ปรับขนาดเคอร์เซอร์ในเกมอิงจากบีทแมพที่เล่นอยู่
+gameplay_cursor_during_touch=แสดงลูกศรเมาส์ขณะกดปุ่ม
+beatmap_skins=สกินบีทแมพ
+beatmap_colours=สีของบีทแมพ
+beatmap_hitsounds=เสียงกดของบีทแมพ
+
+[osu.Game.Resources.Localisation.SongSelect]
+mods=ม็อด
+random=สุ่ม
+rewind=กรอกลับ
+options=ตัวเลือก
+locally_modified=ภายในเครื่อง
+locally_modified_tooltip=ถูกแก้ไขแล้ว
+status_unknown=ไม่ทราบ
+total_plays=การเล่นทั้งหมด
+personal_plays=การเล่นของคุณ
+circle_size=ขนาดเซอร์เคิล
+key_count=จำนวนคีย์
+approach_rate=ความเร็วการเข้าใกล้
+accuracy=ความแม่นยำ
+hp_drain=การลด HP
+scroll_speed=ความเร็วในการเลื่อน
+submitted=ส่งเรียบร้อยแล้ว
+ranked=จัดอันดับแล้ว
+details=ราย​ละเอียด
+ranking=การจัดอันดับ
+use_these_mods=ใช้ม็อดเหล่านี้
+watch_replay=ดูรีเพลย์
+for_all_difficulties=สำหรับระดับความยากทั้งหมด
+for_selected_difficulty=สำหรับระดับความยากที่เลือก
+update_beatmap_tooltip=อัปเดตบีทแมพด้วยข้อมูลจากเซิร์ฟเวอร์
+mark_as_played=ทำเครื่องหมายว่าเล่นแล้ว
+remove_from_played=ทำเครื่องหมายว่าไม่เคยเล่น
+clear_all_local_scores=ล้างคะแนนบนเครื่องทั้งหมด
+restore_all_hidden=กู้คืนทั้งหมดที่ซ่อน
+stars={0} ดาว
+sort=จัดเรียง
+group=จัดกลุ่ม
+none=ไม่มี
+title=ชื่อเพลง
+artist=ชื่อศิลปิน
+author=ผู้แต่ง
+bpm=BPM
+date_submitted=วันที่ส่ง
+date_ranked=วันที่ได้รับการจัดอันดับ
+date_added=วันที่เพิ่ม
+last_played=วันที่เล่นล่าสุด
+difficulty=ระดับความยาก
+length=ความยาว
+favourites=รายการโปรด
+my_maps=แมพของฉัน
+collections=คอลเลกชัน
+rank_achieved=แรงค์ที่ได้รับ
+ranked_status=สถานะการจัดอันดับ
+source=แหล่งที่มา
+no_matching_beatmaps=ไม่มีบีทแมพที่ตรงกัน
+no_matching_beatmaps_description=ไม่พบบีทแมพที่ตรงกับที่คุณค้นหา!
+mostly_bpm=ส่วนมาก {0}
+
+[osu.Game.Resources.Localisation.StorageErrorDialog]
+storage_error=ข้อผิดพลาดการจัดเก็บข้อมูล g0v0!
+location_is_not_accessible=ตำแหน่งข้อมูล g0v0! ที่ระบุ ('{0}') ไม่สามารถเข้าถึงได้. หากมันอยู่บนพื้นที่จัดเก็บภายนอก โปรดเชื่อมต่ออุปกรณ์อีกครั้งและลองใหม่.
+location_is_empty=ตำแหน่งข้อมูล g0v0! ที่ระบุ ('{0}') ว่างเปล่า. หากคุณได้ย้ายไฟล์แล้ว โปรดปิด g0v0! และย้ายไฟล์กลับไป.
+try_again=กรุณาลองอีกครั้ง
+use_default_location=ใช้ตำแหน่งเริ่มต้นจนกว่าจะรีสตาร์ท
+reset_to_default_location=รีเซ็ตไปที่ตำแหน่งเริ่มต้น
+start_fresh=เริ่มต้นใหม่ที่ตำแหน่งที่ระบุ
+
+[osu.Game.Resources.Localisation.TabletSettings]
+tablet=แท็บเล็ต
+no_tablet_detected=ตรวจไม่พบแท็บเล็ต
+no_tablet_detected_description=ถ้าแท็บเล็ตของคุณไม่ถูกตรวจพบ โปรดอ่าน [FAQ นี้]({0}) สำหรับขั้นตอนการแก้ปัญหา
+reset_to_full_area=รีเซ็ตเป็นพื้นที่เต็ม
+conform_to_current_game_aspect_ratio=ปรับตามอัตราส่วนภาพของเกม
+x_offset=ออฟเซ็ต x
+y_offset=ออฟเซ็ต Y
+rotation=การหมุน
+aspect_ratio=อัตราส่วน
+lock_aspect_ratio=ล็อกอัตราส่วน
+tip_pressure_for_click=นํ้าหนักการกดที่นับเป็นการคลิก
+
+[osu.Game.Resources.Localisation.Toast]
+no_key_bound=ไม่มีคีย์ลัด
+music_playback=การเล่นเพลง
+pause_track=หยุดชั่วคราว
+play_track=เล่น
+restart_track=เริ่มแทร็กใหม่
+beatmap_saved=บันทึกบีทแมพแล้ว
+skin_saved=บันทึกสกินแล้ว
+copied_to_clipboard=คัดลอกไปยังคลิปบอร์ดแล้ว
+speed_changed=ความเร็วเปลี่ยนเป็น {0:N2}x
+
+[osu.Game.Resources.Localisation.Toolbar]
+attempting_to_reconnect=การเชื่อมต่อขัดข้อง จะลองเชื่อมต่อใหม่...
+connecting=กำลังเชื่อมต่อ...
+verification_required=ต้องมีการยืนยัน
+home_header_title=หน้าแรก
+home_header_description=กลับไปที่เมนูหลัก
+play_some_ruleset=เล่น {0}
+time_running=เปิดตั้งแต่
+
+[osu.Game.Resources.Localisation.TouchSettings]
+touch=สัมผัส
+disable_taps_during_gameplay=ปิดการใช้งานการแตะระหว่างการเล่นเกม
+
+[osu.Game.Resources.Localisation.UserInterface]
+user_interface_section_header=หน้าต่างผู้เล่น
+cursor_rotation=หมุนลูกศรเมาส์ขณะลาก
+menu_cursor_size=ขนาดลูกศรเมาส์ในหน้าเมนู
+show_menu_tips=เคล็ดลับเมนู
+parallax=พารัลแลกซ์
+hold_to_confirm_activation_time=ระยะเวลาของการ "กดค้างเพื่อยืนยัน"
+main_menu_header=เมนูหลัก
+interface_voices=เสียงทักทายเมื่อเข้าหรือออกจากเกม
+osu_music_theme=เพลงธีมของ g0v0!
+intro_sequence=ลำดับอินโทร
+intro_random=สุ่ม
+background_source=แหล่งที่มาของพื้นหลัง
+seasonal_backgrounds=พื้นหลังตามฤดูกาล
+song_select_header=หน้าเลือกเพลง
+right_mouse_scroll=ลากเมาส์ขวาเพื่อเลื่อนแบบสัมบูรณ์
+show_converts=แสดงแมพที่แปลง
+show_converted_beatmaps=แสดงบีทแมพที่แปลงแล้ว
+stars_minimum=แสดงบีตแม็ปตั้งแต่
+stars_maximum=ถึง
+random_selection_algorithm=อัลกอริทึมการเลือกแบบสุ่ม
+mod_select_hotkey_style=เลือกรูปแบบปุ่มลัดของม็อด
+mod_select_text_search_starts_active=โฟกัสกล่องข้อความค้นหาโดยอัตโนมัติขณะเลือกม็อต
+no_limit=ไม่จำกัด
+beatmap_with_storyboard=บีทแมพ (ที่มี สตอรี่บอร์ด / วิดีโอ)
+always_seasonal_backgrounds=แสดงทุกครั้ง
+never_seasonal_backgrounds=ไม่แสดงอีก
+sometimes_seasonal_backgrounds=บางครั้ง
+mods_sequential_hotkeys=ตามลำดับ
+mods_classic_hotkeys=คลาสสิก
+never_repeat_random=สุ่มไม่ซ้ำ
+true_random=ใช้ True Random
+selected_mods=ม็อดที่เลือก
+hold_for_menu=กดค้างเพื่อเข้าเมนู
+press_for_menu=กดเข้าเมนู
+device=อุปกรณ์
+show_hidden=แสดงที่ซ่อนไว้
+currently_online=ออนไลน์ในขณะนี้
+user_search=ค้นหาผู้เล่น
+
+[osu.Game.Resources.Localisation.Web.Accounts]
+notifications.title=การแจ้งเตือน
+privacy.friends_only=บล็อกข้อความส่วนตัวจากคนที่ไม่ได้อยู่ในรายชื่อเพื่อน
+
+[osu.Game.Resources.Localisation.Web.Artist]
+tracklist.length=ระยะเวลา
+
+[osu.Game.Resources.Localisation.Web.Authorization]
+require_login=กรุณาเข้าสู่ระบบเพื่อดำเนินการต่อไป
+comment.store.disabled=การแสดงความคิดเห็นถูกปิดใช้งาน
+
+[osu.Game.Resources.Localisation.Web.Bbcode]
+bold=ตัวหนา
+help=ช่วยเหลือ
+image=รูปภาพ
+italic=ตัวเอียง
+link=ลิงก์
+list=รายการ
+
+[osu.Game.Resources.Localisation.Web.BeatmapDiscussions]
+index.form.beatmapset_status._=สถานะบีทแมพ
+
+[osu.Game.Resources.Localisation.Web.Beatmappacks]
+show.created_by=โดย {0}
+
+[osu.Game.Resources.Localisation.Web.Beatmaps]
+hype.required_text=Hype: {0}/{1}
+nominations.required_text=การเสนอชื่อ: {0}/{1}
+listing.search.prompt=พิมพ์คำสำคัญ...
+listing.search.not-found-quote=... ไม่อ่ะ ไม่เจออะไรเลย
+listing.search.filters.extra=เพิ่มเติม
+listing.search.filters.general=ทั่วไป
+listing.search.filters.genre=ประเภท
+listing.search.filters.language=ภาษา
+listing.search.filters.mode=โหมด
+listing.search.filters.nsfw=เนื้อหาล่อแหลม
+listing.search.filters.played=เคยเล่นแล้ว
+listing.search.filters.rank=แรงค์ที่ได้รับ
+listing.search.filters.status=หมวดหมู่
+listing.search.sorting.title=ชื่อ
+listing.search.sorting.artist=ศิลปิน
+listing.search.sorting.difficulty=ระดับความยาก
+listing.search.sorting.favourites=รายการโปรด
+listing.search.sorting.updated=อัปเดตแล้ว
+listing.search.sorting.ranked=จัดอันดับแล้ว
+listing.search.sorting.rating=เรตติ้ง
+listing.search.sorting.plays=จำนวนการเล่น
+listing.search.sorting.relevance=ความเกี่ยวข้อง
+listing.search.sorting.nominations=การเสนอชื่อ
+general.converts=รวมบีทแมพที่แปลงแล้ว
+general.featured_artists=ศิลปินโดดเด่น
+general.follows=ติดตามผู้ทำแมพ
+general.recommended=ระดับความยากที่แนะนำ
+general.spotlights=บีทแมพสปอตไลท์
+mode.any=ไม่เจาะจง
+status.any=ไม่เจาะจง
+status.favourites=รายการโปรด
+status.graveyard=สุสาน
+status.leaderboard=สถิติการจัดลำดับ
+status.loved=เลิฟด์
+status.mine=แมพของฉัน
+status.pending=รอดำเนินการ
+status.wip=WIP
+status.qualified=ผ่านการรับรอง
+status.ranked=จัดอันดับแล้ว
+genre.any=ไม่เจาะจง
+genre.unspecified=ไม่ระบุ
+genre.video-game=วิดีโอเกม
+genre.anime=อนิเมะ
+genre.rock=ร็อค
+genre.pop=ป๊อป
+genre.other=อื่นๆ
+genre.novelty=นวนิยาย
+genre.hip-hop=ฮิปฮอป
+genre.electronic=อิเล็กทรอนิกส์
+genre.metal=เมทัล
+genre.classical=คลาสสิก
+genre.folk=โฟล์ค
+genre.jazz=แจ๊ส
+language.any=ไม่เจาะจง
+language.english=อังกฤษ
+language.chinese=จีน
+language.french=ฝรั่งเศส
+language.german=เยอรมัน
+language.italian=อิตาลี
+language.japanese=ญี่ปุ่น
+language.korean=เกาหลี
+language.spanish=สเปน
+language.swedish=สวีเดน
+language.russian=รัสเซีย
+language.polish=โปแลนด์
+language.instrumental=เครื่องดนตรี
+language.other=อื่นๆ
+language.unspecified=ไม่ระบุภาษา
+nsfw.exclude=ซ่อน
+nsfw.include=แสดง
+played.any=ไม่เจาะจง
+played.played=เคยเล่นแล้ว
+played.unplayed=ยังไม่เคยเล่น
+extra.video=มีวิดีโอ
+extra.storyboard=มี Storyboard
+rank.xh=Silver SS
+rank.sh=Silver S
+panel.playcount=จำนวนการเล่น: {0}
+panel.favourites=รายการโปรด: {0}
+variant.mania.4k=4K
+variant.mania.7k=7K
+
+[osu.Game.Resources.Localisation.Web.Beatmapsets]
+availability.disabled=บีทแมพนี้ยังไม่สามารถดาวน์โหลดได้
+availability.parts-removed=บางส่วนของบีทแมพนี้ถูกลบตามคำขอของผู้แต่งหรือผู้ถือสิทธิ์บุคคลสาม
+availability.more-info=เช็คที่นี่เพื่อดูรายละเอียดเพิ่มเติม
+download.limit_exceeded=ช้าลงหน่อย เล่นมากขึ้น
+featured_artist_badge.label=ศิลปินที่โดดเด่น
+panel.download.all=ดาวน์โหลด
+panel.download.video=ดาวน์โหลดพร้อมวิดีโอ
+panel.download.no_video=ดาวน์โหลดโดยไม่มีวิดีโอ
+nsfw_badge.label=ไม่เหมาะสม
+show.details.by_artist=โดย {0}
+show.details.favourite=ชื่นชอบบีทแมพนี้
+show.details.favourite_login=ลงชื่อเข้าใช้เพื่อเพิ่มบีทแมพนี้เข้าในรายการโปรด
+show.details.mapped_by=แมพโดย {0}
+show.details.unfavourite=นำบีทแมพนี้ออกจากรายการโปรด
+show.details.download._=ดาวน์โหลด
+show.details.download.no-video=ไม่มีวิดิโอ
+show.details.download.video=พร้อมวิดิโอ
+show.info.description=คำอธิบาย
+show.info.genre=ประเภท
+show.info.language=ภาษา
+show.info.mapper_tags=แท็กผู้สร้างบีทแมพ
+show.info.nominators=ผู้เสนอชื่อ
+show.info.points-of-failure=ความล้มเหลว
+show.info.source=แหล่งที่มา
+show.info.storyboard=บีทแมพนี้มี storyboard
+show.info.success-rate=อัตราการผ่าน
+show.info.user_tags=แทกผู้ใช้
+show.info.video=บีทแมพนี้มีวิดีโอ
+show.scoreboard.country=อันดับประเทศ
+show.scoreboard.friend=อันดับเพื่อน
+show.scoreboard.global=อันดับโลก
+show.scoreboard.team=อันดับทีม
+show.scoreboard.headers.accuracy=ความแม่นยำ
+show.scoreboard.headers.combo=คอมโบสูงสุด
+show.scoreboard.headers.mods=ม็อด
+show.scoreboard.headers.player=ผู้เล่น
+show.scoreboard.headers.rank=อันดับ
+show.scoreboard.headers.score=คะแนน
+show.scoreboard.headers.score_total=คะแนนรวม
+show.scoreboard.headers.time=เวลา
+show.scoreboard.no_scores.country=แมพนี้ยังไม่มีใครในประเทศทำคะแนนเลย!
+show.scoreboard.no_scores.friend=แมพนี้ยังไม่มีเพื่อนทำคะแนนเลย!
+show.scoreboard.no_scores.global=ตอนนี้ยังไม่มีคะแนน ลองทำคำแนนได้นะ
+show.scoreboard.no_scores.team=แมพนี้ยังไม่มีใครในทีมทำคะแนนเลย!
+show.stats.cs=ขนาดเซอร์เคิล
+show.stats.cs-mania=จำนวนคีย์
+show.stats.drain=การลด HP
+show.stats.accuracy=ความแม่นยำ
+show.stats.ar=อัตราการเข้าใกล้
+show.stats.stars=ระดับความยาก
+show.stats.total_length=ความยาว (ความยาว Drain: {0})
+show.stats.bpm=BPM
+show.stats.count_circles=จำนวนเซอร์เคิล
+show.stats.count_sliders=จำนวนสไลเดอร์
+show.stats.offset=ออฟเซ็ตออนไลน์: {0}
+show.stats.user-rating=คะแนน
+show.stats.rating-spread=การกระจายคะแนนโหวต
+show.stats.nominations=การเสนอชื่อ
+show.stats.playcount=จำนวนครั้งที่เล่น
+show.stats.favourites=รายการโปรด
+show.stats.no_favourites=ยังไม่มีรายการโปรด
+show.status.ranked=จัดอันดับแล้ว
+show.status.approved=อนุมัติ
+show.status.loved=เลิฟด์
+show.status.qualified=ผ่านการรับรอง
+show.status.wip=WIP
+show.status.pending=อยู่ระหว่างดำเนินการ
+show.status.graveyard=สุสาน
+spotlight_badge.label=สปอตไลท์
+
+[osu.Game.Resources.Localisation.Web.Chat]
+talking_in=กำลังสนทนาใน {0}
+talking_with=กำลังสนทนากับ {0}
+title_compact=ห้องสนทนา
+channels.list.title.announce=ประกาศ
+channels.list.title.pm=ข้อความโดยตรง
+channels.list.title.public=ช่อง
+channels.list.title.team=ทีม
+input.placeholder=พิมพ์ข้อความ...
+
+[osu.Game.Resources.Localisation.Web.Comments]
+deleted=ถูกลบไปแล้ว
+deleted_count={0} คอมเม้นต์ที่ลบไป|{0} คอมเม้นต์ที่ลบไป
+pinned=ปักหมุดแล้ว
+empty=ยังไม่มีความคิดเห็นเลย
+load_replies=โหลดข้อความตอบกลับ
+replies_count={0} ข้อความตอบกลับ|{0} ข้อความตอบกลับ
+title=ความคิดเห็น
+guest_button.new=เข้าสู่ระบบเพื่อแสดงความคิดเห็น
+guest_button.reply=เข้าสู่ระบบเพื่อตอบกลับ
+placeholder.new=พิมพ์ความเห็นของคุณที่นี่
+placeholder.reply=พิมพ์คำตอบกลับที่นี่
+
+[osu.Game.Resources.Localisation.Web.Common]
+saved=บันทึกแล้ว
+array_and.words_connector=\u0020
+array_and.two_words_connector=\u0020และ
+array_and.last_word_connector=\u0020และ
+buttons.back_to_previous=กลับไปยังตำแหน่งก่อนหน้านี้
+buttons.back_to_top=กลับไปด้านบน
+buttons.cancel=ยกเลิก
+buttons.clear=ล้าง
+buttons.delete=ลบ
+buttons.edit=แก้ไข
+buttons.post=โพสต์
+buttons.reply=ตอบกลับ
+buttons.see_more=ดูเพิ่มเติม
+buttons.show_deleted=แสดงรายการที่ลบ
+buttons.show_more=แสดงเพิ่มเติม
+count.hours={0} ชั่วโมง|{0} ชั่วโมง
+count.minutes={0} นาที|{0} นาที
+device.keyboard=แป้นพิมพ์
+device.mouse=เมาส์
+device.tablet=แทบเล็ต
+device.touch=จอสัมผัส
+input.search=ค้นหา...
+pagination.previous=ก่อนหน้า
+pagination.next=ถัดไป
+time.days_ago={0} วันที่แล้ว|{0} วันที่แล้ว
+time.now=ขณะนี้
+
+[osu.Game.Resources.Localisation.Web.Errors]
+unknown=พบเจอปัญหาไม่สามารถระบุได้
+
+[osu.Game.Resources.Localisation.Web.Events]
+empty=ผู้ใช้รายนี้ยังไม่ได้ทำอะไรน่าสนใจในช่วงนี้
+
+[osu.Game.Resources.Localisation.Web.Follows]
+mapping.followers=ผู้ติดตามการแมพ
+
+[osu.Game.Resources.Localisation.Web.Forum]
+subforums=ฟอรั่มย่อย
+
+[osu.Game.Resources.Localisation.Web.Friends]
+title_compact=เพื่อน
+buttons.add=เพิ่มเพื่อน
+buttons.disabled=ผู้ติดตาม
+buttons.remove=ลบเพื่อน
+
+[osu.Game.Resources.Localisation.Web.GroupHistory]
+view=ดูประวัติกลุ่ม
+
+[osu.Game.Resources.Localisation.Web.Home]
+search.placeholder=พิมพ์เพื่อค้นหา
+user.beatmaps.new=บีทแมพจัดอันดับใหม่ล่าสุด
+user.beatmaps.popular=บีทแมพยอดฮิต
+
+[osu.Game.Resources.Localisation.Web.Layout]
+header.beatmapsets.show=ข้อมูล
+header.changelog.index=รายการ
+header.help.index=หน้าแรก
+header.users.modding=การดัดแปลง
+header.users.show=ข้อมูล
+popup_login.login.forgot=ฉันลืมรายละเอียดของฉัน
+
+[osu.Game.Resources.Localisation.Web.LegacyApiKey]
+new=คีย์ API แบบดั้งเดิมใหม่
+
+[osu.Game.Resources.Localisation.Web.LegacyIrcKey]
+new=รหัสผ่าน IRC แบบดั้งเดิมใหม่
+
+[osu.Game.Resources.Localisation.Web.Matches]
+match.score.stats.combo=คอมโบ
+match.team_types.head_to_head=ตัวต่อตัว
+match.team_types.team_versus=ทีม VS
+
+[osu.Game.Resources.Localisation.Web.ModelValidation]
+invalid={0} ที่ท่านเลือก ไม่ถูกต้อง
+user.attributes.user_email=ที่อยู่อีเมล
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Fulfillments]
+supporter_tag.insufficient_paid=จำนวนเงินบริจาคน้อยเกินไปที่จะได้รับแท็ก supporter ({0} > {1})
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Store.Product]
+insufficient_stock=มีสินค้าไม่เพียงพอ
+must_separate=สินค้านี้จะต้องชำระเงินแยกกับสินค้าอื่น
+not_available=ไม่พบสินค้านี้
+too_many=คุณสามารถซื้อได้เพียง {0} ชิ้นต่อการสั่งซื้อหนึ่งครั้ง
+
+[osu.Game.Resources.Localisation.Web.News]
+index.title.info=หน้าหลัก
+
+[osu.Game.Resources.Localisation.Web.Notifications]
+delete=ลบ {0}
+loading=กำลังโหลดการแจ้งเตือนที่ยังไม่ได้อ่าน...
+item.channel.channel._=ข้อความใหม่
+
+[osu.Game.Resources.Localisation.Web.Oauth]
+cancel=ยกเลิก
+
+[osu.Game.Resources.Localisation.Web.PageTitle]
+main.beatmapsets_controller.index=รายการบีทแมพ
+main.beatmapsets_controller.show=ข้อมูลบีทแมพ
+main.changelog_controller._=การเปลี่ยนแปลง
+main.home_controller.index=หน้าหลัก
+main.news_controller._=ข่าวสาร
+main.ranking_controller._=การจัดอันดับ
+main.users_controller._=ข้อมูลผู้เล่น
+main.wiki_controller._=วิกิ
+
+[osu.Game.Resources.Localisation.Web.Paypal.Errors]
+instrument_declined=วิธีการชำระเงินที่เลือกถูกปฏิเสธโดย PayPal
+invalid_resource_id=ไม่พบข้อมูลการชำระเงิน
+invalid_token=มีปัญหาในการชำระเงินของคุณ
+old_format=ลิงก์จ่ายเงินได้หมดอายุแล้ว โปรดลองอีกครั้ง
+resource_not_found=ไม่พบข้อมูลการชำระเงิน
+unknown=การชำระเงินถูกปฏิเสธ แต่เราไม่แน่ใจว่าทำไม
+
+[osu.Game.Resources.Localisation.Web.Rankings]
+filter.title=แสดง
+kudosu.total=ได้รับ
+kudosu.available=พร้อมใช้งาน
+kudosu.used=ใช้
+matchmaking.plays=จำนวนการเล่น
+matchmaking.rating=เรตติ้ง
+matchmaking.wins=ชัยชนะ
+type.country=ประเทศ
+type.kudosu=kudosu
+type.playlists=เพลย์ลิสต์
+spotlight.end_date=วันสิ้นสุด
+spotlight.map_count=จำนวนแม็ป
+spotlight.participants=ผู้เข้าร่วม
+spotlight.start_date=วันเริ่มต้น
+stat.accuracy=ความแม่นยำ
+stat.active_users=จำนวนผู้เล่นที่ยังมีความเคลื่อนไหวอยู่
+stat.play_count=จำนวนครั้งที่เล่น
+stat.performance=ประสิทธิภาพ​
+stat.total_score=คะแนนรวมทั้งหมด
+stat.ranked_score=คะแนนที่จัดอันดับแล้ว
+stat.average_score=คะแนนเฉลี่ย
+stat.average_performance=ค่าประสิทธิภาพเฉลี่ย
+
+[osu.Game.Resources.Localisation.Web.Report]
+comment.button=รายงาน
+comment.title=รายงานคอมเมนท์ของ {0} หรือไม่?
+user.button=รายงาน
+user.title=รายงาน {0} หรือไม่?
+
+[osu.Game.Resources.Localisation.Web.Scores]
+show.player.by=เล่นโดย
+status.non_best=เฉพาะคะแนนที่ดีที่สุดของผู้เล่น จะให้ pp
+status.no_pp=ไม่สามารถรับ pp ได้สำหรับคะแนนนี้
+status.processing=คะแนนนี้กำลังถูกคำนวนอยู่ และจะถูกแสดงในไม่ช้า
+
+[osu.Game.Resources.Localisation.Web.Sort]
+_=เรียงตาม
+all=ทั้งหมด
+friends=เพื่อน
+last_visit=ใช้งานเมื่อเร็ว ๆ นี้
+new=ล่า​สุด
+old=เก่า
+rank=อันดับ
+top=บนสุด
+username=ชื่อผู้ใช้
+
+[osu.Game.Resources.Localisation.Web.UserVerification]
+box.info.check_spam=หากไม่พบอีเมล ให้ลองค้นหาที่โฟลเดอร์สแปมของท่านดู
+box.info.recover_link=ขั้นตอนการกู้อีเมลได้ที่นี่
+box.info.reissue_link=ขอรหัสใหม่
+box.info.logout_link=ออกจากระบบ
+box_totp.heading=โปรดกรอกโค้ดจากแอป Authenticator ของคุณ
+
+[osu.Game.Resources.Localisation.Web.Users]
+blocks.button.block=บล็อก
+blocks.button.unblock=ยกเลิกการบล็อก
+card.send_message=ส่งข้อความ
+login.button=ลงชื่อเข้าใช้
+login.password=รหัสผ่าน
+login.username=ชื่อผู้ใช้
+report.button_text=รายงาน
+report.comments=ความคิดเห็นเพิ่มเติม
+report.placeholder=โปรดให้ข้อมูลที่คุณคิดว่าจะมีประโยชน์
+report.reason=เหตุผล
+report.thanks=ขอบคุณสำหรับการรายงาน
+report.actions.send=ส่งรายงาน
+report.options.cheating=เล่นผิดกติกา / โกง
+report.options.inappropriate_chat=พฤติกรรมการสนทนาที่ไม่เหมาะสม
+report.options.insults=ดูหมิ่น เหยียดหยามตนเอง / ผู้อื่น
+report.options.multiple_accounts=การใช้หลายบัญชี
+report.options.nonsense=นอกเรื่อง
+report.options.other=อื่นๆ (พิมพ์ด้านล่าง)
+report.options.spam=สแปม
+report.options.unwanted_content=ส่งลิงก์ที่มีเนื้อหาที่ไม่เหมาะสม
+show.first_members=อยู่ตั้งแต่โอสุเริ่มต้น
+show.lastvisit_online=ออนไลน์ในขณะนี้
+show.previous_usernames=เคยมีชื่อว่า
+show.cover.to_0=ซ่อนปก
+show.cover.to_1=แสดงปก
+show.daily_challenge.daily_streak_best=สตรีคประจำวันที่ดีที่สุด
+show.daily_challenge.daily_streak_current=สตรีคประจำวันปัจจุบัน
+show.daily_challenge.playcount=เข้าร่วมทั้งหมด
+show.daily_challenge.title=ชาเลนจ์\\nประจำวัน
+show.daily_challenge.top_10p_placements=ท็อป 10% แรก
+show.daily_challenge.top_50p_placements=ท็อป 50% แรก
+show.daily_challenge.weekly_streak_best=สตรีคประจำสัปดาห์ที่ดีที่สุด
+show.daily_challenge.weekly_streak_current=สตรีคประจำสัปดาห์ปัจจุบัน
+show.edit.default_playmode.is_default_tooltip=เกมโหมดหลัก
+show.extra.unranked=ยังไม่มีการเล่น
+show.extra.beatmaps.title=บีทแมพ
+show.extra.beatmaps.favourite.title=บีทแมพที่ชื่นชอบ
+show.extra.beatmaps.graveyard.title=สุสานบีทแมพ
+show.extra.beatmaps.guest.title=บีทแมพที่ได้มีส่วนร่วมในการสร้าง
+show.extra.beatmaps.loved.title=บีทแมพที่ Loved
+show.extra.beatmaps.nominated.title=บีทแมพที่ถูกเสนอชื่อแล้ว
+show.extra.beatmaps.pending.title=บีทแมพที่กำลังทำ
+show.extra.beatmaps.ranked.title=บีทแมพที่จัดอันดับแล้ว
+show.extra.historical.title=ประวัติ
+show.extra.historical.monthly_playcounts.title=ประวัติการเล่น
+show.extra.historical.monthly_playcounts.count_label=จำนวนการเล่น
+show.extra.historical.most_played.count=จำนวนครั้งที่เล่น
+show.extra.historical.most_played.title=บีทแมพที่เล่นมากที่สุด
+show.extra.historical.recent_plays.title=เล่นล่าสุด (24 ชั่วโมง)
+show.extra.historical.replays_watched_counts.title=ประวัติการดูรีเพลย์
+show.extra.historical.replays_watched_counts.count_label=การดูรีเพลย์
+show.extra.kudosu.title=Kudosu!
+show.extra.kudosu.total=Kudosu ที่ได้รับ
+show.extra.kudosu.entry.empty=ผู้ใช้คนนี้ยังไม่เคยได้รับ kudosu!
+show.extra.me.title=ฉัน!
+show.extra.medals.title=เหรียญตรา
+show.extra.recent_activity.title=ล่า​สุด
+show.extra.top_ranks.not_ranked=เฉพาะบีทแมพที่จัดอันดับแล้วเท่านั้นที่จะให้ pp
+show.extra.top_ranks.pp_weight=น้ำหนัก {0}
+show.extra.top_ranks.title=อันดับ
+show.extra.top_ranks.best.title=ประสิทธิภาพที่ดีที่สุด
+show.extra.top_ranks.first.title=อันดับที่หนึ่ง
+show.extra.top_ranks.pinned.title=คะแนนที่ปักหมุดไว้
+show.matchmaking.title=ควิกเพลย์
+show.rank.country_simple=อันดับในประเทศ
+show.rank.global_simple=อันดับทั่วโลก
+show.rank.highest=อันดับสูงสุด: {0} เมื่อ {1}
+show.season_stats.division_top_percentage=Top {0}
+show.season_stats.total_score=คะแนนรวมทั้งหมด
+show.stats.hit_accuracy=ความแม่นยำเฉลี่ย
+show.stats.hits_per_play=จำนวนฮิตต่อการเล่น
+show.stats.level=เลเวล {0}
+show.stats.level_progress=ความคืบหน้าในการอัพเลเวล
+show.stats.maximum_combo=คอมโบสูงสุด
+show.stats.medals=เหรียญตรา
+show.stats.play_count=จำนวนครั้งที่เล่น
+show.stats.play_time=เวลาการเล่นทั้งหมด
+show.stats.ranked_score=คะแนนแรงค์
+show.stats.replays_watched_by_others=ดูรีเพลย์โดยผู้อื่น
+show.stats.total_hits=ฮิตทั้งหมด
+show.stats.total_score=คะแนนรวมทั้งหมด
+status.all=ทั้งหมด
+status.online=ออนไลน์
+status.offline=ออฟไลน์
+view_mode.brick=มุมมองแบบกลุ่มก้อน
+view_mode.card=มุมมองแบบการ์ด
+view_mode.list=มุมมองแบบรายการ
+
+[osu.Game.Resources.Localisation.Web.Wiki]
+show.fallback_translation=หน้าที่คุณเรียกยังไม่ถูกแปลในภาษาที่เลือกอยู่ ({0}) กำลังแสดงเนื้อหาฉบับภาษาอังกฤษ
+show.incomplete_or_outdated=เนื้อหาในหน้านี้ยังเขียนไม่เสร็จหรือเก่าเกินไป ถ้าหากคุณช่วยได้ กรุณาแก้ไขบทความนี้
+show.needs_cleanup_or_rewrite=หน้านี้ไม่ผ่านมาตรฐานของ g0v0! wiki และต้องการการปรับปรุงหรือเขียนใหม่ หากคุณช่วยได้ กรุณาอัพเดตบทความนี้
+show.stub=บทความนี้ยังไม่สมบูรณ์และกำลังรอบางคนมาขยายบทความนี้
+show.toc=เนื้อหา
+show.edit.link=แสดงใน GitHub
+show.translation.outdated=หน้านี้มีเนื้อหาที่แปลแล้วแต่ยังไม่ถูกปรับปรุงแก้ไข โปรดตรวจสอบ {0} เพื่อข้อมูลที่ถูกต้องที่สุด (และพิจารณาอัปเดตเกี่ยวกับการแปลหากคุณสามารถช่วยเหลือได้)!
+show.translation.default=ฉบับภาษาอังกฤษ
+
+[osu.Game.Resources.Localisation.WindowsAssociationManager]
+osu_beatmap=g0v0! บีทแมพ
+osu_replay=g0v0! รีเพลย์
+osu_skin=g0v0! สกิน
+osu_protocol=g0v0!
+osu_multiplayer=g0v0! โหมดผู้เล่นหลายคน

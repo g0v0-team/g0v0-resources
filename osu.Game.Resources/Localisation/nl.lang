@@ -1,0 +1,1355 @@
+# nl. Keys must exist in en.lang; the English text lives in the code.
+
+[osu.Game.Resources.Localisation.AccountCreation]
+new_player_registration=Registreren als nieuwe speler
+lets_get_you_started=Laten we beginnen
+lets_create_an_account=Laten we een account maken!
+multi_account_warning_help=Help, ik heb geen toegang tot mijn account!
+multi_account_warning_accept=Begrepen. Dit account is voor iemand anders.
+username_description=Deze naam wordt publiek weergegeven. Geen scheldwoorden, geen imitatie van anderen. Zorg er ook voor dat je geen persoonlijke gegevens prijsgeeft!
+email_description_1=Deze wordt gebruikt voor meldingen, accountverificatie en om je wachtwoord te herstellen. Nooit voor spam.
+email_description_2=\u0020Controleer of dit adres zeker klopt!
+
+[osu.Game.Resources.Localisation.AudioSettings]
+audio_section_header=Audio
+audio_devices_header=Apparaten
+volume_header=Volume
+output_device=Afspeelapparaat
+positional_hitsound_audio_level=Stereosplitsing hitsounds
+master_volume=Hoofdvolume
+master_volume_inactive=Hoofdvolume (venster inactief)
+effect_volume=Effecten
+music_volume=Muziek
+offset_header=Offset Aanpassing
+audio_offset=Audio-offset
+suggested_offset_note=Speel een paar beatmaps om een aanbevolen offset te ontvangen!
+suggested_offset_correct=Volgens je laatste {0} play(s), is je offset goed ingesteld!
+suggested_offset_value_received=Gebaseerd op de afgelopen {0} play(s), de aanbevolen offset is {1} ms.
+apply_suggested_offset=Pas aanbevolen offset toe
+offset_wizard=Offset-assistent
+
+[osu.Game.Resources.Localisation.BeatmapOffsetControl]
+beatmap_offset=Beatmap-offset
+previous_play=Vorige play:
+previous_play_too_short_to_use_for_calibration=Vorige play te kort voor kalibratie
+calibrate_using_last_play=Kalibreren a.d.h.v. laatste play
+hit_objects_appear_later=(hitobjecten verschijnen later)
+hit_objects_appear_earlier=(hitobjecten verschijnen eerder)
+
+[osu.Game.Resources.Localisation.BeatmapOverlayStrings]
+understood=Ik begrijp het
+
+[osu.Game.Resources.Localisation.BeatmapSubmission]
+beatmap_submission_title=Beatmap insturen
+beatmap_submission_description=Deel je beatmap met iedereen!
+content_permissions=Contentrechten
+content_permissions_acknowledgement=Ik snap het
+frequently_asked_questions=Veelgestelde vragen
+submission_settings=Instellingen voor insturen
+confirm_submission=Beatmap insturen!
+exporting=Beatmap omzetten voor compatibiliteit...
+preparing=Klaarmaken voor upload...
+uploading=Inhoud beatmap uploaden...
+finishing=Afronden...
+content_permissions_disclaimer=Voordat je verdergaat, vragen we je om te controleren of de inhoud wel toegestaan is voor publicatie. Wees je ervan bewust dat jij verantwoordelijk bent voor de content die je op het platform plaatst. Als je twijfelt, vraag dan eerst toestemming aan de makers voordat je de inhoud uploadt!
+check_content_usage_guidelines=Bekijk de richtlijn contentgebruik voor meer informatie
+beatmap_ranking_criteria=Eisen voor beatmap-ranking
+beatmap_ranking_criteria_description=Weet je niet zeker of je je aan de richtlijn hebt gehouden? Kijk hem na en doorloop sneller het ranking-proces!
+submission_process=Insturen van een beatmap
+submission_process_description=Weet je niet hoe het insturen van een beatmap werkt? Lees het wikiartikel!
+mapping_help_forum=Mapping-hulp forum
+mapping_help_forum_description=Heb je vragen over het maken en insturen van maps? Stel ze in het forum!
+modding_queues_forum=Forum modding-wachtrijen
+modding_queues_forum_description=Heb je moeite met feedback krijgen? Vraag er eens voor in een modding-wachtrij!
+beatmap_submission_target_caption=Waar wil je je beatmap zetten?
+beatmap_submission_target_wip=Werk in Ontwikkeling / Hulp (nog niet af, kan niet gerankt worden)
+beatmap_submission_target_pending=Afwachtend (compleet, klaar om gerankt te worden)
+notify_for_discussion_replies=Meldingen ontvangen voor reacties
+load_in_browser_after_submission=In je browser openen na insturen
+legacy_export_disclaimer=Let op: Zodat gebruikers van alle versies van g0v0! je beatmap kunnen spelen, wordt het omgezet in een formaat die compatibel is met eerdere versies. Ook al hebben we ons best gedaan om ervoor te zorgen dat de beatmap speelbaar blijft op de manier die bedoeld is, kan het gebeuren dat gegevens verloren gaan die betrekking hebben tot functies die niet bestaan in oudere versies van g0v0!.
+empty_beatmaps_cannot_be_submitted=Lege beatmaps kunnen niet ingestuurd worden.
+update_beatmap=Beatmap updaten!
+upload_new_beatmap=NIEUWE beatmap uploaden!
+
+[osu.Game.Resources.Localisation.BindingSettings]
+shortcut_and_gameplay_bindings=Sneltoetsen en gameplayknoppen
+configure=Configureren
+change_bindings_button=globale sneltoetsen en gameplayknoppen wijzigen
+
+[osu.Game.Resources.Localisation.ButtonSystem]
+solo=solo
+multi=multi
+playlists=afspeellijsten
+play=spelen
+edit=bewerken
+browse=bladeren
+settings=instellingen
+back=terug
+exit=afsluiten
+daily_challenge=uitdaging van de dag
+mobile_disclaimer_header=Een belangrijk woordje van de ontwikkelaars!
+mobile_disclaimer_body=We hebben g0v0! op mobiele apparaten uitgebracht zodat zoveel mogelijk mensen van ons spel kunnen genieten. Maar, onze focus ligt nog steeds op de pc-versie.\n\nJe zal niet een perfecte ervaring krijgen. Misschien voelt het een beetje nalatig aan vergeleken met spellen die origineel voor mobiele apparaten gemaakt zijn.\n\nHeb nog eventjes geduld; we zijn hard aan het werk om het spel steeds beter voor jou te maken!
+
+[osu.Game.Resources.Localisation.Catch.Action]
+move_left=Naar links
+move_right=Naar rechts
+dash=Gebruik dash
+
+[osu.Game.Resources.Localisation.Catch.CatchEditor]
+fruit_tool=Fruit
+juice_stream_tool=Sapstroom
+banana_shower_tool=Bananen douche
+
+[osu.Game.Resources.Localisation.Catch.CatchRuleset]
+circle_size_description=Beïnvloedt de grootte van het fruit.
+fruit_radius=Fruit radius
+approach_rate_description=Beïnvloedt hoe vroeg het fruit het scherm in vervaagt.
+fade_in_time=Fade-in tijd
+
+[osu.Game.Resources.Localisation.Chat]
+header_title=chat
+header_description=neem deel aan de real-time discussie
+mention_user=Vermelden
+in_game_input_placeholder=druk op {0} om te chatten...
+
+[osu.Game.Resources.Localisation.Common]
+back=Terug
+next=Volgende
+finish=Voltooien
+enabled=Actief
+disabled=Uitgeschakeld
+default=Standaard
+rename=Naam wijzigen
+export=Exporteren
+width=Breedte
+height=Hoogte
+downloading=Downloaden...
+importing=Importeren...
+deselect_all=Alles deselecteren
+select_all=Alles selecteren
+beatmaps=Beatmaps
+scores=Scores
+skins=Skins
+collections=Collecties
+mod_presets=Mod presets
+name=Naam
+description=Beschrijving
+menu_bar_file=Bestand
+menu_bar_edit=Bewerken
+menu_bar_view=Weergave
+undo=Ongedaan maken
+redo=Opnieuw aanpassen
+cut=Knippen
+copy=Kopiëren
+paste=Plakken
+clone=Dupliceren
+exit=Sluiten
+caps_lock_is_active=Caps lock staat aan
+revert_to_default=Standaardinstellingen herstellen
+general=Algemeen
+copy_link=Koppeling kopiëren
+
+[osu.Game.Resources.Localisation.ContextMenu]
+view_profile=Profiel weergeven
+view_beatmap=Beatmap weergeven
+invite_player=Speler uitnodigen
+
+[osu.Game.Resources.Localisation.DailyChallenge]
+todays_daily_challenge_has_concluded=Dat was het voor de uitdaging van de dag – bedankt voor het meespelen!\n\nDe uitdaging voor morgen wordt nu voorbereid en zal snel verschijnen.
+todays_daily_challenge_is_now=De uitdaging van de dag is nu beschikbaar! Klik hier om mee te spelen.
+
+[osu.Game.Resources.Localisation.DailyChallengeStatsDisplay]
+unit_day={0}d
+unit_week={0}w
+
+[osu.Game.Resources.Localisation.DebugSettings]
+import_files=Bestanden importeren
+run_latency_certifier=Start latency certifier
+
+[osu.Game.Resources.Localisation.DefaultRankDisplay]
+play_samples_on_rank_change=Speel samples of bij rank verandering
+
+[osu.Game.Resources.Localisation.DeleteConfirmationContent]
+beatmaps=Weet je zeker dat je alle beatmaps wilt verwijderen?
+beatmap_videos=Weet je zeker dat je de videoclips van alle beatmaps wilt verwijderen? Dit kan niet ongedaan worden gemaakt!
+offsets=Weet je zeker dat je alle beatmap-offsets wilt verwijderen? Dit kan niet ongedaan worden gemaakt!
+skins=Weet je zeker dat je alle skins wilt verwijderen? Dit kan niet ongedaan worden gemaakt!
+collections=Weet je zeker dat je alle verzamelingen wilt verwijderen? Dit kan niet ongedaan worden gemaakt!
+scores=Weet je zeker dat je alle scores wilt verwijderen? Dit kan niet ongedaan worden gemaakt!
+mod_presets=Weet je zeker dat je alle mod-voorinstellingen wilt verwijderen?
+
+[osu.Game.Resources.Localisation.Dialog]
+header_text=Let op
+deletion_header_text=Weet je zeker dat je dit wilt verwijderen:
+confirm=Ja. Ga ervoor.
+cancel=Nee! Afblazen!
+
+[osu.Game.Resources.Localisation.DrawableRoomPlaylistItem]
+completed_tooltip=Je hebt deze beatmap geklaard
+
+[osu.Game.Resources.Localisation.Editor]
+beatmap_editor=Beatmap editor
+waveform_opacity=Opaciteit geluidsgolf
+show_hit_markers=Hit-indactors tonen
+auto_seek_on_placement=Automatisch doorspoelen na het plaatsen van objecten
+timing=Timing
+set_preview_point_to_current=Preview-punt op deze tijd instellen
+export_for_editing=Voor bewerken (.olz)
+export_for_compatibility=Voor compatibiliteit (.osz)
+create_new_difficulty=Nieuwe moeilijkheidsgraad aanmaken
+change_difficulty=Van moeilijkheidsgraad wisselen
+delete_difficulty=Deze moeilijkheidsgraad verwijderen
+setup_screen=configuratie
+compose_screen=composeren
+design_screen=ontwerp
+timing_screen=timing
+verify_screen=verifiëren
+playback_speed=Afspeelsnelheid
+test_beatmap=Testen!
+rotation_unsnapped={0:0.0}°
+rotation_snapped={0:0.0}° (gesnapt)
+must_be_in_editor_to_handle_links=Moet in bewerkingsmodus zijn om editor links te verwerken
+failed_to_parse_edtior_link=Analyseren van editor link mislukt
+
+[osu.Game.Resources.Localisation.EditorDialogs]
+new_difficulty_dialog_header=Wil je een lege moeilijkheidsgraad aanmaken?
+create_new=Is goed, ik begin vanaf nul!
+create_copy=Nee, maak een kopie van deze moeilijkheidsgraad
+keep_editing=Laat maar, ik wil deze moeilijkheidsgraad blijven bewerken
+save_dialog_header=Wil je de gemaakte wijzigingen opslaan?
+save=Opslaan die handel!
+forget_all_changes=Alle wijzigingen vergeten
+continue_editing=Oeps, doorgaan met bewerken
+
+[osu.Game.Resources.Localisation.EditorSetup]
+beatmap_setup=Beatmap-configuratie
+beatmap_setup_description=wijzig de algemene instellingen van je beatmap
+colours_header=Kleuren
+hit_circle_slider_combos=Hitcirkel- / slidercombo's
+design_header=Ontwerp
+enable_countdown=Aftellen inschakelen
+countdown_description=Indien ingeschakeld, zal er een "Are you ready? 3, 2, 1, GO!" aftelling toegevoegd worden aan het begin van de beatmap, zolang er genoeg tijd voor is.
+countdown_speed=Aftelsnelheid
+countdown_offset_description=Deze optie laat het aftellen één of meer beats eerder beginnen. Handig als het moment waarop het aftellen begint verkeerd klinkt.
+countdown_offset=Offset voor aftellen
+widescreen_support=Breedbeeldondersteuning
+widescreen_support_description=Geeft storyboards de volledige ruimte van het scherm, in plaats van dat ze beperkt is tot een 4:3-formaat.
+epilepsy_warning=Epilepsie-waarschuwing
+epilepsy_warning_description=Aanbevolen als het storyboard of de video delen met snel flitsende kleuren bevat.
+letterbox_during_breaks=Letterbox tijdens pauzes
+letterbox_during_breaks_description=Voegt horizontale letterboxing toe om een cinematische blik te geven tijdens pauzes.
+samples_match_playback_rate=Samples komen overeen met afspeelsnelheid
+samples_match_playback_rate_description=Wanneer ingeschakeld zullen alle samples meeversnellen of -vertragen bij het gebruik van mods die de afspeelsnelheid veranderen.
+circle_size_description=De grootte van alle hitobjecten
+drain_rate_description=De snelheid van passieve HP-drain tijdens de gameplay
+approach_rate_description=De snelheid waarmee de objecten getoond worden aan de speler
+overall_difficulty_description=De striktheid van de hit windows en de moeilijkheid van speciale objecten (bv. spinners)
+tick_rate=Tick-frequentie
+tick_rate_description=Bepaalt het aantal "ticks" dat gegenereerd wordt binnen lange hitobjecten. Een tick-frequentie van 1 genereert ticks op elke maatslag, bij een frequentie van 2 is dit twee keer per maatslag, enz.
+base_velocity=Basistempo
+base_velocity_description=Dit is het basistempo van de beatmap. Deze instelling heeft een invloed op het slidertempo, de scrolsnelheid, enz. in bepaalde spelmodi.
+metadata_header=Metadata
+romanised_artist=Geromaniseerde Artiest
+romanised_title=Geromaniseerde Titel
+creator=Maker
+source=Bron
+difficulty_name=Naam Moeilijkheidsgraad
+resources_header=Bestanden
+audio_track=Muziek Track
+click_to_select_track=Klik om een nummer te selecteren
+click_to_select_background=Klik om een achtergrondafbeelding te selecteren
+ruleset=Spelmodus ({0})
+combo_colour_prefix=Combo
+artist=Artiest
+title=Titel
+difficulty_header=Moeilijkheidsgraad
+drag_to_set_background=Sleep een afbeelding hier naartoe om de beatmap-achtergrond in te stellen!
+
+[osu.Game.Resources.Localisation.FirstRunSetupBeatmapScreen]
+header=Beatmaps Verkrijgen
+description=De levels die je in g0v0! kunt spelen noemen we "beatmaps". g0v0! heeft geen voorgeïnstalleerde beatmaps. Deze stap helpt je bij het beginnen van je beatmapcollectie.
+bundled_description=We hebben een aantal aanbevolen beatmaps, zodat je meteen van start kunt.
+bundled_button=Aanbevolen beatmaps downloaden
+downloading_in_background=Beatmaps worden in de achtergrond gedownload. Je kan doorgaan met instellen terwijl dit gebeurt!
+obtain_more_beatmaps=Je kunt ook nog veel meer beatmaps vinden via de "bladeren"-knop in het hoofdmenu.
+currently_loaded_beatmaps=Je hebt momenteel {0} beatmap(s) geïnstalleerd!
+
+[osu.Game.Resources.Localisation.FirstRunSetupOverlay]
+get_started=Aan de slag
+click_to_resume_first_run_setup_at_any_point=Klik hier om op elk moment de configuratiegids te hervatten
+first_run_setup_title=Configuratiegids
+first_run_setup_description=Configureer g0v0! naar jouw zin
+welcome_title=Welkom
+welcome_description=Welkom bij de configuratiegids! \n\ng0v0! is een spel waaraan je erg veel kunt aanpassen, en meteen de instellingen induiken is soms nogal overweldigend. Deze gids helpt je de belangrijkste opties correct in te stellen, om ervoor te zorgen dat je eerste ervaring meteen goed zit!
+ui_scale_description=De grootte van de g0v0! gebruikersinterface kan aangepast worden naar wens.
+behaviour=Gedrag
+behaviour_description=Er werd een aantal nieuwe standaardinstellingen geïmplementeerd, met het oog op het verbeteren van de spelervaring en om ervoor te zorgen dat g0v0! toegankelijker wordt voor iedereen.\n\nWe raden je van harte aan om deze nieuwe standaardinstellingen even uit te testen, maar moest je toch het gevoel van de klassieke g0v0!-versies missen kun je hieronder makkelijk deze instellingen aanpassen.
+new_defaults=Nieuwe standaardinstellingen
+classic_defaults=Klassieke standaardinstellingen
+
+[osu.Game.Resources.Localisation.GameplayMenuOverlay]
+continue=Hervatten
+retry=Opnieuw proberen
+quit=Stoppen
+failed_header=gefaald
+paused_header=gepauzeerd
+retry_count=Aantal herkansingen:
+song_progress=Voortgang nummer:
+
+[osu.Game.Resources.Localisation.GameplaySettings]
+gameplay_section_header=Gameplay
+beatmap_header=Beatmap
+audio=Audio
+h_u_d=HUD
+input=Invoer
+background=Achtergrond
+dim=Achtergrond donkerder maken
+blur=Achtergrondvervaging
+lighten_during_breaks=Speelveld lichter maken tijdens pauzes
+hud_visibility_mode=Zichtbaarheid HUD-overlay
+show_health_display_when_cant_fail=HP-balk tonen, zelfs wanneer je niet kan falen
+show_replay_settings_overlay=Overlay replayinstellingen weergeven
+fade_playfield_when_health_low=Speelveld naar rood vervagen bij lage HP
+star_fountains=Sterrenregen
+key_overlay=Toetsenoverlay altijd weergeven
+gameplay_leaderboard=Scorebord altijd tonen tijdens gameplay
+always_show_hold_for_menu_button=Altijd de "vasthouden voor menu"-knop laten zien
+require_holding_key_to_pause_gameplay=De pauze-toets moet ingehouden worden om te pauzeren
+always_play_first_combo_break=Eerste combobreak-geluid altijd afspelen
+score_display_mode=Weergavemodus score
+disable_win_key=Windows-toets uitschakelen tijdens het spelen
+mods_header=Mods
+increase_first_object_visibility=Verhoog de zichtbaarheid van het eerste object als visuele-beperkingmods zijn ingeschakeld
+hide_during_gameplay=Verbergen tijdens gameplay
+always_show_hud=Altijd
+never_show_hud=Nooit
+standardised_score_display=Gestandaardiseerd
+classic_score_display=Klassiek
+
+[osu.Game.Resources.Localisation.GeneralSettings]
+language_header=Taal
+language_dropdown=Taal
+prefer_original=Metadata in oorspronkelijke taal weergeven
+prefer_24_hour_time_display=Altijd 24-uursklok gebruiken
+update_header=Updates
+release_stream=Laatste uitgave
+check_update=Controleren op updates
+open_osu_folder=g0v0!-map openen
+export_logs=Logs exporteren
+change_folder_location=Locatie g0v0!-map wijzigen...
+run_setup_wizard=Configuratiegids starten
+running_latest_release=Je gebruikt nu de nieuwste versie van g0v0! ({0})
+
+[osu.Game.Resources.Localisation.GlobalActionKeyBinding]
+toggle_chat=Chat-overlay tonen/verbergen
+toggle_social=Social-overlay tonen/verbergen
+reset_input_settings=Invoeropties resetten
+toggle_toolbar=Toolbar in-/uitschakelen
+toggle_settings=Instellingen openen/sluiten
+toggle_beatmap_listing=Beatmap listing tonen/verbergen
+increase_volume=Volume verhogen
+decrease_volume=Volume verlagen
+toggle_mute=Dempen in-/uitschakelen
+skip_cutscene=Cutscène overslaan
+quick_retry=Snel opnieuw proberen (vasthouden)
+take_screenshot=Schermafbeelding nemen
+toggle_gameplay_mouse_buttons=Muisknoppen tijdens gameplay in-/uitschakelen
+back=Terug
+increase_scroll_speed=Scrollsnelheid verhogen
+decrease_scroll_speed=Scrollsnelheid verlagen
+select=Selecteren
+quick_exit=Snel verlaten (vasthouden)
+music_next=Volgend nummer
+music_prev=Vorig nummer
+music_play=Spelen/pauzeren
+toggle_now_playing="nu aan het afspelen"-overlay tonen/verbergen
+select_previous=Vorige selectie
+select_next=Volgende selectie
+home=Startpagina
+toggle_notifications=Notificatiepaneel tonen/verbergen
+toggle_profile=Profiel weergeven/verbergen
+pause_gameplay=Gameplay pauzeren/hervatten
+editor_setup_mode=Setup-modus
+editor_compose_mode=Composeermodus
+editor_design_mode=Ontwerpmodus
+editor_timing_mode=Timing-modus
+editor_tap_for_bpm=Tikken voor BPM
+editor_clone_selection=Selectie dupliceren
+editor_test_gameplay=Gameplay testen
+hold_for_hud=Ingedrukt houden voor HUD
+random_skin=Willekeurige skin
+toggle_pause_replay=Replay pauzeren / hervatten
+toggle_in_game_interface=In-game interface in-/uitschakelen
+toggle_in_game_leaderboard=Toggle in-game scorebord
+toggle_mod_selection=Mod-selectie tonen/verbergen
+deselect_all_mods=Alle mods deselecteren
+select_next_random=Willekeurig
+select_previous_random=Terugspoelen
+toggle_beatmap_options=Beatmap-opties
+editor_verify_mode=Verificatiemodus
+editor_nudge_left=Selectie naar links verschuiven
+editor_nudge_right=Selectie naar rechts verschuiven
+editor_flip_horizontally=Selectie horizontaal spiegelen
+editor_flip_vertically=Selectie verticaal spiegelen
+editor_increase_distance_spacing=Distance spacing vergroten
+editor_decrease_distance_spacing=Distance spacing verkleinen
+editor_cycle_previous_beat_snap_divisor=Wisselen naar vorige maatsoort
+editor_cycle_next_snap_divisor=Wisselen naar volgende maatsoort
+toggle_skin_editor=Skin-editor openen/sluiten
+toggle_fps_counter=FPS-teller tonen/verbergen
+previous_volume_meter=Vorige volumemeter
+next_volume_meter=Volgende volumemeter
+seek_replay_forward=Replay doorspoelen
+seek_replay_backward=Replay terugspoelen
+toggle_chat_focus=Focus tussen gameplay en chat wisselen
+toggle_replay_settings=Schakel herhalingsinstellingen in/uit
+save_replay=Replay opslaan
+export_replay=Replay exporteren
+editor_toggle_rotate_control=Toggle rotatie regeling
+
+[osu.Game.Resources.Localisation.GraphicsSettings]
+graphics_section_header=Grafisch
+renderer_header=Renderer
+renderer=Renderer
+frame_limiter=FPS-limiet
+threading_mode=Threading-modus
+show_fps=FPS tonen
+layout_header=Vensterindeling
+screen_mode=Venstermodus
+resolution=Resolutie
+display=Beeldscherm
+ui_scaling=UI-grootte
+screen_scaling=Venster schalen
+horizontal_position=Horizontale positie
+vertical_position=Verticale positie
+horizontal_scale=Horizontale schaal
+vertical_scale=Verticale schaal
+not_fullscreen_note=Zonder volledig scherm zal je input latency hoger worden!
+detail_settings_header=Detailinstellingen
+storyboard_video=Storyboard / video
+combo_colour_normalisation=Normalisering combokleuren
+hit_lighting=Hit-verlichting
+screenshots=Schermafbeeldingen
+screenshot_format=Bestandstype schermafbeelding
+show_cursor_in_screenshots=Menucursor tonen in schermafbeeldingen
+video_header=Video's
+use_hardware_acceleration=Hardware-acceleratie gebruiken
+jpg_web_friendly=JPG (internetvriendelijk)
+png_lossless=PNG (lossless)
+change_renderer_configuration=Het spel wordt gesloten om de renderer te wijzigen. Open het alsjeblieft opnieuw.
+
+[osu.Game.Resources.Localisation.HUD.AimErrorMeterStrings]
+hit_marker_size=Raak marker grootte
+hit_marker_size_description=Bepaalt de grootte van de markers die worden weergegeven na elke slag.
+hit_marker_style=Stijl markering centreren
+hit_marker_style_description=De visuele stijl van de Raak markers.
+average_marker_size=Gemiddelde positie marker grootte
+average_marker_size_description=Bepaalt de grootte van de marker met de gemiddelde positie.
+average_marker_style=Gemiddelde positie marker stijl
+average_marker_style_description=De visuele stijl van de gemiddelde positie marker.
+position_style=Positie weergavestijl
+position_style_description=Bepaalt of posities die worden weergegeven op de meter absoluut zijn (zoals gezien op scherm) of genormaliseerd (ten opzichte van de richting van beweging van vorige object).
+absolute=Absoluut
+normalised=Genormaliseerd
+
+[osu.Game.Resources.Localisation.HUD.BarHitErrorMeter]
+judgement_line_thickness=Dikte beoordeling lijn
+judgement_line_thickness_description=Hoe dik de afzonderlijke lijnen moeten zijn.
+colour_bar_visibility=Kleurbalken weergeven
+show_moving_average=Toon bewegende gemiddelde pijl
+show_moving_average_description=Of een pijl onder de balk moet bewegen, toont de gemiddelde fout.
+centre_marker_style=Stijl markering centreren
+centre_marker_style_description=Hoe het midden van het scherm te markeren
+centre_marker_styles_none=Geen
+centre_marker_styles_circle=Cirkel
+centre_marker_styles_line=Lijn
+label_style=Labelstijl
+label_style_description=Hoe vroeg of laat extreme dingen te laten zien
+label_styles_none=Geen
+label_styles_icons=Pictogrammen
+label_styles_text=Tekst
+
+[osu.Game.Resources.Localisation.HUD.ColourHitError]
+judgement_count=Aantal beoordelingen
+judgement_count_description=Het aantal weergegeven beoordelingen
+judgement_spacing=Beoordelingsruimte
+judgement_spacing_description=De ruimte tussen elke weergegeven beoordeling
+judgement_shape=Beoordelingsvorm
+judgement_shape_description=De vorm van elke weergegeven beoordeling
+shape_style_cricle=Cirkel
+shape_style_square=Vierkant
+
+[osu.Game.Resources.Localisation.HUD.GameplayAccuracyCounter]
+accuracy_display=Weergavemodus Nauwkeurigheid
+accuracy_display_description=Welke nauwkeurigheid modus moet worden weergegeven.
+accuracy_display_mode_standard=Standaard
+accuracy_display_mode_max=Maximaal haalbaar
+accuracy_display_mode_min=Minimum haalbaar
+
+[osu.Game.Resources.Localisation.HUD.JudgementCounterDisplay]
+judgement_display_mode=Weergave modus
+flow_direction=Teller richting
+show_judgement_names=Toon oordeelnamen
+show_max_judgement=Toon max beoordeling
+judgement_display_mode_simple=Simpel
+judgement_display_mode_misses_only=Alleen gemiste
+judgement_display_mode_normal=Normaal
+judgement_display_mode_all=Alle
+
+[osu.Game.Resources.Localisation.HUD.SongProgress]
+show_graph=Toon moeilijkheidsgraad
+show_graph_description=Of er een grafiek moet worden getoond die moeilijkheid weergeeft in de beatmap
+show_time=Toon tijd
+show_time_description=Of er labeltjes moeten worden getoond die laten zien hoeveel tijd is verstreken en hoeveel tijd resterend is
+
+[osu.Game.Resources.Localisation.HUD.SpectatorList]
+spectator_count=Toeschouwers ({0})
+
+[osu.Game.Resources.Localisation.InputSettings]
+input_section_header=Invoer
+global_key_binding_header=Algemeen
+overlays_section=Overlays
+song_select_section=Song Select
+replay_section=Replay
+audio_section=Audio
+editor_section=Editor
+reset_section_button=Alle sneltoetsen in deze sectie resetten
+key_binding_panel_header=toetsenconfiguratie
+key_binding_panel_description=Personaliseer je sneltoetsen!
+key_binding_conflict_detected=De binding die je hebt geselecteerd conflicteert met een andere binding.
+keep_existing_binding=Behoud bestaande
+apply_new_binding=Nieuwe toepassen
+action_has_no_key_binding=(geen)
+
+[osu.Game.Resources.Localisation.JoystickSettings]
+joystick_gamepad=Joystick / Controller
+deadzone_threshold=Deadzone
+
+[osu.Game.Resources.Localisation.LayoutSettings]
+checking_for_fullscreen_capabilities=Contoleren of systeem in staat is om volledig scherm te starten...
+osu_is_running_exclusive_fullscreen=g0v0! wordt in exclusief volledig scherm uitgevoerd: lagere latency gegarandeerd!
+unable_to_run_exclusive_fullscreen=Niet in staat om exclusief volledig scherm te starten: hogere input latency mogelijk.
+fullscreen_macos_note=Het volledig scherm op macOS maakt het onmogelijk om zowel spaces als de menubalk te gebruiken, en kan je computer doen vastlopen wanneer er een dialoogvenster verschijnt. De "borderless"-instelling wordt aanbevolen.
+scale_everything_excluding_overlays=Alles behalve overlays
+scale_everything=Alles
+scale_gameplay=Gameplay
+scaling_off=Uit
+
+[osu.Game.Resources.Localisation.Leaderboard]
+couldnt_fetch_scores=Ophalen van scores mislukt!
+please_select_a_beatmap=Selecteer een beatmap!
+leaderboards_are_not_available_for_this_ruleset=Rankings zijn niet beschikbaar voor deze spelmodus!
+leaderboards_are_not_available_for_this_beatmap=Rankings zijn niet beschikbaar voor deze beatmap!
+no_records_yet=Nog geen eerdere plays!
+please_sign_in_to_view_online_leaderboards=Log in om de online rankings te bekijken!
+no_team=Je zit niet op een team. Misschien moet je eens lid van eentje worden!
+
+[osu.Game.Resources.Localisation.LoginPanel]
+do_not_disturb=Niet storen
+appear_offline=Onzichtbaar
+signed_in=Ingelogd
+sign_out=Uitloggen
+account=Account
+remember_username=Gebruikersnaam onthouden
+stay_signed_in=Ingelogd blijven
+register=Registreren
+
+[osu.Game.Resources.Localisation.MaintenanceSettings]
+maintenance_section_header=Onderhoud
+select_directory=Map selecteren
+migration_in_progress=Data wordt overgezet
+migration_description=Dit kan een aantal minuten duren, afhankelijk van de snelheid van je harde schijf/schijven.
+prohibited_interact_during_migration=Vermijd elke interactie met de applicatie tijdens dit proces!
+select_new_location=Selecteer een nieuwe locatie
+target_directory_already_installed_osu=Het lijkt erop dat de doelmap al een g0v0!-installatie bevat. Deze gegevens gebruiken?
+delete_all_beatmaps=ALLE beatmaps verwijderen
+delete_all_beatmap_videos=ALLE beatmapvideo's verwijderen
+delete_all_scores=ALLE scores verwijderen
+delete_all_skins=ALLE skins verwijderen
+delete_all_collections=ALLE collecties verwijderen
+restore_all_hidden_difficulties=Alle verborgen moeilijkheidsgraden terugzetten
+restore_all_recently_deleted_beatmaps=Alle recent verwijderde beatmaps terugzetten
+delete_all_mod_presets=ALLE mod presets verwijderen
+restore_all_recently_deleted_mod_presets=Alle recent verwijderde mod presets terugzetten
+deleted_all_collections=Alle collecties verwijderd!
+no_collections_found_to_delete=Geen collecties gevonden om te verwijderen!
+deleted_all_mod_presets=Alle mod presets verwijderd!
+no_mod_presets_found_to_delete=Geen mod presets gevonden om te verwijderen!
+restored_all_deleted_mod_presets=Alle verwijderde mod presets teruggezet!
+no_mod_presets_found_to_restore=Geen mod presets gevonden om te herstellen!
+stable_directory_select_header=Selecteer de locatie van je stable-installatie
+
+[osu.Game.Resources.Localisation.Mania.Action]
+key=Toets {0}
+
+[osu.Game.Resources.Localisation.Mania.ManiaEditor]
+note_tool=Noot
+hold_note_tool=Lange noot
+
+[osu.Game.Resources.Localisation.Mania.ManiaRuleset]
+key_count_description=Beïnvloedt het aantal kolommen van knoppen op het speelveld.
+accuracy_description=Beïnvloedt timing vereisten voor noten.
+variant_description=Toetsen
+
+[osu.Game.Resources.Localisation.ModSelectOverlay]
+mod_select_title=Mod-selectie
+mod_select_description=Mods geven je verschillende opties om de gameplay boeiend te houden. Sommige mods hebben een invloed op de score die je bij een ranked-play kunt halen, andere zijn gewoon voor de lol.
+mod_customisation=Mod personaliseren
+personal_presets=Persoonlijke Presets
+add_preset=Preset toevoegen
+use_current_mods=Geselecteerde mods gebruiken
+tab_to_search=druk op tab om te zoeken...
+score_multiplier=Score Vermenigvuldiger
+
+[osu.Game.Resources.Localisation.MouseSettings]
+mouse=Muis
+not_applicable_full_screen=Niet van toepassing in volledig scherm
+high_precision_mouse=Nauwkeurige muismodus
+high_precision_mouse_tooltip=Probeert alle muisacceleratie van het besturingssysteem te omzeilen. Op windows is dit gelijk aan de "Raw Input" van voorheen.
+confine_mouse_mode=Muisaanwijzer tot venster beperken
+disable_mouse_wheel_volume_adjust=Volume-aanpassingen via muiswiel uitschakelen tijdens gameplay
+disable_mouse_wheel_volume_adjust_tooltip=Het volume kan nog steeds aangepast worden via het muiswiel door "Alt" ingedrukt te houden
+disable_clicks=Klikken uitschakelen tijdens het spelen
+enable_high_precision_for_sensitivity_adjust=Schakel nauwkeurige muismodus in om gevoeligheid aan te passen
+cursor_sensitivity=Gevoeligheid muisaanwijzer
+high_precision_platform_warning=Deze instelling veroorzaakt soms problemen op jouw platform.  Als je moeilijkheden ondervindt, is het aangeraden om de gevoeligheid extern aan te passen en om deze instelling uitgeschakeld te laten.
+always_confine=Altijd
+confine_during_gameplay=Tijdens gameplay
+never_confine=Nooit
+
+[osu.Game.Resources.Localisation.MultiplayerMatchStrings]
+stop_countdown=Aftellen stoppen
+countdown_settings=Instellingen aftellen
+start_match_width_countdown=Starten over {0}
+
+[osu.Game.Resources.Localisation.MultiplayerTeamResultsScreen]
+team_wins=Team {0} wint!
+the_teams_are_tied=De teams staan gelijk!
+
+[osu.Game.Resources.Localisation.NamedOverlayComponent]
+beatmap_listing_description=zoek naar nieuwe beatmaps
+changelog_description=volg de nieuwste dev updates van g0v0!
+dashboard_description=bekijk je vrienden en andere info
+rankings_description=ontdek de beste spelers van tegenwoordig
+news_description=helemaal bij met communitygebeurtenissen
+wiki_description=kennisbank
+
+[osu.Game.Resources.Localisation.Notifications]
+header_title=meldingen
+header_description=wachten op je
+running_tasks=Lopende taken
+clear_all=Alles wissen
+battery_low=Je batterij is bijna leeg! Sluit je apparaat aan om onderbrekingen tijdens de gameplay te voorkomen.
+game_volume_too_low=Het volume staat te laag om iets te kunnen horen! Klik hier om dit recht te zetten.
+no_autoplay_mod=Er is geen autoplay-mod beschikbaar in de geselecteerde spelmodus!
+audio_playback_issue=g0v0! is niet in staat om audio af te spelen.\\n\\nProbeer je afspeelapparaat te wijzigen naar een werkende instelling.
+score_overlay_disabled=De score-overlay is momenteel uitgeschakeld. Je kan deze terug aanzetten met {0}.
+unsupported_or_dangerous_url_protocol=De URL {0} maakt gebruik van een niet-ondersteund of onveilig protocol en wordt niet geopend.
+subsequent_messages_logged=Verdere meldingen zijn gelogd. Klik hier om de logbestanden te bekijken.
+tablet_support_disabled_due_to_error=Ondersteuning voor tablets uitgeschakeld o.w.v. een fout: "{0}"
+encountered_tablet_warning=Waarschuwing tablet ontvangen: mogelijk werkt je tablet niet naar behoren. Klik hier voor een lijst van alle ondersteunde tablets.
+unsupported_link_type=Dit linktype wordt nog niet ondersteund!
+invited_you_to_the_multiplayer={0} heeft je uitgenodigd voor de multiplayer match "{1}"! Klik om je aan te sluiten.
+missing_beatmap_for_replay=Je hebt geen beatmap voor deze replay.
+downloading_beatmap_for_replay=Downloaden van ontbrekende beatmap voor deze replay...
+mismatching_beatmap_for_replay=Je lokale kopie van de beatmap voor deze replay lijkt anders te zijn dan verwacht. Het kan zijn dat je deze moet bijwerken of opnieuw moet downloaden.
+
+[osu.Game.Resources.Localisation.NowPlaying]
+header_title=nu aan het afspelen
+header_description=het huidige nummer beheren
+
+[osu.Game.Resources.Localisation.OnlinePlay]
+supporter_only_duration_notice=Afspeellijst tijdsduur langer dan 2 weken vereist een actieve supporter tag.
+cant_invite_this_user_as=Kan deze gebruiker niet uitnodigen omdat je hem hebt geblokkeerd of omdat hij/zij jou heeft geblokkeerd.
+cant_invite_this_user_as1=Kan deze gebruiker niet uitnodigen omdat hij zich heeft afgemeld voor communicatie met niet-vrienden.
+
+[osu.Game.Resources.Localisation.OnlineSettings]
+online_section_header=Online
+alerts_and_privacy_header=Meldingen en Privacy
+notify_on_mentioned=Melding tonen wanneer je naam wordt genoemd
+notify_on_private_message=Melding tonen wanneer je een privébericht ontvangt
+notify_on_friend_presence_change=Geef een meldingsballon weer wanneer vrienden van status veranderen
+notify_on_friend_presence_change_tooltip=Je krijgt een melding als een vriend online of offline gaat.
+integrations_header=Integraties
+discord_rich_presence=Discord Rich Presence
+external_link_warning=Waarchuwing geven bij het openen van externe links
+prefer_no_video=Voorkeur geven aan downloads zonder video
+automatically_download_missing_beatmaps=Automatisch ontbrekende beatmaps downloaden
+show_explicit_content=Expliciete inhoud tonen in zoekresultaten
+hide_identifiable_information=Herkenbare info verbergen
+discord_presence_full=Volledig
+discord_presence_off=Uit
+hide_country_flags=Locatievlaggen verbergen
+
+[osu.Game.Resources.Localisation.Osu.Action]
+left_button=Linkerknop
+right_button=Rechterknop
+smoke=Rook
+
+[osu.Game.Resources.Localisation.Osu.OsuEditor]
+hit_circle_tool=Slagcirkel
+slider_tool=Slider
+spinner_tool=Spinner
+grid_from_points_tool=Raster
+toggle_grid_snap=Positie snap raster in- of uitschakelen
+
+[osu.Game.Resources.Localisation.Osu.OsuEditorSetupStrings]
+stack_leniency=Stapel Leniency
+stack_leniency_description=In de speelmodus, g0v0! stapelt noten die zich op dezelfde locatie voordoen. Het verhogen van deze waarde betekent dat het eerder noten van verdere afstand in tijd zal maken.
+
+[osu.Game.Resources.Localisation.PlaybackSettings]
+step_backward_frame=Eén beeldje terug
+step_forward_frame=Eén beeldje vooruit
+seek_backward_seconds={0} seconden terugspoelen
+seek_forward_seconds={0} seconden vooruitspoelen
+
+[osu.Game.Resources.Localisation.PlayerLoader]
+epilepsy_warning_title=Deze beatmap bevat beelden die snel van kleur veranderen
+epilepsy_warning_content=Wees voorzichtig als je last hebt van epilepsie.
+loved_beatmap_disclaimer_title=Deze beatmap is "loved"
+loved_beatmap_disclaimer_content=Er worden geen prestatiepunten toegekend. Ranglijsten kunnen gereset worden.
+qualified_beatmap_disclaimer_title=Deze beatmap is gekwalificeerd
+qualified_beatmap_disclaimer_content=Er worden geen prestatiepunten toegekend. Ranglijsten worden gereset wanneer de beatmap gerankt wordt.
+
+[osu.Game.Resources.Localisation.PopupDialog]
+update_locally_modified_text=Weet je zeker dat je deze beatmap wilt updaten?
+update_locally_modified_description=Dit zal alle lokale wijzigingen aan deze beatmap ongedaan maken.
+
+[osu.Game.Resources.Localisation.RoomStatusPill]
+ended=Afgelopen
+playing=Aan het spelen
+open_private=Open (Privé)
+open=Open
+
+[osu.Game.Resources.Localisation.RulesetSettings]
+rulesets=Spelmodi
+snaking_in_sliders=Snaking in sliders
+snaking_out_sliders=Snaking out sliders
+cursor_trail=Cursorspoor
+cursor_ripples=Cursorgolven
+playfield_border_style=Stijl randen speelveld
+no_borders=Geen
+corner_borders=Hoeken
+full_borders=Volledig
+scrolling_direction=Scrolrichting
+scrolling_up=Van onderen naar boven
+scrolling_down=Van boven naar onderen
+scroll_speed=Scrolsnelheid
+Timing_based_colouring=Noten inkleuren op basis van timing
+ruleset={0}ms (snelheid {1})
+touch_control_scheme=Aanraakbesturingsschema
+mobile_layout=Schermindeling op mobiel
+landscape_expanded_columns=Liggend (brede kolommen)
+
+[osu.Game.Resources.Localisation.ScreenImportFromStable]
+header=Importeren
+description=Als je een installatie van een vorige g0v0!-versie hebt, kun je er voor kiezen om je bestaande gegevens over te zetten. De bestanden van je bestaande installatie blijven compleet onaangeroerd.
+import_button=Gegevens van vorige versie importeren
+import_in_progress=Je gegevens worden verder geïmporteerd op de achtergrond. Je kunt de voortgang bekijken in het meldingencentrum!
+calculating=berekenen...
+data_migration_no_extra_space=Gegevensmigratie zal gebruik maken van "hard links". Geen extra schijfruimte zal gebruikt worden, en je kunt op elk moment een van de gegevensmappen verwijderen zonder de andere installatie de beïnvloeden.
+learn_about_hard_links=Meer info over hoe "hard links" werken
+lightweight_linking_not_supported=Lichtgewicht linken van bestanden wordt nog niet ondersteund op jouw besturingssysteem, dus er zal een kopie van alle bestanden gemaakt worden tijdens het importeren.
+second_copy_will_be_made_windows=Een tweede kopie van alle bestanden zal gemaakt worden tijdens het importeren. Om dit te vermijden, zorg ervoor dat de g0v0 gegevensmap op dezelfde schijf als jouw vorige g0v0! Installatie staat (en dat het bestandssysteem NTFS is).
+second_copy_will_be_made_other_platforms=Een tweede kopie van alle bestanden zal gemaakt worden tijdens het importeren. Om dit te vermijden, zorg ervoor dat de g0v0 gegevensmap op dezelfde schijf als jouw vorige g0v0! Installatie staat (en dat het bestandssysteem hard links ondersteunt).
+
+[osu.Game.Resources.Localisation.Settings]
+header_title=instellingen
+header_description=verander de manier waarop g0v0! zich gedraagt
+
+[osu.Game.Resources.Localisation.SkinComponents.BeatmapAttributeText]
+attribute=Attribuut
+template=Sjabloon
+template_description=Ondersteunt {{Label}} en {{Value}}, maar ook willekeurige attributen zoals {{StarRating}} (Zie attribuutlijst voor ondersteunde waarden).
+max_pp=Behaalbare Prestatiepunten
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableComponentStrings]
+sprite_name=Spritenaam
+font=Lettertype
+text_element_text=Tekst
+corner_radius=Hoekradius
+corner_radius_description=Hoe rond de hoeken moeten zijn.
+show_label=Label weergeven
+colour=Kleur
+text_colour=Tekstkleur
+text_weight=Tekstgewicht
+use_relative_size=Maak de grootte relatief
+collapse_during_gameplay=Verbergen tijdens gameplay
+if_enabled_the_leaderboard_will=Indien ingeschakeld, zal het scorebord compacter worden tijdens actieve gameplay.
+opacity=Transparantie
+animation_sequence=Animatievolgorde
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableModDisplay]
+show_extended_information=Extra informatie weergeven
+whether_to_show_extended_information=Of er extra informatie moet worden weergegeven voor elke mod.
+display_direction=Richting weergave
+expansion_mode=Uitklapstand
+how_the_mod_display_expands=Kies of de weergave altijd in- of uitgeklapt is, of dat het in- en uitklapt bij bediening.
+expand_on_hover=Uitklappen wanneer aangewezen
+always_contracted=Altijd ingeklapt
+always_expanded=Altijd uitgeklapt
+
+[osu.Game.Resources.Localisation.SkinEditor]
+skin_editor=Skin-editor
+components=Onderdelen
+scene_library=Scènebibliotheek
+song_select=Song Select
+gameplay=Gameplay
+settings=Instellingen ({0})
+currently_editing=Aan het bewerken:
+revert_to_default_description=Alle layout-elementen van de lagen op het huidige scherm worden hiermee teruggezet naar standaardwaarden.
+
+[osu.Game.Resources.Localisation.SkinSettings]
+skin_section_header=Skin
+current_skin=Huidige skin
+skin_layout_editor=Skin lay-out editor
+gameplay_cursor_size=Grootte gameplaycursor
+auto_cursor_size=Verander grootte van de gameplaycursor op basis van huidige beatmap
+gameplay_cursor_during_touch=Gameplaycursor tonen tijdens touch-invoer
+beatmap_skins=Beatmapskins
+beatmap_colours=Beatmapkleuren
+beatmap_hitsounds=Beatmap-hitsounds
+
+[osu.Game.Resources.Localisation.SongSelect]
+locally_modified=Lokaal
+locally_modified_tooltip=Heeft lokale wijzigingen
+for_all_difficulties=Alle moeilijkheidsgraden
+for_selected_difficulty=Voor geselecteerde moeilijkheid
+mark_as_played=Markeren als gespeeld
+clear_all_local_scores=Lokale scores wissen
+
+[osu.Game.Resources.Localisation.TabletSettings]
+tablet=Tablet
+no_tablet_detected=Geen tablet gedetecteerd!
+no_tablet_detected_description=Als je tablet niet gedetecteerd wordt, lees je [deze FAQ]({0}) om het probleem op te lossen.
+reset_to_full_area=Volledig tabletgebied terugzetten
+conform_to_current_game_aspect_ratio=Aanpassen aan beeldverhouding van venster
+x_offset=X-Offset
+y_offset=Y-Offset
+rotation=Rotatie
+aspect_ratio=Hoogte-breedteverhouding
+lock_aspect_ratio=Hoogte-breedteverhouding vastzetten
+
+[osu.Game.Resources.Localisation.Toast]
+no_key_bound=geen sneltoets toegewezen
+music_playback=Muziek afspelen
+pause_track=Nummer pauzeren
+play_track=Nummer hervatten
+restart_track=Van begin afspelen
+beatmap_saved=Beatmap opgeslagen
+skin_saved=Skin opgeslagen
+
+[osu.Game.Resources.Localisation.Toolbar]
+attempting_to_reconnect=Verbinding verbroken, we proberen je opnieuw te verbinden...
+connecting=Verbinden...
+verification_required=Verificatie vereist
+home_header_title=home
+home_header_description=terug naar hoofdmenu
+play_some_ruleset={0} spelen
+
+[osu.Game.Resources.Localisation.TouchSettings]
+touch=Aanraking
+disable_taps_during_gameplay=Tikken uitschakelen tijdens het spelen
+
+[osu.Game.Resources.Localisation.UserInterface]
+user_interface_section_header=Interface
+cursor_rotation=Cursor draaien bij slepen
+menu_cursor_size=Grootte menucursor
+show_menu_tips=Menu tips
+parallax=Parallax
+hold_to_confirm_activation_time=Activatietijd "vasthouden om te bevestigen"
+main_menu_header=Hoofdmenu
+interface_voices=Interface-stemmen
+osu_music_theme=g0v0! generiek
+intro_sequence=Intro-animatie
+background_source=Achtergrondsbron
+seasonal_backgrounds=Seizoensgebonden achtergronden
+song_select_header=Song Select
+right_mouse_scroll=Rechter muissleep om absoluut te scrollen
+show_converted_beatmaps=Geconverteerde beatmaps tonen
+stars_minimum=Toon beatmaps van
+stars_maximum=tot
+random_selection_algorithm=Algoritme willekeurige selectie
+mod_select_hotkey_style=Stijl sneltoetsen mod-selectie
+mod_select_text_search_starts_active=Automatisch focussen op zoeken tekst vak in mod selectie
+no_limit=geen limiet
+beatmap_with_storyboard=Beatmap (met storyboard / video)
+always_seasonal_backgrounds=Altijd
+never_seasonal_backgrounds=Nooit
+sometimes_seasonal_backgrounds=Soms
+mods_sequential_hotkeys=In volgorde
+mods_classic_hotkeys=Klassiek
+never_repeat_random=Geen herhalingen
+true_random=Compleet willekeurig
+
+[osu.Game.Resources.Localisation.Web.Accounts]
+notifications.title=Meldingen
+privacy.friends_only=blokkeer privéberichten van mensen niet in jouw vriendenlijst
+
+[osu.Game.Resources.Localisation.Web.Artist]
+tracklist.length=lengte
+
+[osu.Game.Resources.Localisation.Web.Authorization]
+require_login=Log in om verder te gaan.
+comment.store.disabled=Reacties zijn uitgeschakeld
+
+[osu.Game.Resources.Localisation.Web.Bbcode]
+bold=Vetgedrukt
+help=Help
+image=Afbeelding
+italic=Cursief
+link=Link
+list=Lijst
+
+[osu.Game.Resources.Localisation.Web.BeatmapDiscussions]
+index.form.beatmapset_status._=Beatmap status
+
+[osu.Game.Resources.Localisation.Web.Beatmappacks]
+show.created_by=door {0}
+
+[osu.Game.Resources.Localisation.Web.Beatmaps]
+hype.required_text=Hype: {0}/{1}
+nominations.required_text=Nimonaties: {0}/{1}
+listing.search.prompt=typ sleutelwoorden in...
+listing.search.not-found-quote=... nope, niets gevonden.
+listing.search.filters.extra=Extra
+listing.search.filters.general=Algemeen
+listing.search.filters.genre=Genre
+listing.search.filters.language=Taal
+listing.search.filters.mode=Mode
+listing.search.filters.nsfw=Expliciete Inhoud
+listing.search.filters.played=Gespeeld
+listing.search.filters.rank=Behaalde Rank
+listing.search.filters.status=Categorieën
+listing.search.sorting.title=Titel
+listing.search.sorting.artist=Artiest
+listing.search.sorting.difficulty=Moeilijkheidsgraad
+listing.search.sorting.favourites=Favorieten
+listing.search.sorting.updated=Bijgewerkt
+listing.search.sorting.ranked=Ranked
+listing.search.sorting.rating=Beoordeling
+listing.search.sorting.plays=Keren gespeeld
+listing.search.sorting.relevance=Relevantie
+listing.search.sorting.nominations=Nominaties
+general.converts=Tel geconverteerde beatmaps mee
+general.featured_artists=Uitgelichte artiesten
+general.follows=Geabonneerde mappers
+general.recommended=Aanbevolen moeilijkheid
+general.spotlights=Uitgelichte beatmaps
+mode.any=Alles
+status.any=Alles
+status.favourites=Favorieten
+status.graveyard=Begraafplaats
+status.leaderboard=Heeft Ranglijst
+status.loved=Loved
+status.mine=Mijn Mappen
+status.pending=Pending & WIP
+status.wip=WIP
+status.qualified=Gekwalificeerd
+status.ranked=Ranked
+genre.any=Alles
+genre.unspecified=Niet Gespecificeerd
+genre.video-game=Video Game
+genre.anime=Anime
+genre.rock=Rock
+genre.pop=Pop
+genre.other=Anders
+genre.novelty=Novelty
+genre.hip-hop=Hip Hop
+genre.electronic=Electronic
+genre.metal=Metal
+genre.classical=Klassiek
+genre.folk=Volksmuziek
+genre.jazz=Jazz
+language.any=Alles
+language.english=Engels
+language.chinese=Chinees
+language.french=Frans
+language.german=Duits
+language.italian=Italiaans
+language.japanese=Japans
+language.korean=Koreaans
+language.spanish=Spaans
+language.swedish=Zweeds
+language.russian=Russisch
+language.polish=Pools
+language.instrumental=Instrumentaal
+language.other=Anders
+language.unspecified=Niet Gespecificeerd
+nsfw.exclude=Verbergen
+nsfw.include=Weergeven
+played.any=Alles
+played.played=Gespeeld
+played.unplayed=Ongespeeld
+extra.video=Heeft Video
+extra.storyboard=Heeft Storyboard
+rank.xh=Zilveren SS
+rank.sh=Zilveren S
+panel.playcount=Speelaantal: {0}
+panel.favourites=Favorieten: {0}
+variant.mania.4k=4K
+variant.mania.7k=7K
+
+[osu.Game.Resources.Localisation.Web.Beatmapsets]
+availability.disabled=Deze beatmap kan momenteel niet gedownload worden.
+availability.parts-removed=Delen van deze beatmap zijn verwijderd op verzoek van de maker of een derde rechthouder.
+availability.more-info=Klik hier voor meer informatie.
+download.limit_exceeded=Niet zo snel, speel meer.
+featured_artist_badge.label=Uitgelichte artiest
+panel.download.all=download
+panel.download.video=download met video
+panel.download.no_video=download zonder video
+nsfw_badge.label=Expliciet
+show.details.by_artist=door {0}
+show.details.favourite=Markeer deze beatmapset als favoriet
+show.details.favourite_login=Log in om deze beatmap als favoriet te markeren
+show.details.mapped_by=gemapped door {0}
+show.details.unfavourite=Verwijder markering als favoriet
+show.details.download._=Downloaden
+show.details.download.no-video=zonder Video
+show.details.download.video=met Video
+show.info.description=Beschrijving
+show.info.genre=Genre
+show.info.language=Taal
+show.info.mapper_tags=Mapper Labels
+show.info.nominators=Nominatoren
+show.info.points-of-failure=Faalpunten
+show.info.source=Bron
+show.info.storyboard=Deze beatmap bevat verhaalborden
+show.info.success-rate=Slagingspercentage
+show.info.user_tags=Gebruiker Labels
+show.info.video=Deze beatmap bevat een video
+show.scoreboard.country=Landranking
+show.scoreboard.friend=Vriendenranking
+show.scoreboard.global=Globale Ranking
+show.scoreboard.team=Team Ranglijst
+show.scoreboard.headers.accuracy=Nauwkeurigheid
+show.scoreboard.headers.combo=Max. Combo
+show.scoreboard.headers.mods=Mods
+show.scoreboard.headers.player=Speler
+show.scoreboard.headers.rank=Rank
+show.scoreboard.headers.score=Score
+show.scoreboard.headers.score_total=Totale Score
+show.scoreboard.headers.time=Datum
+show.scoreboard.no_scores.country=Er heeft nog niemand uit jouw land een score behaald op deze map!
+show.scoreboard.no_scores.friend=Niemand van jouw vrienden heeft nog een score behaald op deze map!
+show.scoreboard.no_scores.global=Nog geen scores. Probeer er een paar te halen?
+show.scoreboard.no_scores.team=Niemand uit jouw team heeft nog een score behaald op deze map!
+show.stats.cs=Cirkelgrootte
+show.stats.cs-mania=Aantal toetsen
+show.stats.drain=HP Drain
+show.stats.accuracy=Nauwkeurigheidsgraad
+show.stats.ar=Approach Rate
+show.stats.stars=Sterrenmoeilijkheid
+show.stats.total_length=Lengte
+show.stats.bpm=BPM
+show.stats.count_circles=Aantal Cirkels
+show.stats.count_sliders=Aantal Sliders
+show.stats.offset=Online offset: {0}
+show.stats.user-rating=Gebruikersbeoordelingen
+show.stats.rating-spread=Rating Verspreiding
+show.stats.nominations=Nominaties
+show.stats.playcount=Playcount
+show.stats.favourites=Favorieten
+show.stats.no_favourites=Nog geen favorieten
+show.status.ranked=Ranked
+show.status.approved=Approved
+show.status.loved=Loved
+show.status.qualified=Gekwalificeerd
+show.status.wip=WIP
+show.status.pending=In behandelIng
+show.status.graveyard=Begraafplaats
+spotlight_badge.label=Uitgelicht
+
+[osu.Game.Resources.Localisation.Web.Chat]
+talking_in=je praat in {0}
+talking_with=je praat met {0}
+title_compact=chat
+channels.list.title.announce=Aankondigingen
+channels.list.title.pm=Privéberichten
+channels.list.title.public=Kanalen
+input.placeholder=stuur een bericht...
+
+[osu.Game.Resources.Localisation.Web.Comments]
+deleted=verwijderd
+deleted_count={0} verwijderde opmerking|{0} verwijderde opmerkingen
+pinned=vastgezet
+empty=Nog geen reacties.
+load_replies=antwoorden laden
+replies_count={0} antwoord|{0} antwoorden
+title=Reacties
+guest_button.new=Log in om een opmerking achter te laten
+guest_button.reply=Log in om te reageren
+placeholder.new=Typ hier een nieuwe reactie
+placeholder.reply=Type hier je reactie
+
+[osu.Game.Resources.Localisation.Web.Common]
+saved=Opgeslagen
+array_and.words_connector=,\u0020
+array_and.two_words_connector=\u0020en\u0020
+array_and.last_word_connector=, en\u0020
+buttons.back_to_previous=Terug naar vorige positie
+buttons.back_to_top=Terug naar boven
+buttons.cancel=Annuleren
+buttons.clear=Wissen
+buttons.delete=Verwijderen
+buttons.edit=Bewerken
+buttons.post=Plaatsen
+buttons.reply=Beantwoord
+buttons.see_more=toon meer
+buttons.show_deleted=Toon verwijderd
+buttons.show_more=meer weergeven
+count.hours={0} uur|{0} uren
+count.minutes={0} minuut|{0} minuten
+device.keyboard=Toetsenbord
+device.mouse=Muis
+device.tablet=Tablet
+device.touch=Touch Screen
+input.search=zoeken...
+pagination.previous=vorige
+pagination.next=volgende
+time.days_ago={0} dag geleden|{0} dagen geleden
+time.now=nu
+
+[osu.Game.Resources.Localisation.Web.Errors]
+unknown=Een onbekende fout trad op.
+
+[osu.Game.Resources.Localisation.Web.Events]
+empty=Deze gebruiker heeft in de afgelopen tijd niets bijzonders gedaan!
+
+[osu.Game.Resources.Localisation.Web.Follows]
+mapping.followers=mapping abonnees
+
+[osu.Game.Resources.Localisation.Web.Forum]
+subforums=Subforums
+
+[osu.Game.Resources.Localisation.Web.Friends]
+title_compact=vrienden
+buttons.add=voeg vriend toe
+buttons.disabled=vrienden
+buttons.remove=verwijder vriend
+
+[osu.Game.Resources.Localisation.Web.Home]
+search.placeholder=typ hier om te zoeken
+user.beatmaps.new=Nieuwe Ranked Beatmaps
+user.beatmaps.popular=Populaire Beatmaps
+
+[osu.Game.Resources.Localisation.Web.Layout]
+header.beatmapsets.show=info
+header.changelog.index=lijst
+header.help.index=index
+header.users.modding=modding
+header.users.show=info
+popup_login.login.forgot=Ik ben mijn inloggegevens vergeten
+
+[osu.Game.Resources.Localisation.Web.LegacyApiKey]
+new=Nieuwe Legacy API Sleutel
+
+[osu.Game.Resources.Localisation.Web.LegacyIrcKey]
+new=Nieuw Legacy IRC Wachtwoord
+
+[osu.Game.Resources.Localisation.Web.Matches]
+match.score.stats.combo=Combo
+match.team_types.head_to_head=Head-to-head
+match.team_types.team_versus=Team VS
+
+[osu.Game.Resources.Localisation.Web.ModelValidation]
+invalid=Ongeldig {0} opgegeven.
+user.attributes.user_email=E-mailadres
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Fulfillments]
+supporter_tag.insufficient_paid=Donatie is minder dan vereist voor supporter tag geschenk ({0} > {1})
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Store.Product]
+insufficient_stock=Er is niet genoeg van dit artikel over!
+must_separate=Dit artikel moet apart worden uitgecheckt van andere artikelen
+not_available=Dit artikel is niet beschikbaar.
+too_many=U kunt slechts {0} van dit artikel bestellen per bestelling.
+
+[osu.Game.Resources.Localisation.Web.News]
+index.title.info=Voorpagina
+
+[osu.Game.Resources.Localisation.Web.Notifications]
+delete={0} verwijderen
+loading=Ongelezen meldingen laden...
+item.channel.channel._=Nieuw bericht
+
+[osu.Game.Resources.Localisation.Web.Oauth]
+cancel=Annuleren
+
+[osu.Game.Resources.Localisation.Web.PageTitle]
+main.beatmapsets_controller.index=beatmap listing
+main.beatmapsets_controller.show=beatmap info
+main.changelog_controller._=wijzigingslogboek
+main.home_controller.index=dashboard
+main.news_controller._=nieuws
+main.ranking_controller._=rankings
+main.users_controller._=speler info
+main.wiki_controller._=wiki
+
+[osu.Game.Resources.Localisation.Web.Paypal.Errors]
+instrument_declined=De geselecteerde betaling was geweigerd door Paypal.
+invalid_resource_id=Geen betalingsinformatie gevonden.
+invalid_token=Er is een fout opgetreden bij het voltooien van uw betaling.
+old_format=De betalings link is verlopen, probeer het opnieuw.
+resource_not_found=Er is geen betalingsinformatie gevonden.
+unknown=De betaling was afgewezen, maar we weten niet zeker waarom.
+
+[osu.Game.Resources.Localisation.Web.Rankings]
+filter.title=Weergeven
+kudosu.total=Verdiend
+kudosu.available=Beschikbaar
+kudosu.used=Uitgegeven
+matchmaking.plays=Plays
+matchmaking.rating=Rating
+matchmaking.wins=Winsten
+type.country=landelijk
+type.kudosu=kudosu
+type.playlists=afspeellijsten
+spotlight.end_date=Einddatum
+spotlight.map_count=Map Aantal
+spotlight.participants=Deelnemers
+spotlight.start_date=Startdatum
+stat.accuracy=Nauwkeurigheid
+stat.active_users=Actieve gebruikers
+stat.play_count=Aantal keer gespeeld
+stat.performance=Prestatie
+stat.total_score=Totale Score
+stat.ranked_score=Gerankte Score
+stat.average_score=Gem. Score
+stat.average_performance=Gem. Prestatie
+
+[osu.Game.Resources.Localisation.Web.Report]
+comment.button=Rapporteer
+comment.title=Rapporteer {0}'s reactie?
+user.button=Rapporteer
+user.title=Rapporteer {0}?
+
+[osu.Game.Resources.Localisation.Web.Scores]
+show.player.by=Gespeeld door
+status.non_best=Enkel je beste score op een beatmap levert pp op
+status.no_pp=pp word niet opgeleverd voor deze score
+status.processing=Deze score wordt nog berekend en zal zo dadelijk getoond worden
+
+[osu.Game.Resources.Localisation.Web.Sort]
+_=Sorteren op
+all=Alles
+friends=Vrienden
+last_visit=Onlangs actief
+new=Recent
+old=Oud
+rank=Rank
+top=Beste
+username=Gebruikersnaam
+
+[osu.Game.Resources.Localisation.Web.UserVerification]
+box.info.check_spam=Controleer zeker je spam folder als je de e-mail niet terugvindt.
+box.info.recover_link=e-mail herstelproces hier
+box.info.reissue_link=vraag een andere code aan
+box.info.logout_link=uitloggen
+box_totp.heading=Voer de code van uw Authenticator App in.
+
+[osu.Game.Resources.Localisation.Web.Users]
+blocks.button.block=blokkeren
+blocks.button.unblock=deblokkeren
+card.send_message=Bericht sturen
+login.button=Inloggen
+login.password=Wachtwoord
+login.username=Gebruikersnaam
+report.button_text=rapporteer
+report.comments=Aanvullende opmerkingen
+report.placeholder=Geef alstublieft informatie die je denkt te kunnen gebruiken.
+report.reason=Reden
+report.thanks=Bedankt voor je melding!
+report.actions.send=Stuur rapport
+report.options.cheating=Valsspelen
+report.options.inappropriate_chat=Ongepast chatgedrag
+report.options.insults=Beledigen van mij / anderen
+report.options.multiple_accounts=Meerdere accounts gebruiken
+report.options.nonsense=Nonsense
+report.options.other=Anders (type hieronder)
+report.options.spam=Spammen
+report.options.unwanted_content=Linken van ongepaste inhoud
+show.first_members=Hier sinds het begin
+show.lastvisit_online=Nu online
+show.previous_usernames=vroeger bekend als
+show.cover.to_0=Omslagfoto verbergen
+show.cover.to_1=Omslagfoto tonen
+show.daily_challenge.daily_streak_best=Beste Dagelijkse Reeks
+show.daily_challenge.daily_streak_current=Huidige Dagelijkse Reeks
+show.daily_challenge.playcount=Totale deelname
+show.daily_challenge.title=Dagelijkse\\nUitdaging
+show.daily_challenge.top_10p_placements=Top 10% Plaatsing
+show.daily_challenge.top_50p_placements=Top 50% Plaatsing
+show.daily_challenge.weekly_streak_best=Beste wekelijkse reeks
+show.daily_challenge.weekly_streak_current=Huidige wekelijkse reeks
+show.edit.default_playmode.is_default_tooltip=standaard spelmode
+show.extra.unranked=Geen recente plays
+show.extra.beatmaps.title=Beatmaps
+show.extra.beatmaps.favourite.title=Favoriete Beatmaps
+show.extra.beatmaps.graveyard.title=Beatmaps in het kerkhof
+show.extra.beatmaps.guest.title=Beatmaps met gastdeelname
+show.extra.beatmaps.loved.title=Loved Beatmaps
+show.extra.beatmaps.nominated.title=Genomineerde Ranked Beatmaps
+show.extra.beatmaps.pending.title=Afwachtende Beatmaps
+show.extra.beatmaps.ranked.title=Gerankte & Goedgekeurde Beatmaps
+show.extra.historical.title=Historisch
+show.extra.historical.monthly_playcounts.title=Speelgeschiedenis
+show.extra.historical.monthly_playcounts.count_label=Aantal keer gespeeld
+show.extra.historical.most_played.count=keer gespeeld
+show.extra.historical.most_played.title=Meest Gespeelde Beatmaps
+show.extra.historical.recent_plays.title=Recent gespeeld
+show.extra.historical.replays_watched_counts.title=Kijkgeschiedenis Replays
+show.extra.historical.replays_watched_counts.count_label=Aantal Replays Bekeken
+show.extra.kudosu.title=Kudosu!
+show.extra.kudosu.total=Totaal Aantal Kudosu Verdiend
+show.extra.kudosu.entry.empty=Deze gebruiker heeft nog geen kudosu ontvangen!
+show.extra.me.title=ik!
+show.extra.medals.title=Medailles
+show.extra.recent_activity.title=Recent
+show.extra.top_ranks.not_ranked=Enkel gerankte beatmaps geven pp.
+show.extra.top_ranks.pp_weight=gewogen {0}
+show.extra.top_ranks.title=Ranks
+show.extra.top_ranks.best.title=Beste Prestatie
+show.extra.top_ranks.first.title=Eerste Ranks
+show.extra.top_ranks.pinned.title=Vastgezette Scores
+show.matchmaking.title=Ranked Spelen
+show.rank.country_simple=Landelijke Ranking
+show.rank.global_simple=Wereldwijde Ranking
+show.rank.highest=Hoogste rank: {0} op {1}
+show.season_stats.division_top_percentage=Top {0}
+show.season_stats.total_score=Totale score
+show.stats.hit_accuracy=Hit Precisie
+show.stats.level=Level {0}
+show.stats.level_progress=Voortgang naar volgend level
+show.stats.maximum_combo=Hoogste Combo
+show.stats.medals=Medailles
+show.stats.play_count=Play Count
+show.stats.play_time=Totale Speeltijd
+show.stats.ranked_score=Gerankte Score
+show.stats.replays_watched_by_others=Replays Bekeken door Anderen
+show.stats.total_hits=Totaal Aantal Hits
+show.stats.total_score=Totale Score
+status.all=Alle
+status.online=Online
+status.offline=Offline
+view_mode.brick=Baksteen weergave
+view_mode.card=Kaartweergave
+view_mode.list=Lijst weergave
+
+[osu.Game.Resources.Localisation.Web.Wiki]
+show.fallback_translation=De opgevraagde pagina is nog niet vertaald naar de geselecteerde taal ({0}). Engelse versie wordt getoond.
+show.incomplete_or_outdated=De inhoud op deze pagina is onvolledig of verouderd. Als je kunt helpen, kun je het artikel bijwerken!
+show.needs_cleanup_or_rewrite=Deze pagina beantwoordt niet aan de standaarden die we met g0v0! wiki willen bereiken, en moet opgeschoond of herschreven worden. Je kunt ons hiermee helpen door het artikel bij te werken!
+show.stub=Dit artikel is onvolledig en aan het wachten op iemand die het wilt aanvullen.
+show.toc=Inhoud
+show.edit.link=Toon op GitHub
+show.translation.outdated=Deze pagina bevat een oude vertaling van de originele inhoud. Check de {0} voor de meest accurate informatie (en overweeg de vertaling bij te werken als je wilt helpen)!
+show.translation.default=Engelse versie
+
+[osu.Game.Resources.Localisation.WindowsAssociationManager]
+osu_beatmap=g0v0! Beatmap
+osu_replay=g0v0! Replay
+osu_skin=g0v0! Skin
+osu_protocol=g0v0!
+osu_multiplayer=g0v0! Multiplayer

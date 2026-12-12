@@ -1,0 +1,115 @@
+# tg-TJ. Keys must exist in en.lang; the English text lives in the code.
+
+[osu.Game.Resources.Localisation.AccountCreation]
+new_player_registration=Сабт кардан есм бозигор ҷадид
+lets_get_you_started=Био шуруъ коним
+lets_create_an_account=Био ҳисобе ҷадид боз коним!
+multi_account_warning_help=Кумак, немитунам ҳисобам ро пайдо конам!
+multi_account_warning_accept=Комелан фаҳмидам. Ин ҳисоб барое ман нистеш.
+username_description=Ин ҳузури оммавии шумо хоҳад буд. На дашном, на тақлид. Аз фош кардани тафсилоти шахсии худ низ худдорӣ намоед!
+email_description_1=Барои огоҳиҳо, санҷиши ҳисоб ва дар сурати фаромӯш кардани пароли худ истифода мешавад. Ҳеҷ гоҳ спам.
+email_description_2=\u0020Мутмаъен бошид ке дуруст ҳастеш!
+
+[osu.Game.Resources.Localisation.AudioSettings]
+audio_section_header=Аудио
+audio_devices_header=Дастегоҳо
+volume_header=Дараҷе аудио
+output_device=Дастегоҳе хуруҷи аудио
+positional_hitsound_audio_level=Ҷудо кардан хитсаунд дар танзим стерео
+master_volume=Устод
+master_volume_inactive=Устод (бирун панҷере)
+effect_volume=Таъсир
+music_volume=Мусеғи
+offset_header=Танзиме офсет
+audio_offset=Офсете аудио
+offset_wizard=Кумаке офсет
+
+[osu.Game.Resources.Localisation.BeatmapOffsetControl]
+beatmap_offset=Офсет битмап
+previous_play=Бозӣ қабли:
+previous_play_too_short_to_use_for_calibration=Бозӣ қабли хейли кутоҳ будеш барое естефоде кардан колибре
+calibrate_using_last_play=Колибре бо естефоде кардан бозӣ қабл
+hit_objects_appear_later=(объектҳо дертар пайдо мешаванд)
+hit_objects_appear_earlier=(объектҳо зудтар пайдо мешаванд)
+
+[osu.Game.Resources.Localisation.BeatmapOverlayStrings]
+understood=Мефаҳмам
+
+[osu.Game.Resources.Localisation.BindingSettings]
+shortcut_and_gameplay_bindings=Пайвастоҳои бозӣ
+configure=Танзим кунед
+change_bindings_button=аваз кардан тугмаҳои миёнабур ва танзим бозӣ
+
+[osu.Game.Resources.Localisation.ButtonSystem]
+solo=муҷаррад
+multi=боҳам диге
+playlists=листҳое навозиш
+play=бозӣ
+edit=таҳрир
+browse=ҷустуҷӯ
+settings=танзимҳо
+back=баргард
+exit=хореҷ
+
+[osu.Game.Resources.Localisation.Chat]
+header_title=чат
+header_description=чати зинда ҳамроҳ шавед
+mention_user=Ишора
+
+[osu.Game.Resources.Localisation.Common]
+back=Баргард
+next=Баъди
+finish=Тамом
+enabled=Фаъол
+disabled=Ғайрифаъол
+default=Пешфарз
+width=Васеъ
+height=Баландӣ
+downloading=Доре даӯнлуд мешавад...
+importing=Доре воред мешавад...
+deselect_all=Бардоштан интихоб ҳаме
+select_all=Интихоб ҳаме
+beatmaps=Битмапҳо
+scores=Натиҷаҳо
+skins=Скинҳо
+collections=Маҷмӯаҳо
+mod_presets=Интихоби пешакӣ модҳо
+name=Ном
+description=Тавсиф
+menu_bar_file=Файл
+menu_bar_edit=Вироиш
+menu_bar_view=Ҷустуҷӯ
+undo=Лағв
+redo=Аз нав
+cut=Буридан
+copy=Нусха
+paste=Часбондан
+clone=Шабиеҳ сози
+exit=Хореҷ
+caps_lock_is_active=Қуфле копитол рушан ҳастеш
+revert_to_default=Баргаштан бе пешфарз
+
+[osu.Game.Resources.Localisation.ContextMenu]
+view_profile=Намоиш ҳисоб
+view_beatmap=Намоиш битмап
+
+[osu.Game.Resources.Localisation.DebugSettings]
+import_files=Воред кардан файлҳо
+
+[osu.Game.Resources.Localisation.GameplayMenuOverlay]
+continue=Давомаш
+retry=Дубора бозӣ
+quit=Хореҷ
+failed_header=таслим
+paused_header=таваққуф
+retry_count=Теъдоди дубора бозӣҳо:
+song_progress=Пешрафт мусиқӣ:
+
+[osu.Game.Resources.Localisation.GeneralSettings]
+language_header=Забон
+language_dropdown=Забон
+update_header=Навсозиҳо
+release_stream=Ривоят аслӣ
+check_update=Тафтиши навсозиҳо
+open_osu_folder=Ҷойгир g0v0! ро боз кунед
+change_folder_location=Ҷойгир g0v0! ро аваз кунед...

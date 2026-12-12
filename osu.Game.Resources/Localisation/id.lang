@@ -1,0 +1,1908 @@
+# id. Keys must exist in en.lang; the English text lives in the code.
+
+[osu.Game.Resources.Localisation.AccountCreation]
+new_player_registration=Pendaftaran pemain baru
+lets_get_you_started=Mari persiapkan dirimu
+lets_create_an_account=Mari buat akun!
+multi_account_warning_help=Tolong, akun saya tidak bisa diakses!
+multi_account_warning_accept=Saya mengerti. Akun ini bukan untuk saya.
+username_description=Nama ini akan menjadi identitas publikmu. Jangan gunakan nama yang tidak pantas atau yang menyerupai nama orang lain. Usahakan juga untuk tidak menyertakan rincian pribadimu!
+email_description_1=Alamat ini akan digunakan untuk notifikasi, verifikasi akun, dan membuktikan identitasmu apabila kamu lupa kata sandimu. Kami tidak akan pernah mengirimkan spam, selamanya.
+email_description_2=\u0020Pastikan kamu mengisi alamat ini dengan benar!
+
+[osu.Game.Resources.Localisation.AudioSettings]
+audio_section_header=Audio
+audio_devices_header=Perangkat
+volume_header=Volume
+output_device=Perangkat output
+positional_hitsound_audio_level=Pemisahan stereo hitsound
+master_volume=Master
+master_volume_inactive=Master (pada saat layar g0v0! tidak aktif)
+effect_volume=Efek
+music_volume=Lagu
+offset_header=Penyesuaian Offset
+audio_offset=Offset audio
+suggested_offset_note=Mainkan beberapa beatmap untuk menerima saran offset!
+suggested_offset_correct=Berdasarkan {0} permainan sebelumnya, offset kamu terpasang dengan benar!
+suggested_offset_value_received=Berdasarkan {0} permainan terakhir, offset yang disarankan adalah {1} ms.
+apply_suggested_offset=Terapkan saran offset
+offset_wizard=Wisaya offset
+adjust_beatmap_offset_automatically=Sesuaikan offset beatmap secara otomatis
+adjust_beatmap_offset_automatically_tooltip=Apabila diaktifkan, offset yang disarankan dari permainan terakhir pada beatmap akan diterapkan secara otomatis.
+legacy_audio_label=Gunakan mode audio lawas
+legacy_audio_tooltip=Gunakan pengaturan ini apabila kamu mengalami masalah audio. Mohon diperhatikan bahwa jeda audio yang ada akan lebih tinggi pada saat pengaturan ini aktif.
+
+[osu.Game.Resources.Localisation.BeatmapCarouselFilterGrouping]
+never_played=Tidak pernah
+other_symbols=Lainnya
+today=Hari ini
+yesterday=Kemarin
+last_week=Minggu lalu
+last_month=Bulan lalu
+months_ago={0} bulan yang lalu|{0}bulan yang lalu
+over_months_ago=Lebih dari {0} bulan yang lalu|Lebih dari {0} bulan yang lalu
+unranked=Unranked
+under_bpm=Di bawah {0} BPM
+range_bpm={0} - {1} BPM
+over_bpm=Di atas {0} BPM
+below_stars=Di bawah {0} bintang|Di bawah {0} bintang
+stars={0} bintang|{0} bintang
+over_stars=Di atas {0} bintang|Di atas {0} bintang
+minutes_or_less={0} menit atau kurang|{0} menit atau kurang
+over_minutes=Di atas {0} menit|Di atas {0} menit
+unsourced=Tidak bersumber
+not_in_collection=Tidak dalam koleksi
+my_maps=Map saya
+unplayed=Belum dimainkan
+favourites=Favorit
+
+[osu.Game.Resources.Localisation.BeatmapLeaderboardWedge]
+scope=Cakupan
+local=Lokal
+global=Global
+country=Negara
+friend=Teman
+team=Tim
+sort=Sortir
+score=Skor
+accuracy=Akurasi
+max_combo=Kombo Maks
+misses=Miss
+date=Tanggal
+personal_best=Rekor Terbaik
+personal_best_with_position=Rekor Terbaik (#{0:N0} dari {1:N0})
+
+[osu.Game.Resources.Localisation.BeatmapOffsetControl]
+beatmap_offset=Offset beatmap
+previous_play=Permainan sebelumnya:
+previous_play_too_short_to_use_for_calibration=Durasi permainan sebelumnya terlalu pendek untuk bisa dijadikan acuan
+calibrate_using_last_play=Kalibrasi beatmap ini
+hit_objects_appear_later=(objek muncul lebih akhir)
+hit_objects_appear_earlier=(objek muncul lebih awal)
+beatmap_offset_was_adjusted_to=Offset beatmap disesuaikan ke {0} ms.
+
+[osu.Game.Resources.Localisation.BeatmapOverlayStrings]
+understood=Saya mengerti
+
+[osu.Game.Resources.Localisation.BeatmapStatisticStrings]
+circles=Circle
+sliders=Slider
+spinners=Spinner
+hits=Hit
+drumrolls=Drumroll
+swells=Swell
+fruits=Fruit
+juice_streams=Juice Stream
+banana_showers=Banana Shower
+notes=Note
+hold_notes=Hold Note
+
+[osu.Game.Resources.Localisation.BeatmapSubmission]
+beatmap_submission_title=Submisi beatmap
+beatmap_submission_description=Bagikan beatmapmu kepada dunia!
+content_permissions=Perizinan konten
+content_permissions_acknowledgement=Saya mengerti
+frequently_asked_questions=Pertanyaan umum
+submission_settings=Pengaturan submisi
+confirm_submission=Kirim beatmap!
+exporting=Mengekspor beatmap untuk kompatibilitas...
+preparing=Mempersiapkan unggahan...
+uploading=Mengunggah konten beatmap...
+finishing=Menyelesaikan unggahan...
+content_permissions_disclaimer=Sebelum kamu melanjutkan, kami ingin meminta kamu untuk memastikan apakah konten yang ingin kamu unggah sudah berizin. Mohon dipahami bahwa kamu bertanggung jawab terhadap konten yang kamu unggah, dan apabila kamu ragu, kamu sebaiknya meminta izin kepada pembuat konten ini sebelum kamu menggunggah!
+check_content_usage_guidelines=Periksa pedoman penggunaan konten untuk informasi lebih lanjut
+beatmap_ranking_criteria=Kriteria ranking beatmap
+beatmap_ranking_criteria_description=Tidak yakin apakah beatmap kamu memenuhi kriteria ini? Periksa daftar persyaratannya dan percepat proses ranking beatmap kamu!
+submission_process=Proses submisi
+submission_process_description=Tidak yakin mengenai proses submisi yang ada? Pelajari entri wiki seputar proses ini!
+mapping_help_forum=Forum bantuan mapping
+mapping_help_forum_description=Memiliki pertanyaan seputar mapping dan pengunggahan beatmap? Tanyakan pertanyaanmu di forum!
+modding_queues_forum=Forum antrean modding
+modding_queues_forum_description=Kesulitan mencari masukan? Cobalah untuk bertanya pada antrean modding!
+beatmap_submission_target_caption=Ke mana kamu ingin mengirim beatmap kamu?
+beatmap_submission_target_wip=Work in Progress / Help (belum rampung, belum siap untuk di-rank)
+beatmap_submission_target_pending=Pending (rampung, siap untuk di-rank)
+notify_for_discussion_replies=Terima notifikasi untuk balasan diskusi baru
+load_in_browser_after_submission=Muat di browser setelah terkirim
+legacy_export_disclaimer=Catatan: Agar beatmap kamu bisa dimainkan oleh pengguna di semua versi g0v0!, beatmap ini akan diekspor dalam format yang kompatibel dengan g0v0! versi lawas (backwards-compatible). Meskipun kami sudah berusaha agar proses ini akan tetap membuat beatmap bisa dimainkan sebagaimana mestinya, sebagian data yang berhubungan dengan fitur yang tidak didukung oleh g0v0! versi lawas akan bisa hilang.
+empty_beatmaps_cannot_be_submitted=Kamu tidak bisa mengirim beatmap kosong.
+update_beatmap=Perbarui beatmap!
+upload_new_beatmap=Unggah beatmap BARU!
+
+[osu.Game.Resources.Localisation.BindingSettings]
+shortcut_and_gameplay_bindings=Konfigurasi tombol input dan shortcut
+configure=Atur
+change_bindings_button=ubah konfigurasi tombol input dan shortcut global
+
+[osu.Game.Resources.Localisation.BreakInfo]
+current_progress_title=Progres Saat Ini
+show_info_grade=Peringkat
+
+[osu.Game.Resources.Localisation.ButtonSystem]
+solo=solo
+multi=multi
+playlists=playlist
+play=main
+edit=sunting
+browse=telusur
+settings=pengaturan
+back=kembali
+exit=keluar
+daily_challenge=tantangan harian
+lounge=lobi
+quick_play=permainan kilat
+ranked_play=permainan ranked
+mobile_disclaimer_header=Sekapur sirih dari tim pengembang kamu!
+mobile_disclaimer_body=Walaupun kami sudah merilis g0v0! pada platform mobile untuk memaksimalkan jumlah pemain yang bisa menikmati permainan ini, fokus utama kami tetaplah g0v0! versi PC.\n\nPengalaman bermainmu tidak akan sempurna, dan bahkan bisa terasa kurang apabila dibandingkan dengan permainan lain yang dibuat untuk platform mobile lebih dulu.\n\nMohon bersabar selagi kami terus meningkatkan performa permainan kami untukmu!
+mobile_disclaimer_ok_button=Mengerti
+
+[osu.Game.Resources.Localisation.Catch.Action]
+move_left=Geser ke kiri
+move_right=Geser ke kanan
+dash=Aktifkan dash
+
+[osu.Game.Resources.Localisation.Catch.CatchEditor]
+fruit_tool=Fruit
+juice_stream_tool=Juice stream
+banana_shower_tool=Banana shower
+
+[osu.Game.Resources.Localisation.Catch.CatchRuleset]
+circle_size_description=Memengaruhi ukuran buah.
+fruit_radius=Jari-jari buah
+approach_rate_description=Memengaruhi seberapa dini buah akan tampil memudar pada layar.
+fade_in_time=Waktu pemudaran
+
+[osu.Game.Resources.Localisation.Chat]
+header_title=obrolan
+header_description=ikuti obrolan yang sedang berlangsung
+mention_user=Sebutan
+in_game_input_placeholder=tekan {0} untuk mengobrol...
+report_confirmation=Para moderator obrolan sudah menerima laporanmu. Terima kasih atas bantuanmu.
+report_confirmation_pm=Para moderator obrolan sudah menerima laporanmu. Berhubung kamu melaporkan pesan pribadi, mereka tidak akan bisa membaca riwayat percakapan ini untuk melindungi privasimu. Pastikan untuk menyertakan sebanyak mungkin rincian yang kamu bisa.\nKamu bisa mengirimkan laporan kedua yang lebih rinci apabila perlu, atau menghubungi g0v0! apabila pengguna ini sangat menyinggung.\nKamu juga bisa memblokir pengguna ini melalui tombol blokir yang ada pada halaman pengguna mereka, atau dengan mengelik kanan nama mereka pada layar obrolan dan memilih "Blokir".
+
+[osu.Game.Resources.Localisation.Collections]
+manage_collections_title=Kelola Koleksi
+collection=Koleksi
+all_beatmaps=Semua beatmap
+manage_collections=Kelola koleksi...
+create_new=Buat koleksi baru
+remove_selected_beatmap=Hapus beatmap yang dipilih
+add_selected_beatmap=Tambah beatmap yang dipilih
+
+[osu.Game.Resources.Localisation.Common]
+back=Kembali
+next=Selanjutnya
+finish=Selesai
+enabled=Diaktifkan
+disabled=Dinonaktifkan
+default=Default
+rename=Ubah nama
+export=Ekspor
+width=Lebar
+height=Tinggi
+download=Unduh
+downloading=Mengunduh...
+importing=Mengimpor...
+deselect_all=Lepas Semua
+select_all=Pilih Semua
+beatmaps=Beatmap
+scores=Skor
+skins=Skin
+collections=Koleksi
+mod_presets=Preset mod
+name=Nama
+description=Keterangan
+menu_bar_file=Berkas
+menu_bar_edit=Sunting
+menu_bar_view=Tampilan
+undo=Urungkan
+redo=Batal Urungkan
+cut=Potong
+copy=Salin
+paste=Tempel
+clone=Gandakan
+exit=Keluar
+caps_lock=Caps Lock
+caps_lock_is_active=Caps lock sedang aktif
+revert_to_default=Kembalikan ke setelan asal
+general=Umum
+open_link=Buka
+copy_link=Salin tautan
+manage=Kelola...
+details=Rincian...
+mapper=Mapper
+delete_with_confrmation=Hapus...
+go_to_beatmap=Tuju beatmap
+view_in_browser=Lihat di browser
+create_copy=Buat salinan
+items_count={0} item|{0} item
+beatmaps_count={0} beatmap|{0}beatmap
+
+[osu.Game.Resources.Localisation.ContextMenu]
+view_profile=Lihat profil
+view_beatmap=Lihat beatmap
+invite_player=Undang ke ruangan
+spectate_player=Tonton
+duel_player=Duel
+confirm_block_user=Apakah kamu yakin ingin memblokir {0}?
+confirm_unblock_user=Apakah kamu yakin ingin membuka blokir {0}?
+
+[osu.Game.Resources.Localisation.DailyChallenge]
+todays_daily_challenge_has_concluded=Tantangan harian untuk hari ini telah berakhir – terima kasih sudah bermain!\n\nTantangan untuk besok saat ini sedang dipersiapkan dan akan segera hadir.
+todays_daily_challenge_is_now=Tantangan harian untuk hari ini saat ini sedang berlangsung! Klik di sini untuk memainkan tantangan ini.
+todays_challenge=Tantangan Hari Ini
+difficulty_info=Tingkat kesulitan: {0}
+section_time_remaining=Waktu tersisa
+section_score_breakdown=Rincian skor
+section_total_passes=Jumlah permainan tuntas
+section_cumulative_score=Jumlah skor kumulatif
+section_events=Peristiwa
+you=Kamu
+score_breakdown_bar_tooltip={0:N0} permainan yang tuntas dalam rentang {1:N0} - {2:N0}
+
+[osu.Game.Resources.Localisation.DailyChallengeStatsDisplay]
+unit_day={0}hr
+unit_week={0}mg
+
+[osu.Game.Resources.Localisation.DebugSettings]
+import_files=Impor berkas
+import_selected_file=Impor berkas yang dipilih
+import_all_files_from_directory=Impor semua berkas dari direktori
+import_all_files_from_directory_tooltip=Mengimpor semua berkas g0v0! dari direktori yang dipilih
+select_file=Pilih berkas
+run_latency_certifier=Jalankan penguji latensi
+
+[osu.Game.Resources.Localisation.DefaultRankDisplay]
+play_samples_on_rank_change=Putar sampel suara pada perubahan peringkat
+
+[osu.Game.Resources.Localisation.DeleteConfirmationContent]
+beatmaps=Apakah kamu yakin ingin menghapus semua beatmap?
+beatmap_videos=Apakah kamu yakin ingin menghapus semua video beatmap? Tindakan ini tidak bisa diurungkan!
+offsets=Apakah kamu yakin ingin mengatur ulang semua offset lokal beatmap? Tindakan ini tidak bisa diurungkan!
+skins=Apakah kamu yakin ingin menghapus semua skin? Tindakan ini tidak bisa diurungkan!
+collections=Apakah kamu yakin ingin menghapus semua koleksi? Tindakan ini tidak bisa diurungkan!
+scores=Apakah kamu yakin ingin menghapus semua skor? Tindakan ini tidak bisa diurungkan!
+mod_presets=Apakah kamu yakin ingin menghapus semua preset mod?
+
+[osu.Game.Resources.Localisation.Dialog]
+header_text=Perhatian
+deletion_header_text=Apakah kamu yakin ingin menghapus item berikut:
+confirm=Ya. Lanjutkan.
+cancel=Tidak! Batalkan pilihan saya
+stable_directory_location_header_text=Lokasi pemasangan stable gagal ditentukan secara otomatis.
+stable_directory_location_body_text=Pemasangan g0v0! yang sudah ada tidak bisa ditemukan. Apabila kamu tahu di mana letak pemasangan ini, kamu bisa membantu untuk mengarahkan ke lokasi ini.
+stable_directory_location_ok_button=Tentu saja! Saya tahu di mana letak pemasangan ini!
+stable_directory_location_cancel_button=Sebenarnya, saya tidak memiliki stable yang terpasang.
+beatmap_clear_scores_body_text=Semua skor lokal pada {0}
+close_playlist_header_text=Apakah kamu yakin ingin menutup playlist berikut:
+confirm_abort_match_header_text=Apakah kamu yakin ingin membatalkan pertandingan ini?
+confirm_exit_header_text=Apakah kamu yakin ingin keluar dari g0v0!?
+confirm_exit_body_text=Kesempatan terakhir untuk berubah pikiran
+confirm_exit_body_text_ongoing_operations=Terdapat beberapa tindakan di belakang layar yang akan dibatalkan apabila kamu melanjutkan:\n\n{0}
+confirm_exit_body_text_other_ongoing_operations=Terdapat beberapa tindakan di belakang layar yang akan dibatalkan apabila kamu melanjutkan:\n\n{0}\n\ndan {1} tindakan lainnya.
+confirm_exit_ok_button=Biarkan saya keluar!
+confirm_exit_cancel_button=Mungkin sebentar lagi...
+confirm_discard_changes_header_text=Apakah kamu yakin ingin kembali?
+confirm_discard_changes_body_text=Hal ini akan membuang segala perubahan yang belum disimpan
+confirm_discard_changes_cancel_button=Tidak, saya tidak bermaksud
+external_link_body_text=Apakah kamu yakin ingin membuka tautan berikut ini pada browser web?\n\n{0}
+external_link_ok_button=Buka di browser
+delete_comment_body_text=Apakah kamu yakin ingin menghapus komentar ini?
+confirm_exit_multiplayer_match_body_text=Apakah kamu yakin ingin meninggalkan permainan multiplayer ini?
+
+[osu.Game.Resources.Localisation.DrawableRoomPlaylistItem]
+completed_tooltip=Kamu sudah menyelesaikan beatmap ini
+
+[osu.Game.Resources.Localisation.Editor]
+beatmap_editor=Editor beatmap
+waveform_opacity=Opasitas gelombang
+show_storyboard=Tampilkan storyboard
+show_hit_markers=Tampilkan penanda hit
+auto_seek_on_placement=Sesuaikan posisi linimasa setelah menempatkan objek
+timing=Timing
+set_preview_point_to_current=Tetapkan waktu saat ini sebagai titik pratinjau
+snap_all_notes_to_current_snap_divisor=Ratakan semua objek permainan ke derik ketukan saat ini
+adjust_existing_objects_on_timing_changes=Pindahkan objek yang sudah ditempatkan pada saat mengubah timing
+export_for_editing=Untuk menyunting (.olz)
+export_for_compatibility=Untuk kompatibilitas (.osz)
+export_guest_difficulty=Tingkat kesulitan tamu (.osu)
+create_new_difficulty=Buat tingkat kesulitan baru
+change_difficulty=Sunting tingkat kesulitan lain
+delete_difficulty=Hapus tingkat kesulitan
+edit_externally=Sunting secara eksternal
+submit_beatmap=Kirim beatmap
+setup_screen=pengaturan
+compose_screen=gubah
+design_screen=desain
+timing_screen=timing
+verify_screen=verifikasi
+playback_speed=Kecepatan pemutaran
+test_beatmap=Uji Beatmap!
+rotation_unsnapped={0:0}°
+rotation_snapped={0:0}° (sesuai sudut)
+limit_placement_to_current_time=Batasi penempatan ke waktu saat ini
+contract_sidebars=Sembunyikan panel samping pada saat tidak dilayangi oleh kursor
+must_be_in_editor_to_handle_links=g0v0! harus berada pada mode edit untuk menangani tautan editor
+failed_to_parse_edtior_link=Tautan editor gagal diurai
+timeline=Linimasa
+timeline_show_timing_changes=Tampilkan perubahan timing
+Finish editing and import changes=Selesaikan penyuntingan dan impor perubahan
+timeline_show_breaks=Tampilkan jeda
+timeline_show_ticks=Tampilkan tick
+bookmarks=Markah
+add_bookmark=Tambah markah
+remove_closest_bookmark=Hapus markah terdekat
+seek_to_previous_bookmark=Tuju markah sebelumnya
+seek_to_next_bookmark=Tuju markah selanjutnya
+reset_bookmarks...=Atur ulang markah...
+open_info_page=Buka halaman informasi beatmap
+open_discussion_page=Buka halaman diskusi beatmap
+check_current_difficulty=Tingkat kesulitan saat ini
+check_entire_beatmap_set=Keseluruhan set beatmap
+ruleset_not_support_saving=Maaf, penyimpanan saat ini belum didukung untuk ruleset ini!
+export_failed=Ekspor gagal!
+import_failed=Impor gagal!
+open_folder=Buka folder
+external_edit_cleaning_up=Membersihkan...
+external_edit_exporting=Mengekspor untuk penyuntingan...
+beatmap_mounted_externally=Beatmap ini dikaitkan secara eksternal
+external_edit_mounted_explanation=Segala perubahan yang dibuat pada folder yang diekspor akan diimpor ke dalam permainan, yang meliputi penambahan, modifikasi, dan penghapusan berkas.
+new_combo=Kombo baru
+bank=Bank
+normal_bank=Bank normal
+addition_bank=Bank tambahan
+sample_volume=Volume
+sample=Sampel
+sample_set=Set sampel
+select_tool=Pilih
+synchronise=Sinkronkan...
+seek_backwards=Geser mundur
+seek_forwards=Geser maju
+seek_to_previous_timing_point=Tuju titik timing sebelumnya
+seek_to_next_timing_point=Tuju titik timing selanjutnya
+seek_to_start=Tuju objek pertama / awal lagu
+play_from_start=Mainkan dari awal lagu
+toggle_pause=Jeda linimasa
+seek_to_end=Tuju objek terakhir / akhir lagu
+toggle_new_combo=Pasang kombo baru
+toggle_whistle_sound=Pasang suara whistle
+toggle_finish_sound=Pasang suara finish
+toggle_clap_sound=Pasang suara clap
+toggle_normal_auto_bank=Atur bank sampel normal ke auto
+toggle_normal_normal_bank=Atur bank sampel normal ke normal
+toggle_normal_soft_bank=Atur bank sampel normal ke soft
+toggle_normal_drum_bank=Atur bank sampel normal ke drum
+toggle_addition_auto_bank=Atur bank sampel tambahan ke auto
+toggle_addition_normal_bank=Atur bank sampel tambahan ke normal
+toggle_addition_soft_bank=Atur bank sampel tambahan ke soft
+toggle_addition_drum_bank=Atur bank sampel tambahan ke drum
+toggle_distance_snap=Aktifkan jentikan jarak
+
+[osu.Game.Resources.Localisation.EditorDialogs]
+new_difficulty_dialog_header=Apakah kamu ingin membuat tingkat kesulitan baru dari awal?
+create_new=Ya, saya ingin membuat tingkat kesulitan yang baru!
+create_copy=Tidak, saya ingin menyalin tingkat kesulitan ini
+keep_editing=Saya tetap ingin menyunting tingkat kesulitan ini
+save_dialog_header=Apakah kamu ingin menyimpan perubahan yang kamu buat?
+save=Simpan hasil karya saya!
+forget_all_changes=Buang semua perubahan
+continue_editing=Ups, lanjutkan menyunting
+editor_reload_dialog_header=Editor harus dimuat ulang untuk menerapkan perubahan ini. Beatmap ini akan disimpan.
+discard_unsaved_changes_dialog_header=Batalkan semua perubahan yang belum disimpan? Tindakan ini tidak bisa diurungkan.
+save_required_dialog_header=Beatmap ini akan disimpan untuk melangsungkan tindakan ini.
+sounds_good=Tidak masalah!
+delete_difficulty_details=Tingkat kesulitan "{0}" dengan {1} objek
+sync_metadata_confirmation_body=Tindakan ini akan menimpa artis, judul, sumber, dan tag pada semua tingkat kesulitan lainnya. Proses ini tidak bisa diurungkan.
+all_bookmarks=Semua Markah
+snap_all_notes_confirmation_header=Ratakan semua objek permainan ke derik ketukan saat ini?
+snap_all_notes_confirmation_body=Semua objek permainan pada tingkat kesulitan ini akan diratakan ke titik terdekat pada derik ketukan yang sedang kamu gunakan. Durasi slider dan hold note yang ada mungkin akan dapat berubah. Kamu bisa mengurungkan hal ini dari riwayat editor.
+sync_timing_confirmation_header=Sinkronkan atribut timing?
+sync_timing_confirmation_body=Pilih atribut timing untuk disinkronkan dari tingkat kesulitan ini ke tingkat kesulitan lainnya. Tindakan ini tidak dapat diurungkan.
+sync_timing_option_bookmarks=Markah
+sync_timing_option_preview_point=Titik pratinjau
+
+[osu.Game.Resources.Localisation.EditorSetup]
+beatmap_setup=Pengaturan Beatmap
+beatmap_setup_description=ubah pengaturan umum beatmap kamu
+colours_header=Warna
+accent_colours_in_beatmap_background=Warna aksen dari latar beatmap:
+hit_circle_slider_combos=Kombo Hit Circle / Slider
+design_header=Desain
+enable_countdown=Aktifkan hitungan mundur
+countdown_description=Apabila diaktifkan, hitungan mundur "Are you ready? 3, 2, 1, GO!" akan disisipkan pada awal beatmap di kala terdapat cukup waktu.
+countdown_speed=Kecepatan hitungan mundur
+countdown_offset_description=Apabila hitungan mundur tidak terdengar selaras, gunakan pengaturan ini untuk memundurkan hitungan mundur sejauh satu beat atau lebih.
+countdown_offset=Offset hitungan mundur
+widescreen_support=Dukungan layar lebar
+widescreen_support_description=Memungkinkan storyboard untuk menggunakan semua ruang pada layar, alih-alih hanya terbatas pada area 4:3.
+epilepsy_warning=Peringatan epilepsi
+epilepsy_warning_description=Disarankan apabila storyboard atau video ini mengandung adegan dengan warna yang berkelip secara cepat.
+letterbox_during_breaks=Efek letterbox pada saat break
+letterbox_during_breaks_description=Menampilkan kotak hitam di bagian atas dan bawah layar pada saat break untuk efek dramatis seperti di film-film.
+samples_match_playback_rate=Sesuaikan laju pemutaran sampel dengan lagu
+samples_match_playback_rate_description=Apabila diaktifkan, semua sampel suara akan ikut melaju atau melambat pada saat mod yang mengubah kecepatan lagu sedang aktif.
+circle_size_description=Ukuran semua objek permainan
+drain_rate_description=Laju penurunan nyawa pasif selama waktu bermain
+approach_rate_description=Kecepatan kemunculan objek permainan
+overall_difficulty_description=Keketatan rentang waktu penilaian dan tingkat kesulitan berbagai objek khusus (mis. spinner)
+tick_rate=Tick Rate
+tick_rate_description=Menentukan jumlah "tick" yang akan dihasilkan pada objek permainan yang mendukung tick. Tick rate 1 akan menghasilkan satu tick per beat, 2 akan menghasilkan dua tick per beat, dst.
+base_velocity=Base Velocity
+base_velocity_description=Kecepatan dasar beatmap, yang memengaruhi hal-hal seperti kecepatan slider (slider velocity) dan kecepatan gulir not (scroll speed) pada ruleset tertentu.
+metadata_header=Metadata
+romanised_artist=Artis (Teromanisasi)
+romanised_title=Judul (Teromanisasi)
+creator=Pembuat
+source=Sumber
+difficulty_name=Nama Tingkat Kesulitan
+resources_header=Sumber Daya
+audio_track=Berkas Lagu
+video=Video
+video_hint=Apabila tersedia, video ini akan digunakan sebagai latar beatmap alih-alih gambar latar yang statis. Unduhan beatmap akan selalu ditawarkan baik dengan atau tanpa video, sehingga apabila kamu menambahkan video, gambar latar yang sesuai sebaiknya juga harus ditambahkan.
+custom_sample_sets=Set sampel khusus
+click_to_select_track=Klik untuk memilih berkas lagu
+click_to_select_video=Klik untuk memilih video
+click_to_select_background=Klik untuk memilih gambar latar
+application_scope_selection_title=Terapkan perubahan ini pada semua tingkat kesulitan?
+apply_to_all_difficulties=Terapkan pada semua tingkat kesulitan
+apply_to_this_difficulty=Hanya terapkan pada tingkat kesulitan ini
+sync_metadata_with_all_difficulties=Sinkronkan metadata dengan semua tingkat kesulitan
+sync_metadata_with_all_difficulties_tooltip=Menyalin artis, judul, sumber, dan tag ke semua tingkat kesulitan.
+ruleset=Ruleset ({0})
+combo_colour_prefix=Kombo
+artist=Artis
+title=Judul
+difficulty_header=Tingkat Kesulitan
+drag_to_set_background=Seret gambarmu ke sini untuk memasang gambar latar pada beatmap!
+drag_to_set_video=Tarik video ke sini untuk memasang video beatmap!
+
+[osu.Game.Resources.Localisation.FirstRunSetupBeatmapScreen]
+header=Memperoleh Beatmap
+description="Beatmap" adalah level permainan kami. Pada saat g0v0! pertama dijalankan, g0v0! belum akan memiliki beatmap apa pun yang bisa dimainkan. Langkah ini akan membantumu untuk mengisi koleksi beatmap milikmu.
+bundled_description=Untuk membantu kamu memulai, kami memiliki beberapa beatmap yang kami rekomendasikan.
+bundled_button=Dapatkan beatmap yang direkomendasikan
+downloading_in_background=Beatmap akan diunduh di latar belakang. Kamu bisa melanjutkan pengaturan selagi unduhan ini berlangsung!
+obtain_more_beatmaps=Kamu juga bisa memperoleh lebih banyak beatmap melalui tombol "telusur" yang terdapat pada menu utama kapan saja.
+currently_loaded_beatmaps=Kamu saat ini memiliki {0} beatmap yang termuat!
+
+[osu.Game.Resources.Localisation.FirstRunSetupOverlay]
+get_started=Mulai
+click_to_resume_first_run_setup_at_any_point=Klik untuk melanjutkan pengaturan dasar kapan saja
+first_run_setup_title=Pengaturan dasar
+first_run_setup_description=Atur g0v0! agar nyaman kamu mainkan
+welcome_title=Selamat Datang
+welcome_description=Selamat datang di panduan pengaturan dasar!\n\ng0v0! adalah permainan yang sangat kaya akan pengaturan, di mana berbagai pilihan yang ada terkadang bisa terkesan membingungkan bagi pemain pemula.\n\nPanduan ini akan membantu kamu menyiapkan berbagai pengaturan penting agar kamu bisa langsung bermain tanpa masalah!
+ui_scale_description=Ukuran tampilan antarmuka g0v0! bisa diatur sesuai dengan yang kamu inginkan.
+behaviour=Perilaku
+behaviour_description=g0v0! kini hadir dengan setelan asal baru, yang ditujukan untuk memperkaya pengalaman bermainmu dan menjadikan g0v0! lebih ramah akses bagi semua.\n\nKami menyarankanmu untuk menggunakan setelan asal yang baru, namun apabila kamu menginginkan g0v0! untuk lebih berperilaku seperti g0v0! versi klasik, kamu bisa menyesuaikan setelan asal tertentu di bawah ini.
+new_defaults=Setelan asal baru
+classic_defaults=Setelan asal klasik
+
+[osu.Game.Resources.Localisation.GameplayMenuOverlay]
+continue=Lanjutkan
+retry=Coba Lagi
+quit=Keluar
+failed_header=permainan gagal
+paused_header=permainan dijeda
+retry_count=Jumlah percobaan ulang:\u0020
+song_progress=Progres lagu:\u0020
+
+[osu.Game.Resources.Localisation.GameplaySettings]
+gameplay_section_header=Permainan
+beatmap_header=Beatmap
+audio=Audio
+h_u_d=HUD
+input=Input
+background=Latar Belakang
+dim=Keredupan latar
+blur=Keburaman latar
+lighten_during_breaks=Buat layar permainan menjadi lebih cerah pada saat break
+hud_visibility_mode=Tampilkan menu HUD
+show_health_display_when_cant_fail=Selalu tampilkan bilah nyawa bahkan pada saat kamu tidak mungkin gagal
+show_replay_settings_overlay=Tampilkan overlay pengaturan tayangan ulang
+fade_playfield_when_health_low=Buat layar permainan berpendar merah ketika nyawa hampir habis
+star_fountains=Semburan bintang
+key_overlay=Selalu tampilkan overlay input
+gameplay_leaderboard=Selalu tampilkan papan peringkat dalam permainan
+always_show_hold_for_menu_button=Selalu tampilkan tombol "Tahan untuk menampilkan menu"
+require_holding_key_to_pause_gameplay=Wajibkan menahan tombol untuk menjeda permainan
+always_play_first_combo_break=Selalu putar efek suara miss pada combo break pertama
+score_display_mode=Mode tampilan penghitung skor
+disable_win_key=Nonaktifkan tombol Windows selagi bermain
+mods_header=Mod
+increase_first_object_visibility=Tingkatkan keterlihatan objek pertama pada saat menggunakan mod yang menyamarkan tampilan objek
+hide_during_gameplay=Sembunyikan dalam permainan
+always_show_hud=Selalu
+never_show_hud=Tidak pernah
+standardised_score_display=Terstandardisasi
+classic_score_display=Klasik
+
+[osu.Game.Resources.Localisation.GeneralSettings]
+language_header=Bahasa
+language_dropdown=Bahasa
+prefer_original=Utamakan metadata dalam bahasa aslinya
+prefer_24_hour_time_display=Utamakan format waktu 24 jam
+installation_header=Instalasi
+quick_actions_header=Tindakan Cepat
+update_header=Pembaruan
+release_stream=Versi rilis g0v0!
+check_update=Perbarui g0v0!
+checking_for_updates=Memeriksa pembaruan
+open_osu_folder=Buka folder g0v0!
+export_logs=Ekspor log
+change_folder_location=Ubah lokasi folder g0v0!...
+change_folder_location_tooltip=Pindahkan data kamu saat ini ke folder baru, atau arahkan g0v0! ke data cadangan di lokasi yang sudah ada.
+run_setup_wizard=Jalankan pengaturan dasar
+report_issue=Laporkan masalah
+report_issue_tooltip=Laporkan masalah dengan permainan kepada para pengembang.
+change_release_stream_package_warning=Periksa pengelola / penyedia paket yang kamu gunakan untuk memperoleh versi rilis lainnya.
+change_release_stream_confirmation=Apakah kamu yakin ingin menjalankan versi permainan yang bisa jadi tidak stabil?
+change_release_stream_confirmation_info=Apabila kamu menemui masalah pada saat memulai permainan, kamu biasanya akan bisa menjalankan berkas instalasi dari situs resmi untuk memulihkan permainanmu.
+release_stream_non_stable_upgrade_information=Mohon diperhatikan bahwa pada saat menjalankan versi rilis non-stable, g0v0! masih akan bisa diperbarui ke versi stable apabila versi ini lebih baru.
+running_latest_release=Kamu sedang menjalankan versi rilis terbaru ({0})
+
+[osu.Game.Resources.Localisation.GlobalActionKeyBinding]
+toggle_chat=Tampilkan layar obrolan
+toggle_social=Tampilkan layar sosial
+reset_input_settings=Atur ulang semua tombol input
+toggle_toolbar=Tampilkan toolbar
+toggle_settings=Tampilkan menu pengaturan
+toggle_beatmap_listing=Tampilkan daftar beatmap
+increase_volume=Perbesar volume
+decrease_volume=Perkecil volume
+toggle_mute=Senyapkan lagu
+skip_cutscene=Lewati cutscene
+quick_retry=Ulang permainan (tahan)
+take_screenshot=Ambil tangkapan layar
+take_and_upload_screenshot=Ambil dan unggah tangkapan layar
+toggle_gameplay_mouse_buttons=Aktifkan/nonaktifkan tombol mouse
+back=Kembali
+increase_scroll_speed=Tingkatkan kecepatan gulir not
+decrease_scroll_speed=Turunkan kecepatan gulir not
+select=Pilih
+quick_exit=Keluar dari permainan (tahan)
+music_next=Lagu berikutnya
+music_prev=Lagu sebelumnya
+music_play=Putar/hentikan lagu
+toggle_now_playing=Tampilkan lagu saat ini
+select_previous=Pilihan sebelumnya
+select_next=Pilihan berikutnya
+activate_previous_set=Aktifkan set sebelumnya
+activate_next_set=Aktifkan set selanjutnya
+expand_previous_group=Perluas grup sebelumnya
+expand_next_group=Perluas grup selanjutnya
+toggle_current_group=Perluas grup saat ini
+home=Menu utama
+toggle_notifications=Tampilkan notifikasi
+toggle_profile=Tampilkan profil
+pause_gameplay=Jeda/lanjutkan permainan
+editor_setup_mode=Mode Setup
+editor_compose_mode=Mode Compose
+editor_design_mode=Mode Design
+editor_timing_mode=Mode Timing
+editor_tap_for_bpm=Ketuk untuk BPM
+editor_clone_selection=Gandakan pilihan
+editor_cycle_grid_spacing=Ubah lebar kisi
+editor_cycle_grid_type=Ubah jenis kisi
+editor_test_gameplay=Uji beatmap
+hold_for_hud=Tampilkan HUD sementara (tahan)
+random_skin=Skin acak
+previous_skin=Skin sebelumnya
+next_skin=Skin selanjutnya
+toggle_pause_replay=Jeda / lanjutkan tayangan ulang
+toggle_in_game_interface=Tampilkan HUD
+toggle_in_game_leaderboard=Tampilkan papan peringkat
+toggle_mod_selection=Tampilkan layar pemilihan mod
+deselect_all_mods=Lepas semua pilihan mod
+select_next_random=Acak
+select_previous_random=Kembali ke beatmap sebelumnya
+toggle_beatmap_options=Pengaturan beatmap
+editor_verify_mode=Mode Verify
+editor_nudge_left=Geser pilihan ke kiri
+editor_nudge_right=Geser pilihan ke kanan
+editor_flip_horizontally=Cerminkan pilihan secara horizontal
+editor_flip_vertically=Cerminkan pilihan secara vertikal
+editor_increase_distance_spacing=Tingkatkan nilai distance spacing
+editor_decrease_distance_spacing=Turunkan nilai distance spacing
+editor_cycle_previous_beat_snap_divisor=Ubah derik ketukan ke nilai sebelumnya
+editor_cycle_next_snap_divisor=Ubah derik ketukan ke nilai berikutnya
+toggle_skin_editor=Tampilkan editor skin
+toggle_fps_counter=Tampilkan FPS
+previous_volume_meter=Pengatur volume sebelumnya
+next_volume_meter=Pengatur volume berikutnya
+seek_replay_forward=Mundurkan tayangan ulang
+seek_replay_backward=Majukan tayangan ulang
+step_replay_forward=Majukan tayangan ulang satu frame
+step_replay_backward=Mundurkan tayangan ulang satu frame
+fast_forward_replay=Percepat tayangan ulang
+toggle_chat_focus=Tampilkan obrolan yang terfokus
+toggle_replay_settings=Tampilkan pengaturan tayangan ulang
+save_replay=Simpan tayangan ulang
+export_replay=Ekspor tayangan ulang
+increase_offset=Tingkatkan offset
+decrease_offset=Turunkan offset
+editor_toggle_rotate_control=Tampilkan kontrol rotasi
+editor_toggle_scale_control=Tampilkan kontrol skala
+editor_test_play_toggle_autoplay=Aktifkan permainan otomatis
+editor_test_play_toggle_quick_pause=Jeda permainan
+editor_test_play_quick_exit_to_initial_time=Keluar ke waktu awal
+editor_test_play_quick_exit_to_current_time=Keluar ke waktu saat ini
+increase_mod_speed=Tingkatkan kecepatan mod
+decrease_mod_speed=Turunkan kecepatan mod
+editor_seek_to_previous_hit_object=Tuju objek sebelumnya
+editor_seek_to_next_hit_object=Tuju objek selanjutnya
+editor_seek_to_previous_sample_point=Tuju titik sampel sebelumnya
+editor_seek_to_next_sample_point=Tuju titik sampel selanjutnya
+editor_add_bookmark=Tambah markah
+editor_remove_closest_bookmark=Hapus markah terdekat
+editor_seek_to_previous_bookmark=Tuju markah sebelumnya
+editor_seek_to_next_bookmark=Tuju markah selanjutnya
+absolute_scroll_song_list=Gulirkan roda beatmap secara mutlak
+editor_toggle_move_control=Tampilkan kontrol gerakan
+editor_discard_unsaved_changes=Batalkan perubahan yang belum disimpan
+
+[osu.Game.Resources.Localisation.GraphicsSettings]
+graphics_section_header=Grafik
+renderer_header=Renderer
+renderer=Renderer
+frame_limiter=Batasan FPS maksimal
+threading_mode=Mode threading
+show_fps=Tampilkan indikator FPS
+layout_header=Tata Letak
+screen_mode=Mode tampilan
+resolution=Resolusi
+display=Tampilan
+ui_scaling=Skala UI
+screen_scaling=Skala layar
+horizontal_position=Posisi horizontal
+vertical_position=Posisi vertikal
+horizontal_scale=Skala horizontal
+vertical_scale=Skala vertikal
+not_fullscreen_note=Menjalankan g0v0! tanpa mode layar penuh akan meningkatkan jeda input permainanmu!
+detail_settings_header=Pengaturan Detail
+storyboard_video=Storyboard / video
+combo_colour_normalisation=Normalisasi warna kombo
+hit_lighting=Hit lighting
+screenshots=Tangkapan Layar
+screenshot_format=Format tangkapan layar
+show_cursor_in_screenshots=Sertakan kursor menu pada hasil tangkapan layar
+video_header=Video
+use_hardware_acceleration=Gunakan fitur akselerasi hardware
+jpg_web_friendly=JPG (ramah web)
+png_lossless=PNG (kualitas penuh)
+change_renderer_configuration=Untuk mengubah renderer yang aktif, g0v0! akan menutup dirinya sendiri. Silakan buka g0v0! kembali.
+minimise_on_focus_loss=Kecilkan jendela g0v0! pada saat beralih ke aplikasi lain
+shrink_game_to_safe_area=Perkecil tampilan permainan untuk menghindari kamera dan takik
+
+[osu.Game.Resources.Localisation.HUD.AimErrorMeterStrings]
+hit_marker_size=Ukuran penanda hit
+hit_marker_size_description=Menentukan ukuran penanda hit yang ditampilkan setiap kali suatu objek permainan dikenai.
+hit_marker_style=Gaya penanda hit
+hit_marker_style_description=Gaya tampilan dari penanda hit yang muncul.
+average_marker_size=Ukuran penanda posisi rata-rata
+average_marker_size_description=Menentukan ukuran penanda yang menunjukkan posisi rata-rata pengenaan objek.
+average_marker_style=Gaya penanda posisi rata-rata
+average_marker_style_description=Gaya tampilan dari penanda posisi rata-rata.
+position_style=Gaya tampilan posisi
+position_style_description=Menentukan apakah posisi penanda pada bilah akan ditampilkan secara mutlak (sebagaimana yang terlihat pada layar) atau ternormalisir (relatif terhadap arah pergerakan dari objek sebelumnya).
+absolute=Mutlak
+normalised=Ternormalisir
+
+[osu.Game.Resources.Localisation.HUD.BarHitErrorMeter]
+judgement_line_thickness=Ketebalan garis penilaian
+judgement_line_thickness_description=Seberapa tebal tampilan masing-masing garis error.
+colour_bar_visibility=Tampilkan batang warna
+show_moving_average=Tampilkan indikator error rata-rata
+show_moving_average_description=Menentukan apakah panah indikator error rata-rata akan ditampilkan di bawah baris hit error.
+centre_marker_style=Gaya penanda pusat baris
+centre_marker_style_description=Bagaimana pusat baris hit error akan ditandakan
+centre_marker_styles_none=Tidak ada
+centre_marker_styles_circle=Lingkaran
+centre_marker_styles_line=Garis
+label_style=Gaya label
+label_style_description=Bagaimana indikator cepat/lambat akan ditampilkan
+label_styles_none=Tidak ada
+label_styles_icons=Ikon
+label_styles_text=Teks
+
+[osu.Game.Resources.Localisation.HUD.ColourHitError]
+judgement_count=Jumlah penilaian
+judgement_count_description=Jumlah penilaian yang ditampilkan
+judgement_spacing=Jarak antar penilaian
+judgement_spacing_description=Jarak antar tiap penilaian yang ditampilkan
+judgement_shape=Bentuk penilaian
+judgement_shape_description=Bentuk tiap penilaian yang ditampilkan
+shape_style_cricle=Lingkaran
+shape_style_square=Persegi
+
+[osu.Game.Resources.Localisation.HUD.GameplayAccuracyCounter]
+accuracy_display=Mode tampilan akurasi
+accuracy_display_description=Mode akurasi yang akan ditampilkan.
+accuracy_display_mode_standard=Standar
+accuracy_display_mode_max=Maks. yang bisa diraih
+accuracy_display_mode_min=Min. yang bisa diraih
+
+[osu.Game.Resources.Localisation.HUD.JudgementCounterDisplay]
+judgement_display_mode=Mode tampilan
+flow_direction=Orientasi penghitung
+show_judgement_names=Tampilkan nama penilaian
+show_max_judgement=Tampilkan penilaian maksimum
+judgement_display_mode_simple=Sederhana
+judgement_display_mode_misses_only=Hanya miss
+judgement_display_mode_normal=Normal
+judgement_display_mode_all=Semua
+
+[osu.Game.Resources.Localisation.HUD.SongProgress]
+show_graph=Tampilkan grafik tingkat kesulitan
+show_graph_description=Apakah grafik tingkat kesulitan beatmap akan ditampilkan
+show_time=Tampilkan waktu
+show_time_description=Apakah waktu yang sudah berlalu dan yang masih tersisa akan ditampilkan
+
+[osu.Game.Resources.Localisation.HUD.SpectatorList]
+spectator_count=Penonton ({0})
+
+[osu.Game.Resources.Localisation.InputSettings]
+input_section_header=Input
+device=Perangkat: {0}
+global_key_binding_header=Global
+overlays_section=Overlay
+song_select_section=Pemilihan Lagu
+replay_section=Tayangan Ulang
+audio_section=Audio
+editor_section=Editor
+editor_test_play_section=Editor: Pengujian beatmap
+reset_section_button=Atur ulang semua ke setelan asal
+key_binding_panel_header=konfigurasi tombol
+key_binding_panel_description=Atur konfigurasi tombol inputmu!
+key_binding_conflict_detected=Kaitan tombol yang kamu pilih berbenturan dengan kaitan lain yang sudah ada.
+keep_existing_binding=Pertahankan kaitan lama
+apply_new_binding=Terapkan kaitan baru
+action_has_no_key_binding=(tidak ada)
+press_akey_combination_to=Tekan kombinasi tombol untuk mengatur kaitan baru...
+clear_binding_button=Lepas kaitan
+
+[osu.Game.Resources.Localisation.JoystickSettings]
+joystick_gamepad=Joystick / Gamepad
+deadzone_threshold=Deadzone
+
+[osu.Game.Resources.Localisation.LayoutSettings]
+checking_for_fullscreen_capabilities=Memeriksa kemampuan untuk menjalankan tampilan layar penuh...
+osu_is_running_exclusive_fullscreen=g0v0! sedang berjalan pada mode layar penuh eksklusif, yang menjamin jeda input yang rendah!
+unable_to_run_exclusive_fullscreen=Mode layar penuh eksklusif tidak bisa dijalankan. Kamu mungkin akan mengalami jeda input dalam permainanmu.
+fullscreen_macos_note=Menggunakan tampilan layar penuh pada macOS akan membuat bilah dan ruang menu tidak lagi dapat digunakan, serta bisa membekukan layar (screen freeze) apabila dialog sistem muncul. Kamu disarankan untuk menggunakan tampilan tanpa bingkai (borderless).
+scale_everything_excluding_overlays=Kecuali overlay
+scale_everything=Semua
+scale_gameplay=Permainan
+scaling_off=Nonaktif
+
+[osu.Game.Resources.Localisation.Leaderboard]
+couldnt_fetch_scores=Skor tidak bisa diperoleh!
+please_select_a_beatmap=Silakan pilih beatmap!
+leaderboards_are_not_available_for_this_ruleset=Papan peringkat tidak tersedia untuk ruleset ini!
+leaderboards_are_not_available_for_this_beatmap=Papan peringkat tidak tersedia untuk beatmap ini!
+no_records_yet=Belum ada skor yang tercatat!
+please_sign_in_to_view_online_leaderboards=Silakan masuk untuk melihat papan peringkat online!
+no_team=Kamu tidak sedang berada di dalam tim. Cobalah untuk bergabung ke salah satu tim!
+
+[osu.Game.Resources.Localisation.LoginPanel]
+do_not_disturb=Jangan ganggu
+appear_offline=Tampil offline
+signed_in=Masuk
+sign_out=Keluar
+account=Akun
+remember_username=Ingat nama pengguna
+stay_signed_in=Tetap masuk
+register=Daftar
+code_sent=Email yang berisikan kode verifikasi sudah dikirim ke alamat emailmu. Masukkan kode ini.
+enter_code=Masukkan kode
+
+[osu.Game.Resources.Localisation.LoungeSubScreen]
+room_filter_privacy_setting=Pengaturan privasi
+room_filter_in_progress=Tampilkan ruangan yang sedang bermain
+room_filter_in_progress_description=Kamu tetap bisa memasuki ruangan multiplayer pada saat ruangan ini sedang bermain, sambil menonton atau menunggu ronde berikutnya.
+room_filter_full_rooms=Tampilkan ruangan yang penuh
+room_filter_full_rooms_description=Ruangan tertentu bisa memiliki batas jumlah pemain sebagaimana yang ditetapkan oleh host ruangan.
+playlist_filter_category=Kategori
+room_filter_state=Status
+
+[osu.Game.Resources.Localisation.MaintenanceSettings]
+maintenance_section_header=Pemeliharaan
+select_directory=Pilih direktori
+migration_in_progress=Migrasi sedang berlangsung
+migration_description=Proses ini bisa memakan waktu hingga beberapa menit tergantung dari kecepatan cakram penyimpanan yang kamu miliki.
+prohibited_interact_during_migration=Mohon hindari untuk berinteraksi dengan g0v0! selama proses ini berlangsung!
+select_new_location=Silakan pilih lokasi baru
+target_directory_already_installed_osu=Direktori tujuan ini sepertinya sudah memiliki g0v0! yang terpasang. Gunakan data ini?
+delete_all_beatmaps=Hapus SEMUA beatmap
+delete_all_beatmap_videos=Hapus SEMUA video beatmap
+reset_all_offsets=Atur ulang SEMUA offset beatmap
+delete_all_scores=Hapus SEMUA skor
+delete_all_skins=Hapus SEMUA skin
+delete_all_collections=Hapus SEMUA daftar koleksi
+restore_all_hidden_difficulties=Tampilkan semua kesulitan yang tersembunyi
+restore_all_recently_deleted_beatmaps=Pulihkan semua beatmap yang baru dihapus
+delete_all_mod_presets=Hapus SEMUA preset mod
+restore_all_recently_deleted_mod_presets=Pulihkan semua preset mod yang baru dihapus
+deleted_all_collections=Semua koleksi dihapus!
+no_collections_found_to_delete=Tidak ada koleksi yang ditemukan untuk dihapus!
+deleted_all_mod_presets=Semua preset mod dihapus!
+no_mod_presets_found_to_delete=Tidak ada preset mod yang ditemukan untuk dihapus!
+restored_all_deleted_mod_presets=Semua preset mod yang dihapus dipulihkan!
+no_mod_presets_found_to_restore=Tidak ada preset mod yang ditemukan untuk dipulihkan!
+stable_directory_select_header=Silakan pilih lokasi instalasi stable milikmu
+all_offsets_reset=Semua offset sudah diatur ulang!
+no_videos_found_to_delete=Tidak ada video yang ditemukan untuk dihapus!
+
+[osu.Game.Resources.Localisation.Mania.Action]
+key=Tuts {0}
+
+[osu.Game.Resources.Localisation.Mania.ManiaEditor]
+note_tool=Note
+hold_note_tool=Hold note
+
+[osu.Game.Resources.Localisation.Mania.ManiaRuleset]
+key_count_description=Memengaruhi jumlah kolom tuts di lapangan permainan.
+accuracy_description=Memengaruhi persyaratan rentang waktu untuk not.
+variant_description=Tuts
+
+[osu.Game.Resources.Localisation.MenuTip]
+toggle_toolbar_shortcut=Tekan {0} di mana pun di dalam permainan untuk menampilkan toolbar!
+game_settings_shortcut=Tekan {0} di mana pun di dalam permainan untuk mengakses pengaturan!
+dynamic_settings=Semua perubahan bersifat dinamis dan akan langsung berlaku ketika diterapkan. Cobalah untuk mengubah skin pada saat menonton mode autoplay!
+new_features_are_coming_online=Berbagai fitur baru hadir dalam setiap pembaruan. Pastikan untuk selalu berada pada versi terbaru!
+ui_scaling_settings=Apabila kamu merasa tampilan antarmuka (UI) yang ada terlalu besar atau terlalu kecil, cobalah untuk mengatur skala UI kamu di pengaturan!
+screen_scaling_settings=Cobalah untuk menyesuaikan mode "Skala Layar" untuk mengubah area permainan atau tampilan antarmuka kamu, bahkan pada tampilan layar penuh sekalipun!
+free_osu_direct=Apa yang dulu dikenal sebagai "direct" sekarang tersedia bagi semua pengguna, seperti halnya pada situs web. Kamu bisa mengakses fitur ini di mana pun dengan {0}!
+replay_seeking=Tayangan ulang bisa dimajukan atau dimundurkan dengan cara menyeret bilah progres di bagian bawah layar atau dengan menggunakan tombol panah kiri dan kanan!
+try_new_mods=Cobalah untuk menggulirkan layar pemilihan mod ke kanan untuk menemukan berbagai mod baru yang seru!
+embedded_web_content=Sebagian besar konten web g0v0! (profil, peringkat, dll.) bisa diakses secara langsung dari dalam permainan melalui ikon yang ada di toolbar!
+beatmap_right_click=Sembunyikan, hapus, atau dapatkan lebih banyak rincian seputar beatmap dengan mengeklik kanan panel beatmap ini pada layar pemilihan lagu!
+discover_playlists=Telusuri sistem "playlist" kami, yang memungkinkan pengguna untuk membuat papan peringkat khusus dan permanen milik sendiri!
+toggle_advanced_fps_counter=Tampikan statistik frame / thread lanjutan dengan Ctrl-F11!
+replay_pausing=Kamu bisa menjeda tayangan ulang dengan menekan {0}!
+configurable_hotkeys=Sebagian besar hotkey di dalam permainan bisa disesuaikan dan diubah ke tombol mana pun yang kamu mau. Periksalah panel kaitan tombol yang ada di pengaturan input!
+skin_editor=Tampilan HUD permainan kamu bisa disesuaikan dengan menggunakan editor tata letak skin. Buka editor ini kapan saja dengan {0}!
+mod_presets=Kamu bisa membuat preset mod untuk memudahkan kamu mengaktifkan kombinasi mod favoritmu!
+mod_customisation_settings=Banyak mod memiliki pengaturannya tersendiri yang mengubah cara kerja mereka secara drastis. Klik tombol "Sesuaikan" pada layar pemilihan mod untuk melihat pengaturan ini!
+random_skin_shortcut=Tekan {0} untuk beralih ke skin lain secara acak!
+toggle_replay_settings_shortcut=Pada saat menonton tayangan ulang, tekan {0} untuk menampilkan pengaturan tayangan ulang!
+copy_mods_from_score=Kamu bisa menyalin mod dari skor yang ada pada papan peringkat dengan mengeklik kanan pada skor yang ingin kamu salin!
+autoplay_beatmap_shortcut=Menekan Ctrl-Enter pada layar pemilihan lagu akan memulai beatmap dalam mode autoplay!
+multithreading_support=Dukungan multi-threading memastikan bahwa dengan "FPS" yang rendah sekalipun, input dan penilaian kamu akan tetap akurat!
+temporary_delete_operations=Segala penghapusan bersifat sementara hingga permainan ditutup. Pulihkan konten yang tidak sengaja dihapus dari pengaturan pemeliharaan!
+global_statistics_shortcut=Lihat berbagai indikator performa internal dan aktifkan fitur pencatatan performa (performance logging) yang mendalam dengan Ctrl-F2!
+peek_hud_when_hidden=Pada saat HUD permainan kamu sedang disembunyikan, kamu dapat menekan dan menahan {0} untuk menampilkan HUD ini secara sementara!
+drag_and_drop_image_in_skin_editor=Seret dan jatuhkan gambar apa saja ke editor tata letak skin untuk memuat gambar ini dengan cepat!
+right_mouse_absolute_scroll=Cobalah untuk menahan tombol kanan mouse kamu di sekitar roda beatmap untuk menggulirkan roda ini ke posisi mutlaknya dengan cepat!
+shift_click_in_beatmap_overlay=Tekan Shift + klik kiri pada panel beatmap yang ada di layar daftar beatmap untuk mengunduh atau menampilkan beatmap ini secara cepat pada layar pemilihan lagu!
+menu_tip_title=tips untukmu:
+
+[osu.Game.Resources.Localisation.ModSelectOverlay]
+mod_select_title=Pemilihan Mod
+mods={0} mod
+all_mods=semua mod
+mod_select_description=Mod memberikan cara yang berbeda untuk menikmati permainan. Sebagian di antaranya akan berpengaruh terhadap skor yang bisa kamu raih dalam permainan Ranked, sedangkan sebagian lainnya hanya untuk kamu bersenang-senang.
+mod_customisation=Kustomisasi Mod
+personal_presets=Preset Pribadi
+add_preset=Tambah preset
+use_current_mods=Gunakan mod saat ini
+tab_to_search=tekan tab untuk mencari...
+score_multiplier=Pengali Skor
+ranked=Ranked
+ranked_explanation=Kombinasi mod yang saat ini dipilih akan memberikan performance point.
+unranked=Unranked
+unranked_explanation=Kombinasi mod yang saat ini dipilih tidak akan memberikan performance point.
+customisation_panel_header=Sesuaikan
+customisation_panel_disabled_reason=Tidak ada mod terpilih yang bisa disesuaikan.
+
+[osu.Game.Resources.Localisation.MouseSettings]
+mouse=Mouse
+not_applicable_full_screen=Pengaturan ini tidak bisa diterapkan pada mode layar penuh
+high_precision_mouse=Deteksi pergerakan mouse dengan lebih presisi
+high_precision_mouse_tooltip=g0v0! akan berupaya untuk mengabaikan akselerasi mouse bawaan sistem operasi. Pada Windows, hal ini sebelumnya dikenal dengan istilah "Raw Input".
+confine_mouse_mode=Batasi kursor mouse pada jendela g0v0!
+disable_mouse_wheel_volume_adjust=Nonaktifkan pengaturan volume dengan roda mouse selagi bermain
+disable_mouse_wheel_volume_adjust_tooltip=Volume akan tetap bisa diatur dengan menggulirkan roda mouse selagi menahan tombol "Alt"
+disable_clicks=Nonaktifkan input klik selagi bermain
+enable_high_precision_for_sensitivity_adjust=Aktifkan pengaturan di atas untuk mengatur sensitivitas
+cursor_sensitivity=Sensitivitas kursor
+high_precision_platform_warning=Pengaturan ini diketahui memiliki masalah pada platform yang kamu gunakan. Apabila kamu menemui masalah, kami menyarankanmu untuk mengatur sensitivitas kursormu secara eksternal dan menonaktifkan pengaturan ini untuk sekarang.
+always_confine=Selalu
+confine_during_gameplay=Dalam Permainan
+never_confine=Tidak pernah
+cursor_sensitivity_for_tablets_elsewhere=Ingin mengubah sensitivitas tabletmu? Carilah pengaturan khusus sensitivitas tablet alih-alih menggunakan pengaturan ini.
+
+[osu.Game.Resources.Localisation.MultiplayerMatchStrings]
+stop_countdown=Hentikan hitungan mundur
+countdown_settings=Pengaturan hitungan mundur
+start_match_width_countdown=Mulai pertandingan dalam {0}
+required_mods_button_tooltip=Tentukan mod mana saja yang akan harus dimainkan oleh semua pemain.
+free_mods_button_tooltip=Masing-masing pemain bisa memilih mod yang mereka inginkan dari daftar mod yang terpilih.
+freestyle_button_tooltip=Masing-masing pemain bisa memilih tingkat kesulitan, mode permainan, dan mod yang mereka inginkan.
+searching_for_opponents=Mencari lawan...
+match_is_ready=Pertandingan kamu sudah siap! Klik pesan ini untuk bergabung.
+empty_slot=(slot kosong)
+move_to_slot=Pindahkan ke slot
+give_host=Berikan host
+kick=Keluarkan
+
+[osu.Game.Resources.Localisation.MultiplayerTeamResultsScreen]
+team_wins=Tim {0} menang!
+the_teams_are_tied=Kedua tim memperoleh skor yang sama!
+
+[osu.Game.Resources.Localisation.NamedOverlayComponent]
+beatmap_listing_description=telusuri berbagai beatmap baru
+changelog_description=ikuti kabar pengembangan terkini di dalam ekosistem g0v0!
+dashboard_description=lihat daftar temanmu dan tonton pemain lain
+rankings_description=cari tahu siapa yang teratas saat ini
+news_description=dapatkan informasi terhangat seputar komunitas
+wiki_description=sumber segala pengetahuan
+
+[osu.Game.Resources.Localisation.Notifications]
+header_title=notifikasi
+header_description=segala sesuatu yang menunggu tindak lanjut darimu
+running_tasks=Proses Berlangsung
+clear_all=Hapus Semua
+battery_low=Bateraimu hampir habis! Isi ulang daya perangkatmu untuk mencegah gangguan selagi bermain.
+game_volume_too_low=Volume permainanmu terlalu rendah! Klik di sini untuk mengembalikan volume permainan ke nilai normal.
+no_autoplay_mod=Ruleset yang saat ini dimainkan tidak memiliki mod autoplay!
+audio_playback_issue=g0v0! sepertinya tidak bisa memutar audio yang ada dengan benar.\n\nSilakan sesuaikan perangkat audiomu ke pengaturan yang dapat digunakan oleh g0v0!.
+score_overlay_disabled=Overlay skor sedang dinonaktifkan. Kamu bisa mengaktifkannya kembali dengan menekan {0}.
+unsupported_or_dangerous_url_protocol=URL {0} mengandung protokol yang tidak didukung atau berbahaya dan tidak akan dibuka.
+subsequent_messages_logged=Rangkaian pesan yang mengiringi kesalahan ini sudah dicatat. Klik di sini untuk melihat berkas log.
+tablet_support_disabled_due_to_error=Menonaktifkan dukungan tablet akibat kesalahan: "{0}"
+encountered_tablet_warning=Peringatan tablet: Tabletmu mungkin tidak berfungsi sebagaimana mestinya. Klik di sini untuk menampilkan daftar semua tablet yang didukung.
+unsupported_link_type=Tipe tautan ini belum didukung!
+invited_you_to_the_multiplayer={0} mengundangmu ke pertandingan multiplayer "{1}"! Klik pop-up ini untuk bergabung.
+missing_beatmap_for_replay=Kamu tidak memiliki beatmap untuk tayangan ulang ini.
+downloading_beatmap_for_replay=Mengunduh beatmap untuk tayangan ulang ini...
+mismatching_beatmap_for_replay=Salinan lokal beatmap yang kamu miliki sepertinya tidak sesuai untuk tayangan ulang ini. Kamu mungkin perlu untuk memperbarui atau mengunduh ulang beatmap yang bersangkutan.
+game_version_after_update=Kamu sedang menjalankan g0v0! versi {0}.\nKlik untuk melihat apa-apa saja yang baru!
+update_ready_to_install=Pembaruan siap dipasang. Klik untuk memulai ulang aplikasi!
+not_official_build=Versi g0v0! ini bukan versi g0v0! yang resmi. Skor yang diraih tidak akan dikirim dan sistem online lainnya bisa tidak berfungsi sebagaimana mestinya.
+downloading_update=Mengunduh pembaruan...
+multiplayer_room_ended=Ruangan multiplayer ini sudah berakhir. Klik untuk menampilkan hasil ruangan.
+mention=Sebutan
+mention_details={0} di {1}
+friend_online=Online: {0}
+friend_offline=Offline: {0}
+api_connection_interrupted=Koneksi ke layanan online terganggu. g0v0! akan berjalan dengan kinerja yang terbatas.
+another_device_disconnect=Kamu sudah dikeluarkan dari perangkat ini karena entri masuk ke akunmu pada perangkat lain.
+account_change_disconnect=Kamu sudah dikeluarkan karena perubahan yang berlaku pada akunmu. Silakan masuk kembali.
+downloading=Mengunduh {0}
+collections_import_initialising=Impor koleksi sedang dimulai...
+reading_collections=Membaca koleksi...
+collections_import_progress={0} koleksi diimpor
+collections_import_progress_total={0} dari {1} koleksi diimpor
+error_automatically_reported=Kesalahan ini sudah dilaporkan secara otomatis kepada tim pengembang.
+update_available=Versi rilis g0v0! yang lebih baru ditemukan ({0} → {1}).
+update_available_manual_install=Klik di sini untuk mengunduh versi baru ini, yang bisa dipasang di atas instalasi g0v0! yang sudah kamu miliki.
+update_available_package_managed=Periksalah dengan pengelola / penyedia paket yang kamu gunakan untuk memperbarui g0v0! ke versi terbaru!
+action_interrupted_by_dialog=Suatu tindakan terganggu akibat munculnya kotak dialog.
+file_export_ongoing=Mengekspor {0}...
+file_export_finished={0} diekspor! Klik untuk melihat ekspor ini.
+logs_export_ongoing=Mengekspor log...
+logs_export_finished=Log diekspor! Klik untuk melihat ekspor ini.
+elevated_privileges=Menjalankan g0v0! sebagai {0} tidak meningkatkan performa, bisa merusak integrasi aplikasi, serta berpotensi menimbulkan resiko keamanan. Silakan jalankan g0v0! sebagai pengguna biasa.
+macos_app_location=Pada macOS, memasang g0v0! di direktori selain /Applications atau {0}/Applications bisa menyebabkan masalah dengan memperbarui permainan. Silakan pindahkan instalasi permainanmu ke salah satu lokasi ini.
+screenshot_saved=Tangkapan layar disimpan! Klik untuk melihat tangkapan layar ini.\n{0}
+uploading_screenshot=Mengunggah tangkapan layar...
+screenshot_upload_success=Tangkapan layar diunggah! Tautan tangkapan layar sudah disalin ke papan klip.
+screenshot_upload_failure=Tangkapan layar gagal diunggah.
+screenshot_too_many_uploads=Kamu mencoba untuk mengunggah tangkapan layar terlalu cepat!
+multiplayer_server_shutting_down_immediately=Server multiplayer akan segera kembali...
+multiplayer_server_shutting_down_remaining=Server multiplayer akan dimulai ulang dalam {0}.
+collection_created=Koleksi baru "{0}" dengan {1} beatmap dibuat.
+collection_beatmaps_added={0} beatmap ditambahkan ke koleksi "{1}".
+
+[osu.Game.Resources.Localisation.NowPlaying]
+header_title=pemutar lagu
+header_description=kelola lagu yang sedang diputar
+
+[osu.Game.Resources.Localisation.OnlinePlay]
+supporter_only_duration_notice=Kamu perlu tag supporter jika ingin menayangkan Playlist lebih dari 2 minggu.
+cant_invite_this_user_as=Pengguna ini tidak bisa diundang karena kamu sudah memblokir mereka atau mereka sudah memblokir kamu.
+cant_invite_this_user_as1=Pengguna ini tidak bisa diundang karena mereka sudah menonaktifkan komunikasi dari pengguna yang tidak ditambahkan sebagai teman.
+footer_button_playlist_add=Tambah ke playlist
+footer_button_freemods=Mod bebas
+footer_button_freestyle=Gaya bebas
+playlist_tray_description=Kelola item di layar sebelumnya
+multiplayer_beatmap_queue=Antrean beatmap
+playlist_progress=Progres
+playlist_leaderboard=Papan peringkat
+difficulty=Tingkat kesulitan
+chat=Obrolan
+close_playlist=Tutup playlist
+
+[osu.Game.Resources.Localisation.OnlineSettings]
+online_section_header=Online
+alerts_and_privacy_header=Notifikasi dan Privasi
+notify_on_mentioned=Tampilkan notifikasi pada saat seseorang menyebutkan namamu
+notify_on_private_message=Tampilkan notifikasi pada saat kamu menerima pesan pribadi
+notify_on_friend_presence_change=Tampilkan popup notifikasi pada saat teman berganti status
+notify_on_friend_presence_change_tooltip=Notifikasi akan ditampilkan pada saat teman berganti status menjadi online/offline.
+integrations_header=Integrasi
+discord_rich_presence=Discord Rich Presence
+content_and_downloads=Konten dan unduhan eksternal
+external_link_warning=Tampilkan peringatan sebelum membuka tautan eksternal
+prefer_no_video=Utamakan unduhan tanpa video
+automatically_download_missing_beatmaps=Unduh beatmap yang belum dimiliki secara otomatis
+show_explicit_content=Tampilkan konten eksplisit pada hasil pencarian
+hide_identifiable_information=Sembunyikan informasi yang bisa diidentifikasi
+discord_presence_full=Penuh
+discord_presence_off=Nonaktif
+hide_country_flags=Sembunyikan bendera negara
+
+[osu.Game.Resources.Localisation.Osu.Action]
+left_button=Tombol kiri
+right_button=Tombol kanan
+smoke=Asap
+
+[osu.Game.Resources.Localisation.Osu.OsuEditor]
+hit_circle_tool=Hit circle
+slider_tool=Slider
+spinner_tool=Spinner
+grid_from_points_tool=Kisi
+toggle_grid_snap=Aktifkan jentikan kisi
+
+[osu.Game.Resources.Localisation.Osu.OsuEditorSetupStrings]
+stack_leniency=Keleluasaan Tumpukan
+stack_leniency_description=Dalam permainan,  g0v0! secara otomatis menumpuk not-not yang muncul pada tempat yang sama. Dengan meningkatkan nilai ini, not-not yang lebih berjauhan akan lebih mungkin untuk saling tertumpuk.
+
+[osu.Game.Resources.Localisation.Osu.OsuRuleset]
+circle_size_description=Memengaruhi ukuran hit circle dan slider.
+hit_circle_radius=Jari-jari hit circle
+approach_rate_description=Memengaruhi seberapa dini objek permainan akan tampil memudar relatif terhadap waktu hit mereka.
+approach_time=Durasi approach circle
+accuracy_description=Memengaruhi persyaratan rentang waktu untuk hit circle dan persyaratan kecepatan putaran untuk spinner.
+rpm_required_to_clear_spinners=RPM yang dibutuhkan untuk menyelesaikan spinner
+rpm_required_to_get_full_spinner_bonus=RPM yang dibutuhkan untuk mendapatkan bonus spinner penuh
+
+[osu.Game.Resources.Localisation.PenSettings]
+tablet_external=Tablet (Eksternal)
+pen_sensitivity=Sensitivitas tablet
+
+[osu.Game.Resources.Localisation.PlaybackSettings]
+step_backward_frame=Mundurkan satu frame
+step_forward_frame=Majukan satu frame
+seek_backward_seconds=Mundurkan {0} detik
+seek_forward_seconds=Majukan {0} detik
+playback_speed=Kecepatan pemutaran
+show_click_markers=Tampilkan penanda klik
+show_frame_markers=Tampilkan penanda frame
+show_cursor_path=Tampilkan jalur kursor
+hide_gameplay_cursor=Sembunyikan kursor permainan
+display_length=Tampilkan durasi
+playback_title=Pemutaran
+visual_settings_title=Pengaturan Visual
+audio_settings_title=Pengaturan Audio
+input_settings_title=Pengaturan Input
+analysis_settings_title=Pengaturan Analisis
+
+[osu.Game.Resources.Localisation.PlayerLoader]
+epilepsy_warning_title=Beatmap ini mengandung adegan dengan warna/cahaya yang berkelip secara cepat
+epilepsy_warning_content=Mohon untuk berhati-hati apabila kamu terdampak oleh epilepsi/ayan.
+loved_beatmap_disclaimer_title=Beatmap ini berstatus Loved
+loved_beatmap_disclaimer_content=Tidak ada performance point yang akan diberikan dari permainan ini.\nPapan peringkat beatmap bisa diatur ulang sewaktu-waktu.
+qualified_beatmap_disclaimer_title=Beatmap ini berstatus Qualified
+qualified_beatmap_disclaimer_content=Tidak ada performance point yang akan diberikan dari permainan ini.\nPapan peringkat beatmap akan diatur ulang pada saat beatmap memasuki status Ranked.
+loading_paused=Pemuatan dijeda...
+
+[osu.Game.Resources.Localisation.PopupDialog]
+update_locally_modified_text=Apakah kamu yakin ingin memperbarui beatmap ini?
+update_locally_modified_description=Tindakan ini akan membatalkan semua perubahan lokal yang kamu miliki pada beatmap ini.
+
+[osu.Game.Resources.Localisation.RankingStatisticsStrings]
+average_hit_error_title=Hit Error Rata-Rata
+unstable_rate_title=Unstable Rate
+early={0:N2} ms lebih cepat
+late={0:N2} ms lebih lambat
+not_available=(tidak tersedia)
+classic_scoring_always_used=Statistik ini selalu menggunakan mode perhitungan skor klasik.
+
+[osu.Game.Resources.Localisation.ReplayFailIndicator]
+replay_failed=Tayangan ulang gagal
+go_to_results=Ke hasil
+
+[osu.Game.Resources.Localisation.ResultsScreen]
+no_pp_for_unranked_beatmaps=Performance point tidak diberikan untuk skor ini karena beatmap ini tidak berstatus Ranked.
+no_pp_for_unranked_mods=Performance point tidak diberikan untuk skor ini karena terdapat mod aktif yang bersifat Unranked.
+no_pp_for_failed_scores=Performance point tidak diberikan untuk skor yang gagal.
+
+[osu.Game.Resources.Localisation.RoomStatusPill]
+ended=Berakhir
+playing=Sedang bermain
+open_private=Terbuka (Privat)
+open=Terbuka
+
+[osu.Game.Resources.Localisation.RulesetSettings]
+rulesets=Ruleset
+snaking_in_sliders=Slider yang memudar masuk
+snaking_out_sliders=Slider yang memudar keluar
+cursor_trail=Jejak kursor
+cursor_ripples=Riak kursor
+playfield_border_style=Gaya batas area permainan
+no_borders=Tidak ada
+corner_borders=Sudut
+full_borders=Penuh
+scrolling_direction=Arah gulir not
+scrolling_up=Atas
+scrolling_down=Bawah
+scroll_speed=Kecepatan gulir not
+Timing_based_colouring=Warna not yang berdasar pada waktu
+rate_adjusted_hit_animation=Animasi hit yang disesuaikan dengan kecepatan pemutaran lagu
+rate_adjusted_hit_animation_tooltip=Animasi hit akan muncul secara lebih cepat atau lebih lambat pada saat kecepatan beatmap disesuaikan melalui mod.
+hit_animations=Animasi hit
+hit_animations_taiko_tooltip=Pada saat diaktifkan, objek yang dikenai akan terbang ke luar layar. Pada saat dinonaktifkan, objek yang dikenai akan langsung hilang dalam sekejap.
+hit_animations_osu_tooltip=Pada saat diaktifkan, hit circle akan memainkan animasi pada saat dikenai. Pada saat dinonaktifkan, hit circle yang dikenai akan langsung hilang dalam hampir sekejap.
+ruleset={0}ms (kecepatan {1})
+touch_control_scheme=Skema kontrol layar sentuh
+mobile_layout=Tata letak ponsel
+portrait=Potret
+landscape=Lanskap
+landscape_expanded_columns=Lanskap (dengan kolom yang diperlebar)
+touch_overlay=Overlay layar sentuh
+
+[osu.Game.Resources.Localisation.ScreenImportFromStable]
+header=Impor
+description=Apabila kamu memiliki g0v0! versi terdahulu yang terpasang, kamu bisa memilih untuk memigrasikan semua konten yang kamu miliki. Proses ini tidak akan memengaruhi berkas milik instalasi g0v0! yang sudah ada.
+import_button=Impor konten dari g0v0! versi terdahulu
+import_in_progress=Impor kamu akan berlanjut di latar belakang. Periksa perkembangan impor kamu pada bilah notifikasi di sisi kanan layar!
+calculating=menghitung...
+data_migration_no_extra_space=Migrasi data akan berlangsung melalui sistem "hard link". Proses ini tidak akan menggunakan ruang penyimpanan tambahan, dan kamu akan bisa menghapus folder data mana pun yang ada kapan saja tanpa memengaruhi instalasi g0v0! lainnya.
+learn_about_hard_links=Pelajari lebih lanjut mengenai cara kerja sistem "hard link"
+lightweight_linking_not_supported=Sistem operasi kamu belum mendukung penautan berkas secara ringan (lightweight linking). Oleh karenanya, salinan dari semua berkas akan dibuat pada saat impor berlangsung.
+second_copy_will_be_made_windows=Salinan kedua dari semua berkas akan dibuat pada saat impor berlangsung. Untuk mencegah hal ini, pastikan bahwa folder data g0v0 berada pada drive yang sama dengan instalasi g0v0! terdahulu yang kamu miliki (dan drive ini menggunakan sistem berkas NTFS).
+second_copy_will_be_made_other_platforms=Salinan kedua dari semua berkas akan dibuat pada saat impor berlangsung. Untuk mencegah hal ini, pastikan bahwa folder data g0v0 berada pada drive yang sama dengan instalasi g0v0! terdahulu yang kamu miliki (dan drive ini mendukung sistem hard link).
+
+[osu.Game.Resources.Localisation.Settings]
+header_title=pengaturan
+header_description=ubah bagaimana g0v0! berperilaku
+copy_version=Salin versi
+
+[osu.Game.Resources.Localisation.SkinComponents.BeatmapAttributeText]
+attribute=Atribut
+template=Template
+template_description=Mendukung {{Label}} dan {{Value}}, tetapi juga meliputi atribut yang tidak bernilai tetap seperti {{StarRating}} (lihat daftar atribut untuk nilai yang didukung).
+max_pp=PP Maks.
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableComponentStrings]
+sprite_name=Nama sprite
+font=Jenis huruf
+text_element_text=Teks
+corner_radius=Jari-jari sudut
+corner_radius_description=Seberapa membulat sudut elemen akan ditampilkan.
+show_label=Tampilkan label
+colour=Warna
+text_colour=Warna teks
+text_weight=Bobot teks
+use_relative_size=Gunakan ukuran relatif
+collapse_during_gameplay=Ciutkan dalam permainan
+if_enabled_the_leaderboard_will=Apabila diaktifkan, papan peringkat akan menjadi lebih padat ketika bermain.
+opacity=Opasitas
+animation_sequence=Urutan animasi
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableModDisplay]
+show_extended_information=Tampilkan informasi yang diperluas
+whether_to_show_extended_information=Apakah informasi yang diperluas akan ditampilkan untuk masing-masing mod.
+display_direction=Tampilkan arah
+expansion_mode=Mode perluasan
+how_the_mod_display_expands=Animasi melebar ikon mod saat ditunjuk kursor.
+expand_on_hover=Lebarkan pada saat kursor dilayangkan
+always_contracted=Selalu dipersurut
+always_expanded=Selalu diperluas
+
+[osu.Game.Resources.Localisation.SkinEditor]
+skin_editor=Editor skin
+components=Komponen
+scene_library=Pustaka adegan
+song_select=Pemilihan Lagu
+gameplay=Permainan
+settings=Pengaturan ({0})
+currently_editing=Sedang menyunting
+revert_to_default_description=Semua elemen antarmuka pada lapisan di layar yang saat ini aktif akan dikembalikan ke setelan asal.
+closest=Terdekat
+anchor=Jangkar
+origin=Asal
+reset_position=Atur ulang posisi
+reset_rotation=Atur ulang rotasi
+reset_scale=Atur ulang skala
+bring_to_front=Bawa ke depan
+send_to_back=Kirim ke belakang
+current_working_layer=Lapisan kerja saat ini
+navigate_to_skinnable_screen=Silakan tuju layar yang bisa di-skin dengan menggunakan pustaka layar
+return_to_game=Kembali ke permainan
+skin_mounted_externally=Skin ini dikaitkan secara eksternal
+
+[osu.Game.Resources.Localisation.SkinSettings]
+skin_section_header=Skin
+current_skin=Skin saat ini
+skin_name=Nama skin
+skin_layout_editor=Editor tata letak skin
+gameplay_cursor_size=Ukuran kursor permainan
+auto_cursor_size=Sesuaikan ukuran kursor permainan berdasarkan Circle Size beatmap yang dimainkan
+gameplay_cursor_during_touch=Tampilkan kursor pada saat bermain dengan layar sentuh
+beatmap_skins=Skin bawaan beatmap
+beatmap_colours=Warna kombo bawaan beatmap
+beatmap_hitsounds=Hitsound bawaan beatmap
+
+[osu.Game.Resources.Localisation.SoloSpectatorScreen]
+spectator_mode=Mode Penonton
+start_watching=Mulai Menonton
+
+[osu.Game.Resources.Localisation.SongSelect]
+mods=Mod
+random=Lagu Acak
+rewind=Putar Mundur
+options=Pengaturan
+locally_modified=Lokal
+locally_modified_tooltip=Sudah diubah secara lokal
+status_unknown=Tidak Diketahui
+total_plays=Total Permainan
+personal_plays=Permainan Kamu
+circle_size=Circle Size
+key_count=Jumlah Key
+approach_rate=Approach Rate
+accuracy=Accuracy
+hit_result_window=Jendela hit {0}
+hp_drain=HP Drain
+hp_drain_description=Memengaruhi laju hilangnya nyawa pasif dan jumlah nyawa yang hilang akibat miss.
+scroll_speed=Kecepatan Gulir Not
+submitted=Diunggah pada
+ranked=Berstatus Ranked sejak
+details=Rincian
+ranking=Peringkat
+use_these_mods=Gunakan mod ini
+watch_replay=Tonton tayangan ulang
+for_all_difficulties=Untuk semua tingkat kesulitan
+for_selected_difficulty=Untuk tingkat kesulitan yang dipilih
+update_beatmap_tooltip=Perbarui beatmap mengikuti perubahan online
+mark_as_played=Tandai sudah dimainkan
+remove_from_played=Lepas tanda sudah dimainkan
+clear_all_local_scores=Hapus semua skor lokal
+restore_all_hidden=Pulihkan semua item tersembunyi
+stars={0} bintang
+sort=Sortir
+group=Pengelompokan
+none=Tidak Terkelompok
+title=Judul
+artist=Artis
+author=Pembuat
+bpm=BPM
+date_submitted=Tanggal Pengunggahan
+date_ranked=Tanggal Ranked
+date_added=Tanggal Ditambahkan
+last_played=Terakhir Dimainkan
+difficulty=Kesulitan
+length=Durasi
+favourites=Favorit
+my_maps=Beatmap Saya
+collections=Koleksi
+rank_achieved=Torehan Peringkat
+ranked_status=Status Ranked
+source=Sumber
+no_matching_beatmaps=Tidak ada beatmap yang sesuai
+no_matching_beatmaps_description=Tidak ada beatmap yang sesuai dengan kriteria penyaringanmu!
+mostly_bpm=sebagian besarnya {0}
+matches_count={0:#,0} kecocokan|{0:#,0} kecocokan
+
+[osu.Game.Resources.Localisation.StorageErrorDialog]
+storage_error=kesalahan penyimpanan g0v0!
+location_is_not_accessible=Lokasi data g0v0! yang ditentukan ("{0}") tidak bisa diakses. Apabila lokasi ini terletak pada perangkat eksternal, silakan hubungkan ulang perangkat yang bersangkutan dan coba lagi.
+location_is_empty=Lokasi data g0v0! yang ditentukan ("{0}") kosong. Apabila kamu sudah memindahkan berkas data g0v0! ini ke tempat lain, silakan tutup g0v0! dan pindahkan kembali berkas ini ke lokasi aslinya.
+try_again=Coba lagi
+use_default_location=Gunakan lokasi bawaan hingga permainan dimulai ulang
+reset_to_default_location=Atur ulang ke lokasi bawaan
+start_fresh=Mulai instalasi g0v0! baru pada pada lokasi yang ditentukan
+
+[osu.Game.Resources.Localisation.TabletSettings]
+tablet=Tablet
+no_tablet_detected=Tidak ada tablet yang terdeteksi!
+no_tablet_detected_description=Apabila tabletmu tidak terdeteksi, silakan baca [halaman FAQ ini]({0}) untuk memperoleh langkah-langkah penyelesaian masalah.
+reset_to_full_area=Kembalikan ke pengaturan full area
+conform_to_current_game_aspect_ratio=Sesuaikan dengan aspek rasio permainan saat ini
+x_offset=Offset sumbu-X
+y_offset=Offset sumbu-Y
+rotation=Rotasi
+aspect_ratio=Aspek Rasio
+lock_aspect_ratio=Kunci Aspek Rasio
+tip_pressure_for_click=Ambang penekanan pena tablet
+
+[osu.Game.Resources.Localisation.Taiko.Action]
+left_rim=Kiri (tepian)
+left_centre=Kiri (pusat)
+right_centre=Kanan (pusat)
+right_rim=Kanan (tepian)
+
+[osu.Game.Resources.Localisation.Taiko.TaikoEditor]
+hit_tool=Hit
+drum_roll_tool=Drum roll
+swell_tool=Swell
+
+[osu.Game.Resources.Localisation.Taiko.TaikoRuleset]
+accuracy_description=Memengaruhi persyaratan rentang waktu untuk hit dan persyaratan kecepatan untuk swell.
+hits_per_second_required_to_clear_swells=Jumlah tombol per detik yang dibutuhkan untuk menyelesaikan swell
+scroll_speed_description=Pengali yang diterapkan kepada kecepatan gulir dasar dari lapangan permainan.
+
+[osu.Game.Resources.Localisation.Toast]
+no_key_bound=tidak ada tombol yang terhubung
+music_playback=Pemutar Lagu
+pause_track=Jeda lagu
+play_track=Putar lagu
+restart_track=Putar ulang lagu
+beatmap_saved=Beatmap disimpan
+skin_saved=Skin disimpan
+copied_to_clipboard=Disalin ke papan klip
+speed_changed=Kecepatan diubah ke {0:N2}x
+
+[osu.Game.Resources.Localisation.Toolbar]
+attempting_to_reconnect=Koneksi terganggu, mencoba untuk menghubungkan ulang...
+connecting=Menghubungkan...
+verification_required=Verifikasi diperlukan
+home_header_title=beranda
+home_header_description=kembali ke menu utama
+play_some_ruleset=mainkan {0}
+time_running=berjalan selama
+
+[osu.Game.Resources.Localisation.TouchSettings]
+touch=Layar Sentuh
+disable_taps_during_gameplay=Nonaktifkan input ketukan (tap) selagi bermain
+
+[osu.Game.Resources.Localisation.UserInterface]
+user_interface_section_header=Antarmuka
+cursor_rotation=Putar kursor seiring dengan gerakan menyeret (dragging) dari mouse
+menu_cursor_size=Ukuran kursor menu
+show_menu_tips=Tips menu
+parallax=Efek paralaks
+hold_to_confirm_activation_time=Lama waktu aktivasi tombol konfirmasi
+main_menu_header=Menu Utama
+interface_voices=Suara sambutan
+osu_music_theme=Lagu tema g0v0!
+intro_sequence=Animasi sambutan
+intro_random=Acak
+background_source=Sumber latar
+seasonal_backgrounds=Gambar latar musiman
+song_select_header=Pemilihan Lagu
+right_mouse_scroll=Gulirkan roda beatmap secara mutlak seiring dengan seretan tombol mouse kanan
+show_converts=Tampilkan beatmap convert
+show_converted_beatmaps=Tampilkan beatmap convert
+stars_minimum=Tampilkan beatmap mulai dari
+stars_maximum=hingga
+random_selection_algorithm=Algoritma pengacakan beatmap
+mod_select_hotkey_style=Gaya hotkey pemilihan mod
+mod_select_text_search_starts_active=Fokuskan kotak teks pencarian secara otomatis pada layar pemilihan mod
+no_limit=tak terbatas
+beatmap_with_storyboard=Beatmap (dengan storyboard / video)
+always_seasonal_backgrounds=Selalu
+never_seasonal_backgrounds=Tidak pernah
+sometimes_seasonal_backgrounds=Sewaktu-waktu
+mods_sequential_hotkeys=Berurut
+mods_classic_hotkeys=Klasik
+never_repeat_random=Tidak pernah berulang
+true_random=Pengacakan Murni
+selected_mods=Mod yang Dipilih
+hold_for_menu=tekan untuk memunculkan menu
+press_for_menu=tekan untuk memunculkan menu
+device=Perangkat
+show_hidden=Tampilkan yang tersembunyi
+currently_online=Sedang online
+user_search=Cari pengguna
+
+[osu.Game.Resources.Localisation.Web.Accounts]
+notifications.title=Notifikasi
+privacy.friends_only=blokir pesan pribadi dari pengguna yang tidak ada dalam daftar temanmu
+privacy.friends_only_info=pemblokiran ini juga berlaku bagi undangan multiplayer dan permintaan duel ranked play di lazer
+
+[osu.Game.Resources.Localisation.Web.Artist]
+tracklist.length=durasi
+
+[osu.Game.Resources.Localisation.Web.Authorization]
+require_login=Silakan masuk untuk melanjutkan.
+comment.store.disabled=Komentar dinonaktifkan
+
+[osu.Game.Resources.Localisation.Web.Bbcode]
+bold=Cetak Tebal
+help=Bantuan
+image=Gambar
+italic=Cetak Miring
+link=Tautan
+list=Daftar
+
+[osu.Game.Resources.Localisation.Web.BeatmapDiscussions]
+index.form.beatmapset_status._=Status Beatmap
+
+[osu.Game.Resources.Localisation.Web.Beatmappacks]
+show.created_by=oleh {0}
+
+[osu.Game.Resources.Localisation.Web.Beatmaps]
+hype.required_text=Hype: {0}/{1}
+nominations.required_text=Nominasi: {0}/{1}
+listing.search.prompt=ketik kata kunci pencarian...
+listing.search.not-found-quote=… enggak, tidak ada yang ditemukan.
+listing.search.filters.extra=Tambahan
+listing.search.filters.general=Umum
+listing.search.filters.genre=Aliran
+listing.search.filters.language=Bahasa
+listing.search.filters.mode=Mode
+listing.search.filters.nsfw=Konten Eksplisit
+listing.search.filters.played=Riwayat Permainan
+listing.search.filters.rank=Torehan Peringkat
+listing.search.filters.status=Status
+listing.search.sorting.title=Judul
+listing.search.sorting.artist=Artis
+listing.search.sorting.difficulty=Tingkat Kesulitan
+listing.search.sorting.favourites=Jumlah Favorit
+listing.search.sorting.updated=Tanggal Pembaruan
+listing.search.sorting.ranked=Tanggal Ranked
+listing.search.sorting.rating=Nilai Pengguna
+listing.search.sorting.plays=Jumlah Permainan
+listing.search.sorting.relevance=Relevansi
+listing.search.sorting.nominations=Jumlah Nominasi
+general.converts=Sertakan beatmap convert
+general.featured_artists=Featured artist
+general.follows=Mapper yang diikuti
+general.recommended=Kesulitan yang disarankan
+general.spotlights=Beatmap yang di-spotlight
+mode.any=Semua
+status.any=Semua
+status.favourites=Favorit
+status.graveyard=Graveyard
+status.leaderboard=Berpapan Peringkat
+status.loved=Loved
+status.mine=Beatmap Saya
+status.pending=Pending
+status.wip=WIP
+status.qualified=Qualified
+status.ranked=Ranked
+genre.any=Semua
+genre.unspecified=Belum Ditentukan
+genre.video-game=Video Game
+genre.anime=Anime
+genre.rock=Rock
+genre.pop=Pop
+genre.other=Lainnya
+genre.novelty=Novelti
+genre.hip-hop=Hip Hop
+genre.electronic=Elektronik
+genre.metal=Metal
+genre.classical=Klasik
+genre.folk=Folk
+genre.jazz=Jazz
+language.any=Semua
+language.english=Inggris
+language.chinese=Mandarin
+language.french=Perancis
+language.german=Jerman
+language.italian=Italia
+language.japanese=Jepang
+language.korean=Korea
+language.spanish=Spanyol
+language.swedish=Swedia
+language.russian=Rusia
+language.polish=Polandia
+language.instrumental=Instrumental
+language.other=Lainnya
+language.unspecified=Belum Ditentukan
+nsfw.exclude=Sembunyikan
+nsfw.include=Tampilkan
+played.any=Semua
+played.played=Pernah Dimainkan
+played.unplayed=Belum Pernah Dimainkan
+extra.video=Memiliki Video
+extra.storyboard=Memiliki Storyboard
+rank.xh=Silver SS
+rank.sh=Silver S
+panel.playcount=Jumlah permainan: {0}
+panel.favourites=Jumlah favorit: {0}
+variant.mania.4k=4K
+variant.mania.7k=7K
+
+[osu.Game.Resources.Localisation.Web.Beatmapsets]
+availability.disabled=Beatmap saat ini tidak tersedia untuk diunduh.
+availability.parts-removed=Beberapa bagian dari beatmap ini sudah dihapus atas permintaan pembuatnya atau pihak ketiga pemegang hak cipta.
+availability.more-info=Lihat di sini untuk informasi lebih lanjut.
+download.limit_exceeded=Jangan terlalu bernafsu mengunduh. Mainkanlah beatmap yang sudah kamu punya terlebih dahulu.
+featured_artist_badge.label=Featured Artist
+panel.download.all=unduh
+panel.download.video=unduh dengan video
+panel.download.no_video=unduh tanpa video
+nsfw_badge.label=Eksplisit
+show.details.by_artist=oleh {0}
+show.details.favourite=favoritkan beatmap ini
+show.details.favourite_login=silakan masuk untuk memfavoritkan beatmap ini
+show.details.mapped_by=dibuat oleh {0}
+show.details.unfavourite=hapus beatmap ini dari daftar favorit
+show.details.download._=Unduh
+show.details.download.no-video=tanpa Video
+show.details.download.video=dengan Video
+show.info.description=Deskripsi
+show.info.genre=Aliran
+show.info.language=Bahasa
+show.info.mapper_tags=Tag Mapper
+show.info.nominators=Nominator
+show.info.points-of-failure=Titik-Titik Kegagalan
+show.info.source=Sumber
+show.info.storyboard=Beatmap ini menyertakan storyboard
+show.info.success-rate=Tingkat Keberhasilan
+show.info.user_tags=Tag Pengguna
+show.info.video=Beatmap ini menyertakan video
+show.scoreboard.country=Peringkat Negara
+show.scoreboard.friend=Peringkat Teman
+show.scoreboard.global=Peringkat Global
+show.scoreboard.team=Peringkat Tim
+show.scoreboard.headers.accuracy=Akurasi
+show.scoreboard.headers.combo=Kombo Maks
+show.scoreboard.headers.mods=Mod
+show.scoreboard.headers.player=Pemain
+show.scoreboard.headers.pp=pp
+show.scoreboard.headers.rank=Peringkat
+show.scoreboard.headers.score=Skor
+show.scoreboard.headers.score_total=Jumlah Skor
+show.scoreboard.headers.time=Waktu
+show.scoreboard.no_scores.country=Belum ada seorang pun dari negaramu yang memiliki skor di map ini!
+show.scoreboard.no_scores.friend=Belum ada seorang pun dari daftar temanmu yang memiliki skor di map ini!
+show.scoreboard.no_scores.global=Belum ada skor yang tercatat. Mungkin kamu tertarik untuk mencatatkan skor kamu sendiri?
+show.scoreboard.no_scores.team=Belum ada seorang pun dari tim kamu yang memiliki skor di map ini!
+show.stats.cs=Circle Size
+show.stats.cs-mania=Jumlah Key
+show.stats.drain=HP Drain
+show.stats.accuracy=Accuracy
+show.stats.ar=Approach Rate
+show.stats.stars=Star Difficulty
+show.stats.total_length=Durasi Total (Durasi Bersih: {0})
+show.stats.bpm=BPM
+show.stats.count_circles=Jumlah Circle
+show.stats.count_sliders=Jumlah Slider
+show.stats.offset=Offset online: {0}
+show.stats.user-rating=Nilai Pengguna
+show.stats.rating-spread=Persebaran Nilai Pengguna
+show.stats.nominations=Nominasi
+show.stats.playcount=Jumlah Dimainkan
+show.stats.favourites=Favorit
+show.stats.no_favourites=Belum ada favorit
+show.status.ranked=Ranked
+show.status.approved=Approved
+show.status.loved=Loved
+show.status.qualified=Qualified
+show.status.wip=WIP
+show.status.pending=Pending
+show.status.graveyard=Graveyard
+spotlight_badge.label=Spotlight
+
+[osu.Game.Resources.Localisation.Web.Chat]
+talking_in=berbicara di {0}
+talking_with=berbicara dengan {0}
+title_compact=obrolan
+channels.list.title.announce=Pengumuman
+channels.list.title.pm=Pesan pribadi
+channels.list.title.public=Kanal Obrolan
+channels.list.title.team=Tim
+input.placeholder=ketik pesan...
+
+[osu.Game.Resources.Localisation.Web.Comments]
+deleted=dihapus
+deleted_count={0} komentar yang dihapus|{0} komentar yang dihapus
+pinned=disematkan
+empty=Belum ada komentar.
+load_replies=muat lebih banyak balasan
+replies_count={0} balasan|{0} balasan
+title=Komentar
+guest_button.new=Silakan masuk untuk berkomentar
+guest_button.reply=Silakan masuk untuk membalas
+placeholder.new=Ketik komentar baru di sini
+placeholder.reply=Ketik balasanmu di sini
+
+[osu.Game.Resources.Localisation.Web.Common]
+saved=Tersimpan
+array_and.words_connector=,\u0020
+array_and.two_words_connector=\u0020dan\u0020
+array_and.last_word_connector=, dan\u0020
+buttons.back_to_previous=Kembali ke posisi sebelumnya
+buttons.back_to_top=Kembali ke atas
+buttons.cancel=Batal
+buttons.clear=Hapus
+buttons.delete=Hapus
+buttons.edit=Sunting
+buttons.post=Kirim
+buttons.reply=Balas
+buttons.see_more=tampilkan lebih banyak
+buttons.show_deleted=Tampilkan yang sudah dihapus
+buttons.show_more=tampilkan lebih banyak
+count.hours={0} jam|{0} jam
+count.minutes={0} menit|{0} menit
+device.keyboard=Keyboard
+device.mouse=Mouse
+device.tablet=Tablet
+device.touch=Layar Sentuh
+input.search=cari...
+pagination.previous=sebelumnya
+pagination.next=selanjutnya
+time.days_ago={0} hari yang lalu|{0} hari yang lalu
+time.now=sekarang
+
+[osu.Game.Resources.Localisation.Web.Errors]
+unknown=Terjadi kesalahan yang tidak diketahui.
+
+[osu.Game.Resources.Localisation.Web.Events]
+empty=Pengguna ini tidak melakukan hal apa pun baru-baru ini!
+
+[osu.Game.Resources.Localisation.Web.Follows]
+mapping.followers=pengikut mapping
+
+[osu.Game.Resources.Localisation.Web.Forum]
+subforums=Subforum
+
+[osu.Game.Resources.Localisation.Web.Friends]
+title_compact=teman
+buttons.add=tambahkan sebagai teman
+buttons.disabled=pengikut
+buttons.remove=hapus dari daftar teman
+
+[osu.Game.Resources.Localisation.Web.GroupHistory]
+view=Lihat riwayat grup
+
+[osu.Game.Resources.Localisation.Web.Home]
+search.placeholder=ketik untuk mulai mencari
+user.beatmaps.new=Beatmap Ranked Terbaru
+user.beatmaps.popular=Beatmap Terpopuler Saat Ini
+
+[osu.Game.Resources.Localisation.Web.Layout]
+header.beatmapsets.show=info
+header.changelog.index=daftar
+header.help.index=indeks
+header.users.modding=modding
+header.users.show=info
+popup_login.login.forgot=Saya lupa identitas saya
+
+[osu.Game.Resources.Localisation.Web.LegacyApiKey]
+new=Kunci API Lawas Baru
+
+[osu.Game.Resources.Localisation.Web.LegacyIrcKey]
+new=Kata Sandi IRC Lawas Baru
+
+[osu.Game.Resources.Localisation.Web.Matches]
+match.score.stats.combo=Kombo
+match.team_types.head_to_head=Head-to-head
+match.team_types.team_versus=Team VS
+
+[osu.Game.Resources.Localisation.Web.ModelValidation]
+invalid={0} yang ditentukan tidak valid.
+user.attributes.user_email=Alamat email
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Fulfillments]
+supporter_tag.insufficient_paid=Donasimu tidak mencukupi untuk menghadiahkan tag supporter ({0} > {1})
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Store.Product]
+insufficient_stock=Stok yang tersedia tidak mencukupi atau sudah habis!
+must_separate=Item ini harus di-checkout secara terpisah dari item lainnya
+not_available=Item ini tidak tersedia.
+too_many=Kamu hanya bisa memesan {0} item ini per pesanannya.
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Token]
+invalid_scope.all_scope_no_client_credentials=* tidak diizinkan dengan Kredensial Klien
+invalid_scope.all_scope_no_mix=* tidak valid dengan cakupan lainnya
+invalid_scope.client_missing_owner=Klien ini tidak memiliki pengguna.
+invalid_scope.client_unauthorized=Klien ini tidak terizin.
+invalid_scope.delegate_bot_only=Delegasi dengan Kredensial Klien hanya tersedia bagi akun bot.
+invalid_scope.client_credentials_only=Cakupan ini hanya valid untuk token client_credentials.
+invalid_scope.delegate_invalid_combination=Delegasi tidak didukung untuk kombinasi cakupan ini.
+invalid_scope.delegate_required=cakupan delegasi dibutuhkan.
+invalid_scope.empty=Token tanpa cakupan tidak valid.
+invalid_scope.bot_only=Cakupan ini hanya tersedia bagi akun bot atau klien yang kamu miliki.
+
+[osu.Game.Resources.Localisation.Web.News]
+index.title.info=beranda
+
+[osu.Game.Resources.Localisation.Web.Notifications]
+delete=Hapus {0}
+loading=Memuat notifikasi yang belum dibaca...
+item.channel.channel._=Pesan baru
+
+[osu.Game.Resources.Localisation.Web.Oauth]
+cancel=Batal
+
+[osu.Game.Resources.Localisation.Web.PageTitle]
+main.beatmapsets_controller.index=daftar beatmap
+main.beatmapsets_controller.show=info beatmap
+main.changelog_controller._=riwayat perubahan
+main.home_controller.index=dasbor
+main.news_controller._=berita
+main.ranking_controller._=peringkat
+main.users_controller._=info pemain
+main.wiki_controller._=wiki
+
+[osu.Game.Resources.Localisation.Web.Paypal.Errors]
+instrument_declined=Metode pembayaran yang dipilih ditolak oleh Paypal.
+invalid_resource_id=Tidak ada informasi pembayaran yang ditemukan.
+invalid_token=Terdapat kesalahan dalam menyelesaikan pembayaranmu.
+old_format=Tautan pembayaran ini sudah kedaluwarsa. Silakan coba lagi.
+resource_not_found=Tidak ada informasi pembayaran yang ditemukan.
+unknown=Pembayaran ditolak, tetapi kami tidak yakin mengapa.
+
+[osu.Game.Resources.Localisation.Web.Rankings]
+filter.title=Tampilkan
+kudosu.total=Diperoleh
+kudosu.available=Tersedia
+kudosu.used=Digunakan
+matchmaking.plays=Jumlah Permainan
+matchmaking.rating=Rating
+matchmaking.wins=Menang
+type.country=negara
+type.kudosu=kudosu
+type.playlists=playlist
+spotlight.end_date=Tanggal Berakhir
+spotlight.map_count=Jumlah Map
+spotlight.participants=Peserta
+spotlight.start_date=Tanggal Mulai
+stat.accuracy=Akurasi
+stat.active_users=Pengguna Aktif
+stat.play_count=Jml. Permainan
+stat.performance=Total pp
+stat.total_score=Total Skor
+stat.ranked_score=Skor Ranked
+stat.average_score=Skor Rata-Rata
+stat.average_performance=pp Rata-Rata
+stat.ss=SS
+stat.s=S
+stat.a=A
+
+[osu.Game.Resources.Localisation.Web.Report]
+comment.button=Laporkan
+comment.title=Laporkan komentar {0}?
+user.button=Laporkan
+user.title=Laporkan {0}?
+
+[osu.Game.Resources.Localisation.Web.Scores]
+show.player.by=Dimainkan oleh
+status.non_best=Hanya skor-skor terbaik yang memberikan pp
+status.no_pp=pp tidak diberikan untuk skor ini
+status.processing=Skor ini masih dihitung dan akan ditampilkan kemudian
+
+[osu.Game.Resources.Localisation.Web.Sort]
+_=Sortir
+all=Semua
+friends=Teman
+last_visit=Baru-baru ini aktif
+new=Komentar Terbaru
+old=Komentar Terlama
+rank=Peringkat
+top=Komentar Terbaik
+username=Nama Pengguna
+
+[osu.Game.Resources.Localisation.Web.UserVerification]
+box.info.check_spam=Pastikan untuk memeriksa folder spam apabila kamu tidak menemukan email ini.
+box.info.recover_link=proses pemulihan email berikut
+box.info.reissue_link=meminta kode baru
+box.info.logout_link=keluar dari akun
+box_totp.heading=Silakan masukkan kode yang diterima dari aplikasi autentikator yang kamu gunakan.
+
+[osu.Game.Resources.Localisation.Web.Users]
+blocks.button.block=Blokir
+blocks.button.unblock=Buka Blokir
+card.send_message=Kirim pesan
+login.button=Masuk
+login.password=Kata Sandi
+login.username=Nama Pengguna
+report.button_text=Laporkan
+report.comments=Komentar
+report.placeholder=Mohon berikan informasi apa pun yang kamu yakini dapat bermanfaat.
+report.reason=Alasan
+report.thanks=Terima kasih atas laporanmu!
+report.actions.send=Kirim Laporan
+report.options.cheating=Bermain curang
+report.options.inappropriate_chat=Berperilaku tidak pantas di dalam ruang obrolan
+report.options.insults=Menghina saya / orang lain
+report.options.multiple_accounts=Menggunakan lebih dari satu akun
+report.options.nonsense=Beromong kosong
+report.options.other=Lainnya (ketik di bawah)
+report.options.spam=Mengirimkan pesan spam
+report.options.unwanted_content=Menautkan konten yang tidak pantas
+show.first_members=Di sini sejak awal
+show.lastvisit_online=Sedang online
+show.previous_usernames=sebelumnya dikenal sebagai
+show.cover.to_0=Sembunyikan sampul
+show.cover.to_1=Tampilkan sampul
+show.daily_challenge.daily_streak_best=Rantai Harian Terlama
+show.daily_challenge.daily_streak_current=Rantai Harian Saat Ini
+show.daily_challenge.playcount=Jumlah Keikutsertaan
+show.daily_challenge.title=Tantangan\\nHarian
+show.daily_challenge.top_10p_placements=Penempatan 10% Teratas
+show.daily_challenge.top_50p_placements=Penempatan 50% Teratas
+show.daily_challenge.weekly_streak_best=Rantai Mingguan Terlama
+show.daily_challenge.weekly_streak_current=Rantai Mingguan Saat Ini
+show.edit.default_playmode.is_default_tooltip=mode permainan utama
+show.extra.unranked=Tidak ada riwayat permainan terkini
+show.extra.beatmaps.title=Beatmap
+show.extra.beatmaps.favourite.title=Beatmap Favorit
+show.extra.beatmaps.graveyard.title=Beatmap Graveyard
+show.extra.beatmaps.guest.title=Beatmap dengan Kontribusi Tingkat Kesulitan
+show.extra.beatmaps.loved.title=Beatmap Loved
+show.extra.beatmaps.nominated.title=Beatmap Ranked yang Dinominasikan
+show.extra.beatmaps.pending.title=Beatmap Pending
+show.extra.beatmaps.ranked.title=Beatmap Ranked
+show.extra.historical.title=Historis
+show.extra.historical.monthly_playcounts.title=Riwayat Permainan
+show.extra.historical.monthly_playcounts.count_label=Kali Bermain
+show.extra.historical.most_played.count=jumlah dimainkan
+show.extra.historical.most_played.title=Beatmap yang Paling Sering Dimainkan
+show.extra.historical.recent_plays.title=Rekam Jejak Permainan Terkini (24 jam)
+show.extra.historical.replays_watched_counts.title=Riwayat Pemutaran Tayangan Ulang
+show.extra.historical.replays_watched_counts.count_label=Kali Tayangan Ulang Ditonton
+show.extra.kudosu.title=Kudosu!
+show.extra.kudosu.total=Jumlah Kudosu yang Diperoleh
+show.extra.kudosu.entry.empty=Pengguna ini belum pernah menerima kudosu!
+show.extra.me.title=saya!
+show.extra.medals.title=Medali
+show.extra.recent_activity.title=Aktivitas Terkini
+show.extra.top_ranks.not_ranked=Hanya beatmap Ranked yang memberikan pp
+show.extra.top_ranks.pp_weight=terbobotkan sejumlah {0}
+show.extra.top_ranks.title=Peringkat
+show.extra.top_ranks.best.title=Performa Terbaik
+show.extra.top_ranks.first.title=Peringkat Pertama
+show.extra.top_ranks.pinned.title=Skor yang Disematkan
+show.matchmaking.title=Permainan Kilat
+show.rank.country_simple=Peringkat Nasional
+show.rank.global_simple=Peringkat Global
+show.rank.highest=Peringkat tertinggi: {0} pada {1}
+show.score_processing.title=Algoritma Star Rating / PP yang baru saat ini sedang {0}.
+show.score_processing.title_link=diluncurkan
+show.score_processing.message=Skor-skor yang baru diraih mungkin tidak akan langsung muncul pada profil pengguna.
+show.season_stats.division_top_percentage={0} teratas
+show.season_stats.label=Spotlight
+show.season_stats.total_score=Jumlah skor
+show.solo.title=Permainan Solo
+show.stats.hit_accuracy=Akurasi Hit
+show.stats.hits_per_play=Hit Per Permainan
+show.stats.level=Level {0}
+show.stats.level_progress=persentase pencapaian menuju level berikutnya
+show.stats.maximum_combo=Kombo Maksimum
+show.stats.medals=Jumlah Medali
+show.stats.play_count=Jumlah Permainan
+show.stats.play_time=Total Waktu Permainan
+show.stats.ranked_score=Skor Ranked
+show.stats.replays_watched_by_others=Jumlah Pemutaran Tayangan Ulang
+show.stats.total_hits=Jumlah Hit
+show.stats.total_score=Jumlah Skor
+status.all=Semua
+status.online=Online
+status.offline=Offline
+view_mode.brick=Tampilan susun bata
+view_mode.card=Tampilan kartu
+view_mode.list=Tampilan daftar
+
+[osu.Game.Resources.Localisation.Web.Wiki]
+show.fallback_translation=Halaman yang diminta belum diterjemahkan ke dalam bahasa yang dipilih ({0}). Menampilkan versi Bahasa Inggris.
+show.incomplete_or_outdated=Informasi yang tertera pada halaman ini tidak lengkap atau sudah kedaluwarsa. Apabila kamu berkenan, mohon bantu kami untuk memperbarui artikel ini!
+show.needs_cleanup_or_rewrite=Halaman ini tidak memenuhi standar g0v0! wiki dan perlu dirapikan atau ditulis ulang. Apabila kamu berkenan, mohon bantu kami untuk memperbarui artikel ini!
+show.stub=Artikel ini adalah artikel rintisan yang sedang menunggu untuk dikembangkan lebih lanjut.
+show.toc=Konten
+show.edit.link=Lihat di GitHub
+show.translation.outdated=Halaman ini mengandung terjemahan yang sudah kedaluwarsa dari artikel aslinya. Mohon periksa {0} dari artikel ini untuk memperoleh informasi yang paling akurat (dan apabila kamu berkenan, mohon bantu kami untuk memperbarui terjemahan ini)!
+show.translation.default=Versi Bahasa Inggris
+
+[osu.Game.Resources.Localisation.WindowsAssociationManager]
+osu_beatmap=Beatmap g0v0!
+osu_replay=Tayangan Ulang g0v0!
+osu_skin=Skin g0v0!
+osu_protocol=g0v0!
+osu_multiplayer=Multiplayer g0v0!

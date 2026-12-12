@@ -1,0 +1,287 @@
+# kk-KZ. Keys must exist in en.lang; the English text lives in the code.
+
+[osu.Game.Resources.Localisation.Web.Accounts]
+notifications.title=Хабарландырулар
+privacy.friends_only=достардан келмеген жеке хабарламаларды бұғаттау
+
+[osu.Game.Resources.Localisation.Web.Artist]
+tracklist.length=ұзақтығы
+
+[osu.Game.Resources.Localisation.Web.Authorization]
+require_login=Жалғастыру үшін аккаунтыңызға кіріңіз.
+comment.store.disabled=Пікірлер өшірулі
+
+[osu.Game.Resources.Localisation.Web.Bbcode]
+bold=Қалың қаріп
+help=Көмек
+image=Сурет
+italic=Курсив
+link=Сілтеме
+list=Тізім
+
+[osu.Game.Resources.Localisation.Web.BeatmapDiscussions]
+index.form.beatmapset_status._=Картаның Күйі
+
+[osu.Game.Resources.Localisation.Web.Beatmappacks]
+show.created_by={0} жасаған
+
+[osu.Game.Resources.Localisation.Web.Beatmaps]
+hype.required_text=Хайп: {0}/{1}
+nominations.required_text=Номинациялар: {0}/{1}
+listing.search.prompt=кілт сөздерді енгізіңіз...
+listing.search.not-found-quote=... өкінішке орай, ештеңе табылмады.
+listing.search.filters.extra=Қосымша
+listing.search.filters.general=Негізгі
+listing.search.filters.genre=Жанры
+listing.search.filters.language=Тілі
+listing.search.filters.mode=Режимі
+listing.search.filters.nsfw=Былапыт Мазмұнды
+listing.search.filters.played=Ойналды
+listing.search.filters.rank=Рейтингі Жетілді
+listing.search.filters.status=Санаттар
+listing.search.sorting.title=Атауы
+listing.search.sorting.artist=Әртіс
+listing.search.sorting.difficulty=Деңгейі
+listing.search.sorting.favourites=Таңдаулылар
+listing.search.sorting.updated=Жаңартылған
+listing.search.sorting.ranked=Рейтингілік
+listing.search.sorting.rating=Рейтингі
+listing.search.sorting.plays=Ойындар
+listing.search.sorting.relevance=Релеванттығы
+listing.search.sorting.nominations=Номинациялар
+general.converts=Конвертерленген карталарды қосу
+general.featured_artists=Таңдаулы Әртістер
+general.follows=Жазылынған мапперлер
+general.recommended=Жарасымды деңгей
+general.spotlights=Чартқа кіретін карталар
+mode.any=Кез келген
+status.any=Кез келген
+status.favourites=Таңдаулылар
+status.graveyard=Тасталынған
+status.leaderboard=Үздіктер кестесі бар
+status.loved=Ұнамды
+status.mine=Менің карталарым
+status.pending=Қарастырылуда
+status.wip=Жұмыс орындалуда
+status.qualified=Квалификацияланған
+status.ranked=Рейтингілік
+genre.any=Кез келген
+genre.unspecified=Анықталмаған
+genre.video-game=Видео Ойын
+genre.anime=Аниме
+genre.rock=Рок
+genre.pop=Поп
+genre.other=Басқа
+genre.novelty=Жаңашылдық
+genre.hip-hop=Хип-Хоп
+genre.electronic=Электро
+genre.metal=Метал
+genre.classical=Классика
+genre.folk=Ұлттық
+genre.jazz=Джаз
+language.any=Кез келген
+language.english=Ағылшын
+language.chinese=Қытай
+language.french=Француз
+language.german=Неміс
+language.italian=Итальян
+language.japanese=Жапон
+language.korean=Кәріс
+language.spanish=Испан
+language.swedish=Швед
+language.russian=Орыс
+language.polish=Поляк
+language.instrumental=Аспапты
+language.other=Басқа
+language.unspecified=Анықталмаған
+nsfw.exclude=Жасыру
+nsfw.include=Көрсету
+played.any=Кез келген
+played.played=Ойналған
+played.unplayed=Ойналмаған
+extra.video=Бейнесімен
+extra.storyboard=Сториборды бар
+rank.xh=Күміс SS
+rank.sh=Күміс S
+panel.playcount=Ойын саны {0}
+panel.favourites=Ұнау саны {0}
+variant.mania.4k=4K
+variant.mania.7k=7K
+
+[osu.Game.Resources.Localisation.Web.Beatmapsets]
+availability.disabled=Бұл картаны қазір жүктеп алу мүмкін емес.
+availability.parts-removed=Бұл картаның бөліктері жасаушының немесе үшінші тарап құқық иесінің сұрауы бойынша жойылды.
+availability.more-info=Қосымша ақпарат алу үшін мына жерге кіріңіз.
+download.limit_exceeded=Баяу болыңыз, көбірек ойнаңыз.
+featured_artist_badge.label=Таңдаулы Әртіс
+panel.download.all=жүктеу
+panel.download.video=бейнесімен жүктеу
+panel.download.no_video=бейнесіз жүктеу
+nsfw_badge.label=Былапыт
+show.details.by_artist={0} жасады
+show.details.favourite=осы картаны ұнамдыларға қосу
+show.details.favourite_login=осы картаны ұнамдыларға қосу үшін аккаунтыңызға кіріңіз
+show.details.mapped_by={0} жасады
+show.details.unfavourite=осы картаны ұнамдылардан жою
+show.details.download._=Жүктеу
+show.details.download.no-video=бейнесіз
+show.details.download.video=бейнемен
+show.info.description=Сипаттамасы
+show.info.genre=Жанры
+show.info.language=Тілі
+show.info.nominators=Номинаторлар
+show.info.points-of-failure=Сәтсіздік жерлері
+show.info.source=Дереккөзі
+show.info.storyboard=Бұл картада сториборды бар
+show.info.success-rate=Сәттілік Деңгейі
+show.info.video=Бұл картада бейнесі бар
+show.scoreboard.country=Ел рейтингі
+show.scoreboard.friend=Достар Рейтингі
+show.scoreboard.global=Ғаламтық Рейтинг
+show.scoreboard.headers.accuracy=Дәлдік
+show.scoreboard.headers.combo=Максималды Комбо
+show.scoreboard.headers.mods=Модтар
+show.scoreboard.headers.player=Ойыншы
+show.scoreboard.headers.rank=Рангі
+show.scoreboard.headers.score=Нәтиже
+show.scoreboard.headers.score_total=Жалпы нәтиже
+show.scoreboard.headers.time=Уақыты
+show.scoreboard.no_scores.country=Әзірше еліңізден ешкім бұл картада нәтиже қойған жоқ!
+show.scoreboard.no_scores.friend=Әзірше достарыңыздан ешкім бұл картада нәтиже қойған жоқ!
+show.scoreboard.no_scores.global=Әлі нәтижелер жоқ. Мүмкін сіз біраз орнатуға тырысқыңыз келеді?
+show.stats.cs=Шеңбер өлшемі
+show.stats.cs-mania=Нота саны
+show.stats.drain=HP жүдеуі
+show.stats.accuracy=Дәлдігі
+show.stats.ar=Жақындау жылдамдықтың мөлшері
+show.stats.stars=Жұлдыз рейтингі
+show.stats.total_length=Ұзындығы (Жүдеу ұзындығы: {0})
+show.stats.bpm=BPM
+show.stats.count_circles=Шеңбер Саны
+show.stats.count_sliders=Слайдер Саны
+show.stats.offset=Онлайн оффсеті: {0}
+show.stats.user-rating=Пайдаланушы рейтингі
+show.stats.rating-spread=Рейтингтің таралуы
+show.stats.nominations=Номинациялар
+show.stats.playcount=Ойын саны
+show.status.ranked=Рейтингілік
+show.status.approved=Қабылданған
+show.status.loved=Ұнамды
+show.status.qualified=Квалификацияланған
+show.status.wip=Жұмыс орындалуда
+show.status.pending=Қарастырылуда
+show.status.graveyard=Тасталынған
+spotlight_badge.label=Чарт
+
+[osu.Game.Resources.Localisation.Web.Chat]
+talking_in={0}де сөйлесуде
+talking_with={0}мен сөйлесу
+title_compact=чат
+channels.list.title.announce=Хабарландырулар
+channels.list.title.pm=Жеке хаттар
+channels.list.title.public=Арна
+input.placeholder=хатты теріңіз...
+
+[osu.Game.Resources.Localisation.Web.Comments]
+deleted=жойылған
+guest_button.new=Пікірлеу үшін аккаунтыңызға кіріңіз
+guest_button.reply=Жауап беру үшін аккаунтқа кіріңіз
+
+[osu.Game.Resources.Localisation.Web.Common]
+saved=Сақтау
+array_and.words_connector=,\u0020
+array_and.two_words_connector=\u0020және\u0020
+array_and.last_word_connector=, және\u0020
+buttons.back_to_top=Басына қайту\u0020
+buttons.cancel=Болдырмау
+buttons.clear=Өшіру
+buttons.delete=Жою
+buttons.edit=Өзгерту
+buttons.post=Жариялау
+buttons.reply=Жауап беру
+buttons.see_more=толығырақ көру
+buttons.show_deleted=Жойылғандарды көрсету
+buttons.show_more=көбірек көрсету
+count.hours={0} сағат
+count.minutes={0} минут|{0} минут
+device.keyboard=Пернетақта
+device.mouse=Тышқан
+device.tablet=Графикалық планшет
+device.touch=Сенсорлық экран
+input.search=іздеу...
+pagination.previous=алдыңғы
+pagination.next=келесі
+time.days_ago={0} күн бұрын
+time.now=қазір
+
+[osu.Game.Resources.Localisation.Web.Events]
+empty=Осы пайдаланушы жақында маңызды ештеңе жасаған жоқ!
+
+[osu.Game.Resources.Localisation.Web.Friends]
+title_compact=достар
+buttons.add=достарға қосу
+buttons.disabled=жазылушылар
+buttons.remove=достардан алып тастау
+
+[osu.Game.Resources.Localisation.Web.Home]
+search.placeholder=іздеу үшін жазыңыз
+
+[osu.Game.Resources.Localisation.Web.Layout]
+header.changelog.index=тізім
+
+[osu.Game.Resources.Localisation.Web.LegacyIrcKey]
+new=Жаңа IRC құпиясөз
+
+[osu.Game.Resources.Localisation.Web.Matches]
+match.score.stats.combo=Комбо
+
+[osu.Game.Resources.Localisation.Web.PageTitle]
+main.beatmapsets_controller.index=карталар тізімі
+main.news_controller._=жаңалықтар
+main.users_controller._=ойыншы туралы ақпарат
+main.wiki_controller._=wiki
+
+[osu.Game.Resources.Localisation.Web.Rankings]
+type.country=ел
+type.kudosu=kudosu
+stat.play_count=Ойын саны
+stat.performance=Өнімділік
+stat.average_performance=Орт. Өнім.
+
+[osu.Game.Resources.Localisation.Web.Sort]
+all=Бәрі
+friends=Достар
+last_visit=Соңғы уақытта белсенді
+new=Соңғы
+old=Ескі
+username=Пайдаланушы аты
+
+[osu.Game.Resources.Localisation.Web.UserVerification]
+box.info.logout_link=шығу
+
+[osu.Game.Resources.Localisation.Web.Users]
+blocks.button.block=Бұғаттау
+blocks.button.unblock=Бұғаттан шығару
+card.send_message=Хат жіберу
+login.button=Кіру
+login.password=Құпиясөз
+login.username=Пайдаланушы аты
+show.lastvisit_online=Қазір онлайн
+show.extra.historical.monthly_playcounts.count_label=Ойындар
+show.extra.kudosu.title=Kudosu!
+show.extra.me.title=мен!
+show.extra.top_ranks.best.title=Үздік Өнімділік
+show.stats.play_count=Ойын саны
+status.all=Бәрі
+status.online=Онлайн
+status.offline=Офлайн
+
+[osu.Game.Resources.Localisation.Web.Wiki]
+show.fallback_translation=Бұл бет сіз таңдаған тілге ({0}) әлі аударылмады, сондықтан сіз оның Ағылшынша нұсқасын көріп тұрсыз.
+show.incomplete_or_outdated=Бұл беттің мазмұны ескірген немесе толық емес болып табылады. Көмектесе алсаңыз - өтініш, бұл мақаланы жаңартыңызшы!
+show.needs_cleanup_or_rewrite=Бұл бет g0v0! wiki стандарттарына келмейді, сондықтан оны дұрыстау немесе қайта жазу керек. Көмектесе алсаңыз - өтініш, бұл мақаланы жаңартыңызшы!
+show.stub=Бұл мақала әлі бітпеген және жазып бітіруге мұқтаж болуда.
+show.toc=Мазмұны
+show.edit.link=GitHub-та көрсету
+show.translation.outdated=Бұл беттің аудармасы ескірген. Өтініш, дәлме-дәл ақпарат үшін {0}н көріңіз (және егер көмектесе алсаңыз аударманы жаңартыңызшы)!
+show.translation.default=Ағылшынша нұсқасы

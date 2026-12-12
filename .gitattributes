@@ -1,0 +1,7 @@
+# The localisation tables are read line by line by the MSBuild task in
+# osu.Game.Resources/Localisation.targets, and a value can legitimately end with a space or
+# contain a line break. Keeping the files LF means neither can be disturbed by a checkout.
+*.lang text eol=lf
+
+# Build plumbing for the same reason.
+*.targets text eol=lf

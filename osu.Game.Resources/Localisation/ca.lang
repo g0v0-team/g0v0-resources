@@ -1,0 +1,1770 @@
+# ca. Keys must exist in en.lang; the English text lives in the code.
+
+[osu.Game.Resources.Localisation.AccountCreation]
+new_player_registration=Registra un jugador nou
+lets_get_you_started=Comencem
+lets_create_an_account=Crea un compte!
+multi_account_warning_help=Ajuda, no puc accedir al meu compte!
+multi_account_warning_accept=Entenc. Aquest compte no és per a mi.
+username_description=Aquesta serà la teva presència pública. Ni blasfèmia, ni suplantació. Evita també exposar les teves dades personals!
+email_description_1=S'utilitzarà per a les notificacions, verificació de compte i en cas que oblidis la teva contrasenya. Sense correu brossa, mai.
+email_description_2=\u0020Assegura't de fer-ho bé!
+
+[osu.Game.Resources.Localisation.AudioSettings]
+audio_section_header=Àudio
+audio_devices_header=Dispositius
+volume_header=Volum
+output_device=Dispositiu de sortida
+positional_hitsound_audio_level=Separació estèreo dels sons dels cops
+master_volume=General
+master_volume_inactive=General (finestra inactiva)
+effect_volume=Efecte
+music_volume=Música
+offset_header=Ajust de compensació
+audio_offset=Compensació de so
+suggested_offset_note=Juga alguns mapes per rebre una compensació suggerida!
+suggested_offset_correct=Segons la/les última/es {0} partida/es, la vostra compensació s'ha establert correctament!
+suggested_offset_value_received=Segons les últimes {0} partides, la compensació suggerida és d'{1} ms.\u0020
+apply_suggested_offset=Aplica la compensació suggerida
+offset_wizard=Assistent de compensació
+adjust_beatmap_offset_automatically=Ajusta automàticament la compensació del mapa
+adjust_beatmap_offset_automatically_tooltip=Si s'activa, s'aplica automàticament la compensació suggerida al mapa de l'última partida.
+legacy_audio_label=Fes servir el mode antic d'àudio
+legacy_audio_tooltip=Feu-ho servir si teniu problemes amb l'àudio. Tingueu en compte que la latència d'àudio serà superior si activeu aquesta opció.
+
+[osu.Game.Resources.Localisation.BeatmapCarouselFilterGrouping]
+never_played=Mai
+other_symbols=Altres
+today=Avui
+yesterday=Ahir
+last_week=Última setmana
+last_month=Darrer mes
+months_ago=Fa {0} mes|Fa {0} mesos
+over_months_ago=Fa més d'{0} mes|Fa més de {0} mesos
+unranked=Sense classificar
+under_bpm=Per sota de {0} PPM
+range_bpm={0} - {1} PPM
+over_bpm=Més de {0} PPM
+below_stars=Menys d'{0} estrella|Menys de {0} estrelles
+stars={0} estrella|{0} estrelles
+over_stars=Més de {0} estrelles|Més de {0} estrelles
+minutes_or_less={0} minut o menys|{0} minuts o menys
+over_minutes=Més d'{0} minut|Més de {0} minuts
+unsourced=Sense font
+not_in_collection=No hi és a la col·lecció
+my_maps=Els meus mapes
+unplayed=No jugat
+favourites=Preferits
+
+[osu.Game.Resources.Localisation.BeatmapLeaderboardWedge]
+scope=Abast
+local=Local
+global=Global
+country=País
+friend=Amics
+team=Equip
+sort=Ordre
+score=Puntuació
+accuracy=Precisió
+max_combo=Combo Màxim
+misses=Errades
+date=Data
+personal_best=Millor personal
+personal_best_with_position=Millor personal (#{0:N0} de {1:N0})
+
+[osu.Game.Resources.Localisation.BeatmapOffsetControl]
+beatmap_offset=Compensació d'àudio (aquest mapa)
+previous_play=Reproducció anterior:
+previous_play_too_short_to_use_for_calibration=La reproducció anterior és massa curta per utilitzar-la per al calibratge
+calibrate_using_last_play=Calibrar usant l'última partida
+hit_objects_appear_later=(els objectes apareixen més tard)
+hit_objects_appear_earlier=(els objectes apareixen abans)
+beatmap_offset_was_adjusted_to=Compensació del mapa ajustada a {0} ms.
+
+[osu.Game.Resources.Localisation.BeatmapOverlayStrings]
+understood=Ho entenc
+
+[osu.Game.Resources.Localisation.BeatmapStatisticStrings]
+circles=Cercles
+sliders=Sliders
+spinners=Spinners
+hits=Cops
+drumrolls=Redobles
+swells=Swells
+fruits=Fruites
+juice_streams=Juice Streams
+banana_showers=Pluges de Bananes
+notes=Notes
+hold_notes=Notes Llargues
+
+[osu.Game.Resources.Localisation.BeatmapSubmission]
+beatmap_submission_title=Enviament de mapes
+beatmap_submission_description=Comparteix el teu mapa amb el món!
+content_permissions=Permisos de continguts
+content_permissions_acknowledgement=Ho entenc
+frequently_asked_questions=Preguntes freqüents
+submission_settings=Configuració de l'enviament
+confirm_submission=Envia el mapa!
+exporting=Exportant mapa per compatibilitat...
+preparing=Es prepara per a pujar...
+uploading=Es pugen els continguts del mapa...
+finishing=Acabant...
+content_permissions_disclaimer=Abans de continuar, us demanem que comproveu si s'ha autoritzat la pujada que voleu realitzar. Tingueu en compte que sou responsable del contingut que pugeu a la plataforma i, si teniu algun dubte, hauríeu de demanar permís dels creadors abans de fer-ho!
+check_content_usage_guidelines=Comprova les normes d'ús de contingut per a més informació
+beatmap_ranking_criteria=Criteri de classificació de mapa
+beatmap_ranking_criteria_description=No esteu segur si compliu amb les normes? Comproveu la llista i feu que el procés de classificació sigui més àgil!
+submission_process=Procés d'enviament
+submission_process_description=No esteu segur sobre el procés d'admissió? Comproveu l'entrada de la viqui!
+mapping_help_forum=Fòrum d'ajuda de mapeig
+mapping_help_forum_description=Teniu preguntes sobre el mapeig i els enviaments de mapes? Pregunteu als fòrums!
+modding_queues_forum=Fòrum de cues de moding
+modding_queues_forum_description=Teniu problemes a l'hora de rebre retroaccions? Pregunteu a la cua de mods!
+beatmap_submission_target_caption=On voleu anar per a penjar el vostre mapa?
+beatmap_submission_target_wip=Treball en curs / Ajuda (incomplet, encara no es pot classificar)
+beatmap_submission_target_pending=Pendent (completat, que es pot classificar)
+notify_for_discussion_replies=Rep notificacions de les respostes de discussions
+load_in_browser_after_submission=Carrega al navegador després d'enviar-lo
+legacy_export_disclaimer=Nota: Per tal que tots els usuaris de totes les versios de l'osu puguin gaudir del vostre mapa, s'exportarà a un format compatible. Encara que fem l'esforç que aquest procés permeti obtenir un mapa jugable tal com desitja el seu autor, algunes dades relacionades amb característiques que no funcionen en versions prèvies de l'osu es podrien perdre.
+empty_beatmaps_cannot_be_submitted=No es poden enviar mapes buits.
+update_beatmap=Actualitza el mapa!
+upload_new_beatmap=Penja un mapa nou!
+
+[osu.Game.Resources.Localisation.BindingSettings]
+shortcut_and_gameplay_bindings=Dreceres i tecles de joc
+configure=Configurar
+change_bindings_button=canvia les tecles de drecera global i les tecles de joc
+
+[osu.Game.Resources.Localisation.BreakInfo]
+current_progress_title=Progrés actual
+show_info_grade=Qualificació
+
+[osu.Game.Resources.Localisation.ButtonSystem]
+solo=solo
+multi=multi
+playlists=llistes d'àudio
+play=juga
+edit=edita
+browse=cerca
+settings=configuració
+back=enrere
+exit=surt
+daily_challenge=repte diari
+lounge=saló
+quick_play=partida ràpida
+ranked_play=partida classificatòria
+mobile_disclaimer_header=Unes paraules importants dels vostres desenvolupadors!
+mobile_disclaimer_body=Encara que hem llançat g0v0! per a mòbils perquè el màxim de persones puguin gaudir-lo, els nostres esforços se centren en la versió per a ordinador.\n\nLa teva experiència no serà perfecta, i potser et semblarà pitjor comparada amb altres jocs que s'han creat expressament per a mòbils.\n\nPerò us demanem tenir paciència mentre millorem el joc per a vosaltres!
+mobile_disclaimer_ok_button=Entès
+
+[osu.Game.Resources.Localisation.Catch.CatchEditor]
+fruit_tool=Fruita
+juice_stream_tool=Suc de fruita
+banana_shower_tool=Pluja de bananes
+
+[osu.Game.Resources.Localisation.Catch.CatchRuleset]
+circle_size_description=Modifica la mida de les fruites.
+fruit_radius=Radi de les fruites
+approach_rate_description=Modifica com les fruites primerenques s'esvaeixen a la pantalla.
+fade_in_time=Temps d'esvaïment
+
+[osu.Game.Resources.Localisation.Chat]
+header_title=xat
+header_description=uneix-te al debat en temps real
+mention_user=Mencionar
+in_game_input_placeholder=pitja retorn per a xatejar...
+
+[osu.Game.Resources.Localisation.Collections]
+manage_collections_title=Gestiona les col·leccions
+collection=Col·lecció
+all_beatmaps=Tots els mapes
+manage_collections=Gestiona les col·leccions...
+create_new=Crea una col·lecció nova
+remove_selected_beatmap=Elimina els mapes seleccionats
+add_selected_beatmap=Afegeix el mapa seleccionat
+
+[osu.Game.Resources.Localisation.Common]
+back=Enrere
+next=Següent
+finish=Acaba
+enabled=Habilitat
+disabled=Deshabilitat
+default=Per defecte
+rename=Reanomena
+export=Exporta
+width=Amplada
+height=Alçada
+download=Descarrega
+downloading=Descarregant...
+importing=Important...
+deselect_all=Desselecciona-ho tot
+select_all=Selecciona-ho tot
+beatmaps=Mapes
+scores=Puntuacions
+skins=Skins
+collections=Col·leccions
+mod_presets=Mods preseleccionats
+name=Nom
+description=Descripció
+menu_bar_file=Fitxer
+menu_bar_edit=Editar
+menu_bar_view=Veure
+undo=Desfer
+redo=Refer
+cut=Retallar
+copy=Copiar
+paste=Enganxar
+clone=Duplicar
+exit=Surt
+caps_lock=Bloq Maj
+caps_lock_is_active=\nBloq Mayús està activat
+revert_to_default=Tornar a les opcions per defecte
+general=General
+open_link=Obre
+copy_link=Copia enllaç
+manage=Gestiona...
+details=Detalls...
+mapper=Mapejador
+delete_with_confrmation=Elimina...
+go_to_beatmap=Vés al mapa
+view_in_browser=Mostra al navegador
+create_copy=Crea una còpia
+items_count={0} element|{0} elements
+beatmaps_count={0} mapa|{0} mapes
+
+[osu.Game.Resources.Localisation.ContextMenu]
+view_profile=Veure perfil
+view_beatmap=Mostra el mapa
+invite_player=Invitar jugador
+spectate_player=Observar
+duel_player=Duel
+confirm_block_user=Esteu segur que voleu blocar {0}?
+confirm_unblock_user=Esteu segur que voleu desblocar {0}?
+
+[osu.Game.Resources.Localisation.DailyChallenge]
+todays_daily_challenge_has_concluded=El repte diari d'avui ha acabat. Gràcies per jugar-hi!
+todays_daily_challenge_is_now=Ha començat el repte diari d'avui. Feu clic aquí per a jugar-hi.
+todays_challenge=Repte del dia
+difficulty_info=Dificultat: {0}
+section_time_remaining=Temps restant
+section_score_breakdown=Desglossament de la puntuació
+section_total_passes=Recompte de passades
+section_cumulative_score=Puntuació total acumulada
+section_events=Esdeveniments
+you=Tu
+score_breakdown_bar_tooltip={0:N0} passades en l'interval {1:N0} - {2:N0}
+
+[osu.Game.Resources.Localisation.DailyChallengeStatsDisplay]
+unit_day={0}d
+unit_week={0}s
+
+[osu.Game.Resources.Localisation.DebugSettings]
+import_files=Importa fitxers
+import_selected_file=Importa el fitxer seleccionat
+import_all_files_from_directory=Importa tots els fitxers de la carpeta
+import_all_files_from_directory_tooltip=Importa tots els fitxers d'g0v0! de la carpeta seleccionada
+select_file=Seleccioneu un fitxer
+run_latency_certifier=Executar el certificador de latència
+
+[osu.Game.Resources.Localisation.DefaultRankDisplay]
+play_samples_on_rank_change=Reprodueix mostres en canviar de rang
+
+[osu.Game.Resources.Localisation.DeleteConfirmationContent]
+beatmaps=Esteu segur que voleu esborrar tots els mapes?
+beatmap_videos=Esteu segur que voleu esborrar tots els vídeos de mapes? No es podran recuperar!
+offsets=Esteu segur que voleu reinicialitzar els ajustos de compensació de tots els mapes locals? No es podran recuperar!
+skins=Esteu segur que voleu esborrar tots els skins? No els podreu recuperar!
+collections=Esteu segur que voleu esborrar totes les col·leccions? No les podreu recuperar!
+scores=Esteu segur que voleu esborrar totes les puntuacions No les podreu recuperar!
+mod_presets=Estàs segur que vols esborrar totes les configuracions dels mods?
+
+[osu.Game.Resources.Localisation.Dialog]
+header_text=Precaució
+deletion_header_text=Esteu segur que voleu eliminar el següent:
+confirm=Sí, fes-ho.
+cancel=No! Avorta la missió
+stable_directory_location_header_text=No s'ha pogut localitzar automàticament la instal·lació d'stable.
+stable_directory_location_body_text=No s'ha pogut trobar cap instal·lació local. Si sabeu on és, podeu ajudar a localitzar-la.
+stable_directory_location_ok_button=Segur! Sé on es troba!
+stable_directory_location_cancel_button=En veritat no tinc estable instal·lat.
+beatmap_clear_scores_body_text=Totes les puntiacions locals de {0}
+close_playlist_header_text=Esteu segur que voleu tancar la llista de reproducció següent:
+confirm_abort_match_header_text=Esteu segur que voleu cancel·lar la partida?
+confirm_exit_header_text=Esteu segur que voleu sortir de l'g0v0!?
+confirm_exit_body_text=Última oportunitat per a tornar
+confirm_exit_body_text_ongoing_operations=Ara mateix hi ha operacions en segon pla que es cancel·laran si continueu:\n\n{0}
+confirm_exit_body_text_other_ongoing_operations=Ara mateix hi ha operacions en segon pla que es cancel·laran si continueu:\n\n{0}\n\ni {1} operació(ns) més.
+confirm_exit_ok_button=Deixeu-me sortir!
+confirm_exit_cancel_button=Una mica més...
+confirm_discard_changes_header_text=Esteu segur que voleu tornar?
+confirm_discard_changes_body_text=Això descartarà tots els canvis sense desar
+confirm_discard_changes_cancel_button=No, no volia
+external_link_body_text=Esteu segur que voleu obrir l'enllaç següent en un navegador web?\n\n{0}
+external_link_ok_button=Obre al navegador
+delete_comment_body_text=Esteu segur que voleu esborrar el vostre comentari?
+confirm_exit_multiplayer_match_body_text=Esteu segur que voleu sortir d'aquesta partida multijugador?
+
+[osu.Game.Resources.Localisation.DrawableRoomPlaylistItem]
+completed_tooltip=Ja has completat aquest mapa.
+
+[osu.Game.Resources.Localisation.Editor]
+beatmap_editor=Editor de mapes
+waveform_opacity=Opacitat de la forma d'ona
+show_storyboard=Mostra tauler
+show_hit_markers=Mostra els marcadors de cop
+auto_seek_on_placement=Automàticament buscar després de posar objectes
+timing=Temps
+set_preview_point_to_current=Estableix el punt de previsualització al temps actual
+adjust_existing_objects_on_timing_changes=Mogui els objectes ja col·locats mentre ajusti els temps
+export_for_editing=Per a editar (.olz)
+export_for_compatibility=Per a compatibilidad (.osz)
+export_guest_difficulty=Dificultat d'invitat (.osu)
+create_new_difficulty=Crear nova dificultat
+change_difficulty=Canviar dificultat
+delete_difficulty=Eliminar dificultat
+edit_externally=Edita externament
+submit_beatmap=Envia el mapa
+setup_screen=configura
+compose_screen=compositor
+design_screen=disseny
+timing_screen=temps
+verify_screen=verificar
+playback_speed=Velocitat de reproducció
+test_beatmap=Prova!
+rotation_unsnapped={0:0}°
+rotation_snapped={0:0}° (encaixat)
+contract_sidebars=Contraure les barres dels sliders quan no són coberts
+must_be_in_editor_to_handle_links=Has d'estar en el mode d'edició per gestionar enllaços de l'editor
+failed_to_parse_edtior_link=No s'ha pogut accedir a l'enllaç de l'editor
+timeline=Cronologia
+timeline_show_timing_changes=Mostra els canvis de temps
+Finish editing and import changes=Finalitzar edició i importar els canvis
+timeline_show_breaks=Mostra trencaments
+timeline_show_ticks=Mostra les marques
+bookmarks=Marques
+add_bookmark=Afegeix una marca
+remove_closest_bookmark=Trau la marca més propera
+seek_to_previous_bookmark=Cerca la marca anterior
+seek_to_next_bookmark=Cerca la marca següent
+open_info_page=Obre la pàgina d'informació del mapa
+open_discussion_page=Obre la pàgina de discussió del mapa
+check_current_difficulty=Dificultat actual
+check_entire_beatmap_set=Tots els mapes del conjunt
+
+[osu.Game.Resources.Localisation.EditorDialogs]
+new_difficulty_dialog_header=Vols crear una dificultat en blanc?
+create_new=Sí, comencem de zero!
+create_copy=No, crea una còpia exacta d'aquesta dificultat
+keep_editing=He canviat d'opinió, vull seguir editant aquesta dificultat
+save_dialog_header=Vols desar els canvis?
+save=Desa la meva obra mestra!
+forget_all_changes=Oblida tots els canvis
+continue_editing=Ups, segueix editant
+editor_reload_dialog_header=Per a aplicar aquest canvi, s'ha de recarregar l'editor. Es desarà el mapa.
+discard_unsaved_changes_dialog_header=Descartar tots els canvis no guardats? No es podran recuperar.
+save_required_dialog_header=El mapa es desarà per a continuar amb aquesta operació.
+sounds_good=Sona bé. Endavant!
+delete_difficulty_details=Dificultat «{0}» amb {1} objectes
+all_bookmarks=Totes les marques
+
+[osu.Game.Resources.Localisation.EditorSetup]
+beatmap_setup=Configuració del mapa
+beatmap_setup_description=canvia la configuració general del teu mapa
+colours_header=Colors
+hit_circle_slider_combos=Cercle / Combos del slider
+design_header=Disseny
+enable_countdown=Activa el compte enrere
+countdown_description=Si està activat, un «Estàs llest? 3, 2, 1, GO!» s'inserirà al principi del mapa,  suposant que hi hagi prou temps per fer-ho.
+countdown_speed=Velocitat de compte enrere
+countdown_offset_description=Si el compte enrere sona fora de temps, utilitzeu-ho per fer que sembli un o més cops aviat.
+countdown_offset=Desplaçament de compte enrere
+widescreen_support=Implementació de pantalla ampla
+widescreen_support_description=Permet als guions gràfics utilitzar l'espai de pantalla completa, en lloc de limitar-se a una àrea de 4:3.
+epilepsy_warning=Avís d'epilèpsia
+epilepsy_warning_description=Recomanat si el guió gràfic o el vídeo contenen escenes amb colors ràpids.
+letterbox_during_breaks=Bústia de lletres durant els descansos
+letterbox_during_breaks_description=Afegeix una bústia horitzontal per donar un aspecte cinematogràfic durant els descansos.
+samples_match_playback_rate=Les mostres coincideixen amb la velocitat de reproducció
+samples_match_playback_rate_description=Quan s'habilita, totes les mostres s'acceleraran o alentiran quan s'habilitin les modificacions de canvi de velocitat.
+circle_size_description=La mida de tots els objectes d'impacte
+drain_rate_description=La taxa de drenatge de salut passiva al llarg del temps de joc
+approach_rate_description=La velocitat a la qual es presenten els objectes al jugador
+overall_difficulty_description=La duresa de les finestres d'impacte i la dificultat dels objectes especials (p.e. spinners)
+tick_rate=Taxa de marques
+tick_rate_description=Determina quantes «marques» es generen dins dels objectes d'impacte llargs. Una velocitat de marca d'1 generarà marques a cada ritme, 2 serien dues vegades per ritme, etc.
+base_velocity=Velocitat base
+base_velocity_description=La velocitat base del mapa, que afecta aspectes com la velocitat dels sliders i la velocitat de desplaçament en alguns modes de joc.
+metadata_header=Metadades
+romanised_artist=Artista romanitzat
+romanised_title=Títol romanitzat
+creator=Autor
+source=Font
+difficulty_name=Nom de la dificultat
+resources_header=Recursos
+audio_track=Pista d'àudio
+custom_sample_sets=Conjunt de mostres personalitzades
+click_to_select_track=Feu clic per seleccionar una pista
+click_to_select_background=Feu clic per seleccionar una imatge de fons
+application_scope_selection_title=Voleu aplicar aquest canvi a totes les dificultats?
+apply_to_all_difficulties=Aplica a totes les dificultats
+apply_to_this_difficulty=Aplica només a aquesta dificultat
+ruleset=Mode de joc ({0})
+combo_colour_prefix=Combo
+artist=Artista
+title=Títol
+difficulty_header=Dificultat
+drag_to_set_background=Arrossega una imatge aquí per a establir el fons del mapa!
+
+[osu.Game.Resources.Localisation.FirstRunSetupBeatmapScreen]
+header=Obtenció de mapes
+description=Els «mapes» són el que anomenem conjunts de nivells jugables. g0v0! no ve amb cap mapa precarregat. Aquest pas t'ajudarà a començar la teva col·lecció de mapes.
+bundled_description=Per començar, tenim alguns mapes recomanats.
+bundled_button=Obtén mapes recomanats
+downloading_in_background=Els mapes es carregaran en segon pla. Mentrestant, podeu continuar amb la configuració!
+obtain_more_beatmaps=També podeu obtenir més mapes des del botó «cerca» del menú principal en qualsevol moment.
+currently_loaded_beatmaps=Actualment teniu {0} mapes carregats!
+
+[osu.Game.Resources.Localisation.FirstRunSetupOverlay]
+get_started=Comença
+click_to_resume_first_run_setup_at_any_point=Feu clic per reprendre la configuració de la primera execució en qualsevol punt
+first_run_setup_title=Configuració de la primera execució
+first_run_setup_description=Configura g0v0! per adaptar-te a tu
+welcome_title=Benvingut
+welcome_description=Us donem la benvinguda a la guia de configuració de la primera execució!\n\ng0v0! És un joc molt configurable, i submergir-se directament a la configuració de vegades pot ser aclaparador. Aquesta guia us ajudarà a treure les opcions importants del camí per assegurar una gran primera experiència!
+ui_scale_description=La mida de la interfície d'usuari d'g0v0! es pot ajustar al teu gust.
+behaviour=Comportament
+behaviour_description=S'han implementat alguns nous valors per defecte per a comportaments de joc, amb l'objectiu de millorar l'experiència del joc i fer-lo més accessible per a tothom.\n\nUs recomanem que proveu els nous valors per defecte, però si voleu que les coses se sentin més com a versions clàssiques d'g0v0!, podeu aplicar fàcilment alguns valors per defecte sans a continuació.
+new_defaults=Valors predeterminats nous
+classic_defaults=Predeterminat clàssic
+
+[osu.Game.Resources.Localisation.GameplayMenuOverlay]
+continue=Continua
+retry=Reintenta
+quit=Surt
+failed_header=has fallat
+paused_header=pausat
+retry_count=Nombre de reintents:\u0020
+song_progress=Progrés de la cançó:\u0020
+
+[osu.Game.Resources.Localisation.GameplaySettings]
+gameplay_section_header=Partida
+beatmap_header=Mapa
+audio=Àudio
+h_u_d=HUD
+input=Entrada
+background=Fons
+dim=Atenuació del fons
+blur=Desenfocament del fons
+lighten_during_breaks=Aclareix el camp de joc durant els descansos
+hud_visibility_mode=Mode de visibilitat de la superposició HUD
+show_health_display_when_cant_fail=Mostra la visualització de salut fins i tot quan no es pot fallar
+show_replay_settings_overlay=Mostra la capa de configuració de repetició
+fade_playfield_when_health_low=Esvaeix el camp de joc a vermell quan la salut és baixa
+star_fountains=Fonts d'estrelles
+key_overlay=Mostra sempre la superposició de tecles
+gameplay_leaderboard=Mostra sempre la taula de classificació a la partida
+always_show_hold_for_menu_button=Mostra sempre mantenir el botó del menú
+require_holding_key_to_pause_gameplay=Requereix mantenir la tecla per pausar la partida
+always_play_first_combo_break=Reprodueix sempre el so en perdre el combo per primera vegada
+score_display_mode=Mode de visualització de la puntuació
+disable_win_key=Desactiva la tecla Windows durant la partida
+mods_header=Mods
+increase_first_object_visibility=Augmentar la visibilitat del primer objecte quan s'activen els mods d'alteració visual
+hide_during_gameplay=Amagar durant el joc
+always_show_hud=Sempre
+never_show_hud=Mai
+standardised_score_display=Estandarditzat
+classic_score_display=Clàssica
+
+[osu.Game.Resources.Localisation.GeneralSettings]
+language_header=Idioma
+language_dropdown=Idioma
+prefer_original=Prefereix les metadades en l'idioma original
+prefer_24_hour_time_display=Prefereix mostrar l'hora de 24 hores
+installation_header=Instal·lació
+quick_actions_header=Accions ràpides
+update_header=Actualitzacions
+release_stream=Versió
+check_update=Comprova si hi ha actualitzacions
+checking_for_updates=Cercant actualitzacions
+open_osu_folder=Obre la carpeta de l'g0v0!
+export_logs=Exporta els registres
+change_folder_location=Canvia la ubicació de la carpeta...
+run_setup_wizard=Executa l'assistent de configuració
+report_issue=Notifica un error
+report_issue_tooltip=Notifica un error del joc als desenvolupadors.
+change_release_stream_package_warning=Comproveu el vostre gestor/proveïdor de paquets per a accedir a altres canals de publicació.
+change_release_stream_confirmation=Esteu segur que voleu executar una versió potencialment inestable del joc?
+change_release_stream_confirmation_info=Si tens algun problema iniciant el joc, pots executar l'instal·lador de la web oficial per recuperar.
+running_latest_release=Esteu executant la darrera versió ({0})
+
+[osu.Game.Resources.Localisation.GlobalActionKeyBinding]
+toggle_chat=Commuta la superposició del xat
+toggle_social=Commuta la superposició social
+reset_input_settings=Reinicia la configuració de l'entrada
+toggle_toolbar=Commuta la barra d'eines
+toggle_settings=Commuta la configuració
+toggle_beatmap_listing=Commuta la llista de mapes
+increase_volume=Augmenta el volum
+decrease_volume=Disminueix el volum
+toggle_mute=Commuta el silenci
+skip_cutscene=Salta les cinemàtiques
+quick_retry=Reintent ràpid (mantenir)
+take_screenshot=Fes una captura de pantalla
+toggle_gameplay_mouse_buttons=Commuta els botons del ratolí de jugabilitat
+back=Enrere
+increase_scroll_speed=Augmenta la velocitat de desplaçament
+decrease_scroll_speed=Disminueix la velocitat de desplaçament
+select=Selecciona
+quick_exit=Sortida ràpida (mantenir)
+music_next=Pista següent
+music_prev=Pista anterior
+music_play=Reprodueix / pausa
+toggle_now_playing=Commuta la superposició de reproducció
+select_previous=Selecció anterior
+select_next=Selecció següent
+activate_previous_set=Activa el conjunt anterior
+activate_next_set=Activa el següent conjunt
+expand_previous_group=Expandeix el grup anterior
+expand_next_group=Expandeix el següent grup
+toggle_current_group=Commuta l'expansió del grup actual
+home=Inici
+toggle_notifications=Commuta les notificacions
+toggle_profile=Commuta el perfil
+pause_gameplay=Pausar / reprèn la partida
+editor_setup_mode=Mode de configuració
+editor_compose_mode=Mode de composició
+editor_design_mode=Mode de disseny
+editor_timing_mode=Mode de temps
+editor_tap_for_bpm=Toca per al PPM
+editor_clone_selection=Clona la selecció
+editor_cycle_grid_spacing=Canviar espaiat de la graella
+editor_cycle_grid_type=Canviar tipus de graella
+editor_test_gameplay=Prova la jugabilitat
+hold_for_hud=Mantingueu premut per HUD
+random_skin=Skin aleatòria
+previous_skin=Aspecte anterior
+next_skin=Següent aspecte
+toggle_pause_replay=Fes una pausa o reprèn la reproducció
+toggle_in_game_interface=Commuta la interfície del joc
+toggle_in_game_leaderboard=Commuta la taula de classificació de la partida
+toggle_mod_selection=Commuta la selecció de mods
+deselect_all_mods=Desselecciona tots els mods
+select_next_random=Aleatori
+select_previous_random=Rebobina
+toggle_beatmap_options=Opcions del mapa
+editor_verify_mode=Mode de verificació
+editor_nudge_left=Esborra la selecció cap a l'esquerra
+editor_nudge_right=Esborra la selecció cap a la dreta
+editor_flip_horizontally=Capgira la selecció horitzontalment
+editor_flip_vertically=Inverteix la selecció verticalment
+editor_increase_distance_spacing=Augmenta l'espaiat de distància
+editor_decrease_distance_spacing=Disminueix l'espaiat de la distància
+editor_cycle_previous_beat_snap_divisor=Canviar a l'anterior divisor de ritme
+editor_cycle_next_snap_divisor=Canviar al següent divisor de ritme
+toggle_skin_editor=Commuta l'editor de l'aparença
+toggle_fps_counter=Commuta el comptador FPS
+previous_volume_meter=Mesurador de volum anterior
+next_volume_meter=Mesurador de volum següent
+seek_replay_forward=Cerca la repetició endavant
+seek_replay_backward=Cerca la repetició enrere
+step_replay_forward=Avançar un fotograma en la repetició
+step_replay_backward=Retrocedir un fotograma en la repetició
+fast_forward_replay=Avança la repetició de pressa
+toggle_chat_focus=Commuta el focus del xat
+toggle_replay_settings=Alternar configuració de repetició
+save_replay=Desa la repetició
+export_replay=Exporta la repetició
+increase_offset=Augmentar compensació
+decrease_offset=Disminuir compensació
+editor_toggle_rotate_control=Alternar control de rotació
+editor_toggle_scale_control=Commuta el control d'escala
+editor_test_play_toggle_autoplay=Commuta el joc automàtic
+editor_test_play_toggle_quick_pause=Commuta la pausa ràpida
+editor_test_play_quick_exit_to_initial_time=Vés directe al temps inicial
+editor_test_play_quick_exit_to_current_time=Vés directe al temps actual
+increase_mod_speed=Augmenta la velocitat del mod
+decrease_mod_speed=Redueix la velocitat del mod
+editor_seek_to_previous_hit_object=Vés a l'anterior objecte
+editor_seek_to_next_hit_object=Vés al proper objecte
+editor_seek_to_previous_sample_point=Vés el punt de mostra anterior
+editor_seek_to_next_sample_point=Vés al punt de mostra següent
+editor_add_bookmark=Afegeix una marca
+editor_remove_closest_bookmark=Trau la marca més propera
+editor_seek_to_previous_bookmark=Cerca la marca anterior
+editor_seek_to_next_bookmark=Cerca la marca següent
+absolute_scroll_song_list=Desplaçament absolut a la llista de pistes
+editor_toggle_move_control=Commuta el control de moviment
+editor_discard_unsaved_changes=Descarta els canvis sense desar
+
+[osu.Game.Resources.Localisation.GraphicsSettings]
+graphics_section_header=Gràfics
+renderer_header=Renderitzador
+renderer=Renderitzador
+frame_limiter=Limitador de fotogrames
+threading_mode=Mode de filament
+show_fps=Mostrar FPS
+layout_header=Disseny
+screen_mode=Mode de pantalla
+resolution=Resolució
+display=Pantalla
+ui_scaling=Mida de la interfície
+screen_scaling=Escala de pantalla
+horizontal_position=Posició horitzontal
+vertical_position=Posició vertical
+horizontal_scale=Escala horitzontal
+vertical_scale=Escala vertical
+not_fullscreen_note=Si s'executa sense mode de pantalla completa, augmentarà la latència d'entrada!
+detail_settings_header=Configuració de detalls
+storyboard_video=Efectes visuals / vídeo
+combo_colour_normalisation=Normalització dels colors del combo
+hit_lighting=Enllumenat del flaix
+screenshots=Captures de pantalla
+screenshot_format=Format de captura de pantalla
+show_cursor_in_screenshots=Mostra el cursor del menú a les captures de pantalla
+video_header=Vídeo
+use_hardware_acceleration=Utilitza l'acceleració de maquinari
+jpg_web_friendly=JPG (apte per a la web)
+png_lossless=PNG (sense pèrdues)
+change_renderer_configuration=El joc es tancarà per a canviar el renderitzador. Si us plau, obre'l de nou.
+minimise_on_focus_loss=Minimitza l'g0v0! al canviar d'aplicació
+shrink_game_to_safe_area=Reduir la mida del joc per evitar càmeres i osques
+
+[osu.Game.Resources.Localisation.HUD.AimErrorMeterStrings]
+hit_marker_size=Mida del marcador del toc
+hit_marker_size_description=Controla la mida dels marcadors que es mostren després de cada toc.
+hit_marker_style=Estil del marcador del toc
+hit_marker_style_description=L'estil visual dels marcadors de toc.
+average_marker_size=Mida mitjana del marcador de posició
+average_marker_size_description=Controla la mida del marcador que mostra la posició mitjana dels tocs.
+average_marker_style=Estil del marcador de la posició mitjana
+average_marker_style_description=L'estil visual del marcador de la posició mitjana.
+position_style=Estil de visualització de la posició
+position_style_description=Controla si les posicions que es mostren a la barra són absolutes ‒tal com es veuen a la pantalla‒ o normalitzades ‒relatives a la direcció de moviment de l'objecte anterior‒.
+absolute=Absoluta
+normalised=Normalitzada
+
+[osu.Game.Resources.Localisation.HUD.BarHitErrorMeter]
+judgement_line_thickness=Gruix de la línia de judici
+judgement_line_thickness_description=Com de gruixudes haurien de ser les línies individuals.
+colour_bar_visibility=Mostra barres de colors
+show_moving_average=Mostra la fletxa mitjana en moviment
+show_moving_average_description=Si una fletxa ha de moure's sota la barra mostrant l'error mitjà.
+centre_marker_style=Estil del marcador central
+centre_marker_style_description=Com significar el centre de la pantalla
+centre_marker_styles_none=Cap
+centre_marker_styles_circle=Cercle
+centre_marker_styles_line=Línia
+label_style=Estil de l'etiqueta
+label_style_description=Com mostrar extremitats d'hora/tarda
+label_styles_none=Cap
+label_styles_icons=Icones
+label_styles_text=Text
+
+[osu.Game.Resources.Localisation.HUD.ColourHitError]
+judgement_count=Nombre de judicis
+judgement_count_description=El nombre de judicis mostrats
+judgement_spacing=Espai del judici
+judgement_spacing_description=L'espai entre cada judici mostrat
+judgement_shape=Forma del judici
+judgement_shape_description=La forma de cada judici mostrat
+shape_style_cricle=Cercle
+shape_style_square=Quadrat
+
+[osu.Game.Resources.Localisation.HUD.GameplayAccuracyCounter]
+accuracy_display=Mode de visualització de la precisió
+accuracy_display_description=Quin mode de precisió s'ha de mostrar.
+accuracy_display_mode_standard=Estàndard
+accuracy_display_mode_max=Màxim assolible
+accuracy_display_mode_min=Mínim assolible
+
+[osu.Game.Resources.Localisation.HUD.JudgementCounterDisplay]
+judgement_display_mode=Mode de visualització
+flow_direction=Direcció del contador
+show_judgement_names=Mostra els noms de judicis
+show_max_judgement=Mostra el judici màxim
+judgement_display_mode_simple=Simple
+judgement_display_mode_misses_only=Només errades
+judgement_display_mode_normal=Normal
+judgement_display_mode_all=Tot
+
+[osu.Game.Resources.Localisation.HUD.SongProgress]
+show_graph=Mostra el gràfic de dificultat
+show_graph_description=Si s'ha de mostrar un gràfic que mostri la dificultat al llarg del mapa
+show_time=Mostra el temps
+show_time_description=Indica si s'ha de mostrar el temps transcorregut i restant
+
+[osu.Game.Resources.Localisation.HUD.SpectatorList]
+spectator_count=Espectadors ({0})
+
+[osu.Game.Resources.Localisation.InputSettings]
+input_section_header=Entrada
+device=Dispositiu: {0}
+global_key_binding_header=Global
+overlays_section=Superposicions
+song_select_section=Selector de cançons
+replay_section=Repetició
+audio_section=Àudio
+editor_section=Editor
+editor_test_play_section=Editor: partida de prova
+reset_section_button=Restableix totes les tecles de secció
+key_binding_panel_header=configuració de tecles
+key_binding_panel_description=Personalitza les teves tecles!
+key_binding_conflict_detected=L'enllaç que has seleccionat entra en conflicte amb un altre enllaç existent.
+keep_existing_binding=Mantenir existent
+apply_new_binding=Aplica el nou
+action_has_no_key_binding=(cap)
+
+[osu.Game.Resources.Localisation.JoystickSettings]
+joystick_gamepad=Joystick / Comandament
+deadzone_threshold=Zona morta
+
+[osu.Game.Resources.Localisation.LayoutSettings]
+checking_for_fullscreen_capabilities=S'estan comprovant les capacitats de pantalla completa...
+osu_is_running_exclusive_fullscreen=g0v0! s'està executant una pantalla completa exclusiva, garantint una baixa latència!
+unable_to_run_exclusive_fullscreen=No s'ha pogut executar la pantalla completa exclusiva. Encara experimentaràs una mica de latència d'entrada.
+fullscreen_macos_note=L'ús de pantalla completa en el macOS fa que la interacció amb la barra de menús i els espais ja no funcionin, i pot conduir a la congelació si es presenta un diàleg del sistema. Es recomana utilitzar sense vores.
+scale_everything_excluding_overlays=Excloure superposicions
+scale_everything=Tot
+scale_gameplay=Joc
+scaling_off=Desactivat
+
+[osu.Game.Resources.Localisation.Leaderboard]
+couldnt_fetch_scores=No s'han pogut obtenir les puntuacions!
+please_select_a_beatmap=Seleccioneu un mapa!
+leaderboards_are_not_available_for_this_ruleset=Les taules de classificació no estan disponibles per a aquest mode de joc!
+leaderboards_are_not_available_for_this_beatmap=Les taules de classificació no estan disponibles per a aquest mapa!
+no_records_yet=Encara no hi ha registres!
+please_sign_in_to_view_online_leaderboards=Inicieu la sessió per veure els marcadors en línia!
+no_team=No pertanys a cap equip. Uneix-te a un!
+
+[osu.Game.Resources.Localisation.LoginPanel]
+do_not_disturb=No molestar
+appear_offline=Mostra'm desconnectat
+signed_in=Sessió iniciada
+sign_out=Tanca la sessió
+account=Compte
+remember_username=Recorda el nom d'usuari
+stay_signed_in=Mantenir la sessió iniciada
+register=Registra
+code_sent=Se us ha enviat un correu amb un codi de verificació. Escriviu el codi.
+enter_code=Escriviu el codi
+
+[osu.Game.Resources.Localisation.MaintenanceSettings]
+maintenance_section_header=Manteniment
+select_directory=Seleccioneu un directori
+migration_in_progress=Migració en curs
+migration_description=Això pot trigar uns minuts depenent de la velocitat de les unitats.
+prohibited_interact_during_migration=Eviteu interactuar amb el joc durant el procés!
+select_new_location=Seleccioneu una nova ubicació
+target_directory_already_installed_osu=El directori de destinació ja sembla tenir un g0v0! instal·lat. Voleu utilitzar aquestes dades?
+delete_all_beatmaps=Elimina TOTS els mapes
+delete_all_beatmap_videos=Elimina TOTS els vídeos de mapes
+reset_all_offsets=Reinicialitza els ajustos de compensació de TOTS els mapes
+delete_all_scores=Eliminar TOTES les puntuacions
+delete_all_skins=Eliminar TOTES les skins
+delete_all_collections=Eliminar TOTES les col·leccions
+restore_all_hidden_difficulties=Restaura totes les dificultats ocultes
+restore_all_recently_deleted_beatmaps=Restaura tots els mapes eliminats recentment
+delete_all_mod_presets=Eliminar TOTES les preseleccions de mods
+restore_all_recently_deleted_mod_presets=Restaura totes les preseleccions de mods eliminats recentment
+deleted_all_collections=S'han eliminat totes les col·leccions!
+no_collections_found_to_delete=No s'han trobat preseleccions de mods per eliminar!
+deleted_all_mod_presets=S'han eliminat totes les preseleccions de mods!
+no_mod_presets_found_to_delete=No s'han trobat preseleccions de mods per eliminar!
+restored_all_deleted_mod_presets=S'han restaurat totes les preseleccions de mods eliminats!
+no_mod_presets_found_to_restore=No s'han trobat preseleccions de mods per restaurar!
+stable_directory_select_header=Seleccioneu la ubicació de la vostra instal·lació d'stable
+all_offsets_reset=S'han restablert totes les compensacions.
+no_videos_found_to_delete=No s'han trobat vídeos a esborrar!
+
+[osu.Game.Resources.Localisation.Mania.ManiaEditor]
+note_tool=Nota
+hold_note_tool=Mantén la nota
+
+[osu.Game.Resources.Localisation.MenuTip]
+toggle_toolbar_shortcut=Pitja {0} en qualsevol moment en el joc per commutar la barra d'eines!
+game_settings_shortcut=Pitja {0} en qualsevol moment en el joc per accedir a la configuració!
+dynamic_settings=Totes les configuracions són dinàmiques i fan efecte en temps real. Prova de canviar de skin mentre mires l'autoplay!
+new_features_are_coming_online=Noves funcions surten en línia a cada actualització. Assegura't d'estar al dia!
+ui_scaling_settings=Si trobes la UI molt gran or molt petita, prova d'ajustar l'escala de la UI a la configuració!
+screen_scaling_settings=Prova d'ajustar el mode "Escalat de pantalla" per canviar la teva àrea de joc or de la UI, fins i tot en pantalla completa!
+free_osu_direct=El que solia ser «direct» està disponible per a tots els jugadors just com al lloc web. Podeu accedir-hi en qualsevol moment usant {0}!
+replay_seeking=Cercar en les repeticions és accessible arrossegant la barra de progrés al peu de la pantalla o usant les tecles de dreta i esquerra!
+try_new_mods=Prova de desplaçar-te a la dreta en la selecció de mod per trobar un munt de nous mods divertits!
+embedded_web_content=La majoria del contingut de la web (perfils, classificacions, etc.) estan disponibles de forma nativa al joc des de les icones de la barra d'eines!
+beatmap_right_click=Rep més detalls, amaga o elimina un mapa fent clic dret al seu panell al selector de cançons!
+discover_playlists=Fes una ullada a sistema de "llistes d'àudio", el qual permet als jugadors crear la seva pròpia taula classificatòria personalitzada i permanent!
+toggle_advanced_fps_counter=Commuta les estadístiques avançades dels fotogrames / fils pitjant Ctrl-F11!
+replay_pausing=Podeu posar la partida en pausa durant una repetició pitjant {0}!
+configurable_hotkeys=Moltes de les tecles del joc són configurables i poden ser canviades a qualsevol cosa que vulguis. Revisa el panell de tecles a sota de les configuracions d'entrada!
+skin_editor=El vostre indicador en pantalla de la partida es pot personalitzar amb la interfície d'edició de skins. Obriu-la en qualsevol moment amb {0}!
+mod_presets=Pots crear una preselecció de mods per poder canviar la teva configuració preferida de mods de forma més fàcil!
+mod_customisation_settings=Molts mods tenen configuracions de personalització que canvies dràsticament com funcionen. Clica la tecla de Personalitzar al selector de mods per veure la configuració!
+random_skin_shortcut=Pitja {0} per canviar a una skin aleatòria!
+toggle_replay_settings_shortcut=Mentre mires una repetició, pitja {0} per commutar les opcions de la repetició!
+copy_mods_from_score=Pots copiar fàcilment els mods d'altres puntuacions a la taula de classificacions fent-los clic dret!
+autoplay_beatmap_shortcut=Ctrl-Retorn al selector de cançons iniciarà el mapa amb el mode autoplay!
+multithreading_support=El suport multifilament significa que tenint fins i tot pocs "FPS"  les teves entrades i judicis seran precisos!
+temporary_delete_operations=Totes les operacions d'eliminació són temporals fins que surts. Restaura el contingut eliminat accidentalment des de les configuracions de manteniment!
+global_statistics_shortcut=Fes una ullada a sota de la coberta al comptador de rendiment i habilita el registre de rendiment detallat amb Ctrl-F2!
+peek_hud_when_hidden=Quan el vostre indicador en pantalla de la partida està amagat, podeu mantenir premut {0} per a veure'l temporalment!
+drag_and_drop_image_in_skin_editor=Arrossega i deixa qualsevol imatge a l'editor de skins per carregar-la ràpidament!
+right_mouse_absolute_scroll=Prova de mantenir el botó dret del ratolí al costat del carrusel de mapes per desplaçar-te ràpidament a una posició absoluta!
+shift_click_in_beatmap_overlay=Feu clic mentre premeu majúscula al panell del mapa a la capa de llista de mapes per a baixar o veure el mapa al selector de cançons.
+menu_tip_title=un truc per a tu:
+
+[osu.Game.Resources.Localisation.ModSelectOverlay]
+mod_select_title=Selector de Mods
+mods={0} mods
+all_mods=tots els mods
+mod_select_description=Els mods proporcionen diferents maneres de gaudir de la partida. Alguns tenen un efecte en la puntuació que es pot aconseguir durant el joc classificat. Altres són només per divertir-se.
+mod_customisation=Personalització del Mod
+personal_presets=Preseleccions personals
+add_preset=Afegeix un preajust
+use_current_mods=Utilitza els mods actuals
+tab_to_search=tabula per cercar...
+score_multiplier=Multiplicador de puntuació
+ranked=Classificat
+ranked_explanation=Es poden concedir punts de rendiment per als mods actius.
+unranked=Desclassificat
+unranked_explanation=No es concediran punts de rendiment degut als mods actius.
+customisation_panel_header=Personalitza
+customisation_panel_disabled_reason=No s'ha seleccionat cap mod que es pugui personalitzar.
+
+[osu.Game.Resources.Localisation.MouseSettings]
+mouse=Ratolí
+not_applicable_full_screen=No aplicable en mode de pantalla completa
+high_precision_mouse=Ratolí d'alta precisió
+high_precision_mouse_tooltip=Intents d'eludir qualsevol acceleració del ratolí del sistema d'operació. A les finestres, això és equivalent al que abans es coneixia com a "Entrada en brut".
+confine_mouse_mode=Configura el cursor del ratolí a la finestra
+disable_mouse_wheel_volume_adjust=Desactiva el volum de l'ajust de la roda del ratolí durant la reproducció
+disable_mouse_wheel_volume_adjust_tooltip=El volum encara es pot ajustar utilitzant la roda del ratolí mantenint premuda «Alt»
+disable_clicks=Desactiva els clics durant la partida
+enable_high_precision_for_sensitivity_adjust=Activa el ratolí d'alta precisió per ajustar la sensibilitat
+cursor_sensitivity=Sensibilitat del cursor
+high_precision_platform_warning=Aquest paràmetre té problemes coneguts a la vostra plataforma. Si trobeu problemes, es recomana ajustar la sensibilitat externament i mantenir-la desactivada de moment.
+always_confine=Sempre
+confine_during_gameplay=Durant la jugada
+never_confine=Mai
+cursor_sensitivity_for_tablets_elsewhere=Si voleu canviar la sensibilitat del llapis de la tauleta, busqueu «sensibilitat del llapis».
+
+[osu.Game.Resources.Localisation.MultiplayerMatchStrings]
+stop_countdown=Aturar el compte enrere
+countdown_settings=Configuració del compte enrere
+start_match_width_countdown=Començar partida a {0}
+required_mods_button_tooltip=Escull els mods amb els quals han de jugar tots els jugadors.
+free_mods_button_tooltip=Cada jugador pot escollir els seus mods preferits d'una llista.
+freestyle_button_tooltip=Cada jugador pot escollir la dificultat, el mode de joc i els mods que prefereixi.
+searching_for_opponents=Es busquen oponents...
+match_is_ready=La partida està preparada! Feu-hi clic per a unir-vos-hi.
+empty_slot=(ranura buida)
+move_to_slot=Mou a la ranura
+give_host=Converteix en amfitrió
+kick=Expulsa
+
+[osu.Game.Resources.Localisation.MultiplayerTeamResultsScreen]
+team_wins=L'equip {0} guanya!
+the_teams_are_tied=Els equips estan empatats!
+
+[osu.Game.Resources.Localisation.NamedOverlayComponent]
+beatmap_listing_description=cerca mapes nous
+changelog_description=feu un seguiment de les actualitzacions recents de dev a l'ecosistema d'g0v0!
+dashboard_description=mostra els teus amics i observa a altres jugadors
+rankings_description=esbrinar qui és el millor ara
+news_description=posa't al dia amb els esdeveniments de la comunitat
+wiki_description=base de coneixement
+
+[osu.Game.Resources.Localisation.Notifications]
+header_title=notificacions
+header_description=esperant-te
+running_tasks=Tasques en execució
+clear_all=Esborrar-ho tot
+battery_low=El teu nivell de bateria és baix! Carrega el teu dispositiu per a evitar interrupcions durant el joc.
+game_volume_too_low=El volum del teu joc és massa baix per a escoltar res! Cliqueu aquí per a restaurar-lo.
+no_autoplay_mod=El ruleset actual no té un mod de joc automàtic disponible!
+audio_playback_issue=Sembla que l'g0v0! no pot reproduir l'àudio correctament.\\n\\nIntenteu canviar la configuració del dispositiu d'àudio.
+score_overlay_disabled=La superposició de puntuacions està actualment deshabilitada. Podeu commutar-ho prement {0}.
+unsupported_or_dangerous_url_protocol=L'URL {0} té un protocol no compatible o perillós i no s'obrirà.
+subsequent_messages_logged=Els missatges posteriors s'han registrat. Fes clic per veure els fitxers de registre.
+tablet_support_disabled_due_to_error=Deshabilitant el suport per a tauletes a causa de l'error: «{0}»
+encountered_tablet_warning=S'ha trobat un avís de tauleta, és possible que la tauleta no funcioni correctament. Fes clic aquí per obtenir una llista de totes les tauletes compatibles.
+unsupported_link_type=Aquest tipus d'enllaç no és compatible!
+invited_you_to_the_multiplayer={0} t'ha convidat al partit multijugador «{1}»! Fes clic per unir-te.
+missing_beatmap_for_replay=No tens el mapa per a aquesta repetició.
+downloading_beatmap_for_replay=S'està baixant el mapa que falta per a aquesta reproducció...
+mismatching_beatmap_for_replay=La teva còpia local del mapa per a aquesta repetició sembla ser diferent del que s'esperava. És possible que hagis d'actualitzar-lo o tornar-lo a baixar.
+game_version_after_update=Estàs executant g0v0! {0}.\nFes clic per veure que hi ha de nou!
+update_ready_to_install=Actualització llesta per instal·lar. Fes clic per reiniciar!
+not_official_build=Aquesta no és una versió oficial del joc. Les puntuacions no s'enviaran i és possible que altres sistemes en línia no funcionin segons el previst.
+downloading_update=Baixant actualització...
+multiplayer_room_ended=Aquesta sala multijugador s'ha tancat. Feu clic per a mostrar-ne els resultats.
+mention=Menciona
+mention_details={0} a {1}
+friend_online=Conectat: {0}
+friend_offline=Desconnectat: {0}
+api_connection_interrupted=La connexió al servidor online s'ha interrumput. g0v0! funcionarà amb funcions limitades.
+another_device_disconnect=Has estat desconectat en aquest dispositiu a causa d'un inici de sessió a un altre dispositiu.
+account_change_disconnect=Has estat desconectat a causa d'un canvi al teu compte. Si us plau, torna a iniciar sessió.
+downloading=Es descarrega {0}
+collections_import_initialising=Comença la importació de col·leccions...
+reading_collections=Es llegeixen les col·leccions...
+collections_import_progress={0} Col·leccions importades
+collections_import_progress_total={0} Col·leccions importades de {1}
+error_automatically_reported=Aquest error s'ha enviat automàticament a l'equip de desenvolupadors.
+update_available=S'ha trobat una versió nova de l'g0v0! ({0}→{1}).
+update_available_manual_install=Feu clic aquí per a descarregar la nova versió, que es pot instal·lar a sobre de la versió existent.
+update_available_package_managed=Comproveu el vostre gestor de paquets per a actualitzar l'g0v0!
+action_interrupted_by_dialog=S'ha interromput una acció perquè es mostrava un diàleg.
+file_export_ongoing=S'exporta {0}...
+file_export_finished={0} d'exportats! Feu-hi clic per a veure'ls.
+logs_export_ongoing=S'exporten els registres...
+logs_export_finished=Registres exportats! Feu-hi clic per a veure'ls.
+elevated_privileges=L'execució de l'g0v0! com a {0} no millora el rendiment, pot trencar integracions i suposa un risc de seguretat. Executeu el joc com a usuari normal.
+macos_app_location=Al macOS, si s'instal·la l'g0v0! en una carpeta diferent de /Applications or {0}/Applications pot provocar problemes amb les actualitzacions del joc. Moveu la instal·lació del joc a un d'aquests llocs.
+screenshot_saved=Captura de pantalla guardada! Feu-hi clic per a veure-la.\n{0}
+multiplayer_server_shutting_down_immediately=El servidor multijugador tornarà a estar disponible en un moment...
+multiplayer_server_shutting_down_remaining=El servidor multijugador es reinicia en {0}.
+collection_created=S'ha creat la col·lecció «{0}» amb {1} mapes.
+collection_beatmaps_added=S'han afegit {0} mapes a la col·lecció «{1}».
+
+[osu.Game.Resources.Localisation.NowPlaying]
+header_title=s'està reproduint
+header_description=gestiona la pista que s'està reproduint
+
+[osu.Game.Resources.Localisation.OnlinePlay]
+supporter_only_duration_notice=Les durades de les llistes de joc de més de 2 setmanes requereixen una etiqueta supporter activa.
+cant_invite_this_user_as=No pots convidar aquest usuari, ja que l'has bloquejat o t'ha bloquejat.
+cant_invite_this_user_as1=No pots convidar aquest usuari, ja que ha optat per no rebre comunicacions de persones que no són els seus amics.
+footer_button_playlist_add=Afegeix a llista
+footer_button_freemods=Mods lliures
+footer_button_freestyle=Estil lliure
+playlist_tray_description=Gestiona els articles a la pantalla anterior
+multiplayer_beatmap_queue=Cua de mapes
+playlist_progress=Progrés
+playlist_leaderboard=Puntuacions
+difficulty=Dificultat
+chat=Xat
+close_playlist=Tanca la llista de reproducció
+
+[osu.Game.Resources.Localisation.OnlineSettings]
+online_section_header=En línia
+alerts_and_privacy_header=Alertes i privadesa
+notify_on_mentioned=Mostra una notificació quan algú mencioni el teu nom
+notify_on_private_message=Mostra una notificació quan rebeu un missatge privat
+notify_on_friend_presence_change=Mostra notificacions emergents quan canvia l'estat dels amics
+notify_on_friend_presence_change_tooltip=Es mostraran notificacions quan els amics es connectin i es desconnectin.
+integrations_header=Integracions
+discord_rich_presence=Discord Rich Presence
+external_link_warning=Avís sobre l'obertura d'enllaços externs
+prefer_no_video=Prefereix baixades sense vídeo
+automatically_download_missing_beatmaps=Baixa automàticament els mapes que faltin
+show_explicit_content=Mostra contingut explícit als resultats de la cerca
+hide_identifiable_information=Amaga la informació identificable
+discord_presence_full=Completa
+discord_presence_off=Desactivada
+hide_country_flags=Amaga les banderes dels països
+
+[osu.Game.Resources.Localisation.Osu.Action]
+left_button=Botó esquerre
+right_button=Botó dret
+smoke=Fum
+
+[osu.Game.Resources.Localisation.PenSettings]
+tablet_external=Tauleta (externa)
+pen_sensitivity=Sensibilitat del llapis
+
+[osu.Game.Resources.Localisation.PlaybackSettings]
+step_backward_frame=Retrocedir un fotograma
+step_forward_frame=Avançar un fotograma
+seek_backward_seconds=Retrocedir {0} segons
+seek_forward_seconds=Avançar {0} segons
+playback_speed=Velocitat de reproducció
+show_click_markers=Mostra els marcadors de clic
+show_frame_markers=Mostra els marcadors de fotogrames
+show_cursor_path=Mostra el camí del cursor
+hide_gameplay_cursor=Amaga el cursor del joc
+display_length=Durada
+playback_title=Reproducció
+visual_settings_title=Configuració visual
+audio_settings_title=Configuració d'àudio
+input_settings_title=Configuració de l'entrada
+analysis_settings_title=Configuració de les anàlisis
+
+[osu.Game.Resources.Localisation.PlayerLoader]
+epilepsy_warning_title=Aquest mapa conté escenes amb colors que perpereixen ràpidament
+epilepsy_warning_content=Ves amb compte si pateixes epilèpsia.
+loved_beatmap_disclaimer_title=Aquest mapa està estimat
+loved_beatmap_disclaimer_content=No s'atorgaran punts de rendiment.\nLes taules de classificació poden ser restablertes pel creador del mapa.
+qualified_beatmap_disclaimer_title=Aquest mapa està qualificat
+qualified_beatmap_disclaimer_content=No s'atorgaran punts de rendiment.\nLes taules de classificació seran restablertes quan es classifiqui el mapa.
+loading_paused=La càrrega està en pausa...
+
+[osu.Game.Resources.Localisation.PopupDialog]
+update_locally_modified_text=Estàs segur que vols actualitzar aquest mapa?
+update_locally_modified_description=Això descartarà tots els canvis locals que tinguis en aquest mapa.
+
+[osu.Game.Resources.Localisation.RankingStatisticsStrings]
+average_hit_error_title=Mitjana de cops erronis
+unstable_rate_title=Relació inestable
+early={0:N2} ms aviat
+late={0:N2} ms tard
+not_available=(no disponible)
+classic_scoring_always_used=Per a aquesta estadísitca, sempre es fa servir el mode de puntuació clàssica.
+
+[osu.Game.Resources.Localisation.ReplayFailIndicator]
+replay_failed=Error a la repetició
+go_to_results=Vés als resultats
+
+[osu.Game.Resources.Localisation.ResultsScreen]
+no_pp_for_unranked_beatmaps=No s'atorgaran punts de rendiment per aquesta puntuació perquè el mapa no està classificat.
+no_pp_for_unranked_mods=No s'atorgaran punts de rendiment per aquesta puntuació pels mods no classificables.
+no_pp_for_failed_scores=No es concedeixen punts de rendiment per puntuacions fallides.
+
+[osu.Game.Resources.Localisation.RoomStatusPill]
+ended=Finalitzat
+playing=En partida
+open_private=Obert (Privat)
+open=Obert
+
+[osu.Game.Resources.Localisation.RulesetSettings]
+rulesets=Modes de joc
+snaking_in_sliders=Sliders que s'estiren
+snaking_out_sliders=Sliders que es retrauen
+cursor_trail=Rastre del cursor
+cursor_ripples=Ondes del cursor
+playfield_border_style=Estil de la vora de l'àrea de joc
+no_borders=Cap
+corner_borders=Cantonades
+full_borders=Complet
+scrolling_direction=Direcció de desplaçament
+scrolling_up=Amunt
+scrolling_down=Avall
+scroll_speed=Velocitat de desplaçament
+Timing_based_colouring=Coloració de notes basada en temps
+rate_adjusted_hit_animation=Animacions de cop ajustades al mode
+rate_adjusted_hit_animation_tooltip=Els cops s'animaran més de pressa o més lentament quan el rati s'ajusti via mods.
+ruleset={0}ms (velocitat {1:N1})
+touch_control_scheme=Esquema de control tàctil
+mobile_layout=Disposició per a mòbil
+portrait=Vertical
+landscape=Horitzontal
+landscape_expanded_columns=Horitzontal (columnes expandides)
+touch_overlay=Superposició tàctil
+
+[osu.Game.Resources.Localisation.ScreenImportFromStable]
+header=Importar
+description=Si teniu instal·lació d'un g0v0! versió anterior,  podeu triar migrar el contingut existent. Tingueu en compte que això crearà una còpia, i no afectarà la instal·lació existent.
+import_button=Importa el contingut de la versió anterior
+import_in_progress=La vostra importació continuarà en segon pla. Comprova el seu progrés a la barra lateral de notificacions!
+calculating=calculant...
+data_migration_no_extra_space=La migració de dades utilitzarà «enllaços durs». No s'utilitzarà espai addicional en el disc, i pots eliminar qualsevol de les carpetes de dades en qualsevol moment sense afectar a l'altra instal·lació.
+learn_about_hard_links=Obtenir més informació sobre com funcionen els «enllaços durs»
+lightweight_linking_not_supported=La vinculació lleugera de fitxers encara no és compatible amb el teu sistema operatiu, per la qual cosa es realitzarà una còpia de tots els fitxers durant la importació.
+second_copy_will_be_made_windows=Durant la importació, es realitzarà una segona còpia de tots els fitxers. Per evitar això, assegurat que la carpeta de les dades de g0v0 estigui en la mateixa unitat que la teva instal·lació anterior d'g0v0! (i que el sistema de fitxers sigui NTFS).
+second_copy_will_be_made_other_platforms=La migració de dades utilitzarà «enllaços durs». No s'utilitzarà espai addicional en el disc, i pots eliminar qualsevol de les carpetes de dades en qualsevol moment sense afectar a l'altra instal·lació.
+
+[osu.Game.Resources.Localisation.Settings]
+header_title=configuració
+header_description=canvieu la manera com g0v0! es comporta
+copy_version=Copia la versió
+
+[osu.Game.Resources.Localisation.SkinComponents.BeatmapAttributeText]
+attribute=Atribut
+template=Plantilla
+template_description=Admet {{Label}} i {{Value}},  però també inclou atributs arbitraris com {{StarRating}} (consulta la llista d'atributs per conèixer els valors admesos).
+max_pp=Màxim PP
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableComponentStrings]
+sprite_name=Nom del sprite
+font=Font
+text_element_text=Text
+corner_radius=Radi de les cantonades
+corner_radius_description=Com arrodonides han de ser les cantonades.
+show_label=Mostra l'etiqueta
+colour=Color
+text_colour=Color del text
+text_weight=Gruix de lletra
+use_relative_size=Usa mida relativa
+collapse_during_gameplay=Plega durant la partida
+if_enabled_the_leaderboard_will=Si està activat, la taula de resultats es compactarà durant la partida.
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableModDisplay]
+show_extended_information=Mostra informació addicional
+whether_to_show_extended_information=Indica si cal mostrar informació addicional per a cada mod.
+display_direction=Mostra la direcció
+expansion_mode=Mode d'expansió
+how_the_mod_display_expands=Indica com s'expandeix la visualització del mod quan s'hi interactua.
+expand_on_hover=Expansió amb ratolí a sobre
+always_contracted=Sempre plegat
+always_expanded=Sempre expandit
+
+[osu.Game.Resources.Localisation.SkinEditor]
+skin_editor=Editor de skins
+components=Components
+scene_library=Biblioteca d'escenes
+song_select=Selector de cançons
+gameplay=Partida
+settings=Configuració ({0})
+currently_editing=Actualment s'està editant
+revert_to_default_description=Tots els elements de disposició per a les capes a la pantalla actual es restabliran als valors predeterminats.
+closest=Més proper
+anchor=Àncora
+origin=Origen
+reset_position=Restableix la posició
+reset_rotation=Restableix la rotació
+reset_scale=Restableix l'escala
+bring_to_front=Porta al davant
+send_to_back=Envia enrere
+current_working_layer=Capa de treball actual
+navigate_to_skinnable_screen=Navegueu fins a una pantalla personalitzable amb la bibloteca d'escenaris.
+return_to_game=Tornar al joc
+skin_mounted_externally=Skin muntat externament
+
+[osu.Game.Resources.Localisation.SkinSettings]
+skin_section_header=Skin
+current_skin=Skin actual
+skin_name=Nom de l'skin
+skin_layout_editor=Editor de disseny de skins
+gameplay_cursor_size=Mida del cursor del joc
+auto_cursor_size=Ajusta la mida del cursor del joc segons el mapa actual
+gameplay_cursor_during_touch=Mostra el cursor del joc durant l'entrada tàctil
+beatmap_skins=Skins del mapa
+beatmap_colours=Colors del mapa
+beatmap_hitsounds=Efectes de so del mapa
+
+[osu.Game.Resources.Localisation.SoloSpectatorScreen]
+spectator_mode=Mode espectador
+start_watching=Comença a mirar
+
+[osu.Game.Resources.Localisation.SongSelect]
+mods=Mods
+random=Aleatori
+rewind=Rebobina
+options=Opcions
+locally_modified=Local
+locally_modified_tooltip=S'ha modificat localment
+status_unknown=Desconegut
+total_plays=Reproduccions en total
+personal_plays=Partides personals
+circle_size=Mida del cercle
+key_count=Tecles
+approach_rate=Velocitat d'aproximació
+accuracy=Precisió
+hp_drain=Drenat d'HP
+scroll_speed=Velocitat de desplaçament
+submitted=Enviada
+ranked=Classificada
+details=Detalls
+ranking=Rànquing
+use_these_mods=Fes servir aquests mods
+watch_replay=Mostra la reproducció
+for_all_difficulties=Per a totes les dificultats
+for_selected_difficulty=Per a la dificultat seleccionada
+update_beatmap_tooltip=Actualitza el mapa amb els canvis en línia
+mark_as_played=Marcar com a jugat
+remove_from_played=Trau dels jugats
+clear_all_local_scores=Esborrar totes les puntuacions locals
+restore_all_hidden=Restaura totes les ocultes
+stars={0} estrelles
+sort=Ordena
+group=Grup
+none=Cap
+title=Títol
+artist=Artista
+author=Autor
+bpm=PPM
+date_submitted=Data d’enviament
+date_ranked=Data de classificació
+date_added=Data d'addició
+last_played=Última reproducció
+difficulty=Dificultat
+length=Durada
+favourites=Preferits
+my_maps=Els meus mapes
+collections=Col·leccions
+rank_achieved=Rang obtingut
+ranked_status=Estat de classificació
+source=Font
+no_matching_beatmaps=No hi ha mapes que coincideixin
+no_matching_beatmaps_description=No hi ha mapes que compleixin els vostres criteris de filtre!
+mostly_bpm=majoritàriament {0}
+
+[osu.Game.Resources.Localisation.StorageErrorDialog]
+storage_error=error d'emmagatzematge d'g0v0!
+location_is_not_accessible=El directori especificat ("{0}") no és accessible. Si està en una memòria externa, si us plau, reconnecta-la i torna-ho a provar.
+location_is_empty=El directori especificat ("{0}") està buida. Si has mogut els fitxers, si us plau, tanca g0v0! i torna'ls a moure.
+try_again=Torna a provar
+use_default_location=Utilitzar la ubicació predeterminada fins a reiniciar
+reset_to_default_location=Restablir a la ubicació predeterminada
+start_fresh=Començar de nou en la ubicació especificada
+
+[osu.Game.Resources.Localisation.TabletSettings]
+tablet=Tauleta
+no_tablet_detected=No s'ha detectat cap tauleta!
+no_tablet_detected_description=Si la vostra tauleta no es detecta, llegiu [aquest FAQ]({0}) per veure els passos de resolució de problemes.
+reset_to_full_area=Reinicia a l'àrea completa
+conform_to_current_game_aspect_ratio=Conforma amb la relació d'aspecte del joc actual
+x_offset=Desplaçament X
+y_offset=Desplaçament Y
+rotation=Rotació
+aspect_ratio=Relació d'aspecte
+lock_aspect_ratio=Bloquejar relació d'aspecte
+tip_pressure_for_click=Pressió de la punta per a fer clic
+
+[osu.Game.Resources.Localisation.Toast]
+no_key_bound=sense tecla assignada
+music_playback=Reproducció musical
+pause_track=Pausa la pista
+play_track=Reprodueix la pista
+restart_track=Reinicia la pista
+beatmap_saved=Mapa desat
+skin_saved=S'ha desal la skin
+copied_to_clipboard=Copiat al porta-retalls
+speed_changed=S'ha canviat la velocitat a x{0:N2}
+
+[osu.Game.Resources.Localisation.Toolbar]
+attempting_to_reconnect=S'ha interromput la connexió, s'intentarà tornar a connectar...
+connecting=Connectant...
+verification_required=Verificació requerida
+home_header_title=inici
+home_header_description=tornar al menú principal
+play_some_ruleset=jugar una mica de {0}
+time_running=en procés
+
+[osu.Game.Resources.Localisation.TouchSettings]
+touch=Tàctil
+disable_taps_during_gameplay=Desactiva els tocs durant la partida
+
+[osu.Game.Resources.Localisation.UserInterface]
+user_interface_section_header=Interfície d'usuari
+cursor_rotation=Gira el cursor en arrossegar
+menu_cursor_size=Mida del cursor del menú
+show_menu_tips=Consells del menú
+parallax=Paral·laxi
+hold_to_confirm_activation_time=Temps d'activació d'espera a confirmació
+main_menu_header=Menú principal
+interface_voices=Veus de la interfície
+osu_music_theme=Tema musical d'g0v0!
+intro_sequence=Seqüència d'introducció
+intro_random=Aleatori
+background_source=Font del fons
+seasonal_backgrounds=Fons de la temporada
+song_select_header=Selector de cançons
+right_mouse_scroll=Arrossega amb el ratolí dret per a desplaçar-se
+show_converts=Mostra els convertits
+show_converted_beatmaps=Mostra mapes convertits
+stars_minimum=Mostra mapes de
+stars_maximum=fins a
+random_selection_algorithm=Algoritme de selecció aleatòria
+mod_select_hotkey_style=Mod selecciona l'estil de la drecera
+mod_select_text_search_starts_active=Enfoca automàticament el quadre de cerca del selector de mods
+no_limit=sense límit
+beatmap_with_storyboard=Mapa (amb efectes visuals o vídeo)
+always_seasonal_backgrounds=Sempre
+never_seasonal_backgrounds=Mai
+sometimes_seasonal_backgrounds=De vegades
+mods_sequential_hotkeys=Seqüencial
+mods_classic_hotkeys=Clàssic
+never_repeat_random=No repeteixis mai
+true_random=Aleatorietat real
+selected_mods=Mods seleccionats
+hold_for_menu=aguanta pel menú
+press_for_menu=premeu per al menú
+device=Dispositiu
+show_hidden=Mostra amagats
+currently_online=En línia
+user_search=Cerca d'usuaris
+
+[osu.Game.Resources.Localisation.Web.Accounts]
+notifications.title=Notificacions
+privacy.friends_only=bloca els missatges privats de persones que no són a la llista d'amics
+privacy.friends_only_info=aquest bloc també s'aplica a les sol·licituds d'invitacions multijugadors d'lazer i de duels amb classificació
+
+[osu.Game.Resources.Localisation.Web.Artist]
+tracklist.length=durada
+
+[osu.Game.Resources.Localisation.Web.Authorization]
+require_login=Si us plau, inicia sessió per continuar.
+comment.store.disabled=Els comentaris estan desactivats
+
+[osu.Game.Resources.Localisation.Web.Bbcode]
+bold=Negreta
+help=Ajuda
+image=Imatge
+italic=Cursiva
+link=Enllaç
+list=Llista
+
+[osu.Game.Resources.Localisation.Web.BeatmapDiscussions]
+index.form.beatmapset_status._=Estat del mapa
+
+[osu.Game.Resources.Localisation.Web.Beatmappacks]
+show.created_by=per {0}
+
+[osu.Game.Resources.Localisation.Web.Beatmaps]
+hype.required_text=Eufòria: {0}/{1}
+nominations.required_text=Nominacions: {0}/{1}
+listing.search.prompt=escriu paraules clau...
+listing.search.not-found-quote=... no, no s'ha trobat res.
+listing.search.filters.extra=Extra
+listing.search.filters.general=General
+listing.search.filters.genre=Gènere
+listing.search.filters.language=Idioma
+listing.search.filters.mode=Mode
+listing.search.filters.nsfw=Contingut explícit
+listing.search.filters.played=Jugat
+listing.search.filters.rank=Rang obtingut
+listing.search.filters.status=Categories
+listing.search.sorting.title=Títol
+listing.search.sorting.artist=Artista
+listing.search.sorting.difficulty=Dificultat
+listing.search.sorting.favourites=Preferits
+listing.search.sorting.updated=Actualitzat
+listing.search.sorting.ranked=Classificat
+listing.search.sorting.rating=Valoració
+listing.search.sorting.plays=Vegades jugat
+listing.search.sorting.relevance=Rellevància
+listing.search.sorting.nominations=Nominacions
+general.converts=Inclou beatmaps convertits
+general.featured_artists=Artistes destacats
+general.follows=Mapejadors subscrits
+general.recommended=Dificultat recomanada
+general.spotlights=Mapes destacats
+mode.any=Qualsevol
+status.any=Qualsevol
+status.favourites=Preferits
+status.graveyard=Abandonat
+status.leaderboard=Té marcador
+status.loved=Estimat
+status.mine=Els meus mapes
+status.pending=Pendent
+status.wip=WIP
+status.qualified=Qualificat
+status.ranked=Classificat
+genre.any=Qualsevol
+genre.unspecified=Sense especificar
+genre.video-game=Videojoc
+genre.anime=Anime
+genre.rock=Rock
+genre.pop=Pop
+genre.other=Altre
+genre.novelty=Novetat
+genre.hip-hop=Hip Hop
+genre.electronic=Electrònica
+genre.metal=Metal
+genre.classical=Clàssica
+genre.folk=Folk
+genre.jazz=Jazz
+language.any=Qualsevol
+language.english=Anglès
+language.chinese=Xinès
+language.french=Francès
+language.german=Alemany
+language.italian=Italià
+language.japanese=Japonès
+language.korean=Coreà
+language.spanish=Espanyol
+language.swedish=Suec
+language.russian=Rus
+language.polish=Polonès
+language.instrumental=Instrumental
+language.other=Altre
+language.unspecified=Sense especificar
+nsfw.exclude=Amaga
+nsfw.include=Mostra
+played.any=Qualsevol
+played.played=Jugat
+played.unplayed=No jugat
+extra.video=Té vídeo
+extra.storyboard=Té storyboard
+rank.xh=SS Platejada
+rank.sh=S Platejada
+panel.playcount=Vegades jugat: {0}
+panel.favourites=Preferits: {0}
+variant.mania.4k=4K
+variant.mania.7k=7K
+
+[osu.Game.Resources.Localisation.Web.Beatmapsets]
+availability.disabled=Aquest beatmap no es pot baixar actualment.
+availability.parts-removed=S'han eliminat parts d'aquest mapa a petició del creador o d'un tercer titular dels drets.
+availability.more-info=Fes clic aquí per a més informació.
+download.limit_exceeded=A poc a poc, juga més.
+featured_artist_badge.label=Artista destacat
+panel.download.all=descarregar
+panel.download.video=descarregar amb vídeo
+panel.download.no_video=descarregar sense vídeo
+nsfw_badge.label=Explícit
+show.details.by_artist=per {0}
+show.details.favourite=marcar com a preferit
+show.details.favourite_login=inicia sessió per a guardar el mapa a preferits
+show.details.mapped_by=mapejat per {0}
+show.details.unfavourite=desmarcar com a favorit
+show.details.download._=Descarregar
+show.details.download.no-video=sense vídeo
+show.details.download.video=amb vídeo
+show.info.description=Descripció
+show.info.genre=Gènere
+show.info.language=Idioma
+show.info.mapper_tags=Etiquetes de mapejadors
+show.info.nominators=Nominadors
+show.info.points-of-failure=Punts de fracàs
+show.info.source=Font
+show.info.storyboard=Aquest mapa conté un storyboard
+show.info.success-rate=Percentatge d'èxit
+show.info.user_tags=Etiquetes d'usuari
+show.info.video=Aquest mapa conté vídeo
+show.scoreboard.country=Classificació nacional
+show.scoreboard.friend=Classificació entre amics
+show.scoreboard.global=Classificació Global
+show.scoreboard.team=Classificació per equips
+show.scoreboard.headers.accuracy=Precisió
+show.scoreboard.headers.combo=Max Combo
+show.scoreboard.headers.mods=Mods
+show.scoreboard.headers.player=Jugador
+show.scoreboard.headers.rank=Lloc
+show.scoreboard.headers.score=Puntuació
+show.scoreboard.headers.score_total=Puntuació total
+show.scoreboard.headers.time=Temps
+show.scoreboard.no_scores.country=Ningú del vostre país ha establert una puntuació en aquest mapa!
+show.scoreboard.no_scores.friend=Cap dels teus amics ha marcat cap puntuació en aquest mapa!
+show.scoreboard.no_scores.global=Sense puntuacions encara. Potser hauries d'intentar-ne establir alguna?
+show.scoreboard.no_scores.team=Ningú del teu equip ha establert una puntuació en aquest beatmap!
+show.stats.cs=Mida del cercle
+show.stats.cs-mania=Tecles
+show.stats.drain=Drenat d'HP
+show.stats.accuracy=Precisió
+show.stats.ar=Velocitat d'aproximació
+show.stats.stars=Estrelles de dificultat
+show.stats.total_length=Durada (Duració del drenatge: {0})
+show.stats.bpm=PPM
+show.stats.count_circles=Nombre de cercles
+show.stats.count_sliders=Nombre de sliders
+show.stats.offset=Compensació en línia: {0}
+show.stats.user-rating=Valoració dels usuaris
+show.stats.rating-spread=Desglossament de classificacions
+show.stats.nominations=Nominacions
+show.stats.playcount=Vegades jugat
+show.stats.favourites=Preferits
+show.stats.no_favourites=Sense preferits
+show.status.ranked=Classificat
+show.status.approved=Aprovat
+show.status.loved=Estimat
+show.status.qualified=Qualificat
+show.status.wip=WIP
+show.status.pending=Pendent
+show.status.graveyard=Abandonat
+spotlight_badge.label=Destacat
+
+[osu.Game.Resources.Localisation.Web.Chat]
+talking_in=parlant en {0}
+talking_with=parlant amb {0}
+title_compact=xat
+channels.list.title.announce=Anuncis
+channels.list.title.pm=Missatges directes
+channels.list.title.public=Canals
+channels.list.title.team=Equip
+input.placeholder=escriu el missatge...
+
+[osu.Game.Resources.Localisation.Web.Comments]
+deleted=eliminat
+deleted_count={0} comentari eliminat|{0} comentaris eliminats
+pinned=fixat
+empty=No hi ha comentaris.
+load_replies=carrega les respostes
+replies_count={0} resposta|{0} respostes
+title=Comentaris
+guest_button.new=Inicia sessió per a comentar
+guest_button.reply=Inicia sessió per a respondre
+placeholder.new=Escriu un nou comentari aquí
+placeholder.reply=Escriu la teva resposta aquí
+
+[osu.Game.Resources.Localisation.Web.Common]
+saved=Guardat
+array_and.words_connector=,\u0020
+array_and.two_words_connector=\u0020i\u0020
+array_and.last_word_connector=, i\u0020
+buttons.back_to_previous=Tornar a la posició anterior
+buttons.back_to_top=Torna al principi
+buttons.cancel=Cancel·la
+buttons.clear=Esborra
+buttons.delete=Eliminar
+buttons.edit=Editar
+buttons.post=Publica
+buttons.reply=Respondre
+buttons.see_more=veure més
+buttons.show_deleted=Mostra els eliminats
+buttons.show_more=mostra'n més
+count.hours={0} hora|{0} hores
+count.minutes={0} minut|{0} minuts
+device.keyboard=Teclat
+device.mouse=Ratolí
+device.tablet=Tauleta
+device.touch=Pantalla tàctil
+input.search=cercar...
+pagination.previous=prev
+pagination.next=següent
+time.days_ago=fa {0} dia|fa {0} dies
+time.now=ara
+
+[osu.Game.Resources.Localisation.Web.Errors]
+unknown=Hi ha hagut un error desconegut.
+
+[osu.Game.Resources.Localisation.Web.Events]
+empty=Aquest usuari no ha fet res rellevant recentment!
+
+[osu.Game.Resources.Localisation.Web.Follows]
+mapping.followers=subscriptors de mapeig
+
+[osu.Game.Resources.Localisation.Web.Forum]
+subforums=Subfòrum
+
+[osu.Game.Resources.Localisation.Web.Friends]
+title_compact=amics
+buttons.add=afegeix amic
+buttons.disabled=seguidors
+buttons.remove=eliminar amic
+
+[osu.Game.Resources.Localisation.Web.GroupHistory]
+view=Mostra l'historial del grup
+
+[osu.Game.Resources.Localisation.Web.Home]
+search.placeholder=escriu per cercar
+user.beatmaps.new=Mapes Classificats Nous
+user.beatmaps.popular=Mapes Populars
+
+[osu.Game.Resources.Localisation.Web.Layout]
+header.beatmapsets.show=info
+header.changelog.index=llistat
+header.help.index=índex
+header.users.modding=moding
+header.users.show=info
+popup_login.login.forgot=He oblidat les meves dades
+
+[osu.Game.Resources.Localisation.Web.LegacyApiKey]
+new=Nova clau de l'API heretada
+
+[osu.Game.Resources.Localisation.Web.LegacyIrcKey]
+new=Nova contrasenya de l'IRC heretada
+
+[osu.Game.Resources.Localisation.Web.Matches]
+match.score.stats.combo=Combo
+match.team_types.head_to_head=Cara a cara
+match.team_types.team_versus=Per equips
+
+[osu.Game.Resources.Localisation.Web.ModelValidation]
+invalid={0} no vàlid/a.
+user.attributes.user_email=Correu electrònic
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Fulfillments]
+supporter_tag.insufficient_paid=La donació és menor a la requerida pel regal de l'etiqueta supporter ({0} > {1})
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Store.Product]
+insufficient_stock=No en queda prou d'aquest producte!
+must_separate=Aquest producte s'ha de pagar per separat
+not_available=Aquest producte no està disponible.
+too_many=Només pots ordenar {0} d'aquest producte per ordre.
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Token]
+invalid_scope.all_scope_no_client_credentials=* no està permès amb credencials de client
+invalid_scope.all_scope_no_mix=* no està permès amb altres àmbits
+invalid_scope.client_missing_owner=Al client li falta el propietari.
+invalid_scope.client_unauthorized=El client no està autoritzat.
+invalid_scope.delegate_bot_only=La delegació amb credencials de client només és disponible per a bots del xat.
+invalid_scope.client_credentials_only=Aquest àmbit delegat només és vàlid per a testimonis de client_credentials.
+invalid_scope.delegate_invalid_combination=La delegació no suporta aquesta combinació d'àmbits.
+invalid_scope.delegate_required=es requereix un àmbit delegat.
+invalid_scope.empty=Els testimonis sense àmbit no són vàlids.
+invalid_scope.bot_only=Aquest àmbit només està disponible per als bots del xat i els vostres propis clients.
+
+[osu.Game.Resources.Localisation.Web.News]
+index.title.info=portada
+
+[osu.Game.Resources.Localisation.Web.Notifications]
+delete=Eliminar {0}
+loading=Carregant notificacions sense llegir...
+item.channel.channel._=Nou missatge
+
+[osu.Game.Resources.Localisation.Web.Oauth]
+cancel=Cancel·lar
+
+[osu.Game.Resources.Localisation.Web.PageTitle]
+main.beatmapsets_controller.index=llista de mapes
+main.beatmapsets_controller.show=info del mapes
+main.changelog_controller._=registre de canvis
+main.home_controller.index=tauler
+main.news_controller._=notícies
+main.ranking_controller._=classificacions
+main.users_controller._=informació del jugador
+main.wiki_controller._=wiki
+
+[osu.Game.Resources.Localisation.Web.Paypal.Errors]
+instrument_declined=Paypal ha rebutjat el mètode de pagament seleccionat.
+invalid_resource_id=No s'ha trobat informació de pagament.
+invalid_token=S'ha produït un error en completar el pagament.
+old_format=L'enllaç de pagament ha expirat, torna a provar.
+resource_not_found=No s'ha trobat informació de pagament.
+unknown=El pagament s'ha rebutjat, però no sabem per què.
+
+[osu.Game.Resources.Localisation.Web.Rankings]
+filter.title=Mostra
+kudosu.total=Obtingut
+kudosu.available=Disponible
+kudosu.used=Gastat
+matchmaking.plays=Jugades
+matchmaking.rating=Valoració
+matchmaking.wins=Victòries
+type.country=país
+type.kudosu=kudosu
+type.playlists=llistes d'àudio
+spotlight.end_date=Data de finalització
+spotlight.map_count=Nombre de mapes
+spotlight.participants=Participants
+spotlight.start_date=Data d'inici
+stat.accuracy=Precisió
+stat.active_users=Usuaris actius
+stat.play_count=Nombre de partides
+stat.performance=Rendiment
+stat.total_score=Puntuació total
+stat.ranked_score=Puntuació classificada
+stat.average_score=Puntuació Mitj.
+stat.average_performance=Mitj. Rend.
+
+[osu.Game.Resources.Localisation.Web.Report]
+comment.button=Denuncia
+comment.title=Voleu informar del comentari de {0}?
+user.button=Informe
+user.title=Denunciar {0}?
+
+[osu.Game.Resources.Localisation.Web.Scores]
+show.player.by=Jugat per
+status.non_best=Només les millors puntuacions personals atorguen pp
+status.no_pp=no es concedeix pp per aquesta puntuació
+status.processing=Aquesta puntuació encara s'està calculant i es mostrarà aviat
+
+[osu.Game.Resources.Localisation.Web.Sort]
+_=Ordena per
+all=Tot
+friends=Amics
+last_visit=Actius recentment
+new=Recent
+old=Antic\u0020
+rank=Classificació
+top=Superior
+username=Nom d’usuari
+
+[osu.Game.Resources.Localisation.Web.UserVerification]
+box.info.check_spam=Assegureu-vos de comprovar la vostra carpeta de correu brossa si no podeu trobar el correu electrònic.
+box.info.recover_link=procés de recuperació del correu electrònic aquí
+box.info.reissue_link=sol·licita un altre codi
+box.info.logout_link=tanca la sessió
+box_totp.heading=Escriviu el codi de l'Authenticator.
+
+[osu.Game.Resources.Localisation.Web.Users]
+blocks.button.block=Bloquejar
+blocks.button.unblock=Desbloqueja
+card.send_message=Enviar missatge
+login.button=Inicia sessió
+login.password=Contrasenya
+login.username=Nom d'usuari
+report.button_text=Reportar
+report.comments=Comentaris
+report.placeholder=Si us plau, proporciona qualsevol informació que pugui ser útil.
+report.reason=Motiu
+report.thanks=Gràcies pel teu report!
+report.actions.send=Enviar report
+report.options.cheating=Joc brut/trampes
+report.options.inappropriate_chat=Conducta inadequada al xat
+report.options.insults=Insultant-me/insultant als altres
+report.options.multiple_accounts=Fa servir diversos comptes
+report.options.nonsense=Ximpleries
+report.options.other=Altres (escriu a sota)
+report.options.spam=Envia spam
+report.options.unwanted_content=Enllaça contingut inapropiat
+show.first_members=Aquí des del principi
+show.lastvisit_online=En línia ara mateix
+show.previous_usernames=conegut anteriorment com
+show.cover.to_0=Ocultar portada
+show.cover.to_1=Mostra la portada
+show.daily_challenge.daily_streak_best=Millor ratxa diària
+show.daily_challenge.daily_streak_current=Ratxa diària actual
+show.daily_challenge.playcount=Participació total
+show.daily_challenge.title=Repte\\ndiari
+show.daily_challenge.top_10p_placements=Llocs del top 10 %
+show.daily_challenge.top_50p_placements=Llocs del top 50 %
+show.daily_challenge.weekly_streak_best=Millor ratxa setmanal
+show.daily_challenge.weekly_streak_current=Ratxa setmanal actual
+show.edit.default_playmode.is_default_tooltip=mode de joc per defecte
+show.extra.unranked=Ni hi ha partides recents
+show.extra.beatmaps.title=Mapes
+show.extra.beatmaps.favourite.title=Mapes preferits
+show.extra.beatmaps.graveyard.title=Mapes abandonats
+show.extra.beatmaps.guest.title=Mapes amb participació de convidats
+show.extra.beatmaps.loved.title=Mapes estimats
+show.extra.beatmaps.nominated.title=Betmaps classificats nominats
+show.extra.beatmaps.pending.title=Mapes pendents
+show.extra.beatmaps.ranked.title=Mapes classificats
+show.extra.historical.title=Històric
+show.extra.historical.monthly_playcounts.title=Historial de joc
+show.extra.historical.monthly_playcounts.count_label=Jugades
+show.extra.historical.most_played.count=vegades jugat
+show.extra.historical.most_played.title=Mapes més jugats
+show.extra.historical.recent_plays.title=Jugades recents (24 h)
+show.extra.historical.replays_watched_counts.title=Historial de repeticions vistes
+show.extra.historical.replays_watched_counts.count_label=Repeticions vistes
+show.extra.kudosu.title=Kudosu!
+show.extra.kudosu.total=Kudosu total obtingut
+show.extra.kudosu.entry.empty=Aquest usuari no ha rebut cap kudosu!
+show.extra.me.title=jo!
+show.extra.medals.title=Medalles
+show.extra.recent_activity.title=Recent
+show.extra.top_ranks.not_ranked=Només els mapes classificatoris donen pp
+show.extra.top_ranks.pp_weight=valorat {0}
+show.extra.top_ranks.title=Classificacions
+show.extra.top_ranks.best.title=Millors
+show.extra.top_ranks.first.title=Primera posició
+show.extra.top_ranks.pinned.title=Puntuacions fixades
+show.matchmaking.title=Partides ràpides
+show.rank.country_simple=Classificació nacional
+show.rank.global_simple=Classificació global
+show.rank.highest=Classificació més alta: {0} el {1}
+show.score_processing.title=Una puntuació / algoritme PP que està {0}.
+show.score_processing.title_link=en fase d'implementació
+show.score_processing.message=Les puntuacions recents potser no es mostren immediatament als perfils dels usuaris.
+show.season_stats.division_top_percentage={0} millors
+show.season_stats.total_score=Puntuació total
+show.solo.title=Partides en solitari
+show.stats.hit_accuracy=Precisió
+show.stats.hits_per_play=Cops per partida
+show.stats.level=Nivell {0}
+show.stats.level_progress=Progrés al següent nivell
+show.stats.maximum_combo=Combo màxim
+show.stats.medals=Medalles
+show.stats.play_count=Nombre de jugades
+show.stats.play_time=Temps total de joc
+show.stats.ranked_score=Puntuació classificada
+show.stats.replays_watched_by_others=Repeticions vistes per altres
+show.stats.total_hits=Encerts totals
+show.stats.total_score=Puntuació total
+status.all=Tots
+status.online=En línia
+status.offline=Desconnectat
+view_mode.brick=Vista de bloc
+view_mode.card=Vista de targeta
+view_mode.list=Vista de llista
+
+[osu.Game.Resources.Localisation.Web.Wiki]
+show.fallback_translation=La pàgina sol·licitada encara no està traduïda a la llengua seleccionada ({0}). Es mostra la versió anglesa.
+show.incomplete_or_outdated=El contingut d'aquesta pàgina és incomplet o obsolet. Si podeu ajudar, considereu actualitzar l'article!
+show.needs_cleanup_or_rewrite=Aquesta pàgina no compleix els estàndards d'g0v0! wiki i s'ha de netejar o reescriure. Si podeu ajudar, considereu actualitzar l'article!
+show.stub=Aquest article és incomplet i espera que algú l'expandeixi.
+show.toc=Continguts
+show.edit.link=Mostra a GitHub
+show.translation.outdated=Aquesta pàgina conté una traducció obsoleta del contingut original. Si us plau, comproveu la informació {0} per a la més precisa (i considereu actualitzar la traducció si podeu ajudar)!
+show.translation.default=Versió anglesa
+
+[osu.Game.Resources.Localisation.WindowsAssociationManager]
+osu_beatmap=Mapa d'g0v0!
+osu_replay=Repetició d'g0v0!
+osu_skin=Skin d'g0v0!
+osu_protocol=g0v0!
+osu_multiplayer=Multijugador d'g0v0!

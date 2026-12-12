@@ -42,4 +42,6 @@
       <PrivateAssets>all</PrivateAssets>
     </PackageReference>
   </ItemGroup>
+  <!-- Localisation .resx are generated at build time from Localisation/*.lang (see Localisation.targets). -->
+  <Import Project="Localisation.targets" />
 </Project>

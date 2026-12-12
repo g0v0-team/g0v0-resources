@@ -1,0 +1,188 @@
+<Project>
+  <!--
+    Builds the localisation .resx resources from the key=value tables in Localisation/*.lang.
+
+    - `en.lang` is the neutral culture; every other `<culture>.lang` is a satellite. Both are
+      committed, both are read-only from the build's point of view: the tables are the source,
+      the resx are an intermediate artefact under obj/.
+    - A `[section]` is the full manifest resource name (`osu.Game.Resources.Localisation.Editor`),
+      which is why the generated resx is named after it verbatim: the game looks translations up
+      by `<prefix>.<culture>.resources` through ResourceManagerLocalisationStore, so the name has
+      to match what a hand-written `Localisation/Editor.zh.resx` used to produce.
+    - `en.lang` is generated from the *Strings.cs classes by tools/localisation/scan_strings.py
+      and must not be hand-edited; the scanners run in CI and fail when it is stale.
+  -->
+  <PropertyGroup>
+    <G0v0LangDir>$(MSBuildThisFileDirectory)Localisation\</G0v0LangDir>
+  </PropertyGroup>
+
+  <!-- IntermediateOutputPath is only defined by the SDK targets imported after the project body, so resolve it at execution time. -->
+  <Target Name="G0v0LocalisationPaths">
+    <PropertyGroup>
+      <G0v0LangOutDir>$(ProjectDir)$(IntermediateOutputPath)GeneratedLocalisation\</G0v0LangOutDir>
+    </PropertyGroup>
+  </Target>
+
+  <ItemGroup>
+    <G0v0LangFile Include="$(G0v0LangDir)*.lang" />
+    <None Remove="$(G0v0LangDir)*.lang" />
+    <UpToDateCheckInput Include="@(G0v0LangFile)" />
+  </ItemGroup>
+
+  <UsingTask TaskName="G0v0LangToResx" TaskFactory="RoslynCodeTaskFactory" AssemblyFile="$(MSBuildToolsPath)\Microsoft.Build.Tasks.Core.dll">
+    <ParameterGroup>
+      <LangFiles ParameterType="Microsoft.Build.Framework.ITaskItem[]" Required="true" />
+      <OutputDirectory ParameterType="System.String" Required="true" />
+      <NeutralCulture ParameterType="System.String" Required="true" />
+    </ParameterGroup>
+    <Task>
+      <Using Namespace="System" />
+      <Using Namespace="System.Collections.Generic" />
+      <Using Namespace="System.IO" />
+      <Using Namespace="System.Text" />
+      <Using Namespace="System.Xml" />
+      <Code Type="Fragment" Language="cs"><![CDATA[
+        if (Directory.Exists(OutputDirectory))
+            Directory.Delete(OutputDirectory, true);
+        Directory.CreateDirectory(OutputDirectory);
+
+        foreach (var item in LangFiles)
+        {
+            string path = item.GetMetadata("FullPath");
+            string culture = Path.GetFileNameWithoutExtension(path);
+            bool neutral = string.Equals(culture, NeutralCulture, StringComparison.OrdinalIgnoreCase);
+
+            // section -> ordered entries
+            var sections = new List<KeyValuePair<string, List<KeyValuePair<string, string>>>>();
+            List<KeyValuePair<string, string>> current = null;
+            var seen = new HashSet<string>();
+            string[] lines = File.ReadAllLines(path, Encoding.UTF8);
+
+            for (int no = 0; no < lines.Length; no++)
+            {
+                string line = lines[no];
+                string trimmed = line.Trim();
+                if (trimmed.Length == 0 || trimmed.StartsWith("#"))
+                    continue;
+
+                if (line.StartsWith("[") && trimmed.EndsWith("]"))
+                {
+                    string name = trimmed.Substring(1, trimmed.Length - 2).Trim();
+                    current = new List<KeyValuePair<string, string>>();
+                    sections.Add(new KeyValuePair<string, List<KeyValuePair<string, string>>>(name, current));
+                    continue;
+                }
+
+                int eq = line.IndexOf('=');
+                if (eq <= 0)
+                {
+                    Log.LogError(null, "G0V0L10N001", null, path, no + 1, 0, 0, 0, "Expected key=value.");
+                    continue;
+                }
+
+                if (current == null)
+                {
+                    Log.LogError(null, "G0V0L10N001", null, path, no + 1, 0, 0, 0, "Entry before any [section].");
+                    continue;
+                }
+
+                string key = line.Substring(0, eq);
+                string raw = line.Substring(eq + 1);
+                var value = new StringBuilder(raw.Length);
+
+                for (int i = 0; i < raw.Length; i++)
+                {
+                    char c = raw[i];
+                    if (c != '\\' || i + 1 >= raw.Length)
+                    {
+                        value.Append(c);
+                        continue;
+                    }
+
+                    char e = raw[++i];
+                    switch (e)
+                    {
+                        case 'n': value.Append('\n'); break;
+                        case 'r': value.Append('\r'); break;
+                        case 't': value.Append('\t'); break;
+                        case '\\': value.Append('\\'); break;
+                        case 'u':
+                            if (i + 4 < raw.Length)
+                            {
+                                value.Append((char)Convert.ToInt32(raw.Substring(i + 1, 4), 16));
+                                i += 4;
+                                break;
+                            }
+                            goto default;
+                        default: value.Append('\\').Append(e); break;
+                    }
+                }
+
+                string section = sections[sections.Count - 1].Key;
+                if (!seen.Add(section + "\n" + key))
+                    Log.LogError(null, "G0V0L10N002", null, path, no + 1, 0, 0, 0, "Duplicate key '" + key + "' in [" + section + "].");
+                current.Add(new KeyValuePair<string, string>(key, value.ToString()));
+            }
+
+            foreach (var section in sections)
+            {
+                if (section.Value.Count == 0)
+                    continue;
+
+                string file = Path.Combine(OutputDirectory, section.Key + (neutral ? "" : "." + culture) + ".resx");
+
+                var settings = new XmlWriterSettings { Indent = true, Encoding = new UTF8Encoding(true) };
+                using (var w = XmlWriter.Create(file, settings))
+                {
+                    w.WriteStartElement("root");
+                    foreach (var header in new[]
+                             {
+                                 new[] { "resmimetype", "text/microsoft-resx" },
+                                 new[] { "version", "2.0" },
+                                 new[] { "reader", "System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" },
+                                 new[] { "writer", "System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" },
+                             })
+                    {
+                        w.WriteStartElement("resheader");
+                        w.WriteAttributeString("name", header[0]);
+                        w.WriteElementString("value", header[1]);
+                        w.WriteEndElement();
+                    }
+
+                    foreach (var entry in section.Value)
+                    {
+                        w.WriteStartElement("data");
+                        w.WriteAttributeString("name", entry.Key);
+                        w.WriteAttributeString("xml", "space", null, "preserve");
+                        w.WriteElementString("value", entry.Value);
+                        w.WriteEndElement();
+                    }
+
+                    w.WriteEndElement();
+                }
+            }
+        }
+      ]]></Code>
+    </Task>
+  </UsingTask>
+
+  <Target Name="G0v0GenerateLocalisation"
+          DependsOnTargets="G0v0LocalisationPaths"
+          Inputs="@(G0v0LangFile);$(MSBuildThisFileFullPath)"
+          Outputs="$(G0v0LangOutDir).stamp">
+    <G0v0LangToResx LangFiles="@(G0v0LangFile)" OutputDirectory="$(G0v0LangOutDir)" NeutralCulture="en" />
+    <Touch Files="$(G0v0LangOutDir).stamp" AlwaysCreate="true" />
+  </Target>
+
+  <Target Name="G0v0IncludeLocalisation" DependsOnTargets="G0v0GenerateLocalisation" BeforeTargets="PrepareResourceNames;AssignTargetPaths">
+    <ItemGroup>
+      <_G0v0GeneratedResx Include="$(G0v0LangOutDir)*.resx" />
+      <!-- %(Filename) is "<section>[.culture]", the manifest name MSBuild gives a culture resx. -->
+      <EmbeddedResource Include="@(_G0v0GeneratedResx)"
+                        Link="Localisation\%(Filename)%(Extension)"
+                        ManifestResourceName="%(Filename)"
+                        Type="Resx" />
+      <FileWrites Include="@(_G0v0GeneratedResx);$(G0v0LangOutDir).stamp" />
+    </ItemGroup>
+  </Target>
+</Project>

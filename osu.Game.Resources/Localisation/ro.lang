@@ -1,0 +1,1579 @@
+# ro. Keys must exist in en.lang; the English text lives in the code.
+
+[osu.Game.Resources.Localisation.AccountCreation]
+new_player_registration=Înregistrare utilizator nou
+lets_get_you_started=Să începem
+lets_create_an_account=Să creăm un cont!
+multi_account_warning_help=Ajutor, nu îmi pot accesa contul!
+multi_account_warning_accept=Înțeleg. Acest cont nu este pentru mine.
+username_description=Aceasta va fi prezența ta publică. Fără obscenități, fără impersonare. Evită să îți expui și datele personale!
+email_description_1=Va fi folosit pentru notificări, verificarea contului și în cazul în care uitați parola. Fără spam, niciodată.
+email_description_2=\u0020Asigură-te că este corect!
+
+[osu.Game.Resources.Localisation.AudioSettings]
+audio_section_header=Audio
+audio_devices_header=Dispozitive
+volume_header=Volum
+output_device=Dispozitiv de ieșire
+positional_hitsound_audio_level=Separare stereo Hitsound
+master_volume=General
+master_volume_inactive=General (fereastră inactivă)
+effect_volume=Efect
+music_volume=Muzică
+offset_header=Ajustare Decalaj
+audio_offset=Decalaj audio
+suggested_offset_note=Joacă niște beatmap-uri pentru a primi un decalaj sugerat!
+suggested_offset_correct=Bazat pe ultimul/ultimele {0} play(uri), decalajul tău este setat corect!
+suggested_offset_value_received=Pe baza ultimei (ultimelor) {0} încercări, decalajul sugerat este de {1} ms.
+apply_suggested_offset=Aplică decalajul sugerat
+offset_wizard=Wizard decalaj
+adjust_beatmap_offset_automatically=Ajustează decalajul mapei automat
+adjust_beatmap_offset_automatically_tooltip=Dacă este activat, decalajul sugerat de la ultima mapă va fi aplicat automat.
+
+[osu.Game.Resources.Localisation.BeatmapLeaderboardWedge]
+scope=Scop
+local=Local
+global=Global
+country=Țară
+friend=Prieteni
+team=Echipă
+sort=Sortare
+score=Scor
+accuracy=Precizie
+max_combo=Combo Maxim
+misses=Ratate
+date=Dată\u0020
+personal_best=Record personal
+personal_best_with_position=Record personal (#{0:N0} din {1:N0})
+
+[osu.Game.Resources.Localisation.BeatmapOffsetControl]
+beatmap_offset=Decalaj audio (acest beatmap)
+previous_play=Scor anterior:
+previous_play_too_short_to_use_for_calibration=Scorul anterior este prea scurt pentru a fi folosit pentru calibrare
+calibrate_using_last_play=Calibrare folosind scorul anterior
+hit_objects_appear_later=(hit-object-uri apar mai târziu)
+hit_objects_appear_earlier=(hit-object-uri apar mai devreme)
+beatmap_offset_was_adjusted_to=Decalajul ritmului a fost ajustat la {0} ms.
+
+[osu.Game.Resources.Localisation.BeatmapOverlayStrings]
+understood=Am înţeles
+
+[osu.Game.Resources.Localisation.BeatmapStatisticStrings]
+circles=Cercuri
+sliders=Slidere
+spinners=Spinner-uri
+hits=Clicuri
+drumrolls=Drumroll-uri
+swells=Swell-uri
+fruits=Fructe
+juice_streams=Stream-uri de Suc
+banana_showers=Shower de Banane
+notes=Note
+hold_notes=Hold Note-uri
+
+[osu.Game.Resources.Localisation.BeatmapSubmission]
+beatmap_submission_title=Încărcare beatmap
+beatmap_submission_description=Distribuie beatmap-ul tău lumii!
+content_permissions=Permisiuni conținut
+content_permissions_acknowledgement=Am înțeles
+frequently_asked_questions=Întrebări frecvente
+submission_settings=Setări încărcare
+confirm_submission=Încarcă beatmap!
+exporting=Se exportă beatmap pentru compatibilitate...
+preparing=Pregătire pentru încărcare...
+uploading=Se încarcă conținutul...
+finishing=Finalizare...
+content_permissions_disclaimer=Înainte de a continua, vă rugăm să verificați dacă conținutul pe care îl încărcați a fost aprobat pentru încărcare. Vă rugăm să înțelegeți că sunteți responsabil pentru conținutul pe care îl încărcați pe platformă și dacă aveți dubii, ar trebui să cereți permisiunea creatorilor înainte de încărcare!
+check_content_usage_guidelines=Verificați recomandările de utilizare a conținutului pentru mai multe informații
+beatmap_ranking_criteria=Criterii de clasare beatmap
+beatmap_ranking_criteria_description=Nu ești sigur că îndeplinești criteriile? Verifică lista și accelerează procesul de clasare!
+submission_process=Procesul de încărcare
+submission_process_description=Ai neclarități legate de procesul de încărcare? Verifica pagina de pe wiki!
+mapping_help_forum=Forum ajutor creare beatmap-uri
+mapping_help_forum_description=Ai întrebări despre crearea de beatmap-uri și încărcarea lor? Pune-le pe forum!
+modding_queues_forum=Forum cozi modding
+modding_queues_forum_description=Ai probleme în obținerea de feedback? Încearcă să întrebi într-o coadă de modding!
+beatmap_submission_target_caption=Unde doriți să încărcați beatmap-ul?
+beatmap_submission_target_wip=În Lucru / Necesită Ajutor (incomplet, nepregătit pentru clasare)
+beatmap_submission_target_pending=În așteptare (complet, gata pentru clasare)
+notify_for_discussion_replies=Primiți notificări pentru răspunsuri la discuții
+load_in_browser_after_submission=Deschideți în browser după încărcare
+legacy_export_disclaimer=Notă: Pentru a face posibil ca utilizatorii tuturor versiunilor de g0v0! să se bucure de acest beatmap, el va fi exportat într-un format compatibil. Deși am făcut eforturi pentru a ne asigura că procesul menține beatmap-ul în forma sa originală, unele date legate de caracteristici care nu sunt compatibile cu versiuni anterioare de g0v0! se pot pierde.
+empty_beatmaps_cannot_be_submitted=Beatmap-urile goale nu pot fi încărcate.
+update_beatmap=Actualizare beatmap!
+upload_new_beatmap=Încarcă un beatmap NOU!
+
+[osu.Game.Resources.Localisation.BindingSettings]
+shortcut_and_gameplay_bindings=Taste comenzi rapide și joc
+configure=Configurare
+change_bindings_button=schimbă tastele globale pentru comenzi rapide și joc
+
+[osu.Game.Resources.Localisation.BreakInfo]
+current_progress_title=Progresul curent
+show_info_grade=Nota
+
+[osu.Game.Resources.Localisation.ButtonSystem]
+solo=solo
+multi=multi
+playlists=playlist-uri
+play=joacă
+edit=editează
+browse=navigați
+settings=setări
+back=înapoi
+exit=ieșire
+daily_challenge=provocare zilnică
+lounge=salon
+quick_play=joc rapid
+ranked_play=joc clasat
+mobile_disclaimer_header=Câteva cuvinte importante din partea echipei tale de dezvoltatori!
+mobile_disclaimer_body=Chiar dacă am lansat g0v0! și pe platformele mobile pentru a maximiza numărul de persoane care se pot bucura de joc,  încă ne concentrăm asupra versiunii PC.\n\nExperiența ta nu va fi perfectă și s-ar putea chiar simți mediocră în comparație cu jocurile făcute special pentru platforme mobile.\n\nVă rugăm să aveți răbdare cât timp ne concentrăm să îmbunatațim jocul pentru voi!
+mobile_disclaimer_ok_button=Înțeles
+
+[osu.Game.Resources.Localisation.Chat]
+header_title=conversație
+header_description=alătură-te discuției în timp real
+mention_user=Menționează
+in_game_input_placeholder=apasă enter pentru a vorbi...
+
+[osu.Game.Resources.Localisation.Collections]
+manage_collections_title=Gestionează Colecțiile
+collection=Colecții
+all_beatmaps=Toate beatmap-urile
+manage_collections=Gestionează colecțiile...
+create_new=Creează o colecție nouă
+remove_selected_beatmap=Eliminați mapa selectată
+add_selected_beatmap=Adăugați mapa selectată
+
+[osu.Game.Resources.Localisation.Common]
+back=Înapoi
+next=Următorul
+finish=Termină
+enabled=Activ
+disabled=Dezactivat
+default=Implicit
+rename=Redenumire
+export=Exportă
+width=Lățime
+height=Înălțime
+downloading=Se descarcă...
+importing=Se importă...
+deselect_all=Deselectează tot
+select_all=Selectează tot
+beatmaps=Beatmap-uri
+scores=Scoruri
+skins=Skin-uri
+collections=Colecții
+mod_presets=Preset-uri de mod-uri
+name=Nume
+description=Descriere
+menu_bar_file=Fișier
+menu_bar_edit=Editare
+menu_bar_view=Vizualizare
+undo=Anulare
+redo=Refacere
+cut=Decupare
+copy=Copiere
+paste=Lipire
+clone=Clonare
+exit=Ieșire
+caps_lock_is_active=Caps lock este activ
+revert_to_default=Reveniți la valorile implicite
+general=General
+copy_link=Copiază link
+
+[osu.Game.Resources.Localisation.ContextMenu]
+view_profile=Vizualizează profil
+view_beatmap=Vizualizează beatmap
+invite_player=Invită jucător
+spectate_player=Privește
+confirm_block_user=Ești sigur că dorești să îl blochezi pe {0}?
+confirm_unblock_user=Ești sigur că dorești să îl deblochezi pe {0}?
+
+[osu.Game.Resources.Localisation.DailyChallenge]
+todays_daily_challenge_has_concluded=Provocarea zilnică de astăzi s-a încheiat – mulțumim pentru ca ați jucat!\n\nProvocarea de mâine este acum în curs de pregătire și va apărea în curând.
+todays_daily_challenge_is_now=Provocarea zilnică de astăzi este acum în direct! Clic aici pentru a juca.
+todays_challenge=Provocarea de astăzi
+difficulty_info=Dificultate: {0}
+section_time_remaining=Timp rămas
+section_score_breakdown=Detalierea scorului
+section_total_passes=Număr total de reușite
+section_cumulative_score=Scor total cumulat
+section_events=Evenimente
+you=Tu
+score_breakdown_bar_tooltip={0:N0} reușite in intervalul {1:N0} - {2:N0}
+
+[osu.Game.Resources.Localisation.DailyChallengeStatsDisplay]
+unit_day={0}z
+unit_week={0}w
+
+[osu.Game.Resources.Localisation.DebugSettings]
+import_files=Importă fișiere
+run_latency_certifier=Rulează evaluatorul de latență
+
+[osu.Game.Resources.Localisation.DefaultRankDisplay]
+play_samples_on_rank_change=Redă sample-uri la schimbarea rangului
+
+[osu.Game.Resources.Localisation.DeleteConfirmationContent]
+beatmaps=Ești sigur că dorești să ștergi toate beatmap-urile?
+beatmap_videos=Ești sigur că dorești să ștergi toate video-urile din beatmap-uri? Această acțiune nu este reversibilă!
+offsets=Ești sigur că dorești să resetezi toate decalajurile locale ale beatmap-urilor? Această acțiune este ireversibilă!
+skins=Ești sigur că dorești să ștergi toate skin-urile? Această acțiune nu este reversibilă!
+collections=Ești sigur că dorești să ștergi toate colecțiile? Această acțiune nu este reversibilă!
+scores=Ești sigur că dorești să ștergi toate scorurile? Această acțiune nu este reversibilă!
+mod_presets=Ești sigur că dorești să ștergi toate preset-urile de mod-uri?
+
+[osu.Game.Resources.Localisation.Dialog]
+header_text=Atenție
+deletion_header_text=Dorești să ștergi următoarele:
+confirm=Da. Continuă.
+cancel=Nu! Abandonează
+stable_directory_location_header_text=Nu s-a putut localiza automat o instalare stable.
+stable_directory_location_body_text=O instalare existentă nu a putut fi localizată. Dacă știi unde se află, poți ajuta la localizarea ei.
+stable_directory_location_ok_button=Sigur! Știu unde se află!
+stable_directory_location_cancel_button=De fapt, nu am instalat stable.
+beatmap_clear_scores_body_text=Toate scorurile locale pe {0}
+close_playlist_header_text=Sigur vrei să închizi următoarea listă de redare:
+confirm_abort_match_header_text=Sigur vrei să anulezi meciul?
+confirm_exit_header_text=Ești sigur că vrei să ieși din g0v0!?
+confirm_exit_body_text=Ultima șansă de a te întoarce
+confirm_exit_body_text_ongoing_operations=În prezent, există câteva operațiuni în fundal care vor fi abandonate dacă continuați:\n\n{0}
+confirm_exit_body_text_other_ongoing_operations=În prezent, există câteva operațiuni în fundal care vor fi anulate dacă continuați:\n\n{0}\n\nși {1} alte operațiuni.
+confirm_exit_ok_button=Lasă-mă să afară!
+confirm_exit_cancel_button=Doar puțin mai mult...
+confirm_discard_changes_header_text=Ești sigur că vrei să te întorci?
+confirm_discard_changes_body_text=Aceasta va elimina orice modificări nesalvate
+confirm_discard_changes_cancel_button=Nu, nu am vrut
+external_link_body_text=Sigur doriți să deschideți următorul link într-un browser web?\n\n{0}
+external_link_ok_button=Deschide în browser
+delete_comment_body_text=Chiar vrei să ștergi comentariul?
+confirm_exit_multiplayer_match_body_text=Sigur vrei să părăsești acest meci multiplayer?
+
+[osu.Game.Resources.Localisation.DrawableRoomPlaylistItem]
+completed_tooltip=Ai completat acest beatmap
+
+[osu.Game.Resources.Localisation.Editor]
+beatmap_editor=Editor beatmap
+waveform_opacity=Opacitate waveform
+show_storyboard=Arată storyboard
+show_hit_markers=Afișează indicatori lovitură
+auto_seek_on_placement=Derulează poziția după adăugarea obiectelor
+timing=Măsură
+set_preview_point_to_current=Folosiți momentul actual ca și punct previzualizare
+adjust_existing_objects_on_timing_changes=Mută obiectele deja plasate la schimbarea măsurii
+export_for_editing=Pentru editare (.olz)
+export_for_compatibility=Pentru compatibilitate (.osz)
+export_guest_difficulty=Dificultate pentru oaspeți (.osu)
+create_new_difficulty=Creează o nouă dificultate
+change_difficulty=Schimbă dificultatea
+delete_difficulty=Șterge dificultatea
+edit_externally=Editează extern
+submit_beatmap=Încarcă beatmap
+setup_screen=configurare
+compose_screen=compune
+design_screen=design
+timing_screen=măsură
+verify_screen=verificare
+playback_speed=Viteză de redare
+test_beatmap=Testează!
+rotation_unsnapped={0:0.0}°
+rotation_snapped={0:0.0}° (fixat)
+contract_sidebars=Minimizează barele laterale când nu sunt utilizate
+must_be_in_editor_to_handle_links=Trebuie să fii în modul de editare pentru a accesa link-uri de editor
+failed_to_parse_edtior_link=Analiza link-ului de editor a eșuat
+timeline=Cronologie
+timeline_show_timing_changes=Afișează modificările de măsură
+Finish editing and import changes=Finalizează editarea și importă schimbări
+timeline_show_breaks=Arată pauzele
+timeline_show_ticks=Afișează gradații
+bookmarks=Marcaje
+add_bookmark=Adaugă marcaj
+remove_closest_bookmark=Elimină cel mai apropiat marcaj
+seek_to_previous_bookmark=Sari la marcajul anterior
+seek_to_next_bookmark=Sari la următorul marcaj
+open_info_page=Deschide pagina de informații a beatmap-ului
+open_discussion_page=Deschide pagina de discuții a beatmap-ului
+check_current_difficulty=Dificultatea actuală
+check_entire_beatmap_set=Întregul set beatmap
+
+[osu.Game.Resources.Localisation.EditorDialogs]
+new_difficulty_dialog_header=Doriți să creați o dificultate goală?
+create_new=Da, hai să începem de la zero!
+create_copy=Nu, creează o copie exactă a acestei dificultăți
+keep_editing=M-am răzgândit, vreau să continui să editez această dificultate
+save_dialog_header=Doriți să salvați modificările?
+save=Salvează-mi capodopera!
+forget_all_changes=Uită toate modificările
+continue_editing=Ups, continuă editarea
+editor_reload_dialog_header=Editor-ul trebuie să fie reîncărcat pentru a aplica această schimbare. Acest beatmap va fi salvat.
+discard_unsaved_changes_dialog_header=Renunțați la toate modificările nesalvate? Acest lucru nu poate fi anulat.
+
+[osu.Game.Resources.Localisation.EditorSetup]
+beatmap_setup=Setup Beatmap
+beatmap_setup_description=modifică setările generale ale beatmap-ului
+colours_header=Culori
+hit_circle_slider_combos=Combo-uri Cerc / Slider
+design_header=Design
+enable_countdown=Activează numărătoare
+countdown_description=Dacă este activat, o numărătoare "Ești gata? 3, 2, 1, START!" va fi introdusă la începutul beatmap-ului, presupunând că există suficient timp pentru a face acest lucru.
+countdown_speed=Viteză numărătoare
+countdown_offset_description=Dacă numărătoarea sună desincronizată, foloseste această opțiune pentru a o începe mai devreme.
+countdown_offset=Decalaj numărătoare
+widescreen_support=Suport widescreen
+widescreen_support_description=Permite storyboard-urilor să folosească spațiul întregului ecran, în loc să fie limitate la o zonă 4:3.
+epilepsy_warning=Avertizare de epilepsie
+epilepsy_warning_description=Recomandat dacă storyboard-ul sau videoclipul conține scene rapid intermitente.
+letterbox_during_breaks=Letterbox în timpul pauzelor
+letterbox_during_breaks_description=Adaugă un letterbox orizontal pentru a crea o impresie cinematografică în timpul pauzelor.
+samples_match_playback_rate=Sample-urile urmăresc rata de redare
+samples_match_playback_rate_description=Când este activată, toate sample-urile vor accelera sau încetini când modurile de schimbare a ratei de redare sunt activate.
+circle_size_description=Dimensiunea tuturor hit-object-urilor
+drain_rate_description=Rata de pierdere pasivă de viață de-a lungul jocului
+approach_rate_description=Viteza cu care obiectele sunt prezentate jucătorului
+overall_difficulty_description=Gradul de dificultate al ferestrelor de lovitură și dificultatea obiectelor speciale (ex. spinner-uri)
+tick_rate=Rată Tick-uri
+tick_rate_description=Determină câte "tick"-uri sunt generate în cadrul hit-object-urilor lungi. Un tick rate de 1 va genera tick-uri pe fiecare bătaie, 2 ar fi de două ori pe bătaie etc.
+base_velocity=Viteza de bază
+base_velocity_description=Viteza de bază a beatmap-ului, afectând lucruri cum ar fi viteza sliderelor și viteza de scroll în unele ruleset-uri.
+metadata_header=Date Melodie
+romanised_artist=Artist Romanizat
+romanised_title=Titlu Romanizat
+creator=Creator
+source=Sursă
+difficulty_name=Nume Dificultate
+resources_header=Resurse
+audio_track=Melodie
+click_to_select_track=Clic pentru a selecta melodia
+click_to_select_background=Clic pentru a selecta o imagine de fundal
+application_scope_selection_title=Aplică modificarea tuturor dificultăților?
+apply_to_all_difficulties=Aplică tuturor dificultăților
+apply_to_this_difficulty=Aplică doar acestei dificultăți
+ruleset=Ruleset ({0})
+combo_colour_prefix=Combo
+artist=Artist
+title=Titlu
+difficulty_header=Dificultate
+drag_to_set_background=Trage imaginea aici pentru a seta fundalul beatmap-ului!
+
+[osu.Game.Resources.Localisation.FirstRunSetupBeatmapScreen]
+header=Obținere Beatmap-uri
+description="Beatmap"-uri sunt ceea ce numim niveluri de joc. g0v0! nu vine cu nici un beatmap pre-instalat. Acest pas vă va ajuta să vă începeți colecția de beatmap-uri.
+bundled_description=Pentru început, avem câteva beatmap-uri recomandate.
+bundled_button=Descarcă beatmap-uri recomandate
+downloading_in_background=Beata-urile vor fi descărcate în fundal. Puteți continua configurarea între timp!
+obtain_more_beatmaps=De asemenea, poți descarca mai multe beatmap-uri din meniul principal "navigați" în orice moment.
+currently_loaded_beatmaps=Momentan ai {0} beatmap(uri) încărcate!
+
+[osu.Game.Resources.Localisation.FirstRunSetupOverlay]
+get_started=Să începem
+click_to_resume_first_run_setup_at_any_point=Faceți clic pentru a relua configurarea inițială oricând
+first_run_setup_title=Configurare de început
+first_run_setup_description=Configurează g0v0! după preferințele tale
+welcome_title=Bine ai venit
+welcome_description=Bine ai venit la ghidul de configurare de început!\n\ng0v0! este un joc foarte configurabil, iar descoperirea setărilor poate fi uneori copleșitoare. Acest ghid te va ajuta să faci alegerile corecte pentru a asigura o experiență grozavă de început!
+ui_scale_description=Dimensiunea interfeței de utilizator g0v0! poate fi ajustată după preferințele tale.
+behaviour=Comportament
+behaviour_description=Au fost puse în aplicare unele noi valori implicite pentru comportamentul jocurilor, cu scopul de a îmbunătăți experiența jocului și de a o face mai accesibilă tuturor.\n\nVă recomandăm să încercați noile valori implicite, dar dacă doriți ca lucrurile să se simtă mai degrabă ca versiunile clasice de g0v0! poți aplica cu ușurință niște valori implicite normale mai jos.
+new_defaults=Valori implicite noi
+classic_defaults=Valori implicite clasice
+
+[osu.Game.Resources.Localisation.GameplayMenuOverlay]
+continue=Continuă
+retry=Reîncearcă
+quit=Ieșire
+failed_header=eșuat
+paused_header=în pauză
+retry_count=Număr reîncercări:
+song_progress=Progres melodie:
+
+[osu.Game.Resources.Localisation.GameplaySettings]
+gameplay_section_header=Gameplay
+beatmap_header=Beatmap
+audio=Audio
+h_u_d=HUD
+input=Intrare
+background=Fundal
+dim=Întunecare fundal
+blur=Încețoșare fundal
+lighten_during_breaks=Luminează ecranul în timpul pauzelor
+hud_visibility_mode=Mod vizibilitate overlay HUD
+show_health_display_when_cant_fail=Afișează status de viață chiar dacă nu se poate eșua
+show_replay_settings_overlay=Afișează overlay-ul setărilor pentru reluare
+fade_playfield_when_health_low=Colorează ecranul roșu când viața este scăzută în joc
+star_fountains=Efect fântână de stele
+key_overlay=Afișează întotdeauna overlay-ul tastelor
+gameplay_leaderboard=Arată întotdeauna clasamentul
+always_show_hold_for_menu_button=Arată întotdeauna butonul „ține apăsat pentru meniu”
+require_holding_key_to_pause_gameplay=Necesită ținerea apăsata a tastei pentru a pune jocul în pauză
+always_play_first_combo_break=Redă întotdeauna primul sunet de întrerupere combo
+score_display_mode=Mod afișare scor
+disable_win_key=Dezactivează tasta Windows în timpul jocului
+mods_header=Mod-uri
+increase_first_object_visibility=Crește vizibilitatea primului obiect când mod-urile pentru obturarea vizuală sunt activate
+hide_during_gameplay=Ascunde în timpul jocului
+always_show_hud=Întotdeauna
+never_show_hud=Niciodată
+standardised_score_display=Standardizat
+classic_score_display=Clasic
+
+[osu.Game.Resources.Localisation.GeneralSettings]
+language_header=Limbă
+language_dropdown=Limbă
+prefer_original=Prefer datele melodiilor în limba originală
+prefer_24_hour_time_display=Prefer afișarea în format de 24 de ore
+installation_header=Instalare
+quick_actions_header=Acțiuni rapide
+update_header=Actualizări
+release_stream=Canal de distribuție
+check_update=Verifică pentru actualizări
+checking_for_updates=Se caută actualizări
+open_osu_folder=Deschide directorul g0v0!
+export_logs=Exportă jurnalele
+change_folder_location=Schimbă locația directorului...
+run_setup_wizard=Rulează wizard-ul de configurare
+report_issue=Raportați o problemă
+report_issue_tooltip=Raportează o problemă la dezvoltatorii jocului.
+change_release_stream_package_warning=Verificați cu managerul de pachete / furnizorul pentru alte canale de distribuție.
+change_release_stream_confirmation=Ești sigur că dorești să rulezi o versiune potențial instabilă a jocului?
+change_release_stream_confirmation_info=Dacă întâmpinați probleme la începerea jocului, de obicei puteți rula instalatorul de pe site-ul oficial pentru a recupera.
+running_latest_release=Utilizați cea mai recentă versiune ({0})
+
+[osu.Game.Resources.Localisation.GlobalActionKeyBinding]
+toggle_chat=Comutare overlay discuții
+toggle_social=Comutare overlay social
+reset_input_settings=Resetează setări de intrare
+toggle_toolbar=Comută bară de instrumente
+toggle_settings=Comutare setări
+toggle_beatmap_listing=Comutare listare beatmap-urilor
+increase_volume=Crește volumul
+decrease_volume=Scade volumul
+toggle_mute=Comutare sunet mut
+skip_cutscene=Sari peste scenă
+quick_retry=Reîncercare rapidă (ține apăsat)
+take_screenshot=Captură ecran
+toggle_gameplay_mouse_buttons=Comutare butoane mouse în timpul jocului
+back=Înapoi
+increase_scroll_speed=Crește viteza de derulare
+decrease_scroll_speed=Scade viteza de derulare
+select=Selectează
+quick_exit=Ieşire rapidă (ține apăsat)
+music_next=Melodia următoare
+music_prev=Melodia anterioară
+music_play=Redare / pauză
+toggle_now_playing=Comutare overlay "acum se redă"
+select_previous=Selecția precedentă
+select_next=Selecția următoare
+activate_previous_set=Activează setul anterior
+activate_next_set=Activează următorul set
+expand_previous_group=Extinde grupul anterior
+expand_next_group=Extinde grupul următor
+toggle_current_group=Comută expansiunea grupului actual
+home=Pagina de start
+toggle_notifications=Comutare notificări
+toggle_profile=Comutare profil
+pause_gameplay=Pauză / continuă joc
+editor_setup_mode=Mod de configurare
+editor_compose_mode=Mod compunere
+editor_design_mode=Mod design
+editor_timing_mode=Mod măsură
+editor_tap_for_bpm=Apasă pentru BPM
+editor_clone_selection=Clonează selecția
+editor_cycle_grid_spacing=Schimbare spațiere grid
+editor_cycle_grid_type=Schimbare tip grid
+editor_test_gameplay=Testează gameplay-ul
+hold_for_hud=Ține apăsat pentru HUD
+random_skin=Skin aleator
+toggle_pause_replay=Pauză / continuă reluarea
+toggle_in_game_interface=Comutare interfață în joc
+toggle_in_game_leaderboard=Comutare clasament în joc
+toggle_mod_selection=Comutare selectarea modurilor
+deselect_all_mods=Deselectează toate mod-urile
+select_next_random=Aleator
+select_previous_random=Derulare înapoi
+toggle_beatmap_options=Opțiuni pentru beatmap
+editor_verify_mode=Mod verificare
+editor_nudge_left=Împinge selecție stânga
+editor_nudge_right=Împinge selecție dreapta
+editor_flip_horizontally=Rotiți selecția orizontal
+editor_flip_vertically=Rotiți selecția vertical
+editor_increase_distance_spacing=Mărește distanța de spațiere
+editor_decrease_distance_spacing=Micșorează distanța de spațiere
+editor_cycle_previous_beat_snap_divisor=Parcurge divizorul anterior de beat-uri
+editor_cycle_next_snap_divisor=Parcurge următorul divizor de beat-uri
+toggle_skin_editor=Comutare editor skin
+toggle_fps_counter=Comutare contor FPS
+previous_volume_meter=Contor de volum anterior
+next_volume_meter=Contor de volum ulterior
+seek_replay_forward=Derulează reluarea înainte
+seek_replay_backward=Derulează reluarea înapoi
+step_replay_forward=Derulează înainte cu un cadru
+step_replay_backward=Derulează înapoi cu un cadru
+toggle_chat_focus=Comutare focalizarea chat-ului
+toggle_replay_settings=Comutare setări pentru reluare
+save_replay=Salvează reluarea
+export_replay=Exportă reluarea
+increase_offset=Crește decalajul
+decrease_offset=Scade decalajul
+editor_toggle_rotate_control=Comutare control al rotației
+editor_toggle_scale_control=Comutare control al scalei
+editor_test_play_toggle_autoplay=Comută redarea automată
+editor_test_play_toggle_quick_pause=Comutare pauză rapidă
+editor_test_play_quick_exit_to_initial_time=Ieșire rapidă la momentul inițial
+editor_test_play_quick_exit_to_current_time=Ieșire rapidă la momentul actual
+increase_mod_speed=Crește viteza mod-ului
+decrease_mod_speed=Scade viteza mod-ului
+editor_seek_to_previous_hit_object=Sari la hit-object-ul anterior
+editor_seek_to_next_hit_object=Sari la hit-object-ul următor
+editor_seek_to_previous_sample_point=Sari la punctul de măsură anterior
+editor_seek_to_next_sample_point=Sari la punctul de măsură următor
+editor_add_bookmark=Adaugă marcaj
+editor_remove_closest_bookmark=Elimină cel mai apropiat marcaj
+editor_seek_to_previous_bookmark=Sari la marcajul anterior
+editor_seek_to_next_bookmark=Sari la următorul marcaj
+absolute_scroll_song_list=Scroll absolut listă melodii
+editor_toggle_move_control=Comutare panou de control poziție
+editor_discard_unsaved_changes=Renunțați la modificările nesalvate
+
+[osu.Game.Resources.Localisation.GraphicsSettings]
+graphics_section_header=Grafici
+renderer_header=Randare
+renderer=Motor grafic
+frame_limiter=Limitator cadre
+threading_mode=Mod fir execuție
+show_fps=Afișează FPS
+layout_header=Aspect
+screen_mode=Mod ecran
+resolution=Rezoluţie
+display=Afișare
+ui_scaling=Scalare UI
+screen_scaling=Scalare ecran
+horizontal_position=Poziție orizontală
+vertical_position=Poziție verticală
+horizontal_scale=Scalare orizontală
+vertical_scale=Scalare verticală
+not_fullscreen_note=Rularea fără modul fullscreen va mări latența de intrare!
+detail_settings_header=Setări detalii
+storyboard_video=Storyboard / video
+combo_colour_normalisation=Normalizare culoare combo
+hit_lighting=Luminare clic
+screenshots=Capturi de ecran
+screenshot_format=Format captură ecran
+show_cursor_in_screenshots=Afișează cursor meniu în capturi ecran
+video_header=Video
+use_hardware_acceleration=Activează accelerarea hardware
+jpg_web_friendly=JPG (format web)
+png_lossless=PNG (fără pierderi)
+change_renderer_configuration=Pentru a schimba motorul grafic, jocul se va închide. Te rugăm sa îl redeschizi.
+minimise_on_focus_loss=Minimizează g0v0! la trecerea spre o altă aplicație
+shrink_game_to_safe_area=Micșorează jocul pentru a evita camerele și „notch”-urile
+
+[osu.Game.Resources.Localisation.HUD.AimErrorMeterStrings]
+hit_marker_size=Mărimea markerului clic
+hit_marker_size_description=Controlează dimensiunea markerilor afișați după fiecare atingere.
+hit_marker_style=Stilul hitmarkerului
+hit_marker_style_description=Stilul vizual folosit de hitmarker.
+average_marker_size=Mărimea medie a markerului de poziționare
+average_marker_size_description=Dictează mărimea markerului care afișează centrul de greutate.
+average_marker_style=Stilul markerului de centru de greutate
+average_marker_style_description=Stilul vizual al markerului de centrului de greutate.
+position_style=Stilul de afișare a poziției
+position_style_description=Dictează dacă pozițiile afișate pe metru sunt absolute (precum se poate vedea pe ecran) sau normalizate (relativ cu direcția mișcării notei anterioare).
+absolute=Absolut
+normalised=Normalizat
+
+[osu.Game.Resources.Localisation.HUD.BarHitErrorMeter]
+judgement_line_thickness=Grosimea liniei judgement-urilor
+judgement_line_thickness_description=Cât de groase sunt liniile individuale.
+colour_bar_visibility=Afișează bare culori
+show_moving_average=Afișează săgeata mișcătoare pentru eroarea medie
+show_moving_average_description=Dacă se va mișca o săgeată sub bara care afișează eroarea medie.
+centre_marker_style=Stil marcaj centru
+centre_marker_style_description=Modul în care se afișează centrul ecranului
+centre_marker_styles_none=Fără
+centre_marker_styles_circle=Cerc
+centre_marker_styles_line=Linie
+label_style=Stil etichetă
+label_style_description=Modul în care se afișează extremitățile timpurii/târzii
+label_styles_none=Fără
+label_styles_icons=Pictograme
+label_styles_text=Text
+
+[osu.Game.Resources.Localisation.HUD.ColourHitError]
+judgement_count=Număr judgement-uri
+judgement_count_description=Numărul de judgement-uri afișate
+judgement_spacing=Spațiu dintre judgement-uri
+judgement_spacing_description=Spațiul dintre fiecare judgement afișat
+judgement_shape=Formă judgement
+judgement_shape_description=Forma fiecărui judgement afișat
+shape_style_cricle=Cerc
+shape_style_square=Pătrat
+
+[osu.Game.Resources.Localisation.HUD.GameplayAccuracyCounter]
+accuracy_display=Mod afișare precizie
+accuracy_display_description=Modul de precizie care va fi afișat.
+accuracy_display_mode_standard=Standard
+accuracy_display_mode_max=Maximul realizabil
+accuracy_display_mode_min=Minimul realizabil
+
+[osu.Game.Resources.Localisation.HUD.JudgementCounterDisplay]
+judgement_display_mode=Mod de afișare
+flow_direction=Direcție contor
+show_judgement_names=Afișează numele judgement-urilor
+show_max_judgement=Afișează judgement-ul maxim
+judgement_display_mode_simple=Simple
+judgement_display_mode_misses_only=Doar ratări
+judgement_display_mode_normal=Normale
+judgement_display_mode_all=Toate
+
+[osu.Game.Resources.Localisation.HUD.SongProgress]
+show_graph=Afișează graficul de dificultate
+show_graph_description=Dacă se va afișa un grafic al dificultății de-a lungul beatmap-ului
+show_time=Afișează timpul
+show_time_description=Dacă ar trebui afișat timpul rămas și trecut
+
+[osu.Game.Resources.Localisation.HUD.SpectatorList]
+spectator_count=Spectatori ({0})
+
+[osu.Game.Resources.Localisation.InputSettings]
+input_section_header=Intrare
+global_key_binding_header=Global
+overlays_section=Overlay-uri
+song_select_section=Selectarea melodiei
+replay_section=Reluare
+audio_section=Audio
+editor_section=Editor
+editor_test_play_section=Editor: Testează
+reset_section_button=Resetează toate tastele din secțiune
+key_binding_panel_header=configurarea tastelor
+key_binding_panel_description=Personalizează-ți tastele!
+key_binding_conflict_detected=Tasta pe care ai selectat-o intră în conflict cu o altă tastă existentă.
+keep_existing_binding=Păstrează existent
+apply_new_binding=Aplică cel nou
+action_has_no_key_binding=(niciunul)
+
+[osu.Game.Resources.Localisation.JoystickSettings]
+joystick_gamepad=Joystick / Gamepad
+deadzone_threshold=Punct mort
+
+[osu.Game.Resources.Localisation.LayoutSettings]
+checking_for_fullscreen_capabilities=Verificare capabilități fullscreen...
+osu_is_running_exclusive_fullscreen=g0v0! rulează în mod fullscreen exclusiv, garantând latență de intrare mai mică!
+unable_to_run_exclusive_fullscreen=Nu se poate rula în modul fullscreen exclusiv. Este posibil să aveți latență de intrare adițională.
+fullscreen_macos_note=Utilizarea modului fullscreen pe macOS face ca interacțiunea cu bara de meniu și spațiile să nu mai funcționeze și poate duce la înghețări în cazul în care este prezentat un dialog de sistem. Se recomandă utilizarea modului borderless.
+scale_everything_excluding_overlays=În afară de overlay-uri
+scale_everything=Tot
+scale_gameplay=Gameplay
+scaling_off=Oprit
+
+[osu.Game.Resources.Localisation.Leaderboard]
+couldnt_fetch_scores=Nu s-au putut obține scorurile!
+please_select_a_beatmap=Te rog selectează un beatmap!
+leaderboards_are_not_available_for_this_ruleset=Clasamentele nu sunt disponibile pentru acest ruleset!
+leaderboards_are_not_available_for_this_beatmap=Clasamentele nu sunt disponibile pentru acest beatmap!
+no_records_yet=Fără recorduri încă!
+please_sign_in_to_view_online_leaderboards=Te rugăm să te autentifici pentru a vedea clasamentul online!
+no_team=Nu ești într-o echipă. Poate ar trebui să te alături într-una!
+
+[osu.Game.Resources.Localisation.LoginPanel]
+do_not_disturb=Nu deranja
+appear_offline=Apari offline
+signed_in=Conectat
+sign_out=Deconectare
+account=Cont
+remember_username=Reține numele de utilizator
+stay_signed_in=Rămâi conectat
+register=Înregistrează-te
+code_sent=Un e-mail a fost trimis către dvs. cu un cod de verificare. Introduceți codul.
+enter_code=Introduceți codul
+
+[osu.Game.Resources.Localisation.MaintenanceSettings]
+maintenance_section_header=Mentenanță
+select_directory=Selectare director
+migration_in_progress=Migrație în curs
+migration_description=Acest lucru ar putea dura câteva minute, în funcție de viteza discului (discurilor).
+prohibited_interact_during_migration=Vă rugăm să evitați interacționarea cu jocul!
+select_new_location=Te rog selectează o locație nouă
+target_directory_already_installed_osu=Directorul țintă pare să aibă deja o instalare g0v0!. Folosiți datele existente?
+delete_all_beatmaps=Șterge TOATE beatmap-urile
+delete_all_beatmap_videos=Șterge TOATE video-urile beatmap-urilor
+reset_all_offsets=Resetează TOATE decalajurile beatmap-ului
+delete_all_scores=Șterge TOATE scorurile
+delete_all_skins=Șterge TOATE skin-urile
+delete_all_collections=Șterge TOATE colecțiile
+restore_all_hidden_difficulties=Restabiliți toate dificultățile ascunse
+restore_all_recently_deleted_beatmaps=Restabilește toate beatmap-urile șterse recent
+delete_all_mod_presets=Șterge TOATE preset-urile de mod-uri
+restore_all_recently_deleted_mod_presets=Restabilește toate preset-urile de mod-uri șterse recent
+deleted_all_collections=Șterge toate colecțiile!
+no_collections_found_to_delete=Nu s-a găsit nici o colecție pentru ștergere!
+deleted_all_mod_presets=Șterge toate preset-urile de mod-uri!
+no_mod_presets_found_to_delete=Nu a fost găsit nici un preset de mod-uri pentru ștergere!
+restored_all_deleted_mod_presets=Restaurează toate preset-urile de mod-uri șterse!
+no_mod_presets_found_to_restore=Nu a fost găsit nici un preset de mod-uri pentru restaurare!
+stable_directory_select_header=Vă rugăm să selectaţi locaţia de instalare stable
+all_offsets_reset=Toate decalajele au fost resetate!
+no_videos_found_to_delete=Nu s-au găsit videoclipuri pentru ștergere!
+
+[osu.Game.Resources.Localisation.MenuTip]
+toggle_toolbar_shortcut=Apasă Ctrl-T oriunde în joc pentru a comuta bara de instrumente!
+game_settings_shortcut=Apasă Ctrl-O oriunde în joc pentru a accesa setările!
+dynamic_settings=Toate setările sunt dinamice și au efect în timp real. Încearcă să schimbi skin-ul în timp ce privești redarea automată!
+new_features_are_coming_online=Facilități noi sunt adăugate la fiecare actualizare. Asigurați-vă că rămâneți la actualitate!
+ui_scaling_settings=Dacă ați găsit interfața prea mare sau mică, încercați să ajustați scalarea UI în setări!
+screen_scaling_settings=Încercați să ajustați modul „scalare ecran” pentru a schimba zona jocului sau a interfeței, chiar și în modul fullscreen!
+free_osu_direct=Ce obișnuia să fie "direct" este disponibil tuturor utilizatorilor ca și pe website. Îl poți accesa oriunde folosind Ctrl-B!
+replay_seeking=Derularea în reluări este posibilă prin glisarea barei de progres din partea de jos a ecranului sau prin utilizarea săgeților stânga și dreapta de pe tastatură!
+try_new_mods=Încearcă să dai scroll înspre dreapta în ecranul de selectare mod-uri pentru a găsi o mulțime de mod-uri distractive!
+embedded_web_content=Majoritatea conținutului web (profiluri, clasamente, etc.) sunt disponibile direct în joc din pictogramele din bara de instrumente!
+beatmap_right_click=Obține mai multe detalii, ascunde sau șterge un beatmap făcând clic dreapta pe panoul său în ecranul de selectare a melodiei!
+discover_playlists=Verifică sistemul de „playlist”-uri care permite utilizatorilor să își creeze clasamente personalizate și permanente!
+toggle_advanced_fps_counter=Comută statistici avansate de cadru / thread-uri cu Ctrl-F11!
+replay_pausing=Poți întrerupe o reluare apăsând tasta Spațiu!
+configurable_hotkeys=Majoritatea tastelor rapide din joc sunt configurabile și pot fi schimbate în orice doriți. Verificați panoul de taste sub setările de intrare!
+skin_editor=HUD-ul tău de gameplay poate fi personalizat folosind editorul de aspect skin-uri. Deschide-l oricând prin Ctrl-Shift-S!
+mod_presets=Puteți crea preset-uri de mod-uri pentru a face comutarea combinațiilor favorite mai ușoară!
+mod_customisation_settings=Multe dintre mod-uri au setări de personalizare care schimbă drastic modul lor de funcționare. Faceți clic pe butonul Personalizează în ecranul de selectare pentru a le vedea!
+random_skin_shortcut=Apasă Ctrl-Shift-R pentru a alege un skin aleatoriu!
+toggle_replay_settings_shortcut=Între timp ce vizionați o reluare, apăsați Ctrl-H pentru a comuta setările de redare!
+copy_mods_from_score=Poți copia cu ușurință mod-urile unui scor de pe clasament dând clic dreapta pe el!
+autoplay_beatmap_shortcut=Ctrl-Enter va porni un beatmap în modul de redare automată!
+multithreading_support=Suportul pentru fire de execuție multiple înseamnă că și la un „FPS” scăzut apăsările tale vor fi precise!
+temporary_delete_operations=Toate operațiile de ștergere sunt temporare până la ieșire. Restabiliți conținutul șters accidental din setările de mentenanță!
+global_statistics_shortcut=Vizualizează contoarele de performanță și activează jurnalul de performanță verbose cu Ctrl-F2!
+peek_hud_when_hidden=Când HUD-ul de gameplay este ascuns, poți apăsa pe Ctrl pentru a-l vedea temporar!
+drag_and_drop_image_in_skin_editor=Trage și plasează orice imagine în editorul de skin-uri pentru a îl adăuga rapid!
+right_mouse_absolute_scroll=Încercați să țineți apăsat butonul din dreapta al mouse-ului lângă caruselul de beatmap-uri pentru a derula rapid la o poziție absolută!
+shift_click_in_beatmap_overlay=Dați shift-click pe o mapă în lista de mape pentru a o descărca sau pentru a o vizualiza în meniul de selectare a mapei!
+menu_tip_title=un sfat pentru tine:
+
+[osu.Game.Resources.Localisation.ModSelectOverlay]
+mod_select_title=Selectare Mod-uri
+mods={0} mod-uri
+all_mods=toate modurile
+mod_select_description=Mod-urile oferă feluri diferite de a te bucura de joc. Unele au un efect asupra scorului pe care îl poți obține în ranked, iar altele sunt doar pentru distracție.
+mod_customisation=Personalizare Mod-uri
+personal_presets=Preset-uri Personale
+add_preset=Adaugă preset
+use_current_mods=Folosește mod-urile actuale
+tab_to_search=apasă tab pentru a căuta...
+score_multiplier=Coeficient Scor
+ranked=Clasat
+ranked_explanation=Puncte de performanță pot fi obținute pentru modurile active.
+unranked=Neclasificat
+unranked_explanation=Puncte de performanță nu vor fi acordate datorită modurilor active.
+customisation_panel_header=Personalizează
+customisation_panel_disabled_reason=Nu există mod-uri selectate care pot fi personalizate.
+
+[osu.Game.Resources.Localisation.MouseSettings]
+mouse=Mouse
+not_applicable_full_screen=Nu se poate aplica în modul fullscreen
+high_precision_mouse=Precizie mare mouse
+high_precision_mouse_tooltip=Încearcă să ocolească orice tip de accelerare de către sistemul de operare. Pe Windows, acest lucru este echivalent cu ceea ce era cunoscut sub numele de "Raw Input".
+confine_mouse_mode=Capturează cursorul în fereastră
+disable_mouse_wheel_volume_adjust=Dezactivează ajustarea volumului folosind rotița mouse-ului în timpul jocului
+disable_mouse_wheel_volume_adjust_tooltip=Volumul poate fi în continuare ajustat folosind roata mouse-ului ținând apăsat pe "Alt"
+disable_clicks=Dezactivează clicurile în timpul jocului
+enable_high_precision_for_sensitivity_adjust=Activează modul precizie mare mouse pentru a ajusta sensibilitatea
+cursor_sensitivity=Sensibilitate cursor
+high_precision_platform_warning=Această setare are probleme cunoscute pe platforma ta. Dacă întâmpinați probleme, este recomandat să ajustați sensibilitatea extern și să păstrați setarea dezactivată pentru moment.
+always_confine=Întotdeauna
+confine_during_gameplay=În Timpul Jocului
+never_confine=Niciodată
+cursor_sensitivity_for_tablets_elsewhere=Doriți să schimbați sensibilitatea stiloului de la tabletă? Căutați în schimb sensibilitatea stiloului.
+
+[osu.Game.Resources.Localisation.MultiplayerMatchStrings]
+stop_countdown=Oprește numărătoarea inversă
+countdown_settings=Setări numărătoare inversă
+start_match_width_countdown=Începe meciul în {0}
+required_mods_button_tooltip=Alegeți mod-urile cu care ar trebui să se joace toți jucătorii.
+free_mods_button_tooltip=Fiecare jucător poate alege mod-urile preferate din lista selectată.
+freestyle_button_tooltip=Fiecare jucător își poate alege dificultatea, ruleset-ul și mod-urile preferate.
+
+[osu.Game.Resources.Localisation.MultiplayerTeamResultsScreen]
+team_wins=Echipa {0} câștigă!
+the_teams_are_tied=Echipele sunt la egalitate!
+
+[osu.Game.Resources.Localisation.NamedOverlayComponent]
+beatmap_listing_description=navighează pentru beatmap-uri noi
+changelog_description=urmărește actualizările recente de dezvoltare în ecosistemul g0v0!
+dashboard_description=vezi prietenii tăi și privește alți jucători
+rankings_description=află cine este cel mai bun momentan
+news_description=obţine actualizări despre evenimentele din comunitate
+wiki_description=bază de informaţii
+
+[osu.Game.Resources.Localisation.Notifications]
+header_title=notificări
+header_description=în așteptare
+running_tasks=Sarcini în Execuție
+clear_all=Eliminați Tot
+battery_low=Nivelul bateriei este scăzut! Încărcați dispozitivul pentru a preveni întreruperi în timpul jocului.
+game_volume_too_low=Volumul jocului tău este prea mic pentru a putea auzi orice! Apasă aici pentru a-l restaura.
+no_autoplay_mod=Ruleset-ul actual nu are un mod de redare automată valabil!
+audio_playback_issue=Se pare că g0v0! nu poate reda audio corect.\\n\\nVă rugăm să încercați să schimbați dispozitivul audio într-unul funcțional din setări.
+score_overlay_disabled=Overlay-ul pentru scor este momentan inactiv. Puteți comuta acest lucru apăsând {0}.
+unsupported_or_dangerous_url_protocol=URL-ul {0} are un protocol neacceptat sau periculos și nu va fi deschis.
+subsequent_messages_logged=Mesajele subsecvente au fost înregistrate. Faceți clic pentru a vizualiza fișierele jurnal.
+tablet_support_disabled_due_to_error=Suportul pentru tabletă a fost dezactivat din cauza erorii: „{0}”
+encountered_tablet_warning=Este posibil ca tableta să nu funcționeze corect. Faceți clic aici pentru o listă de tablete compatibile.
+unsupported_link_type=Acest tip de link nu este acceptat încă!
+invited_you_to_the_multiplayer={0} te-a invitat în meciul multiplayer "{1}"! Apasă aici pentru a te alătura.
+missing_beatmap_for_replay=Nu ai beatmap-ul pentru această reluare.
+downloading_beatmap_for_replay=Se descarcă beatmap-ul lipsă pentru această reluare...
+mismatching_beatmap_for_replay=Versiunea ta locală a beatmap-ului pentru această reluare pare să fie diferită. S-ar putea să fie nevoie să o actualizezi sau să o redescarci.
+game_version_after_update=Acum rulezi g0v0! {0}.\nClick pentru a vedea ce este nou!
+update_ready_to_install=Actualizare gata de instalare. Apasă pentru a reporni aplicația!
+not_official_build=Aceasta versiune a jocului este neoficială. Scorurile nu vor putea fi trimise iar alte sisteme online s-ar putea să nu funcționeze corect.
+downloading_update=Descărcare actualizare...
+multiplayer_room_ended=Acest meci s-a încheiat. Apasă aici pentru a afișa rezultatele.
+mention=Menționează
+mention_details={0} în {1}
+friend_online=Online: {0}
+friend_offline=Offline: {0}
+api_connection_interrupted=Conexiunea la serviciile online a fost întreruptă. g0v0! va funcționa cu funcționalitate limitată.
+another_device_disconnect=Ați fost deconectat de pe acest dispozitiv din cauza unei autentificări pe contul dvs. de pe un alt dispozitiv.
+account_change_disconnect=Ai fost deconectat din cauza unei modificări al contului tău. Te rugăm să te autentifici din nou.
+downloading=Se descarcă {0}
+collections_import_initialising=Importul colecțiilor se inițializează...
+reading_collections=Citirea colecțiilor...
+collections_import_progress=S-au importat {0} colecții
+collections_import_progress_total=S-au importat {0} din {1} colecții
+error_automatically_reported=Această eroare a fost raportată automat echipei de dezvoltatori.
+update_available=O nouă versiune de g0v0! a fost găsită ({0} → {1}).
+update_available_manual_install=Click aici pentru a descărca noua versiune, care poate fi instalată peste instalarea existentă.
+update_available_package_managed=Bifați cu managerul / furnizorul dvs. de pachete pentru a aduce g0v0! la zi!
+action_interrupted_by_dialog=O acțiune a fost întreruptă din cauza unui dialog care a fost afișat.
+file_export_ongoing=Se exportă {0}...
+file_export_finished=S-a exportat {0}! Click pentru a vizualiza.
+logs_export_ongoing=Se exportă jurnalele...
+logs_export_finished=Jurnale exportate! Click pentru a vizualiza.
+elevated_privileges=Rularea g0v0! ca {0} nu îmbunătățește performanța, poate strica integrările și prezintă un risc de securitate. Vă rugăm să rulați jocul ca utilizator normal.
+macos_app_location=Pe macOS, instalarea g0v0! într-un alt director decât /Applications sau {0}/Applications poate provoca probleme cu actualizarea jocului. Vă rugăm să mutați instalarea jocului în una dintre aceste locații.
+screenshot_saved=Captură de ecran salvată! Click pentru vizualizare.\n{0}
+multiplayer_server_shutting_down_immediately=Serverul multiplayer va reveni imediat...
+multiplayer_server_shutting_down_remaining=Serverul multiplayer repornește în {0}.
+collection_created=S-a creat noua colecție "{0}" cu {1} beatmap-uri.
+collection_beatmaps_added={0} beatmap-uri adăugate la colecția "{1}".
+
+[osu.Game.Resources.Localisation.NowPlaying]
+header_title=se redă acum
+header_description=gestionează melodia actuală
+
+[osu.Game.Resources.Localisation.OnlinePlay]
+supporter_only_duration_notice=Crearea unui playlist mai lung de 2 săptămâni necesită statusul de suporter g0v0!.
+cant_invite_this_user_as=Nu poți invita acest utilizator deoarece l-ai blocat sau te-a blocat.
+cant_invite_this_user_as1=Nu poți invita acest utilizator deoarece au optat pentru blocarea comunicării cu străinii.
+
+[osu.Game.Resources.Localisation.OnlineSettings]
+online_section_header=Online
+alerts_and_privacy_header=Alerte și confidențialitate
+notify_on_mentioned=Afișează o notificare atunci când cineva menționează numele tău
+notify_on_private_message=Afișează o notificare atunci când primești un mesaj privat
+notify_on_friend_presence_change=Afișează notificări când prietenii își schimbă statusul
+notify_on_friend_presence_change_tooltip=Se vor afișa notificări când prietenii se conectează/deconectează.
+integrations_header=Integrări
+discord_rich_presence=Discord Rich Presence
+external_link_warning=Avertizare deschidere link extern
+prefer_no_video=Preferă descărcări fără video
+automatically_download_missing_beatmaps=Descarcă automat beatmap-uri lipsă
+show_explicit_content=Arată conținutul obscen în rezultatele căutării
+hide_identifiable_information=Ascunde informațiile identificabile
+discord_presence_full=Complet
+discord_presence_off=Oprit
+hide_country_flags=Ascunde steagurile țării
+
+[osu.Game.Resources.Localisation.PenSettings]
+tablet_external=Tabletă (extern)
+pen_sensitivity=Sensibilitatea stiloului
+
+[osu.Game.Resources.Localisation.PlaybackSettings]
+step_backward_frame=Mergi înapoi cu un cadru
+step_forward_frame=Mergi înainte cu un cadru
+seek_backward_seconds=Derulează înapoi {0} secunde
+seek_forward_seconds=Derulează înainte {0} secunde
+
+[osu.Game.Resources.Localisation.PlayerLoader]
+epilepsy_warning_title=Acest beatmap conține scene cu imagini rapid intermitente
+epilepsy_warning_content=Vă rugăm să fiți precaut dacă sunteți afectat de epilepsie.
+loved_beatmap_disclaimer_title=Acest beatmap este iubit
+loved_beatmap_disclaimer_content=Nu vor fi acordate puncte de performanță.\nClasamentele pot fi resetate de către creatorul beatmap-ului.
+qualified_beatmap_disclaimer_title=Acest beatmap este calificat
+qualified_beatmap_disclaimer_content=Nu vor fi acordate puncte de performanță.\nClasamentele vor fi resetate atunci când beatmap-ul este clasat.
+loading_paused=Încărcarea a fost întreruptă...
+
+[osu.Game.Resources.Localisation.PopupDialog]
+update_locally_modified_text=Ești sigur că vrei să actualizezi acest beatmap?
+update_locally_modified_description=Acest lucru va elimina toate modificările locale pe care le aveți pe acel beatmap.
+
+[osu.Game.Resources.Localisation.ReplayFailIndicator]
+replay_failed=Reluarea a eșuat
+go_to_results=Sari la rezultate
+
+[osu.Game.Resources.Localisation.ResultsScreen]
+no_pp_for_unranked_beatmaps=Puncte de performanță nu vor fi acordate fiindcă beatmap-ul nu este clasat.
+no_pp_for_unranked_mods=Puncte de performanță nu vor fi acordate datorită modurilor neclasificate.
+no_pp_for_failed_scores=Punctele de performanță nu sunt acordate pentru scorurile eșuate.
+
+[osu.Game.Resources.Localisation.RoomStatusPill]
+ended=Încheiat
+playing=În desfășurare
+open_private=Deschis (Privat)
+open=Deschis
+
+[osu.Game.Resources.Localisation.RulesetSettings]
+rulesets=Ruleset-uri
+snaking_in_sliders=Extindere graduală slidere
+snaking_out_sliders=Retragere graduală slidere
+cursor_trail=Traseu cursor
+cursor_ripples=Unde cursor
+playfield_border_style=Stil bordură ecran
+no_borders=Fără
+corner_borders=Colțuri
+full_borders=Întreg
+scrolling_direction=Direcție scroll
+scrolling_up=În sus
+scrolling_down=În jos
+scroll_speed=Viteză de scroll
+Timing_based_colouring=Culoare note după măsură
+ruleset={0}ms (viteză {1})
+touch_control_scheme=Schema de control tactil
+mobile_layout=Aspect mobil
+portrait=Portret
+landscape=Rezoluție orizontală
+landscape_expanded_columns=Peisaj (coloane extinse)
+touch_overlay=Overlay dispozitiv tactil
+
+[osu.Game.Resources.Localisation.ScreenImportFromStable]
+header=Importă
+description=Dacă aveți o instalare a unei versiuni g0v0! anterioare, puteți alege să migrați conținutul existent. Țineți cont că acest lucru nu vă va afecta instalarea existentă.
+import_button=Importă conținut din versiunea anterioară
+import_in_progress=Importul tău va continua în fundal. Verifică progresul său în bara laterală pentru notificări!
+calculating=se calculează...
+data_migration_no_extra_space=Migrarea datelor va folosi „hard link”-uri. Nu se va utiliza spațiu suplimentar pe disc și puteți șterge oricare dintre dosarele de date în orice moment fără a afecta cealaltă instalare.
+learn_about_hard_links=Aflați mai mult despre cum funcționează „hard link”-uri
+lightweight_linking_not_supported=Legarea simplă a fișierelor nu este disponibilă încă pe sistemul dvs. de operare, astfel încât se va crea o copie a tuturor fișierelor pentru import.
+second_copy_will_be_made_windows=O copie a tuturor fișierelor va fi făcută în timpul importului. Pentru a evita acest lucru, vă rugăm să vă asigurați că folderul de date este pe același disc ca instalarea anterioara g0v0! (și că sistemul de fișiere este de tip NTFS).
+second_copy_will_be_made_other_platforms=O copie a tuturor fișierelor va fi făcută în timpul importului. Pentru a evita acest lucru, vă rugăm să vă asigurați că folderul de date este pe același disc ca instalarea anterioara g0v0! (și că sistemul de fișiere poate folosi „hard link”-uri).
+
+[osu.Game.Resources.Localisation.Settings]
+header_title=setări
+header_description=schimbă cum funcționează g0v0!
+copy_version=Copiați versiunea
+
+[osu.Game.Resources.Localisation.SkinComponents.BeatmapAttributeText]
+attribute=Atribut
+template=Șablon
+template_description=Se pot folosi valori precum {{Label}} și {{Value}}, dar se pot include și atribute precum {{StarRating}} (vezi lista atributelor pentru valori acceptate).
+max_pp=PP Maxim
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableComponentStrings]
+sprite_name=Nume sprite
+font=Font
+text_element_text=Text
+corner_radius=Rază colțuri
+corner_radius_description=Cât de rotunjite sunt colțurile.
+show_label=Afișează etichetă
+colour=Culoare
+text_colour=Culoare text
+text_weight=Greutatea textului
+use_relative_size=Folosește dimensiunea relativă
+collapse_during_gameplay=Restrânge în timpul jocului
+if_enabled_the_leaderboard_will=Dacă este activat, clasamentul va deveni mai compact în timpul jocului.
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableModDisplay]
+show_extended_information=Afișare informații extinse
+whether_to_show_extended_information=Dacă să se afișeze informații extinse pentru fiecare mod.
+display_direction=Direcție afișare
+expansion_mode=Mod extindere
+how_the_mod_display_expands=Felul în care afișajul de mod-uri se extinde când este folosit.
+expand_on_hover=Extinde în folosire
+always_contracted=Întotdeauna minimizat
+always_expanded=Întotdeauna extins
+
+[osu.Game.Resources.Localisation.SkinEditor]
+skin_editor=Editor skin
+components=Componente
+scene_library=Bibliotecă de scene
+song_select=Selectare Melodie
+gameplay=Gameplay
+settings=Setări ({0})
+currently_editing=Momentan editezi
+revert_to_default_description=Toate elementele de aspect pentru layer-urile din ecranul actual vor fi resetate la valorile implicite.
+closest=Cel mai apropiat
+anchor=Ancoră
+origin=Origine
+reset_position=Resetare poziție
+reset_rotation=Resetare rotație
+reset_scale=Resetare scală
+bring_to_front=Adu în prim-plan
+send_to_back=Trimite spre fundal
+current_working_layer=Strat de lucru actual
+
+[osu.Game.Resources.Localisation.SkinSettings]
+skin_section_header=Skin
+current_skin=Skin-ul actual
+skin_layout_editor=Editor aspect skin
+gameplay_cursor_size=Dimensiunea cursorului în joc
+auto_cursor_size=Ajustează dimensiunea cursorului pe baza beatmap-ului actual
+gameplay_cursor_during_touch=Afișează cursorul în timpul folosirii ecranului touch
+beatmap_skins=Skin-uri beatmap
+beatmap_colours=Culori beatmap
+beatmap_hitsounds=Hitsound-uri beatmap
+
+[osu.Game.Resources.Localisation.SongSelect]
+locally_modified=Local
+locally_modified_tooltip=A fost modificat local
+for_all_difficulties=Pentru toate dificultățile
+for_selected_difficulty=Pentru dificultatea selectată
+mark_as_played=Marchează ca jucat
+clear_all_local_scores=Șterge toate scorurile locale
+
+[osu.Game.Resources.Localisation.StorageErrorDialog]
+storage_error=eroare de stocare g0v0!
+location_is_not_accessible=Locația datelor g0v0! ("{0}") nu este accesibilă. Dacă este pe un dispozitiv de stocare extern, reconectați-l și încercați din nou.
+location_is_empty=Locația datelor g0v0! ("{0}") este goală. Dacă ați mutat fișierele, închideți g0v0! și mutați-le înapoi.
+try_again=Încearcă din nou
+use_default_location=Folosește locația implicită până la repornire
+reset_to_default_location=Resetare la locația implicită
+start_fresh=Începe proaspăt la locația specificată
+
+[osu.Game.Resources.Localisation.TabletSettings]
+tablet=Tabletă
+no_tablet_detected=Nicio tabletă detectată!
+no_tablet_detected_description=În cazul în care tableta nu este detectată, vă rugăm să citiţi [acest FAQ]({0}) pentru paşii de depanare.
+reset_to_full_area=Resetare la zonă de lucru completă
+conform_to_current_game_aspect_ratio=Conformează la proporțiile jocului
+x_offset=Decalaj X
+y_offset=Decalaj Y
+rotation=Rotație
+aspect_ratio=Proporție
+lock_aspect_ratio=Blochează proporțiile
+tip_pressure_for_click=Presiunea vârfului pentru clic
+
+[osu.Game.Resources.Localisation.Toast]
+no_key_bound=nicio tastă legată
+music_playback=Redarea muzicii
+pause_track=Pauză muzică
+play_track=Redă muzică
+restart_track=Repornește muzica
+beatmap_saved=Beatmap salvat
+skin_saved=Skin salvat
+copied_to_clipboard=Copiat în clipboard
+speed_changed=Viteza schimbată în {0:N2}x
+
+[osu.Game.Resources.Localisation.Toolbar]
+attempting_to_reconnect=Conexiune întreruptă, se va încerca reconectarea...
+connecting=Conectare...
+verification_required=Verificare obligatorie
+home_header_title=acasă
+home_header_description=reveniți la meniul principal
+play_some_ruleset=joacă niște {0}
+
+[osu.Game.Resources.Localisation.TouchSettings]
+touch=Touch
+disable_taps_during_gameplay=Dezactivează atingerile în timpul jocului
+
+[osu.Game.Resources.Localisation.UserInterface]
+user_interface_section_header=Interfață
+cursor_rotation=Rotește cursorul când tragi
+menu_cursor_size=Dimensiunea cursorului în meniu
+show_menu_tips=Sfaturi în meniu
+parallax=Paralax
+hold_to_confirm_activation_time=Timp apăsare pentru activare
+main_menu_header=Meniu principal
+interface_voices=Voci de interfață
+osu_music_theme=Tema muzicală g0v0!
+intro_sequence=Secvența introductivă
+intro_random=Aleatoriu
+background_source=Sursa imaginii de fundal
+seasonal_backgrounds=Fundaluri sezoniere
+song_select_header=Selectare melodie
+right_mouse_scroll=Clic dreapta pentru derulare automată (autoscroll)
+show_converts=Afișează convert-uri
+show_converted_beatmaps=Afișează mape convertite
+stars_minimum=Afișează mape de la
+stars_maximum=până la
+random_selection_algorithm=Algoritmul de selecție aleatorie
+mod_select_hotkey_style=Stil selecție moduri cu comenzi rapide
+mod_select_text_search_starts_active=Focalizează automat caseta de căutare în ecranul de selectare mod-uri
+no_limit=nicio limită
+beatmap_with_storyboard=Beatmap (cu storyboard / video)
+always_seasonal_backgrounds=Întotdeauna
+never_seasonal_backgrounds=Niciodată
+sometimes_seasonal_backgrounds=Uneori
+mods_sequential_hotkeys=Secvenţial
+mods_classic_hotkeys=Clasic
+never_repeat_random=Nu repeta niciodată
+true_random=Aleatoriu adevărat
+selected_mods=Modificările selectate
+hold_for_menu=ține apăsat pentru meniu
+press_for_menu=apăsați pentru meniu
+device=Dispozitiv
+show_hidden=Afișează ascuns
+currently_online=Activi acum
+user_search=Căutare utilizatori
+
+[osu.Game.Resources.Localisation.Web.Accounts]
+notifications.title=Notificări
+privacy.friends_only=blochează mesajele private de la oameni care nu sunt pe lista ta de prieteni
+
+[osu.Game.Resources.Localisation.Web.Artist]
+tracklist.length=durată
+
+[osu.Game.Resources.Localisation.Web.Authorization]
+require_login=Te rugăm să te autentifici pentru a continua.
+comment.store.disabled=Comentariile sunt dezactivate
+
+[osu.Game.Resources.Localisation.Web.Bbcode]
+bold=Îngroșat
+help=Ajutor
+image=Imagine
+italic=Italic
+link=Link
+list=Listă
+
+[osu.Game.Resources.Localisation.Web.BeatmapDiscussions]
+index.form.beatmapset_status._=Status Beatmap
+
+[osu.Game.Resources.Localisation.Web.Beatmappacks]
+show.created_by=creat de {0}
+
+[osu.Game.Resources.Localisation.Web.Beatmaps]
+hype.required_text=Hype: {0}/{1}
+nominations.required_text=Nominalizări: {0}/{1}
+listing.search.prompt=scrieți cuvinte cheie...
+listing.search.not-found-quote=... nup, nimic găsit.
+listing.search.filters.extra=Extra
+listing.search.filters.general=General
+listing.search.filters.genre=Gen
+listing.search.filters.language=Limbă
+listing.search.filters.mode=Mod
+listing.search.filters.nsfw=Conținut Obscen
+listing.search.filters.played=Jucate
+listing.search.filters.rank=Grad Obținut
+listing.search.filters.status=Categorii
+listing.search.sorting.title=Titlu
+listing.search.sorting.artist=Artist
+listing.search.sorting.difficulty=Dificultate
+listing.search.sorting.favourites=Favorite
+listing.search.sorting.updated=Actualizat
+listing.search.sorting.ranked=Clasat
+listing.search.sorting.rating=Evaluare
+listing.search.sorting.plays=Încercări
+listing.search.sorting.relevance=Relevanţă
+listing.search.sorting.nominations=Nominalizări
+general.converts=Include beatmap-uri convertite
+general.featured_artists=Artiști Oficiali
+general.follows=Creatori beatmap-uri la care sunteți abonat
+general.recommended=Dificultate recomandată
+general.spotlights=Beatmap-uri promovate
+mode.any=Oricare
+status.any=Oricare
+status.favourites=Favorite
+status.graveyard=Inactiv
+status.leaderboard=Are Clasament
+status.loved=Iubit
+status.mine=Beatmap-urile Mele
+status.pending=În așteptare
+status.wip=În lucru
+status.qualified=Calificat
+status.ranked=Clasat
+genre.any=Oricare
+genre.unspecified=Nespecificat
+genre.video-game=Joc video
+genre.anime=Anime
+genre.rock=Rock
+genre.pop=Pop
+genre.other=Altul
+genre.novelty=Fantezie
+genre.hip-hop=Hip Hop
+genre.electronic=Electronic
+genre.metal=Metal
+genre.classical=Clasică
+genre.folk=Folclor
+genre.jazz=Jazz
+language.any=Orice
+language.english=Engleză
+language.chinese=Chineză
+language.french=Franceză
+language.german=Germană
+language.italian=Italiană
+language.japanese=Japoneză
+language.korean=Coreeană
+language.spanish=Spaniolă
+language.swedish=Suedeză
+language.russian=Rusă
+language.polish=Poloneză
+language.instrumental=Instrumental
+language.other=Altul
+language.unspecified=Nespecificat
+nsfw.exclude=Ascunde
+nsfw.include=Afișează
+played.any=Oricare
+played.played=Jucate
+played.unplayed=Nejucate
+extra.video=Cu video
+extra.storyboard=Cu storyboard
+rank.xh=SS Argintiu
+rank.sh=S Argintiu
+panel.playcount=Încercări: {0}
+panel.favourites=Favorite: {0}
+variant.mania.4k=4K
+variant.mania.7k=7K
+
+[osu.Game.Resources.Localisation.Web.Beatmapsets]
+availability.disabled=Acest beatmap nu poate fi descărcat momentan.
+availability.parts-removed=Unele porțiuni din acest beatmap au fost eliminate la cererea creatorului sau al unui deținător de drepturi de autor.
+availability.more-info=Vezi aici pentru mai multe informații.
+download.limit_exceeded=Descarcă mai puțin, joacă mai mult.
+featured_artist_badge.label=Artist oficial
+panel.download.all=descarcă
+panel.download.video=descarcă cu video
+panel.download.no_video=descarcă fără video
+nsfw_badge.label=Obscen
+show.details.by_artist=de {0}
+show.details.favourite=Adaugă acest beatmap la favorite
+show.details.favourite_login=Autentifică-te pentru a adăuga acest beatmap la preferate
+show.details.mapped_by=creat de {0}
+show.details.unfavourite=Elimină acest beatmapset de la favorite
+show.details.download._=Descarcă
+show.details.download.no-video=fără video
+show.details.download.video=cu video
+show.info.description=Descriere
+show.info.genre=Gen
+show.info.language=Limbă
+show.info.mapper_tags=Etichete Creator
+show.info.nominators=Nominalizatori
+show.info.points-of-failure=Puncte de eșec
+show.info.source=Sursă
+show.info.storyboard=Acest beatmap conține un storyboard
+show.info.success-rate=Rată de succes
+show.info.user_tags=Etichete Utilizatori
+show.info.video=Acest beatmap conține un video
+show.scoreboard.country=Clasament Național
+show.scoreboard.friend=Clasament Prieteni
+show.scoreboard.global=Clasament Global
+show.scoreboard.team=Clasament Echipă
+show.scoreboard.headers.accuracy=Precizie
+show.scoreboard.headers.combo=Combo Maxim
+show.scoreboard.headers.mods=Mod-uri
+show.scoreboard.headers.player=Jucător
+show.scoreboard.headers.rank=Rang
+show.scoreboard.headers.score=Scor
+show.scoreboard.headers.score_total=Scor Total
+show.scoreboard.headers.time=Timp
+show.scoreboard.no_scores.country=Nimeni din țara ta nu a stabilit un scor pe acest beatmap încă!
+show.scoreboard.no_scores.friend=Niciunul dintre prietenii tăi nu a stabilit un scor pe acest beatmap încă!
+show.scoreboard.no_scores.global=Niciun scor încă. Poate ar trebui să încerci să obții câteva?
+show.scoreboard.no_scores.team=Nimeni din echipa ta nu a stabilit un scor pe acest beatmap încă!
+show.stats.cs=Mărime Cerc
+show.stats.cs-mania=Număr Taste
+show.stats.drain=\nViață
+show.stats.accuracy=Precizie
+show.stats.ar=Viteză Apropiere
+show.stats.stars=Dificultate (★)
+show.stats.total_length=Durată (Durată efectivă: {0})
+show.stats.bpm=BPM
+show.stats.count_circles=Număr Cercuri
+show.stats.count_sliders=Număr Slidere
+show.stats.offset=Decalaj online: {0}
+show.stats.user-rating=Rating Utilizatori
+show.stats.rating-spread=Grafic Rating-uri
+show.stats.nominations=Nominalizări
+show.stats.playcount=Număr încercări
+show.status.ranked=Clasat
+show.status.approved=Aprobat
+show.status.loved=Iubit
+show.status.qualified=Calificat
+show.status.wip=În lucru
+show.status.pending=În Așteptare
+show.status.graveyard=Inactiv
+spotlight_badge.label=Promovat
+
+[osu.Game.Resources.Localisation.Web.Chat]
+talking_in=vorbești în {0}
+talking_with=vorbești cu {0}
+title_compact=chat
+channels.list.title.announce=Anunțuri
+channels.list.title.pm=Mesaje directe\u0020
+channels.list.title.public=Canale
+channels.list.title.team=Echipă
+input.placeholder=scrie un mesaj...
+
+[osu.Game.Resources.Localisation.Web.Comments]
+deleted=șters
+deleted_count=un comentariu șters|{0} comentarii șterse|{0} de comentarii șterse
+pinned=fixat
+empty=Niciun comentariu încă.
+load_replies=încarcă răspunsurile
+replies_count=un răspuns|{0} răspunsuri|{0} de răspunsuri
+title=Comentarii
+guest_button.new=Autentifică-te pentru a comenta
+guest_button.reply=Autentifică-te pentru a răspunde
+placeholder.new=Introdu comentariul nou aici
+placeholder.reply=Introdu răspunsul aici
+
+[osu.Game.Resources.Localisation.Web.Common]
+saved=Salvat
+array_and.words_connector=,\u0020
+array_and.two_words_connector=\u0020și\u0020
+array_and.last_word_connector=, și\u0020
+buttons.back_to_previous=Revino la poziția anterioară
+buttons.back_to_top=Înapoi sus
+buttons.cancel=Anulează
+buttons.clear=Anulează
+buttons.delete=Șterge
+buttons.edit=Editează
+buttons.post=Postează
+buttons.reply=Răspunde
+buttons.see_more=vezi mai mult
+buttons.show_deleted=Afișează șterse
+buttons.show_more=arată mai mult
+count.hours=o oră|{0} ore|{0} de ore
+count.minutes=un minut|{0} minute|{0} de minute
+device.keyboard=Tastatură
+device.mouse=Mouse
+device.tablet=Tabletă
+device.touch=Ecran Tactil
+input.search=caută...
+pagination.previous=anterior
+pagination.next=următor
+time.days_ago=cu o zi în urmă|cu {0} zile în urmă|cu {0} de zile în urmă
+time.now=acum
+
+[osu.Game.Resources.Localisation.Web.Errors]
+unknown=A avut loc o eroare necunoscută.
+
+[osu.Game.Resources.Localisation.Web.Events]
+empty=Acest utilizator nu a realizat nimic notabil în ultimul timp!
+
+[osu.Game.Resources.Localisation.Web.Follows]
+mapping.followers=abonați beatmap-uri\u0020
+
+[osu.Game.Resources.Localisation.Web.Forum]
+subforums=Subforum-uri
+
+[osu.Game.Resources.Localisation.Web.Friends]
+title_compact=prieteni
+buttons.add=adaugă prieten
+buttons.disabled=urmăritori
+buttons.remove=elimină prieten
+
+[osu.Game.Resources.Localisation.Web.Home]
+search.placeholder=tastează pentru a căuta
+user.beatmaps.new=Beatmap-uri Clasate Noi
+user.beatmaps.popular=Beatmap-uri Populare
+
+[osu.Game.Resources.Localisation.Web.Layout]
+header.beatmapsets.show=informații
+header.changelog.index=listă
+header.help.index=index
+header.users.modding=modding
+header.users.show=info
+popup_login.login.forgot=Mi-am uitat detaliile de autentificare
+
+[osu.Game.Resources.Localisation.Web.LegacyApiKey]
+new=Cheie API Nouă
+
+[osu.Game.Resources.Localisation.Web.LegacyIrcKey]
+new=Parolă IRC nouă
+
+[osu.Game.Resources.Localisation.Web.Matches]
+match.score.stats.combo=Combo
+match.team_types.head_to_head=Cap la cap
+match.team_types.team_versus=Team VS
+
+[osu.Game.Resources.Localisation.Web.ModelValidation]
+invalid={0} specificat este invalid.
+user.attributes.user_email=E-mailul
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Fulfillments]
+supporter_tag.insufficient_paid=Donația este mai mică decât este necesar pentru cadoul unui status suporter g0v0! ({0} > {1})
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Store.Product]
+insufficient_stock=Nu mai sunt suficiente produse în stoc!
+must_separate=Acest produs trebuie să fie achiziționat separat de celelalte produse
+not_available=Acest produs nu este disponibil.
+too_many=Poți comanda doar o bucătă din acest produs per comandă.|Poți comanda doar {0} bucăți din acest produs per comandă.|Poți comanda doar {0} de bucăți din acest produs per comandă.
+
+[osu.Game.Resources.Localisation.Web.News]
+index.title.info=Pagina de pornire
+
+[osu.Game.Resources.Localisation.Web.Notifications]
+delete=Șterge {0}
+loading=Se încarcă notificările necitite...
+item.channel.channel._=Mesaj nou
+
+[osu.Game.Resources.Localisation.Web.Oauth]
+cancel=Anulează
+
+[osu.Game.Resources.Localisation.Web.PageTitle]
+main.beatmapsets_controller.index=lista beatmap-uri
+main.beatmapsets_controller.show=info beatmap
+main.changelog_controller._=istoric schimbări
+main.home_controller.index=tablou de comenzi
+main.news_controller._=noutăți
+main.ranking_controller._=clasamente
+main.users_controller._=info jucător
+main.wiki_controller._=wiki
+
+[osu.Game.Resources.Localisation.Web.Paypal.Errors]
+instrument_declined=Metoda de plată selectată a fost respinsă de către Paypal.
+invalid_resource_id=Nu s-a găsit nicio informație de plată.
+invalid_token=A apărut o eroare la finalizarea plății tale.
+old_format=Link-ul pentru plată a expirat, vă rugăm să încercaţi din nou.
+resource_not_found=Nu s-a găsit nicio informație de plată.
+unknown=Plata a fost respinsă, dar nu suntem siguri de ce.
+
+[osu.Game.Resources.Localisation.Web.Rankings]
+filter.title=Afișează
+kudosu.total=Obținut
+kudosu.available=Disponibil
+kudosu.used=Folosit
+type.country=național
+type.kudosu=kudosu
+spotlight.end_date=Data încheierii
+spotlight.map_count=Număr de Beatmap-uri
+spotlight.participants=Participanți
+spotlight.start_date=Data începerii
+stat.accuracy=Precizie
+stat.active_users=Utilizatori activi
+stat.play_count=Număr de Încercări
+stat.performance=Performanță
+stat.total_score=Scor total
+stat.ranked_score=Scor Clasat
+stat.average_score=Scor mediu
+stat.average_performance=Performanța medie
+
+[osu.Game.Resources.Localisation.Web.Report]
+comment.button=Raportează
+comment.title=Raportezi comentariul lui {0}?
+user.button=Raportează
+user.title=Raportează {0}?
+
+[osu.Game.Resources.Localisation.Web.Scores]
+show.player.by=Jucat de
+status.non_best=Doar cele mai bune scoruri acordă pp
+status.no_pp=pp nu este acordat pentru acest scor
+status.processing=Acest scor este încă în calculare și va fi afișat în curând
+
+[osu.Game.Resources.Localisation.Web.Sort]
+_=Sortează după
+all=Tot
+friends=Prieteni
+last_visit=Activ recent
+new=Recent
+old=Vechi
+rank=Rang
+top=Top
+username=Nume de utilizator
+
+[osu.Game.Resources.Localisation.Web.UserVerification]
+box.info.check_spam=Asigurați-vă că ați verificat și directorul spam dacă nu  puteți găsi e-mailul.
+box.info.recover_link=procesul de recuperare al e-mailului aici
+box.info.reissue_link=să soliciți un alt cod
+box.info.logout_link=te deconectezi
+
+[osu.Game.Resources.Localisation.Web.Users]
+blocks.button.block=Blochează
+blocks.button.unblock=Deblochează
+card.send_message=trimite mesaj
+login.button=Autentifică-te
+login.password=Parolă
+login.username=Nume de utilizator
+report.button_text=raportează
+report.comments=Comentarii suplimentare
+report.placeholder=Te rugăm să oferi orice informație ce crezi că ar putea fi utilă.
+report.reason=Motiv
+report.thanks=Mulțumim pentru raportul tău!
+report.actions.send=Trimite raportul
+report.options.cheating=Trișat
+report.options.inappropriate_chat=Comportament necorespunzător în conversații
+report.options.insults=M-a insultat pe mine / pe alții
+report.options.multiple_accounts=Utilizarea mai multor conturi
+report.options.nonsense=Nonsens
+report.options.other=Altele (scrie mai jos)
+report.options.spam=Spam
+report.options.unwanted_content=Partajarea unui conținut nepotrivit
+show.first_members=Aici încă de la început
+show.lastvisit_online=Momentan online
+show.previous_usernames=cunoscut anterior ca
+show.cover.to_0=Ascunde coperta
+show.cover.to_1=Afișează coperta
+show.daily_challenge.daily_streak_best=Cea Mai Bună Serie Zilnică
+show.daily_challenge.daily_streak_current=Serie Zilnică Actuală
+show.daily_challenge.playcount=Participare Totală
+show.daily_challenge.title=Provocare\\nZilnică
+show.daily_challenge.top_10p_placements=Plasamente Top 10%
+show.daily_challenge.top_50p_placements=Plasamente Top 50%
+show.daily_challenge.weekly_streak_best=Cea Mai Bună Serie Săptămânală
+show.daily_challenge.weekly_streak_current=Serie Săptămânală Actuală
+show.edit.default_playmode.is_default_tooltip=mod de joc implicit
+show.extra.unranked=Nu există încercări recente
+show.extra.beatmaps.title=Beatmap-uri
+show.extra.beatmaps.favourite.title=Beatmap-uri Favorite
+show.extra.beatmaps.graveyard.title=Beatmap-uri Inactive
+show.extra.beatmaps.guest.title=Beatmap-uri cu Participare ca Oaspete
+show.extra.beatmaps.loved.title=Beatmap-uri Iubite
+show.extra.beatmaps.nominated.title=Beatmap-uri Clasate Nominalizate
+show.extra.beatmaps.pending.title=Beatmap-uri în Așteptare
+show.extra.beatmaps.ranked.title=Beatmap-uri Clasate
+show.extra.historical.title=Istoric
+show.extra.historical.monthly_playcounts.title=Istoric Încercări
+show.extra.historical.monthly_playcounts.count_label=Încercări
+show.extra.historical.most_played.count=jucat de
+show.extra.historical.most_played.title=Cele mai jucate beatmap-uri
+show.extra.historical.recent_plays.title=Încercări Recente (24 de ore)
+show.extra.historical.replays_watched_counts.title=Istoricul reluărilor vizionate
+show.extra.historical.replays_watched_counts.count_label=Reluări Vizionate
+show.extra.kudosu.title=Kudosu!
+show.extra.kudosu.total=Suma totală de Kudosu câștigați
+show.extra.kudosu.entry.empty=Acest utilizator nu a primit niciun kudosu!
+show.extra.me.title=eu!
+show.extra.medals.title=Medalii
+show.extra.recent_activity.title=Recent
+show.extra.top_ranks.not_ranked=Numai beatmap-uri clasate acordă pp
+show.extra.top_ranks.pp_weight=ponderat {0}
+show.extra.top_ranks.title=Clasamente
+show.extra.top_ranks.best.title=Performanțe de Top
+show.extra.top_ranks.first.title=Primele Locuri
+show.extra.top_ranks.pinned.title=Scoruri Fixate
+show.rank.country_simple=Clasament Național
+show.rank.global_simple=Rang Global
+show.rank.highest=Rang maxim {0} atins pe {1}
+show.season_stats.division_top_percentage=Top {0}
+show.season_stats.total_score=Scor total
+show.stats.hit_accuracy=Precizie
+show.stats.hits_per_play=Clicuri Pe Scor
+show.stats.level=Nivelul {0}
+show.stats.level_progress=Progres până la nivelul următor
+show.stats.maximum_combo=Combo Maxim
+show.stats.medals=Medalii
+show.stats.play_count=Număr de Încercări
+show.stats.play_time=Timpul total de joc
+show.stats.ranked_score=Scor Clasat
+show.stats.replays_watched_by_others=Reluări Vizionate de Alții
+show.stats.total_hits=Număr de Clicuri
+show.stats.total_score=Scor Total
+status.all=Tot
+status.online=Online
+status.offline=Offline
+view_mode.brick=Vedere brick
+view_mode.card=Vedere card
+view_mode.list=Vedere listă
+
+[osu.Game.Resources.Localisation.Web.Wiki]
+show.fallback_translation=Pagina solicitată nu este încă tradusă în limba selectată ({0}). Se afișează versiunea în limba engleză.
+show.incomplete_or_outdated=Conținutul acestei pagini este incomplet sau învechit. Daca poți să ajuti, te rog ia în considerare actualizare acestui articol!
+show.needs_cleanup_or_rewrite=Această pagină nu îndeplinește standardele wiki-ului g0v0! și trebuie curățată sau rescrisă. Daca puteți ajuta, vă rugăm să luați în considerare actualizarea articolului!
+show.stub=Acest articol este incomplet și momentan așteaptă pentru extinderea de către cineva.
+show.toc=Conținut
+show.edit.link=Afișează pe GitHub
+show.translation.outdated=Această pagină conține o traducere învechită a conținutului original. Te rugăm să verifici {0} pentru o informație cât mai exactă (ia în considerare actualizarea traducerii dacă ești în măsură să ajuți)!
+show.translation.default=versiunea în limba engleză
+
+[osu.Game.Resources.Localisation.WindowsAssociationManager]
+osu_beatmap=Beatmap g0v0!
+osu_replay=Reluare g0v0!
+osu_skin=Skin g0v0!
+osu_protocol=g0v0!
+osu_multiplayer=Multiplayer g0v0!

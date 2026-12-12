@@ -264,3 +264,9 @@ __pycache__/
 
 # Temporary medal export output files
 assets/medals/output/
+
+# Localisation tooling scratch space
+osu.Game.Resources/Localisation/.pending/
+
+# Agent working files (memory, scratch probes)
+.workbuddy/

@@ -1,0 +1,1711 @@
+# hu. Keys must exist in en.lang; the English text lives in the code.
+
+[osu.Game.Resources.Localisation.AccountCreation]
+new_player_registration=Új játékos regisztráció
+lets_get_you_started=Vágjunk bele
+lets_create_an_account=Hozzuk létre fiókod!
+multi_account_warning_help=Segítség, nem tudom elérni fiókomat!
+multi_account_warning_accept=Megértettem. Ez a fiók nem számomra van.
+username_description=Ez lesz a nyilvános jelenléted. Semmi trágárság, vagy személyeskedés. Kerülje el saját személyes adatainak felfedését is!
+email_description_1=Értesítésekre, fiókellenőrzésre és arra az esetre, ha elfelejtené jelszavát, használható.  Soha semmi spam.
+email_description_2=\u0020Ügyelj arra, hogy jót adtál meg!
+
+[osu.Game.Resources.Localisation.AudioSettings]
+audio_section_header=Hang
+audio_devices_header=Eszközök
+volume_header=Hangerő
+output_device=Kimeneti eszköz
+positional_hitsound_audio_level=Ütéshangok sztereó szétválasztása
+master_volume=Főhangerő
+master_volume_inactive=Főhangerő (inaktív ablak)
+effect_volume=Effekt
+music_volume=Zene
+offset_header=Eltolás beállítása
+audio_offset=Hangeltolás
+suggested_offset_note=Játssz néhány beatmapet, hogy kapj egy javasolt eltolást!
+suggested_offset_correct=Az eltolás beállítva az utolsó {0} lejátszás alapján!
+suggested_offset_value_received=Az utolsó {0} lejátszás alapján a javasolt eltolás {1} ms.
+apply_suggested_offset=Javasolt eltolás alkalmazása
+offset_wizard=Eltolásvarázsló
+adjust_beatmap_offset_automatically=Beatmap eltolás autómatikus igazítása
+adjust_beatmap_offset_automatically_tooltip=Ha engedélyezve van, az utolsó beatmap-lejátszás során javasolt eltolás automatikusan alkalmazásra kerül.
+legacy_audio_label=Régi hangmód használata
+legacy_audio_tooltip=Használd ezt, ha hangproblémákkal küszködsz. Ne feledd, hogy a beállítás bekapcsolása esetén a hangkésleltetés nagyobb lesz.
+
+[osu.Game.Resources.Localisation.BeatmapCarouselFilterGrouping]
+never_played=Soha
+other_symbols=Egyéb
+today=Ma
+yesterday=Tegnap
+last_week=Múlt hét
+last_month=Előző hónap
+months_ago={0} hónappal ezelőtt|{0} hónappal ezelőtt
+over_months_ago=Több mint {0} hónapja|Több mint {0} hónapja
+unranked=Rangsorolatlan
+under_bpm={0} BPM alatt
+range_bpm={0} - {1} BPM
+over_bpm={0} BPM Felett
+below_stars={0} csillag alatt|{0} csillag alatt
+stars={0} csillag|{0} csillag
+over_stars=Több mint {0} csillag|Több mint {0} csillag
+minutes_or_less={0} perc vagy kevesebb|{0} perc vagy kevesebb
+over_minutes=Több mint {0} perc|Több mint {0} perc
+unsourced=Forrás nélkül
+not_in_collection=Nincs a gyűjteményben
+my_maps=Mapjaim
+unplayed=Nem játszott
+favourites=Kedvencek
+
+[osu.Game.Resources.Localisation.BeatmapLeaderboardWedge]
+scope=Hatáskör
+local=Helyi
+global=Globális
+country=Ország
+friend=Barát
+team=Csapat
+sort=Rendezés
+score=Pontszám
+accuracy=Pontosság
+max_combo=Max Kombó
+misses=Mellék
+date=Dátum
+personal_best=Személyes Rekord
+personal_best_with_position=Személyes Rekord (#{0:N0} / {1:N0})
+
+[osu.Game.Resources.Localisation.BeatmapOffsetControl]
+beatmap_offset=Hang eltolás (ez a beatmap)
+previous_play=Előző játszás:
+previous_play_too_short_to_use_for_calibration=Az előző lejátszás túl rövid a kalibráláshoz
+calibrate_using_last_play=Kalibrálás az utolsó lejátszással
+hit_objects_appear_later=(az eltalált tárgyak később jelennek meg)
+hit_objects_appear_earlier=(az eltalált tárgyak korábban jelennek meg)
+beatmap_offset_was_adjusted_to=A beatmap eltolását {0} ms-ra állítottuk be.
+
+[osu.Game.Resources.Localisation.BeatmapOverlayStrings]
+understood=Megértettem
+
+[osu.Game.Resources.Localisation.BeatmapStatisticStrings]
+circles=Körök
+sliders=Csúszkák
+spinners=Pörgők
+hits=Találatok
+drumrolls=Dobpergések
+swells=Hullámok
+fruits=Gyümölcs
+juice_streams=Gyümölcslé Áramok
+banana_showers=Banán Esők
+notes=Jegyzetek
+hold_notes=Tartott hangjegyek
+
+[osu.Game.Resources.Localisation.BeatmapSubmission]
+beatmap_submission_title=Beatmap beküldés
+beatmap_submission_description=Osszd meg a beatmaped a világgal!
+content_permissions=Tartalom jogosultságok
+content_permissions_acknowledgement=Megértettem
+frequently_asked_questions=Gyakran ismételt kérdések
+submission_settings=Beküldési beállítások
+confirm_submission=Beatmap beküldése!
+exporting=Beatmap exportálása a kompatibilitáshoz...
+preparing=A feltöltéshez felkészülés...
+uploading=Beatmap tartalom fetöltése...
+finishing=Befejezés...
+content_permissions_disclaimer=Mielőtt továbbmenne, kérjük, ellenőrizze, hogy a feltöltendő tartalom feltöltésére engedélyt kapott-e. Kérjük, vegye figyelembe, hogy Ön felelős a platformra feltöltött tartalomért, és ha bármilyen kétsége merül fel, a feltöltés előtt kérjen engedélyt az alkotóktól!
+check_content_usage_guidelines=További információkért olvassa el a tartalomhasználati irányelveket
+beatmap_ranking_criteria=A beatmapek rangsorolásának kritériumai
+beatmap_ranking_criteria_description=Nem vagy benne megfelelsz az irányelveknek? Nézd át a listát, és gyorsítsd fel a rangsorolási folyamatot!
+submission_process=Beküldés folyamat
+submission_process_description=Nem tudod, hogyan kell beküldeni a hozzászólást? Nézd meg a wiki-cikket!
+mapping_help_forum=Mapping-es segítségfórum
+mapping_help_forum_description=Van kérdésed a mapok készítésével és beküldésével kapcsolatban? Tedd fel őket a fórumokon!
+modding_queues_forum=Modding várólisták fórum
+modding_queues_forum_description=Nehéz visszajelzést kapnod? Miért nem kérdezel meg a moderátorok várólistáján!
+beatmap_submission_target_caption=Hová szeretnéd feltölteni a beatmapodat?
+beatmap_submission_target_wip=Folyamatban lévő munkák / Súgó (befejezetlen, még nem alkalmas rangsorolásra)
+beatmap_submission_target_pending=Függőben (befejezve, rangsorolásra kész)
+notify_for_discussion_replies=Értesítések fogadása a fórumhozzászólásokra adott válaszokról
+load_in_browser_after_submission=Betöltés böngészőben a beküldés után
+legacy_export_disclaimer=Megjegyzés: Annak érdekében, hogy az g0v0! valamennyi verziójának felhasználói élvezhessék a beatmapodat, azt visszafelé kompatibilis formátumban exportáljuk. Bár igyekeztünk biztosítani, hogy a folyamat során a beatmap a tervezett formájában továbbra is lejátszható maradjon, előfordulhat, hogy az g0v0! korábbi verziói által nem támogatott funkciókhoz kapcsolódó egyes adatok elvesznek.
+empty_beatmaps_cannot_be_submitted=Üres Beatmapokat nem lehet beküldeni.
+update_beatmap=Beatmap frissítése!
+upload_new_beatmap=Új beatmap feltöltése!
+
+[osu.Game.Resources.Localisation.BindingSettings]
+shortcut_and_gameplay_bindings=Gyorsbillentyű- és játékmenet-beállítások
+configure=Konfigurálás
+change_bindings_button=globális gyorsbillentyű- és játékbeállítások változtatása
+
+[osu.Game.Resources.Localisation.BreakInfo]
+current_progress_title=JelenlegiÁállás
+show_info_grade=Osztály
+
+[osu.Game.Resources.Localisation.ButtonSystem]
+solo=egyjátékos
+multi=többjátékos
+playlists=játéklisták
+play=játék
+edit=szerkesztés
+browse=böngészés
+settings=beállítások
+back=vissza
+exit=kilépés
+daily_challenge=napi kihívás
+lounge=társalgó
+quick_play=gyors játék
+ranked_play=ranked
+mobile_disclaimer_header=Néhány fontos szó a fejlesztőcsapatunktól!
+mobile_disclaimer_body=Bár az g0v0!-t mobil platformokon is kiadtuk, hogy minél több ember élvezhesse a játékot, a hangsúlyunk továbbra is a PC-s verzión van.\n\nA játékélmény nem lesz tökéletes, sőt, a kifejezetten mobilra fejlesztett játékokhoz képest akár elmaradottnak is tűnhet.\n\nKérjük, legyetek türelmesek, miközben tovább fejlesztjük a játékot számotokra!
+mobile_disclaimer_ok_button=Rendben
+
+[osu.Game.Resources.Localisation.Catch.Action]
+move_left=Mozgás balra
+move_right=Mozgás jobbra
+dash=Gyorsulás megkezdése
+
+[osu.Game.Resources.Localisation.Catch.CatchEditor]
+fruit_tool=Gyümölcs
+juice_stream_tool=Gyümölcslé áramlat
+banana_shower_tool=Banán zuhany
+
+[osu.Game.Resources.Localisation.Catch.CatchRuleset]
+circle_size_description=A gyümölcsök méretét befolyásolja.
+fruit_radius=Gyümölcsök sugara
+approach_rate_description=Befolyásolja hogy milyen korán jelennek meg a képernyőn a gyümölcsök.
+fade_in_time=Megjelenési idő
+
+[osu.Game.Resources.Localisation.Chat]
+header_title=csevegés
+header_description=csatlakozás az élő beszélgetéshez
+mention_user=Említés
+in_game_input_placeholder=nyomj {0} a csevegéshez...
+
+[osu.Game.Resources.Localisation.Collections]
+manage_collections_title=Gyűjtemények Kezelése
+collection=Gyűjtemény
+all_beatmaps=Összes beatmapek
+manage_collections=Gyűjtemények kezelése...
+create_new=Új gyűjtemény létrehozása
+remove_selected_beatmap=Kiválaszotott beatmap törlése
+add_selected_beatmap=Kiválaszotott beatmap hozzáadása
+
+[osu.Game.Resources.Localisation.Common]
+back=Vissza
+next=Következő
+finish=Befejezés
+enabled=Engedélyezve
+disabled=Kikapcsolva
+default=Alapértelmezett
+rename=Átnevezés
+export=Exportálás
+width=Szélesség
+height=Magasság
+download=Letöltés
+downloading=Letöltés...
+importing=Importálás...
+deselect_all=Kiválasztás törlése
+select_all=Összes kijelölése
+beatmaps=Beatmapek
+scores=Pontszámok
+skins=Skinek
+collections=Gyűjtemények
+mod_presets=Mod előbeállításai
+name=Név
+description=Leírás
+menu_bar_file=Fájl
+menu_bar_edit=Szerkesztés
+menu_bar_view=Nézet
+undo=Visszavonás
+redo=Újra
+cut=Kivágás
+copy=Másolás
+paste=Beillesztés
+clone=Klónozás
+exit=Kilépés
+caps_lock=Caps Lock
+caps_lock_is_active=Caps lock be van kapcsolva
+revert_to_default=Visszatérés az alapértelmezett állapotba
+general=Általános
+open_link=Megnyitás
+copy_link=Link másolása
+manage=Kezelés...
+details=Részletek...
+mapper=Mappelő
+delete_with_confrmation=Törlés...
+go_to_beatmap=A Beatmaphez
+view_in_browser=Megnyitás böngészőben
+create_copy=Másolat létrehozása
+items_count={0} tétel|{0} tétel
+beatmaps_count={0} beatmap|{0} beatmapok
+
+[osu.Game.Resources.Localisation.ContextMenu]
+view_profile=Profil megtekintése
+view_beatmap=Beatmap megtekintése
+invite_player=Játékos meghívása
+spectate_player=Nézés
+duel_player=Párbaj
+confirm_block_user=Biztosan le akarod tiltani a {0}-t?
+confirm_unblock_user=Biztosan fel akarod oldani a(z) {0} tiltását?
+
+[osu.Game.Resources.Localisation.DailyChallenge]
+todays_daily_challenge_has_concluded=A mai napi kihívás véget ért – köszönjük, hogy játszottál!\n\nElőkészítjük a holnapi kihívást, ami hamarosan megjelenik.
+todays_daily_challenge_is_now=A mai napi kihívás már elérhető! Kattints ide a játékhoz.
+todays_challenge=Mai Kíhívás
+difficulty_info=Nehézség: {0}
+section_time_remaining=Hátralévő idő
+section_score_breakdown=Pontszámok bontása
+section_total_passes=Összes sikeres passz száma
+section_cumulative_score=Összesített pontszám
+section_events=Események
+you=Te
+score_breakdown_bar_tooltip={0:N0} áthalad a(z) {1:N0} – {2:N0} térben
+
+[osu.Game.Resources.Localisation.DailyChallengeStatsDisplay]
+unit_day={0}n
+unit_week={0}hét
+
+[osu.Game.Resources.Localisation.DebugSettings]
+import_files=Fájlok importálása
+import_selected_file=A kijelölt fájl importálása
+import_all_files_from_directory=Az összes fájl importálása a könyvtárból
+import_all_files_from_directory_tooltip=Beolvassa az összes g0v0! fájlt a kiválasztott könyvtárból
+select_file=Fájl kiválasztása
+run_latency_certifier=Futtasd a késés igazolót
+
+[osu.Game.Resources.Localisation.DefaultRankDisplay]
+play_samples_on_rank_change=Minták lejátszása rangváltozáskor
+
+[osu.Game.Resources.Localisation.DeleteConfirmationContent]
+beatmaps=Biztos vagy benne, hogy törölni akarsz minden beatmapet?
+beatmap_videos=Biztos vagy benne, hogy törölni akarsz minden beatmap videót? Nem vonhatod vissza!
+offsets=Biztos alaphelyzetbe akarsz állítani minden helyi beatmap időeltolást? Nem vonható vissza!
+skins=Biztos törölsz minden kinézetet? Nem vonható vissza!
+collections=Biztos törölsz minden gyűjteményt? Nem vonható vissza!
+scores=Biztos törölsz minden pontszámot? Nem lehet visszavonni!
+mod_presets=Biztos törölsz minden mod előbeállítást?
+
+[osu.Game.Resources.Localisation.Dialog]
+header_text=Figyelem
+deletion_header_text=Biztosan törölni szeretnéd a következőt:
+confirm=Igen. Gyerünk!
+cancel=Nem! Küldetés megszakítása
+stable_directory_location_header_text=Nem sikerült automatikusan megtalálni az stable telepítést.
+stable_directory_location_body_text=Nem sikerült megtalálni a meglévő telepítést. Ha tudod, hol található, segíthetsz a megtalálásában.
+stable_directory_location_ok_button=Persze! Tudom, hol van!
+stable_directory_location_cancel_button=Igazából nincs telepítve az stable.
+beatmap_clear_scores_body_text=Minden helyi eredmény {0}
+close_playlist_header_text=Biztosan be akarod zárni a következő lejátszási listát:
+confirm_abort_match_header_text=Biztosan meg akarod szakítani a mérkőzést?
+confirm_exit_header_text=Biztosan kilépsz az g0v0!-ból?
+confirm_exit_body_text=Utolsó esély a visszafordulásra
+confirm_exit_body_text_ongoing_operations=Jelenleg néhány háttérfolyamat fut, amelyek megszakadnak, ha folytatja:\n\n{0}
+confirm_exit_body_text_other_ongoing_operations=Jelenleg néhány háttérművelet fut, amelyek megszakadnak, ha folytatja:\n\n{0}\n\nés {1} további művelet(ek).
+confirm_exit_ok_button=Engedj ki engem!
+confirm_exit_cancel_button=Csak kicsit maradok még...
+confirm_discard_changes_header_text=Biztos vagy benne, hogy kilépsz?
+confirm_discard_changes_body_text=Ezzel az összes el nem mentett módosítás törlődik
+confirm_discard_changes_cancel_button=Nem, nem úgy értettem, hogy
+external_link_body_text=Biztosan megakarod nyitni a következző linket a böngésződben?\n\n{0}
+external_link_ok_button=Böngészőben megnyitás
+delete_comment_body_text=Biztosan törölni szeretnéd ezt a hozzászólást?
+confirm_exit_multiplayer_match_body_text=Biztosan el akarod hagyni ezt a többjátékos mérkőzést?
+
+[osu.Game.Resources.Localisation.DrawableRoomPlaylistItem]
+completed_tooltip=Ezt a beatmapet már teljesítetted
+
+[osu.Game.Resources.Localisation.Editor]
+beatmap_editor=Beatmap szerkesztő
+waveform_opacity=Hullámforma átláthatatlansága
+show_hit_markers=Találati jelölők mutatása
+auto_seek_on_placement=Automatikusan menj az objektum időpontjára
+timing=Időzítés
+set_preview_point_to_current=Előnézeti pont beállítása az aktuális időre
+export_for_editing=Szerkesztéshez (.olz)
+export_for_compatibility=Kompatibilitáshoz (.osz)
+create_new_difficulty=Új nehézség létrehozása
+change_difficulty=Nehézség megváltoztatása
+delete_difficulty=Nehézség törlése
+setup_screen=beállítás
+compose_screen=létrehozás
+design_screen=dizájn
+timing_screen=időzítés
+verify_screen=hitelesítés
+playback_speed=Lejátszási sebesség
+test_beatmap=Kipróbálás!
+rotation_unsnapped={0:0.0}°
+rotation_snapped={0:0.0}° (Rácshoz illesztve)
+must_be_in_editor_to_handle_links=Szerkesztő módban kell lenned, hogy a szerkesztői linkeket használhasd
+failed_to_parse_edtior_link=Szerkesztői link feldolgozása sikertelen volt
+timeline=Idővonal
+timeline_show_timing_changes=Az időzítés változásainak megjelenítése
+timeline_show_ticks=Mutassa az ütemet
+
+[osu.Game.Resources.Localisation.EditorDialogs]
+new_difficulty_dialog_header=Szeretnél létrehozni egy üres nehézséget?
+create_new=Igen, kezdjük a nulláról!
+create_copy=Nem, hozz létre egy pontos másolatot erről a nehézségről
+keep_editing=Meggondoltam magam, Szeretném tovább szerkeszteni ezt a nehézséget
+save_dialog_header=El szerreted volna menteni a változásokat?
+save=Mentsd el a mesterművemet!
+forget_all_changes=Összes változás visszavonása
+continue_editing=Oops, szerkesztés folytatása
+editor_reload_dialog_header=A módosítás alkalmazásához újra kell tölteni a szerkesztőt. A beatmap mentésre kerül.
+
+[osu.Game.Resources.Localisation.EditorSetup]
+beatmap_setup=Beatmap beállítás
+beatmap_setup_description=beatmaped általános beállításainak módosítása
+colours_header=Színek
+hit_circle_slider_combos=Ütőkör / Csúszka kombók
+design_header=Dizájn
+enable_countdown=Visszaszámlálás engedélyezése
+countdown_description=Engedélyezve, egy "Készen állsz? 3, 2, 1, GYERÜNK!" visszaszámlálás lesz beillesztve a beatmaped elejére, amennyiben van elég hely.
+countdown_speed=Visszaszámlálás sebessége
+countdown_offset_description=Ha a visszaszámlálás nem hangzik az ütemen, használd ezt, hogy egy vagy több ütemmel előrébb vagy hátrébb kerüljön.
+countdown_offset=Visszaszámlálás eltolása
+widescreen_support=Széles képernyő támogatása
+widescreen_support_description=Engedélyezze a storyboardoknak, hogy a teljes képernyő területet használja, ahelyett, hogy egy 4:3 területre legyen korlátozva.
+epilepsy_warning=Epilepszia figyelmeztetés
+epilepsy_warning_description=Ajánlott, hogyha a storyboard vagy videó használ villámgyorsan villanó színeket.
+letterbox_during_breaks=Letterboxoljon szünetekkor
+letterbox_during_breaks_description=Add vízszintes letterboxolást, hogy egy filmes kinézete legyen a szüneteknek.
+samples_match_playback_rate=Hangminták megegyeznek a visszajátszási rátával
+samples_match_playback_rate_description=Engedélyezéskor, az összes hangminta felgyorsul vagy lelassul amikor ráta-módosító modok engedélyezve vannak.
+circle_size_description=Az ütő objektumok mérete
+drain_rate_description=A passzív életvesztés rátája a játszási időn keresztül
+approach_rate_description=Az objektumok játékosnak való megjelenítésének sebessége
+overall_difficulty_description=Az ütések elfogadásának időablakának szigorúsága és speciális objektumok (pl. pörgennytűk) nehézsége
+tick_rate=Tick ráta
+tick_rate_description=Megállapítja mennyi "tick" lesz generálva hosszú hit objektumokban. Egy 1 értékű tick ráta generál tickeket minden ütemen, míg 2 esetén kétszer egy ütemben, stb.
+base_velocity=Alapsebesség\u0020
+base_velocity_description=Az alapsebessége a beatmapnek, ami hatással van slider sebesség vagy scroll sebességre néhány ruleszettben.
+metadata_header=Metaadatok
+romanised_artist=Romanizált előadó
+romanised_title=Romanizált cím
+creator=Készítő
+source=Forrás
+difficulty_name=Nehézség neve
+resources_header=Források
+audio_track=Hangsáv
+click_to_select_track=Kattints a zeneszám választásához
+click_to_select_background=Kattints háttérkép választásához
+ruleset=Ruleszet ({0})
+combo_colour_prefix=Kombó
+artist=Előadó
+title=Cím
+difficulty_header=Nehézség
+drag_to_set_background=Húzd ide a képet, hogy beállítsd a beatmap háttereként!
+
+[osu.Game.Resources.Localisation.FirstRunSetupBeatmapScreen]
+header=Beatmapek beszerzése
+description=A „beatmapek” az, amit játszható pályáknak nevezünk. Az g0v0! nem érkezik előre betöltött beatmapekkel. Ez a lépés segít elkezdeni a beatmap gyűjteményed.
+bundled_description=Kezdésként, itt egy pár az ajánlott beatmapek közül.
+bundled_button=Ajánlott beatmapek beszerzése
+downloading_in_background=A beatmapek le fognak töltődni a háttérben. Addig nyugodtan folytathatod a beállítást!
+obtain_more_beatmaps=A főmenü "böngészés" gombjával bármikor további beatmapeket is beszerezhetsz.
+currently_loaded_beatmaps=Jelenleg {0} beatmap van betöltve!
+
+[osu.Game.Resources.Localisation.FirstRunSetupOverlay]
+get_started=Kezdés
+click_to_resume_first_run_setup_at_any_point=Kattints ide az első futtatási beállítás folytatásához
+first_run_setup_title=Első futtatású beállítás
+first_run_setup_description=Állítsd be az g0v0!-t hogy megfeleljen neked
+welcome_title=Üdv
+welcome_description=Üdvözlünk az első futtatási beállítás útmutatójában!\n\nAz g0v0! egy nagyon testreszabható játék, és a beállításokba való elmerülés néha túlságosan megterhelő lehet. Ez az útmutató segít, hogy a fontos döntéseket elintézd, hogy biztos legyen a nagyszerű első élmény!
+ui_scale_description=Az g0v0! felhasználói felületének mérete tetszés szerint állítható.
+behaviour=Működés
+behaviour_description=Néhány új alapértelmezett játékviselkedés lett implementálva a játékélmény javítása és mindenki számára elérhetőbbé tétele érdekében.\n\nJavasoljuk, hogy próbáld ki az új alapértelmezéseket, de ha azt szeretnéd, hogy a dolgok inkább az g0v0! klasszikus verzióihoz hasonlítsanak, az alábbiakban könnyedén alkalmazhatsz néhány józan alapértelmezést.
+new_defaults=Új alapértelmezések
+classic_defaults=Klasszikus alapértelmezések
+
+[osu.Game.Resources.Localisation.GameplayMenuOverlay]
+continue=Folytatás
+retry=Újra
+quit=Kilépés
+failed_header=sikertelen
+paused_header=szünet
+retry_count=Újrapróbálkozások:
+song_progress=Zene haladás:\u0020
+
+[osu.Game.Resources.Localisation.GameplaySettings]
+gameplay_section_header=Játékmenet
+beatmap_header=Beatmap
+audio=Hang
+h_u_d=HUD
+input=Bevitel
+background=Háttér
+dim=Háttér elsötétítése
+blur=Háttér életlenítése
+lighten_during_breaks=Játéktér világosítása szünetek alatt
+hud_visibility_mode=HUD láthatóságának módja
+show_health_display_when_cant_fail=Élet mutatása akkor is, ha nem lehet meghalni
+show_replay_settings_overlay=Mutasd a visszajátszási átfedési beállitásokat
+fade_playfield_when_health_low=Játéktér halványítása pirosra kevés élet esetén
+star_fountains=Csillagszökőkutak
+key_overlay=Mindig mutassa a billentyű átfedést
+gameplay_leaderboard=Mindig mutassa a játékmenetbeli ranglistát
+always_show_hold_for_menu_button=Mindig látszódjon a nyomvatartásos menü gombja
+require_holding_key_to_pause_gameplay=Játékmenet szüneteltetéséhez nyomva kell tartani a gombot
+always_play_first_combo_break=Az első kombótörés hangjának játszása mindig
+score_display_mode=Pontszám megjelenítésének módja
+disable_win_key=Windows gomb kikapcsolása játékmenet közben
+mods_header=Modok
+increase_first_object_visibility=Láthatóság növelése az első objektumon amikor láthatóságot gyengítő modok be vannak kapcsolva
+hide_during_gameplay=Elrejtés játék közben
+always_show_hud=Mindig
+never_show_hud=Soha
+standardised_score_display=Szabványos
+classic_score_display=Klasszikus
+
+[osu.Game.Resources.Localisation.GeneralSettings]
+language_header=Nyelv
+language_dropdown=Nyelv
+prefer_original=Metaadatok előnyben részesítése az eredeti nyelven
+prefer_24_hour_time_display=24 órás időmegjelenítés előnyben részesítése
+installation_header=Telepítés
+quick_actions_header=Gyorsműveletek
+update_header=Frissítések
+release_stream=Frissítési csatorna
+check_update=Frissítések keresése
+checking_for_updates=Frissítések keresése
+open_osu_folder=g0v0! mappa megnyitása
+export_logs=Naplófájlok exportálása
+change_folder_location=Mappa helyének megváltoztatása...
+change_folder_location_tooltip=Helyezd át a jelenlegi adataidat egy új mappába, vagy mutasd meg az g0v0!-nak egy már meglévő biztonsági mentésed elérési útját.
+run_setup_wizard=Beállításvarázsló futtatása
+report_issue=Hibajelentés
+report_issue_tooltip=Jelentsd be a játékkal kapcsolatos problémát a fejlesztőknek.
+change_release_stream_package_warning=Egyéb kiadási ágakról érdeklődjön a csomagkezelőjénél vagy szolgáltatójánál.
+change_release_stream_confirmation=Biztosan el akarod indítani a játék egy potenciálisan instabil verzióját?
+change_release_stream_confirmation_info=Ha problémád adódik a játék elindításával, általában a hivatalos weboldalról letölthető telepítőprogram segítségével helyreállíthatod a rendszert.
+release_stream_non_stable_upgrade_information=Vedd figyelembe, hogy nem stabil frissítési csatorna használata esetén a játék továbbra is frissülhet a stabil verzióra, ha az újabb.
+running_latest_release=A legfrissebb verziót futtatod ({0})
+
+[osu.Game.Resources.Localisation.GlobalActionKeyBinding]
+toggle_chat=Csevegésátfedés fel-/lehúzása
+toggle_social=Közösségátfedés fel-/lehúzása
+reset_input_settings=Bemeneti beállítások visszaállítása
+toggle_toolbar=Eszköztár fel-/lehúzása
+toggle_settings=Beállítások fel-/lehúzása
+toggle_beatmap_listing=Beatmap lista fel-/lehúzása
+increase_volume=Hangerő növelése
+decrease_volume=Hangerő csökkentése
+toggle_mute=Némítás be-/kikapcsolása
+skip_cutscene=Átvezető kihagyása
+quick_retry=Gyors újrapróbálás (tartsd lenyomva)
+take_screenshot=Képernyőkép készítése
+toggle_gameplay_mouse_buttons=Játékmenetkori egérgombok be-/kikapcsolása
+back=Vissza
+increase_scroll_speed=Görgetési sebesség növelése
+decrease_scroll_speed=Görgetési sebesség csökkentése
+select=Kiválasztás
+quick_exit=Gyors kilépés (tartsd lenyomva)
+music_next=Következő zeneszám
+music_prev=Előző zeneszám
+music_play=Lejátszás / szünet
+toggle_now_playing="most játszik" átfedés fel-/lehúzása
+select_previous=Előző kijelölés
+select_next=Következő kijelölés
+activate_previous_set=Előző set aktíválása
+activate_next_set=Következő beállítás aktiválása
+expand_previous_group=Előző csoport kibontása
+expand_next_group=Következő csoport kibontása
+toggle_current_group=Az aktuális csoport kibontásának be- és kikapcsolása
+home=Főoldal
+toggle_notifications=Értesítések fel-/lehúzása
+toggle_profile=Profil átállítása
+pause_gameplay=Játékmenet megállítása
+editor_setup_mode=Beállítás mód
+editor_compose_mode=Alkotó mód
+editor_design_mode=Dizájn mód
+editor_timing_mode=Időzítés mód
+editor_tap_for_bpm=Kattints a BPM beállításához
+editor_clone_selection=Kiválasztás klónozása
+editor_cycle_grid_spacing=Rácstávolság változtatása
+editor_cycle_grid_type=Rácstípus változtatása
+editor_test_gameplay=Játékmenet tesztelése
+hold_for_hud=Tartsd lenyomva a HUD-ért
+random_skin=Véletlenszerű kinézet
+previous_skin=Előző skin
+next_skin=Következő skin
+toggle_pause_replay=Visszajátszás megállítása / újraindítása
+toggle_in_game_interface=Játékmenetbeli felület be-/kikapcsolása
+toggle_in_game_leaderboard=Játékközbeni ranglista ki/bekapcsolása
+toggle_mod_selection=Mod kiválasztás fel-/lehúzása
+deselect_all_mods=Törölje az összes kiválasztott modot
+select_next_random=Véletlenszerű
+select_previous_random=Visszatekerés
+toggle_beatmap_options=Beatmap opciók
+editor_verify_mode=Ellenőrzés mód
+editor_nudge_left=Kiválasztás balra bökése
+editor_nudge_right=Kiválasztás jobbra bökése
+editor_flip_horizontally=A kijelölés vízszintes megfordítása
+editor_flip_vertically=A kijelölés függőleges megfordítása
+editor_increase_distance_spacing=Távolság növelése
+editor_decrease_distance_spacing=Távolság csökkentése
+editor_cycle_previous_beat_snap_divisor=Váltson előző ütem pattintás elválasztás között\u0020
+editor_cycle_next_snap_divisor=Váltson következő ütem pattintás elválasztás között\u0020
+toggle_skin_editor=Kinézet szerkesztő felhozása / elrejtése
+toggle_fps_counter=FPS számláló ki/be-kapcsolása
+previous_volume_meter=Előző hangerőmérő
+next_volume_meter=Következő hangerőmérő
+seek_replay_forward=Visszajátszás előregörgetése
+seek_replay_backward=Visszajátszás visszagörgetése
+step_replay_forward=Visszajátszás előre léptetése egy képkockával
+step_replay_backward=Visszajátszás hátra léptetése egy képkockával
+fast_forward_replay=Gyorsított visszajátszás
+toggle_chat_focus=Csevegés fókusz váltása
+toggle_replay_settings=Be- és kikapcsolja a visszajátszási beállításokat
+save_replay=Visszajátszás elmentése
+export_replay=Visszajátszás exportálása
+increase_offset=Eltolás növelése
+decrease_offset=Eltolás csökkentése
+editor_toggle_rotate_control=Forgatás irányítás ki/bekapcsolása
+editor_toggle_scale_control=Méretirányító ki/bekapcsolása
+editor_test_play_toggle_autoplay=Automatikus lejátszás ki-be kapcsolása
+editor_test_play_toggle_quick_pause=Gyors szünet ki-be kapcsolása
+editor_test_play_quick_exit_to_initial_time=Gyors kilépés a kezdő időpontra
+editor_test_play_quick_exit_to_current_time=Gyors kilépés a jelenlegi időpontra
+increase_mod_speed=Mod sebesség növelése
+decrease_mod_speed=Mod sebesség csökkentése
+editor_seek_to_previous_hit_object=Előző találati objektumra ugrás
+editor_seek_to_next_hit_object=Következő találati objektumra ugrás
+editor_seek_to_previous_sample_point=Ugrás az előző mintavételi pontra
+editor_seek_to_next_sample_point=Ugrás a következő mintavételi pontra
+editor_add_bookmark=Könyvjelző hozzáadása
+editor_remove_closest_bookmark=A legközelebbi könyvjelző eltávolítása
+editor_seek_to_previous_bookmark=Előző könyvjelzőhöz ugrás
+editor_seek_to_next_bookmark=Ugrás a következő könyvjelzőre
+absolute_scroll_song_list=Absolute dalok listája
+editor_toggle_move_control=Mozgásvezérlés be-/kikapcsolása
+editor_discard_unsaved_changes=Mentetlen változtatások elvetése
+
+[osu.Game.Resources.Localisation.GraphicsSettings]
+graphics_section_header=Grafika
+renderer_header=Renderelő
+renderer=Renderelő
+frame_limiter=Képkocka korlátozó
+threading_mode=Szálkezelés módja
+show_fps=FPS megjelenítése
+layout_header=Elrendezés
+screen_mode=Képernyőmód
+resolution=Felbontás
+display=Kijelző
+ui_scaling=Felhasználói felület nagyítása
+screen_scaling=Képernyő átméretezése
+horizontal_position=Vízszintes helyzet
+vertical_position=Függőleges helyzet
+horizontal_scale=Vízszintes arány
+vertical_scale=Függőleges arány
+not_fullscreen_note=A teljes képernyő mód nélküli futtatás növeli a bemeneti késleltetést!
+detail_settings_header=Részlet beállításai
+storyboard_video=Storyboard / videó
+combo_colour_normalisation=Kombó színek normalizálása
+hit_lighting=Ütés világítás
+screenshots=Képernyőképek
+screenshot_format=Képernyőkép formátuma
+show_cursor_in_screenshots=Menü egérmutató megjelenítése a képernyőképeken
+video_header=Videó
+use_hardware_acceleration=Hardveres gyorsítás használata
+jpg_web_friendly=JPG (web-barát)
+png_lossless=PNG (veszteségmentes)
+change_renderer_configuration=Ahoz hogy a renderelő megváltozzon, a játék be fog záródni, Játékot majd újra meg kell nyitni.
+minimise_on_focus_loss=Minimalizálja g0v0!-t mikor egy másik alkalmazásea vált
+shrink_game_to_safe_area=Játék zsugorítása, hogy elkerülje a kamerákat és a bevágásokat
+
+[osu.Game.Resources.Localisation.HUD.AimErrorMeterStrings]
+hit_marker_size=Találati jelölők mérete
+hit_marker_size_description=A találatok után megjelenő jelölők méretét állítja.
+hit_marker_style=Találati jelölők stílusa
+hit_marker_style_description=A találati jelölők kinézete.
+average_marker_size=Az átlagos célzási pozíciót mutató jelölők mérete
+average_marker_size_description=Az átlagos célzási pozíciót mutató jelölők méretét állítja.
+average_marker_style=Az átlagos célzási pozíciót mutató jelölők stílusa
+average_marker_style_description=Az átlagos célzási pozíciót mutató jelölők kinézete.
+position_style=A helyzet mutató stílusa
+position_style_description=Állítja hogy a kijelzett pozíciók a mérőn abszolút értékűek e (ahogy a kijelzőn is látszik), vagy normalizáltak (realtív az előző objektum mozgásának irányához).
+absolute=Abszolút
+normalised=Normalizált
+
+[osu.Game.Resources.Localisation.HUD.BarHitErrorMeter]
+judgement_line_thickness=Értékelés vonalvastagság
+judgement_line_thickness_description=Milyen vastagak legyenek az egyes vonalak.
+colour_bar_visibility=Mutassa a színes csíkokat
+show_moving_average=Mutassa a mozgó átlag nyílt
+show_moving_average_description=Legyen-e egy nyíl a sáv alatt ami mutatja az átlagos hibát.
+centre_marker_style=Középpont jelölő stílusa
+centre_marker_style_description=Hogyan jelölje a kijelzés közepét
+centre_marker_styles_none=Semmi
+centre_marker_styles_circle=Kör
+centre_marker_styles_line=Vonal
+label_style=Címke stílusa
+label_style_description=Hogyan mutassa a korán/későn csúcsokat
+label_styles_none=Nincs
+label_styles_icons=Ikonok
+label_styles_text=Szöveg
+
+[osu.Game.Resources.Localisation.HUD.ColourHitError]
+judgement_count=Értékelés száma
+judgement_count_description=Megjelenített értékelések száma
+judgement_spacing=Értékelés térköz
+judgement_spacing_description=A térköz minden megjelenített értékelés között
+judgement_shape=Értékelés alak
+judgement_shape_description=Az alakja minden megjelenített értékelésnek
+shape_style_cricle=Kör
+shape_style_square=Négyzet
+
+[osu.Game.Resources.Localisation.HUD.GameplayAccuracyCounter]
+accuracy_display=Pontosság megjelenítésének módja
+accuracy_display_description=Melyik pontosági mód legyen megjelenítve.
+accuracy_display_mode_standard=Általános
+accuracy_display_mode_max=Legnagyobb elérhető
+accuracy_display_mode_min=Legkisebb elérhető
+
+[osu.Game.Resources.Localisation.HUD.JudgementCounterDisplay]
+judgement_display_mode=Megjelenítési mód
+flow_direction=Számláló iránya
+show_judgement_names=Értékelések neveinek mutatása
+show_max_judgement=Legjobb értékelés mutatása
+judgement_display_mode_simple=Egyszerű
+judgement_display_mode_misses_only=Csak mellék
+judgement_display_mode_normal=Normál
+judgement_display_mode_all=Mind
+
+[osu.Game.Resources.Localisation.HUD.SongProgress]
+show_graph=Mutassa a nehézség diagramot
+show_graph_description=Látszódjon-e a nehézségi diagram a beatmap alatt
+show_time=Idő mutatása
+show_time_description=Vagy az eltelt vagy a hátralévő idő látszódjon
+
+[osu.Game.Resources.Localisation.HUD.SpectatorList]
+spectator_count=Nézők ({0})
+
+[osu.Game.Resources.Localisation.InputSettings]
+input_section_header=Bevitel
+device=Eszköz: {0}
+global_key_binding_header=Globális
+overlays_section=Átfedések
+song_select_section=Dal kiválasztása
+replay_section=Visszajátszás
+audio_section=Hang
+editor_section=Szerkesztő
+editor_test_play_section=Szerkesztő: Teszt játék
+reset_section_button=Az összes beállítás visszaállítása a szakaszban
+key_binding_panel_header=billentyű konfiguráció
+key_binding_panel_description=Szabd személyre a billentyűid!
+key_binding_conflict_detected=A kiválasztott gyorsbillentyű ütközik egy másik meglévő gyorsbillentyűvel.
+keep_existing_binding=Meglévő megtartása
+apply_new_binding=Új alkalmazása
+action_has_no_key_binding=(nincs)
+press_akey_combination_to=Nyomjon meg egy billentyűkombinációt az új billentyűkiosztás beállításához...
+clear_binding_button=Gyorsbillentyű törlése
+
+[osu.Game.Resources.Localisation.JoystickSettings]
+joystick_gamepad=Joystick / játékvezérlő
+deadzone_threshold=Holtzóna
+
+[osu.Game.Resources.Localisation.LayoutSettings]
+checking_for_fullscreen_capabilities=Teljes képernyős módra való alkamasság ellenőrzése...
+osu_is_running_exclusive_fullscreen=Az g0v0! teljes képernyős módban fut, garantálva az alacsony késleltetést!
+unable_to_run_exclusive_fullscreen=Nem lehet teljes képernyős módban futtatni az g0v0!-t. Továbbra is bemeneti késleltetést fogsz észlelni.
+fullscreen_macos_note=Teljes képernyős mód használata macOS-en a menüsorral és a munkaterületekkel való interakciókor lefagyásokhoz vezethet ha egy rendszer értesítés meg van jelenítve. Ajánlott a borderless mód használata.
+scale_everything_excluding_overlays=Átfedéseken kívül
+scale_everything=Minden
+scale_gameplay=Játékmenet
+scaling_off=Kikapcsolva
+
+[osu.Game.Resources.Localisation.Leaderboard]
+couldnt_fetch_scores=Nem sikerült lekérni a pontszámokat!
+please_select_a_beatmap=Válassz egy beatmapet!
+leaderboards_are_not_available_for_this_ruleset=Ehhez a szabályrendszerhez nem érhetők el ruleszethez!
+leaderboards_are_not_available_for_this_beatmap=Ehhez a szabályrendszerhez nem érhetők el beatmaphez!
+no_records_yet=Még nincsenek rekordok!
+please_sign_in_to_view_online_leaderboards=Kérünk, jelentkezz be az online ranglisták megtekintéséhez!
+no_team=Nem vagy csapatban. Talán csatlakoznod kellene egyhez!
+
+[osu.Game.Resources.Localisation.LoginPanel]
+do_not_disturb=Ne zavarjanak
+appear_offline=Offline-nak tűnés
+signed_in=Bejelentkezve
+sign_out=Kijelentkezés
+account=Fiók
+remember_username=Felhasználónév megjegyzése
+stay_signed_in=Maradj bejelentkezve
+register=Regisztráció
+code_sent=Egy email el lett küldve neked egy hitelesítő kóddal. Írd be a kódot.
+enter_code=Kód beírása
+
+[osu.Game.Resources.Localisation.MaintenanceSettings]
+maintenance_section_header=Karbantartás
+select_directory=Könyvtár kiválasztása
+migration_in_progress=Áttelepítés folyamatban
+migration_description=Ez néhány percet igénybe vehet a lemeze(i)d sebességétől függően.
+prohibited_interact_during_migration=Kérlek ne nyúlj a játékhoz!
+select_new_location=Kérünk, válassz egy új helyet
+target_directory_already_installed_osu=A célmappa már tartalmaz egy g0v0! telepítést. Használjam azt az adatot inkább?
+delete_all_beatmaps=ÖSSZES beatmap törlése
+delete_all_beatmap_videos=ÖSSZES beatmap videójának törlése
+reset_all_offsets=Minden beatmap időeltolás alaphelyzetbe állítása
+delete_all_scores=ÖSSZES pontszám törlése
+delete_all_skins=ÖSSZES kinézet törlése
+delete_all_collections=ÖSSZES gyűjtemény törlése
+restore_all_hidden_difficulties=Összes rejtett nehézség visszaállítása
+restore_all_recently_deleted_beatmaps=Összes nemrég törölt beatmaps visszaállítása
+delete_all_mod_presets=ÖSSZES mod beállítás törlése
+restore_all_recently_deleted_mod_presets=Nem rég törölt mod beállítások visszaállítása
+deleted_all_collections=Összes gyűjtemény törölve!
+no_collections_found_to_delete=Nincs gyűjtemény amit lehetne törölni!
+deleted_all_mod_presets=Összes mod beállítás törölve!
+no_mod_presets_found_to_delete=Nincs mod beállítás amit lehetne törölni!
+restored_all_deleted_mod_presets=Nem rég törölt mod beállítások visszaállítva!
+no_mod_presets_found_to_restore=Nincs mod beállítás amit vissza lehetne állítani!
+stable_directory_select_header=Kérlek válaszd ki az stable telepítésed helyét
+all_offsets_reset=Minden eltolás visszaállításra került!
+no_videos_found_to_delete=Nem találtak törölhető videókat!
+
+[osu.Game.Resources.Localisation.Mania.Action]
+key=Billentyű{0}\n
+
+[osu.Game.Resources.Localisation.Mania.ManiaEditor]
+note_tool=Hangjegy
+hold_note_tool=Tartott hangjegy
+
+[osu.Game.Resources.Localisation.MenuTip]
+toggle_toolbar_shortcut=Nyomja meg a(z) {0} billentyűkombinációt bárhol a játékban az eszköztár be- és kikapcsolásához!
+game_settings_shortcut=Nyomja meg a(z) {0} billentyűkombinációt bárhol a játékban a beállítások eléréséhez!
+dynamic_settings=Minden beállítás dinamikus, és azonnal érvénybe lép. Próbálja meg az automatikus lejátszás közben megváltoztatni a kinézetet!
+new_features_are_coming_online=Minden frissítéssel új funkciók jelennek meg, ezért ügyeljen arra, hogy naprakész legyen!
+ui_scaling_settings=Ha a felhasználói felületet túl nagynak vagy kicsinek találja, próbálja meg módosítani a felhasználói felület méretezését a beállításokban!
+screen_scaling_settings=Próbálja meg beállítani a "Képernyő méretezés" módot, hogy megváltoztassa a játékmenetet vagy a felhasználói felület területét, akár teljes képernyős módban is!
+free_osu_direct=Ami korábban "direct" volt, az mostantól minden felhasználó számára elérhető, akárcsak a weboldalon. Bárhonnan elérheti a(z) {0}! billentyűkombinációval!
+replay_seeking=A visszajátszások böngészése a képernyő alján lévő előrehaladási sávon való húzással vagy a bal és jobb nyílbillentyűkkel lehetséges!
+try_new_mods=Próbálj jobbra görgetni a mod kiválasztásnál, hogy egy csomó új, szórakoztató modot találj!
+embedded_web_content=A legtöbb webes tartalom (profilok, ranglisták stb.) natív módon elérhető a játékban az eszköztár ikonjaival!
+beatmap_right_click=További részletekért, egy beatmap elrejtéséhez vagy törléséhez kattints a jobb gombbal a beatmap paneljére a dal kiválasztásánál!
+discover_playlists=Nézd meg a "lejátszási listák" rendszert, amely lehetővé teszi a felhasználók számára, hogy létrehozzák saját egyéni és állandó ranglistáikat!
+toggle_advanced_fps_counter=A speciális képkocka- és szálstatisztikák be- és kikapcsolása a Ctrl-F11! billentyűkombinációval!
+replay_pausing=A visszajátszás közben a(z) {0} billentyű lenyomásával szüneteltetheti a lejátszást!
+configurable_hotkeys=A játékban található gyorsbillentyűk többsége beállítható, és tetszés szerint bármire átállítható. Nézd meg a beviteli beállítások alatt található gombkiosztás panelt!
+skin_editor=A játék HUD-ja testre szabható a skin elrendezés szerkesztő segítségével, amelyet bármikor megnyithatsz a(z) {0} billentyűkombinációval!
+mod_presets=Létrehozhatsz előre beállított modokat, hogy könnyebben válthasd át kedvenc mod kombinációid között!
+mod_customisation_settings=Számos modnak vannak olyan testreszabási beállításai, amelyek drasztikusan megváltoztatják a működésüket. A beállítások megtekintéséhez kattints a Testreszabás gombra a mod kiválasztásánál!
+random_skin_shortcut=Nyomd meg a(z) {0} gombot, hogy véletlenszerű kinézetre válts! A {1} és {2} gombokkal is válthatsz a kinézetek között.
+toggle_replay_settings_shortcut=Visszajátszás közben a(z) {0} billentyűkombinációval válthatsz a visszajátszási beállítások között!
+copy_mods_from_score=Könnyedén átmásolhatod a módokat a ranglista pontszámaiból, ha a jobb gombbal rájuk kattintasz!
+autoplay_beatmap_shortcut=A dal kiválasztásakor a Ctrl-Enter billentyűkombinációval elindíthatod a beatmapet automatikus lejátszási módban!
+multithreading_support=A többszálas feldolgozás támogatása azt jelenti, hogy még alacsony "FPS" mellett is pontosak lesznek a bevitelek és a döntéseid!
+temporary_delete_operations=Minden törlési művelet a program bezárásáig ideiglenes. A véletlenül törölt tartalmakat a karbantartási beállításokból állíthatja vissza!
+global_statistics_shortcut=Vess egy pillantást a rendszer belsejébe, nézd meg a teljesítménymérőket, és engedélyezd a részletes teljesítménynaplózást a Ctrl-F2 billentyűkombinációval!
+peek_hud_when_hidden=Ha a játékmenet-HUD el van rejtve, a(z) {0} gombot lenyomva tartva ideiglenesen megjelenítheted!
+drag_and_drop_image_in_skin_editor=Húzz bármilyen képet a kinézet-szerkesztőbe, hogy gyorsan betöltsd!
+right_mouse_absolute_scroll=Próbáld meg a jobb egérgombot a beatmap-karusszel közelében lenyomva tartani, hogy gyorsan egy adott pozícióra ugorhass!
+shift_click_in_beatmap_overlay=A beatmap-lista felületén lévő beatmap-panelen kattints a Shift billentyűt lenyomva tartva, hogy gyorsan letölthesd vagy megtekintheted a beatmapet a dalválasztóban!
+menu_tip_title=egy tipp neked:
+
+[osu.Game.Resources.Localisation.ModSelectOverlay]
+mod_select_title=Mod Kiválasztása
+mods={0} mod
+all_mods=összes mód
+mod_select_description=A modok különféle módokat kínálnak a játék élvezetére. Egyesek hatással vannak a rangsorolt játék során elért pontszámra. Mások csak szórakozásra vannak.
+mod_customisation=Mod Testreszabás
+personal_presets=Személyes Előbeállítások
+add_preset=Előbeállítás hozzáadása
+use_current_mods=Jelenlegi modok használata
+tab_to_search=nyomd meg a tabot a kereséshez...
+score_multiplier=Pontszám Módosító
+ranked=Rangsorolt
+ranked_explanation=Az aktív modokért teljesítménypontok adhatók.
+unranked=Rangsorolatlan
+unranked_explanation=Az aktív modokért teljesítménypontok nem adhatók.
+customisation_panel_header=Testreszabás
+customisation_panel_disabled_reason=Nincs testreszabható mod kiválasztva.
+
+[osu.Game.Resources.Localisation.MouseSettings]
+mouse=Egér
+not_applicable_full_screen=Teljes képernyős módban nem érvényes
+high_precision_mouse=Nagy pontosságú egér
+high_precision_mouse_tooltip=Megpróbálja megkerülni az operációs rendszer egérgyorsítását. Windowson ez a korábban "Raw Input" néven ismert beállításnak felel meg.
+confine_mouse_mode=Egérmutatót az korlátozása az ablakon belülre
+disable_mouse_wheel_volume_adjust=Tiltsa le az egérgörgő hangerejét játék közben
+disable_mouse_wheel_volume_adjust_tooltip=A hangerő továbbra is állítható az egér görgőjével az "Alt" billentyű lenyomva tartásával
+disable_clicks=Kattintások kikapcsolása játék közben
+enable_high_precision_for_sensitivity_adjust=Engedélyezze a nagy pontosságú egeret az érzékenység beállításához
+cursor_sensitivity=Egér érzékenysége
+high_precision_platform_warning=Ez a beállítás ismert problémákat okoz az Ön platformján. Ha problémákat tapasztal, ajánlott az érzékenységet külsőleg beállítani, és ezt a beállítást egyelőre kikapcsolva hagyni.
+always_confine=Mindig
+confine_during_gameplay=Játékmenet Közben
+never_confine=Soha
+cursor_sensitivity_for_tablets_elsewhere=Szeretnéd módosítani a tolltáblád érzékenységét? Keresd inkább a „toll érzékenysége” kifejezést.
+
+[osu.Game.Resources.Localisation.MultiplayerMatchStrings]
+stop_countdown=Visszaszámlálás leállítása
+countdown_settings=Visszaszámlálás beállítások
+start_match_width_countdown=Meccs kezdése {0}-n belül
+required_mods_button_tooltip=Válaszd ki azokat a modokat, amelyekkel minden játékosnak játszania kell.
+free_mods_button_tooltip=Minden játékos kiválaszthatja a számára leginkább tetsző modokat egy előre összeállított listából.
+freestyle_button_tooltip=Minden játékos kiválaszthatja a számára legmegfelelőbb nehézségi szintet, szabályrendszert és modokat.
+searching_for_opponents=Ellenfelek keresése...
+match_is_ready=A Matched készen áll! Kattints a csatlakozáshoz.
+empty_slot=(üres hely)
+move_to_slot=Áthelyezés a helyre
+give_host=Host Átadása
+kick=Kirúgás
+
+[osu.Game.Resources.Localisation.MultiplayerTeamResultsScreen]
+team_wins={0} csapat nyert!
+the_teams_are_tied=Döntetlen lett a csapatok között!
+
+[osu.Game.Resources.Localisation.NamedOverlayComponent]
+beatmap_listing_description=böngészés új beatmapekért
+changelog_description=kövesd az újdonsült fejlesztési frissítéseket az g0v0! ökoszisztémában
+dashboard_description=barátaid és egyéb információk megtekintése
+rankings_description=tudd meg ki éppen a legjobb
+news_description=maradj naprakész a közösség eseményeiben
+wiki_description=tudásbázis
+
+[osu.Game.Resources.Localisation.Notifications]
+header_title=értesítések
+header_description=csak rád vár
+running_tasks=Futó Feladatok
+clear_all=Összes Törlése
+battery_low=Az akkumulátor töltöttségi szintje alacsony! Töltsd fel eszközöd, hogy elkerüld a játék közbeni megszakításokat.
+game_volume_too_low=A játék hangereje túl halk ahhoz, hogy bármit is hallj! Kattints ide a visszaállításhoz.
+no_autoplay_mod=A jelenlegi ruleszet nem rendelkezik automatikus lejátszási móddal!
+audio_playback_issue=g0v0! úgy tűnik, hogy nem tudja megfelelően lejátszani a hangot.\\n\\nKérjük, módosítsa az audioeszközt működő beállításra.
+score_overlay_disabled=A pontszámfedvény jelenleg le van tiltva. Ezt a {0} gomb megnyomásával válthatod.
+unsupported_or_dangerous_url_protocol=A(z) {0} URL nem támogatott vagy veszélyes protokollt használ, így nem lett megnyitva.
+subsequent_messages_logged=Egymást követő üzenetek naplózva lettek. Kattints, hogy megtekintsd a naplófájlokat.
+tablet_support_disabled_due_to_error=Digitális rajztábla támogatás kikapcsolása e hiba miatt: "{0}"
+encountered_tablet_warning=Digitális rajztábla figyelmezetetésbe ütközött, a rajztáblád lehet nem megfelelően fog működni. Kattints ide a támogatott rajztáblák teljes listájának megtekintéséhez.
+unsupported_link_type=Ez a link típus még nem támogatott!
+invited_you_to_the_multiplayer={0} meghívott téged a "{1}" többjátékos meccsre! Kattints a csatlakozáshoz.
+missing_beatmap_for_replay=Nincs meg a beatmapod ehhez a visszajátszáshoz.
+downloading_beatmap_for_replay=Hiányzó beatmap letöltése ehhez a visszajátszáshoz...
+mismatching_beatmap_for_replay=A beatmap helyi változata ehhez a visszajátszáshoz más, mint elvárt. Lehet, hogy frissítened vagy újra le kell töltened.
+game_version_after_update=Mostantól g0v0! {0} futtatod.\nKattints, hogy lásd az újdonságokat!
+update_ready_to_install=Frissítés készen áll a telepítésre. Kattints az újraindításhoz!
+not_official_build=Ez nem egy hivatalos kiadványa a játéknak. Pontszámok nem lesznek elküldve és egyéb online rendszerek nem biztos, hogy megfelelően működnek.
+downloading_update=Frissítés letöltése...
+multiplayer_room_ended=Ez a többjátékos szoba lezárult. Kattintson a szoba eredményeinek megtekintéséhez.
+mention=Említés
+mention_details={0} ebben: {1}
+friend_online=Online: {0}
+friend_offline=Offline: {0}
+api_connection_interrupted=Megszakadt a kapcsolat az online szolgáltatásokkal. Az g0v0! korlátozott funkcionalitással fog működni.
+another_device_disconnect=Ezen az eszközön kijelentkeztél, mivel egy másik eszközön bejelentkeztél a fiókodba.
+account_change_disconnect=A fiókjában történt változás miatt kijelentkezett. Kérjük, jelentkezzen be újra.
+downloading={0} Letöltése
+collections_import_initialising=A gyűjtemények importálása előkészítés alatt áll...
+reading_collections=Gyűjtemények olvasása...
+collections_import_progress={0} gyűjtemény importálva
+collections_import_progress_total={1} gyűjteményből {0} darabot importáltak
+error_automatically_reported=Ezt a hibát automatikusan jelentették a fejlesztőcsapatnak.
+update_available=Az g0v0! újabb verziója került elő ({0} → {1}).
+update_available_manual_install=Kattintson ide az új verzió letöltéséhez, amelyet a meglévő telepítés felett is telepíthet.
+update_available_package_managed=Kérdezze meg a csomagkezelőjét vagy szolgáltatóját, hogyan frissítheti az g0v0!-t!
+action_interrupted_by_dialog=Egy művelet megszakadt, mert megjelent egy párbeszédablak.
+file_export_ongoing={0} exportálása...
+file_export_finished={0} exportálva! Kattintson a megtekintéshez.
+logs_export_ongoing=Naplófájlok exportálása...
+logs_export_finished=Exportált naplófájlok! Kattintson a megtekintéshez.
+elevated_privileges=Az g0v0! {0} felhasználóként való futtatása nem javítja a teljesítményt, megzavarhatja az integrációkat, és biztonsági kockázatot jelent. Kérjük, futtassa a játékot normál felhasználóként.
+macos_app_location=MacOS rendszeren az g0v0! játéknak a /Applications vagy a {0}/Applications könyvtáron kívüli helyre történő telepítése problémákat okozhat a játék frissítésekor. Kérjük, helyezd át a játék telepítési könyvtárát az egyik fenti helyre.
+screenshot_saved=A képernyőkép elmentve! Kattintson a megtekintéshez.\n{0}
+multiplayer_server_shutting_down_immediately=A többjátékos szerver hamarosan újra elérhető lesz...
+multiplayer_server_shutting_down_remaining=A többjátékos szerver {0} után újraindul.
+collection_created=Létrehoztam egy új gyűjteményt „{0}” néven, amely {1} beatmapet tartalmaz.
+collection_beatmaps_added={0} beatmap-et hozzáadtam a „{1}” gyűjteményhez.
+
+[osu.Game.Resources.Localisation.NowPlaying]
+header_title=most lejátszott
+header_description=kezeld a jelenleg hallható zenét
+
+[osu.Game.Resources.Localisation.OnlinePlay]
+supporter_only_duration_notice=2 hétnél hosszabb játéklistához egy aktív supporter címkére van szükséged.
+cant_invite_this_user_as=Ezt a felhasználót nem lehet meghívni, mivel vagy te tiltottad le őt, vagy ő tiltott le téged.
+cant_invite_this_user_as1=Ezt a felhasználót nem lehet meghívni, mivel lemondott a nem barátokkal történő kommunikációról.
+footer_button_playlist_add=Hozzáadás a lejátszási listához
+footer_button_freemods=Freemodok
+footer_button_freestyle=Freestyle
+playlist_tray_description=Az előző képernyőn található elemek kezelése
+multiplayer_beatmap_queue=Beatmap váró
+playlist_progress=Előrehaladás
+playlist_leaderboard=Ranglista
+difficulty=Nehézség
+chat=Chat
+close_playlist=Lejátszólista bezárása
+
+[osu.Game.Resources.Localisation.OnlineSettings]
+online_section_header=Elérhető
+alerts_and_privacy_header=Riasztások és adatvédelem
+notify_on_mentioned=Értesítés megjelenítése amikor valaki megemlíti a nevedet
+notify_on_private_message=Értesítés megjelenítése amikor privát üzenetet kapsz
+notify_on_friend_presence_change=Értesítő ablakok megjelenítése, amikor a barátok állapotát megváltoztatják
+notify_on_friend_presence_change_tooltip=Értesítések jelennek meg, amikor a barátok online vagy offline állapotba kerülnek.
+integrations_header=Integrációk
+discord_rich_presence=Discord állapotüzenet
+content_and_downloads=Külső források és letöltések
+external_link_warning=Figyelmeztetés külső linkek megnyitásakor
+prefer_no_video=Videó nélküli letöltés előnyben részesítése
+automatically_download_missing_beatmaps=Automatikusan töltse le a hiányzó beatmapokat
+show_explicit_content=Felnőtt tartalom mutatása keresési eredményekben
+hide_identifiable_information=Azonosítható információ elrejtése
+discord_presence_full=Teljes
+discord_presence_off=Kikapcsolva
+hide_country_flags=Országzászlók rejtése
+
+[osu.Game.Resources.Localisation.Osu.Action]
+left_button=Bal gomb
+right_button=Jobb gomb
+smoke=Füstölés
+
+[osu.Game.Resources.Localisation.PenSettings]
+tablet_external=Tablet (Külsö)
+pen_sensitivity=Toll érzékenység
+
+[osu.Game.Resources.Localisation.PlaybackSettings]
+step_backward_frame=Hátra lépés egy képkockával
+step_forward_frame=Előre lépés egy képkockával
+seek_backward_seconds=Visszatekerés {0} másodperccel
+seek_forward_seconds=Előretekerés {0} másodperccel
+playback_speed=Lejátszási sebesség
+show_click_markers=Találati kattintási mutatása
+show_frame_markers=Találati keret mutatása
+show_cursor_path=Kursor útvonal megjelenítése
+hide_gameplay_cursor=A játékmenet-kurzor elrejtése
+display_length=Kijelző hossza
+playback_title=Visszajátszás
+visual_settings_title=Vizuális Beállítások
+audio_settings_title=Hangbeállítások
+input_settings_title=Beviteli Beállítások
+analysis_settings_title=Elemzési Beállítások
+
+[osu.Game.Resources.Localisation.PlayerLoader]
+epilepsy_warning_title=Ez a beatmap tartalmaz jeleneteket gyorsan villogó színekkel
+epilepsy_warning_content=Kérjük légy óvatos, ha hajlamos vagy epilepsziára!
+loved_beatmap_disclaimer_title=Ez a beatmap szeretett
+loved_beatmap_disclaimer_content=Teljesítmény pontszámok nem lesznek jutalmazva. Ranglisták bármikor törlésre kerülhetnek a beatmap készítője által.\u0020
+qualified_beatmap_disclaimer_title=Ez a beatmap kvalifált
+qualified_beatmap_disclaimer_content=Teljesítmény pontszámok nem lesznek jutalmazva. Ranglisták törlésre kerülhetnek amikor rangsorolttá válik.
+loading_paused=Betöltés megállítva...
+
+[osu.Game.Resources.Localisation.PopupDialog]
+update_locally_modified_text=Biztosan frissíteni akarod ezt a beatmapet?
+update_locally_modified_description=Ez el fogja dobni az összes helyi változtatást amit tettél a beatmapen.
+
+[osu.Game.Resources.Localisation.RankingStatisticsStrings]
+average_hit_error_title=Átlagos Találati Hiba
+unstable_rate_title=Instabil Átlag
+early={0:N2} ms-mal korábban
+late={0:N2} ms késéssel
+not_available=(nem elérhető)
+classic_scoring_always_used=Ennél a statisztikánál mindig a klasszikus pontozási módot alkalmazzák.
+
+[osu.Game.Resources.Localisation.ReplayFailIndicator]
+replay_failed=Visszajátszás sikertelen
+go_to_results=Ugrás az eredményekhez
+
+[osu.Game.Resources.Localisation.ResultsScreen]
+no_pp_for_unranked_beatmaps=Teljesítménypontok nem járnak erre a pontszámra, mert a betamap nincs rankolva.
+no_pp_for_unranked_mods=Teljesítménypontok nem járnak erre a pontszámra, mert nem rankolt modokat használsz.
+no_pp_for_failed_scores=A sikertelen teljesítményért nem járnak teljesítménypontok.
+
+[osu.Game.Resources.Localisation.RoomStatusPill]
+ended=Befejezve
+playing=Játékban
+open_private=Nyitott (Privát)
+open=Nyitott
+
+[osu.Game.Resources.Localisation.RulesetSettings]
+rulesets=Ruleszettek
+snaking_in_sliders=Sliderek bekígyózása
+snaking_out_sliders=Sliderek kikígyózása
+cursor_trail=Kurzor nyomvonala
+cursor_ripples=Kurzor hullámok
+playfield_border_style=A játéktér szegélyének stílusa
+no_borders=Nincs
+corner_borders=Sarkok
+full_borders=Teljes
+scrolling_direction=Görgetési irány
+scrolling_up=Fel
+scrolling_down=Le
+scroll_speed=Görgetési sebesség
+Timing_based_colouring=Időzítésen alapuló hangszínezés
+ruleset={0}ms (sebesség {1})
+touch_control_scheme=Érintésvezérlési séma
+
+[osu.Game.Resources.Localisation.ScreenImportFromStable]
+header=Importálás
+description=Ha egy korábbi g0v0!-verzió van telepítve, választhatod a meglévő tartalmak áthozását. Vedd figyelembe, hogy ez egy másolatot hoz létre, és nem érinti a meglévő telepítést.
+import_button=Tartalom importálása az előző verzióból
+import_in_progress=Az importálás a háttérben folytatódik. Ellenőrizze a folyamatot az értesítések oldalsávjában!
+calculating=számítás...
+data_migration_no_extra_space=Az adatmigráció "kemény linkeket" használ.  A rendszer nem használ további lemezterületet, és bármelyik adatmappát bármikor törölheti anélkül, hogy ez befolyásolná a másik telepítést.
+learn_about_hard_links=Tudj meg többet a „kemény linkek” működéséről
+lightweight_linking_not_supported=Az operációs rendszered még nem támogatja a fájlok egyszerű összekapcsolását, ezért az importálás során minden fájlról másolat készül.
+second_copy_will_be_made_windows=Az importálás során minden fájlról egy másolat készül. Ennek elkerülése érdekében győződj meg arról, hogy a g0v0 adatmappa ugyanazon a meghajtón van, mint az előző g0v0! telepítésed (és a fájlrendszer NTFS).
+second_copy_will_be_made_other_platforms=Az importálás során minden fájlról egy másolat készül. Ennek elkerülése érdekében győződj meg arról, hogy a g0v0 adatmappa ugyanazon a meghajtón van, mint az előző g0v0! telepítésed (és a fájlrendszered támogatja a kemény linkeket).
+
+[osu.Game.Resources.Localisation.Settings]
+header_title=beállítások
+header_description=változtasd meg az g0v0! működését
+copy_version=Verzió másolása
+
+[osu.Game.Resources.Localisation.SkinComponents.BeatmapAttributeText]
+attribute=Attribútum
+template=Sablon
+template_description=Támogatja a(z) {{Label}} és {{Value}}-t, de beleértve önkényes attribútumokat is, mint {{StarRating}} (lást attribútum listát a támogatott értékekért).
+max_pp=Max PP
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableComponentStrings]
+sprite_name=Sprite neve
+font=Betűtípus
+text_element_text=Szöveg
+corner_radius=Sarokkerekítés sugara
+corner_radius_description=Mennyire kerekítse le a sarkokat.
+show_label=Címke megjelenítése
+colour=Szín
+text_colour=Szövegszín
+text_weight=Szöveg súlya
+use_relative_size=Relatív méret használata
+collapse_during_gameplay=Összeomlás játék közben
+if_enabled_the_leaderboard_will=Ha engedélyezve van, a ranglista az aktív játék során tömörebbé válik.
+
+[osu.Game.Resources.Localisation.SkinComponents.SkinnableModDisplay]
+show_extended_information=Részletes információk megjelenítése
+whether_to_show_extended_information=Jelenjenek e meg részletes információk minden egyes modhoz.
+display_direction=Kijelzési irány
+expansion_mode=Kiterjesztési mód
+how_the_mod_display_expands=Hogyan bővül ki a mód kijelzője, amikor vele interakcióba lépünk.
+expand_on_hover=Kibontás egérmutatóval
+always_contracted=Mindig rövidítve
+always_expanded=Mindig kibontva
+
+[osu.Game.Resources.Localisation.SkinEditor]
+skin_editor=Kinézetszerkesztő
+components=Komponensek
+scene_library=Jelenet könyvtár
+song_select=Dal kiválasztása
+gameplay=Játékmenet
+settings=Beállítások ({0})
+currently_editing=Jelenleg szerkesztik
+revert_to_default_description=A képernyőn lévő elrendezési elemek elrendezése visszaáll az alap beállításokra.
+closest=Legközelebbi
+anchor=Rögzítés
+origin=Kiindulópont
+reset_position=Pozíció visszaállítása
+reset_rotation=Forgatás visszaállítása
+reset_scale=Méret visszaállítása
+bring_to_front=Előrehozás
+send_to_back=Hátraküldés
+current_working_layer=Jelenlegi munkaréteg
+navigate_to_skinnable_screen=Kérjük, a jelenetkönyvtár segítségével lépjen át egy testreszabható képernyőre
+return_to_game=Visszatérés a játékhoz
+skin_mounted_externally=A kinézet külsőleg van felszerelve
+
+[osu.Game.Resources.Localisation.SkinSettings]
+skin_section_header=Kinézet
+current_skin=Jelenlegi kinézet
+skin_name=Kinézet neve
+skin_layout_editor=Kinézet elrendezés szerkesztő
+gameplay_cursor_size=Játékmenet-kurzor mérete
+auto_cursor_size=A játékmenet-kurzor méretének beállítása az aktuális beatmap alapján
+gameplay_cursor_during_touch=Mutassa a játékmeneti kurzort érintéses bemenet használatakor
+beatmap_skins=Beatmap kinézet
+beatmap_colours=Beatmap színek
+beatmap_hitsounds=Beatmap ütéshangok
+
+[osu.Game.Resources.Localisation.SoloSpectatorScreen]
+spectator_mode=Nézői mód
+start_watching=Nézés Elkezdése
+
+[osu.Game.Resources.Localisation.SongSelect]
+locally_modified=Helyi
+locally_modified_tooltip=Helyileg lett módosítva
+for_all_difficulties=Összes nehézséghez
+for_selected_difficulty=Kiválasztott nehézséghez
+mark_as_played=Megjelölés játszottnak
+clear_all_local_scores=Helyi pontszámok törlése
+
+[osu.Game.Resources.Localisation.StorageErrorDialog]
+storage_error=g0v0! tárolási hiba
+location_is_not_accessible=A kiválasztott g0v0! hely ("{0}") jelenleg nem elérhető. Ha ez egy külső adathordozó, kérlek próbáld meg újracsatlakoztatása után.
+location_is_empty=A kiválasztott g0v0! hely ("{0}") jelenleg üres. Ha a fájlokat áthelyezted innen, kérlek zárd be g0v0!-t és helyezd vissza őket.
+try_again=Próbáld újra
+use_default_location=Alapértelmezett hely használata újraindításig
+reset_to_default_location=Visszaállítás alapértelmezett helyre
+start_fresh=Kezdd úja a kiválasztott helyen
+
+[osu.Game.Resources.Localisation.TabletSettings]
+tablet=Digitális rajztábla
+no_tablet_detected=Nem lett digitális rajztábla érzékelve!
+no_tablet_detected_description=Ha a digitális rajztáblád nincs érzékelve, kérlek olvasd el [ezt a GYIK-ot]({0}) problémamegoldó lépésekért.
+reset_to_full_area=Visszaállítás teljes területre
+conform_to_current_game_aspect_ratio=Alkalmazkodjon a játék aktuális képarányához
+x_offset=X eltolás
+y_offset=Y eltolás
+rotation=Elforgatás
+aspect_ratio=Képarány
+lock_aspect_ratio=Képarány zárolása
+tip_pressure_for_click=A kattintáshoz szükséges nyomás
+
+[osu.Game.Resources.Localisation.Taiko.Action]
+left_rim=Bal (széle)
+left_centre=Bal (közepe)
+right_centre=Jobb (közepe)
+right_rim=Jobb (széle)
+
+[osu.Game.Resources.Localisation.Toast]
+no_key_bound=nincs hozzárendelt billentyű
+music_playback=Zenelejátszás
+pause_track=Zeneszám megállítása
+play_track=Zeneszám lejátszása
+restart_track=Zeneszám újraindítása
+beatmap_saved=Beatmap mentve
+skin_saved=Kinézet mentve
+copied_to_clipboard=Másolva vágólapra
+speed_changed=Sebesség változtatva {0:N2}x gyorsaságra
+
+[osu.Game.Resources.Localisation.Toolbar]
+attempting_to_reconnect=Csatlakozás megszakítva, újracsatlakozás próbálása...
+connecting=Csatlakozás...
+verification_required=Ellenőrzés szükséges
+home_header_title=kezdőlap
+home_header_description=visszatérés a főmenübe
+play_some_ruleset=játssz valamilyen {0}
+time_running=elindítva
+
+[osu.Game.Resources.Localisation.TouchSettings]
+touch=Érintés
+disable_taps_during_gameplay=Érintések kikapcsolása játék közben
+
+[osu.Game.Resources.Localisation.UserInterface]
+user_interface_section_header=Felhasználói Felület
+cursor_rotation=A kurzor elforgatása húzás közben
+menu_cursor_size=Menükurzor mérete
+show_menu_tips=Menü tippek
+parallax=Parallaxis
+hold_to_confirm_activation_time=Nyomvatartási idő megerősítéshez
+main_menu_header=Főmenü
+interface_voices=Felület hangjai
+osu_music_theme=g0v0! zene témája
+intro_sequence=Bevezető szekvencia
+intro_random=Véletlenszerű
+background_source=Háttér forrása
+seasonal_backgrounds=Évszakos hátterek
+song_select_header=Dal kiválasztása
+right_mouse_scroll=Jobb egérgombbal való húzás az abszolút görgetéshez
+show_converts=Konvertálások mutatása
+show_converted_beatmaps=Konvertált beatmapek megjelenítése
+stars_minimum=Beatmapek mutatása innen:
+stars_maximum=idáig:
+random_selection_algorithm=Véletlenszerű kiválasztási algoritmus
+mod_select_hotkey_style=Mod kiválasztáshoz való gyorsbillentyű stílus
+mod_select_text_search_starts_active=Mod kiválasztáskor automatikusan legyen a keresés szövegdoboza kijelölve
+no_limit=korlátlan
+beatmap_with_storyboard=Beatmap (storyboard / videóval)
+always_seasonal_backgrounds=Mindig
+never_seasonal_backgrounds=Soha
+sometimes_seasonal_backgrounds=Néha
+mods_sequential_hotkeys=Szekvenciális
+mods_classic_hotkeys=Klasszikus
+never_repeat_random=Nincs ismétlés
+true_random=Valódi véletlenszerű
+selected_mods=Kiválasztott Modok
+hold_for_menu=menü megjelenítéséhez tartsa lenyomva
+press_for_menu=nyomja meg a menü gombot
+device=Eszköz
+show_hidden=Elrejtett megjelenítése
+currently_online=Jelenleg online
+user_search=Felhasználó keresés
+
+[osu.Game.Resources.Localisation.Web.Accounts]
+notifications.title=Értesítések
+privacy.friends_only=privát üzenetek tiltása olyan személyektől, akik nincsenek a baráti listádon
+
+[osu.Game.Resources.Localisation.Web.Artist]
+tracklist.length=hossz
+
+[osu.Game.Resources.Localisation.Web.Authorization]
+require_login=Kérlek jelentkezz be a folytatáshoz.
+comment.store.disabled=A hozzászólások le vannak tiltva
+
+[osu.Game.Resources.Localisation.Web.Bbcode]
+bold=Félkövér
+help=Segítség
+image=Kép
+italic=Dőlt
+link=Link
+list=Lista
+
+[osu.Game.Resources.Localisation.Web.BeatmapDiscussions]
+index.form.beatmapset_status._=Beatmap státusz
+
+[osu.Game.Resources.Localisation.Web.Beatmappacks]
+show.created_by={0} által
+
+[osu.Game.Resources.Localisation.Web.Beatmaps]
+hype.required_text=Hype: {0}/{1}
+nominations.required_text=Nominálások: {0}/{1}
+listing.search.prompt=írj kulcsszavakat...
+listing.search.not-found-quote=... nope, semmit sem találtam.
+listing.search.filters.extra=Extra
+listing.search.filters.general=Általános
+listing.search.filters.genre=Műfaj
+listing.search.filters.language=Nyelv
+listing.search.filters.mode=Mód
+listing.search.filters.nsfw=Felnőtt tartalom
+listing.search.filters.played=Lejátszott
+listing.search.filters.rank=Elért Rang
+listing.search.filters.status=Kategóriák
+listing.search.sorting.title=Cím
+listing.search.sorting.artist=Előadó
+listing.search.sorting.difficulty=Nehézség
+listing.search.sorting.favourites=Kedvencek
+listing.search.sorting.updated=Frissítve
+listing.search.sorting.ranked=Rangsorolt
+listing.search.sorting.rating=Értékelés
+listing.search.sorting.plays=Játszások
+listing.search.sorting.relevance=Relevancia
+listing.search.sorting.nominations=Nominációk
+general.converts=Konvertált beatmap-ek tartalmazása
+general.featured_artists=Kiemelt előadók
+general.follows=Követett Mapperek
+general.recommended=Ajánlott nehézség
+general.spotlights=Reflektorfényezett beatmapek
+mode.any=Bármelyik
+status.any=Bármelyik
+status.favourites=Kedvencek
+status.graveyard=Temető
+status.leaderboard=Ranglistás
+status.loved=Loved
+status.mine=Saját Mapjaim
+status.pending=Függőben lévő & WIP
+status.wip=Készítés alatt
+status.qualified=Kvalifikált
+status.ranked=Rangsorolt
+genre.any=Bármelyik
+genre.unspecified=Nem meghatározott
+genre.video-game=Videojáték
+genre.anime=Anime
+genre.rock=Rock
+genre.pop=Pop
+genre.other=Egyéb
+genre.novelty=Kortárs
+genre.hip-hop=Hip Hop
+genre.electronic=Elektronikus
+genre.metal=Metál
+genre.classical=Klasszikus
+genre.folk=Népi
+genre.jazz=Jazz
+language.any=Összes
+language.english=Angol
+language.chinese=Kínai
+language.french=Francia
+language.german=Német
+language.italian=Olasz
+language.japanese=Japán
+language.korean=Koreai
+language.spanish=Spanyol
+language.swedish=Svéd
+language.russian=Orosz
+language.polish=Lengyel
+language.instrumental=Instrumentális
+language.other=Egyéb
+language.unspecified=Meghatározatlan
+nsfw.exclude=Elrejtés
+nsfw.include=Mutatás
+played.any=Bármelyik
+played.played=LeJátszott
+played.unplayed=Nem játszott
+extra.video=Videót Tartalmaz
+extra.storyboard=Storyboard-ot Tartalmaz
+rank.xh=Ezüst SS
+rank.sh=Ezüst S
+panel.playcount=Játékszám: {0}
+panel.favourites=Kedvencek: {0}
+variant.mania.4k=4K
+variant.mania.7k=7K
+
+[osu.Game.Resources.Localisation.Web.Beatmapsets]
+availability.disabled=Ez a beatmap jelenleg nem letölthető.
+availability.parts-removed=Ez a beatmap eltávolításra került a készítő, vagy egy jogbirtokos harmadik fél kérésére.
+availability.more-info=Itt találsz több információt.
+download.limit_exceeded=Lassíts le, játssz többet.
+featured_artist_badge.label=Kiemelt Előadó
+panel.download.all=letöltés
+panel.download.video=letöltés videóval
+panel.download.no_video=letöltés videó nélkül
+nsfw_badge.label=Felnőtt
+show.details.by_artist={0}
+show.details.favourite=A beatmap kedvencek közé tétele
+show.details.favourite_login=Jelentkezz be, hogy kedvencnek jelölt ezt beatmap-et
+show.details.mapped_by=mappolva {0} által
+show.details.unfavourite=Beatmap eltávolitása a kedvencek közül
+show.details.download._=Letöltés
+show.details.download.no-video=Videó nélkül
+show.details.download.video=Videóval
+show.info.description=Leírás
+show.info.genre=Műfaj
+show.info.language=Nyelv
+show.info.mapper_tags=Mapper Címkék
+show.info.nominators=Nominálók
+show.info.points-of-failure=Elbukási Időpontok
+show.info.source=Forrás
+show.info.storyboard=Ez a beatmap storyboard-ot tartalmaz
+show.info.success-rate=Teljesítési arány
+show.info.user_tags=Felhasználói Címkék
+show.info.video=Ez a beatmap videót tartalmaz
+show.scoreboard.country=Országos Ranglista
+show.scoreboard.friend=Baráti Ranglista
+show.scoreboard.global=Globális Ranglista
+show.scoreboard.team=Csapat Rangsorolás
+show.scoreboard.headers.accuracy=Pontosság
+show.scoreboard.headers.combo=Max Kombó
+show.scoreboard.headers.mods=Modok
+show.scoreboard.headers.player=Játékos
+show.scoreboard.headers.rank=Rang
+show.scoreboard.headers.score=Pontszám
+show.scoreboard.headers.score_total=Összpontszám
+show.scoreboard.headers.time=Idő
+show.scoreboard.no_scores.country=Senki sem ért még el eredményt az országodból ezen a map-en!
+show.scoreboard.no_scores.friend=Senki sem ért még el eredményt a barátaid közül ezen a map-en!
+show.scoreboard.no_scores.global=Egyetlen eredmény sincs. Esetleg megpróbálhatnál szerezni párat?
+show.scoreboard.no_scores.team=A csapatodból még senki sem ért el pontszámot ezen a pályán!
+show.stats.cs=Kör nagyság
+show.stats.cs-mania=Billentyűk száma
+show.stats.drain=HP Vesztés
+show.stats.accuracy=Pontosság
+show.stats.ar=Közelítési sebesség
+show.stats.stars=Nehézség
+show.stats.total_length=Hossz
+show.stats.bpm=BPM
+show.stats.count_circles=Körök Száma
+show.stats.count_sliders=Sliderek Száma
+show.stats.offset=Online eltolás: {0}
+show.stats.user-rating=Felhasználói Értékelés
+show.stats.rating-spread=Értékelési Szórás
+show.stats.nominations=Nominálások
+show.stats.playcount=Játékszám
+show.stats.favourites=Kedvencek
+show.stats.no_favourites=Nincsenek kedvencek még
+show.status.ranked=Rangsorolt
+show.status.approved=Jóváhagyott
+show.status.loved=Loved
+show.status.qualified=Kvalifikálva
+show.status.wip=Készítés alatt
+show.status.pending=Függőben
+show.status.graveyard=Temető
+spotlight_badge.label=Reflektorfény
+
+[osu.Game.Resources.Localisation.Web.Chat]
+talking_in=beszélgetés {0} csatornában
+talking_with=beszélgetés {0} felhasználóval
+title_compact=csevegés
+channels.list.title.announce=Közlemények
+channels.list.title.pm=Közvetlen üzenetek
+channels.list.title.public=Csatornák
+channels.list.title.team=Csapat
+input.placeholder=üzenet írása...
+
+[osu.Game.Resources.Localisation.Web.Comments]
+deleted=törölve
+deleted_count={0} törölt komment|{0} törölt kommentek
+pinned=rögzített
+empty=Még nincsenek hozzászólások.
+load_replies=válaszok betöltése
+replies_count={0} válasz|{0} válaszok
+title=Hozzászólások
+guest_button.new=Jelentkezz be a hozzászóláshoz
+guest_button.reply=Jelentkezz be a válaszoláshoz
+placeholder.new=Ide írd az új hozzászólást
+placeholder.reply=Ide írd a válaszod
+
+[osu.Game.Resources.Localisation.Web.Common]
+saved=Mentve
+array_and.words_connector=,\u0020
+array_and.two_words_connector=\u0020és\u0020
+array_and.last_word_connector=, és\u0020
+buttons.back_to_previous=Vissza az előző pozícióra
+buttons.back_to_top=Vissza a lap tetejére
+buttons.cancel=Mégse
+buttons.clear=Törlés
+buttons.delete=Törlés
+buttons.edit=Szerkesztés
+buttons.post=Küldés
+buttons.reply=Válasz
+buttons.see_more=több megjelenítése
+buttons.show_deleted=Töröltek megjelenítése
+buttons.show_more=több megjelenítése
+count.hours={0} óra|{0} óra
+count.minutes={0} perc |{0} percek
+device.keyboard=Billentyűzet
+device.mouse=Egér
+device.tablet=Tablet
+device.touch=Érintőképernyő
+input.search=keresés...
+pagination.previous=előző
+pagination.next=következő
+time.days_ago={0} napja|{0} napja
+time.now=most
+
+[osu.Game.Resources.Localisation.Web.Errors]
+unknown=Ismeretlen hiba történt.
+
+[osu.Game.Resources.Localisation.Web.Events]
+empty=Ez a felhasználó nem tett semmit jelentőset mostanában!
+
+[osu.Game.Resources.Localisation.Web.Follows]
+mapping.followers=készítő feliratkozók
+
+[osu.Game.Resources.Localisation.Web.Forum]
+subforums=Mellékfórumok
+
+[osu.Game.Resources.Localisation.Web.Friends]
+title_compact=barátok
+buttons.add=barát hozzáadása
+buttons.disabled=barátok
+buttons.remove=barát törlése
+
+[osu.Game.Resources.Localisation.Web.GroupHistory]
+view=Csoport Előzmények Megtekintése
+
+[osu.Game.Resources.Localisation.Web.Home]
+search.placeholder=keresendő szöveg
+user.beatmaps.new=Új rangsorolt beatmapek
+user.beatmaps.popular=Népszerű beatmapek
+
+[osu.Game.Resources.Localisation.Web.Layout]
+header.beatmapsets.show=információ
+header.changelog.index=listázás
+header.help.index=index
+header.users.modding=modolás
+header.users.show=információ
+popup_login.login.forgot=Elfelejtettem az adataimat
+
+[osu.Game.Resources.Localisation.Web.LegacyApiKey]
+new=Új legacy API kulcs
+
+[osu.Game.Resources.Localisation.Web.LegacyIrcKey]
+new=Új legacy IRC jelszó
+
+[osu.Game.Resources.Localisation.Web.Matches]
+match.score.stats.combo=Kombó
+match.team_types.head_to_head=Head-to-head
+match.team_types.team_versus=Csapat VS
+
+[osu.Game.Resources.Localisation.Web.ModelValidation]
+invalid=Érvénytelen {0} megadva.
+user.attributes.user_email=E-mail cím
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Fulfillments]
+supporter_tag.insufficient_paid=A fizetett összeg kevesebb, mint a támogatói cím ára ({0} > {1})
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Store.Product]
+insufficient_stock=Ebből a tárgyból nem maradt elegendő!
+must_separate=Ezt a tárgyat a többitől elkülönítve kell kifizetni
+not_available=Ez a tárgy nem elérhető.
+too_many=Csak {0} darabot tudsz rendelni ebből a tárgyból.
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Token]
+invalid_scope.all_scope_no_client_credentials=* ügyfél-hitelesítő adatok használata esetén nem megengedett
+invalid_scope.all_scope_no_mix=* más hatályokkal együtt nem érvényes
+invalid_scope.client_missing_owner=Az ügyfélnél hiányzik a tulajdonos.
+invalid_scope.client_unauthorized=Az ügyfél nem rendelkezik jogosultsággal.
+invalid_scope.delegate_bot_only=Az ügyfél-hitelesítő adatokkal történő delegálás kizárólag a botok számára elérhető.
+invalid_scope.client_credentials_only=Ez a hatály kizárólag a client_credentials típusú tokenekre vonatkozik.
+invalid_scope.delegate_invalid_combination=A felhatalmazás nem támogatott ebben a hatálykombinációban.
+invalid_scope.delegate_required=A delegátum hatókörének megadása kötelező.
+invalid_scope.empty=A hatókör nélküli tokenek érvénytelenek.
+invalid_scope.bot_only=Ez a hozzáférési kör kizárólag botok vagy a saját klienseid számára érhető el.
+
+[osu.Game.Resources.Localisation.Web.News]
+index.title.info=Címlap
+
+[osu.Game.Resources.Localisation.Web.Notifications]
+delete={0} Törlése
+loading=Olvasatlan értesítések betöltése...
+item.channel.channel._=Új üzenet
+
+[osu.Game.Resources.Localisation.Web.Oauth]
+cancel=Mégse
+
+[osu.Game.Resources.Localisation.Web.PageTitle]
+main.beatmapsets_controller.index=beatmap lista
+main.beatmapsets_controller.show=beatmap információk
+main.changelog_controller._=változási napló
+main.home_controller.index=irányítópult
+main.news_controller._=újdonságok
+main.ranking_controller._=rangsor
+main.users_controller._=játékos információi
+main.wiki_controller._=wiki
+
+[osu.Game.Resources.Localisation.Web.Paypal.Errors]
+instrument_declined=A választott fizetési módot a Paypal visszautasította.
+invalid_resource_id=Nem található fizetési információ.
+invalid_token=Hiba lépett fel a fizetés befejezése közben.
+old_format=A fizetési link lejárt, próbálkozz újra.
+resource_not_found=Nem található fizetési információ.
+unknown=A fizetés vissza lett utasítva, de nem tudjuk, miért.
+
+[osu.Game.Resources.Localisation.Web.Rankings]
+filter.title=Mutat
+kudosu.total=Szerzett
+kudosu.available=Elérhető
+kudosu.used=Elköltve
+matchmaking.plays=Játszások
+matchmaking.rating=Értékelés
+matchmaking.wins=Győzelmek
+type.country=Ország
+type.kudosu=kudosu
+type.playlists=játéklisták
+spotlight.end_date=Befejezés Ideje
+spotlight.map_count=Mapok Száma
+spotlight.participants=Résztvevők
+spotlight.start_date=Kezdés Ideje
+stat.accuracy=Pontosság
+stat.active_users=Aktív Felhasználók
+stat.play_count=Játékszám
+stat.performance=Teljesítmény
+stat.total_score=Összpontszám
+stat.ranked_score=Rangsorolt Pontszám
+stat.average_score=Átl. Pontszám
+stat.average_performance=Átl. Telj.
+
+[osu.Game.Resources.Localisation.Web.Report]
+comment.button=Jelentés
+comment.title=Jelented {0} hozzászólását?
+user.button=Jelentés
+user.title={0} Jelentése?
+
+[osu.Game.Resources.Localisation.Web.Scores]
+show.player.by=Játékos
+status.non_best=Csak a legjobb személyes pontszámok adnak pp-t
+status.no_pp=pp nem jár ezért a pontszámért
+status.processing=Ez a pontszám még értékelés alatt van és hamarosan mutatva lesz
+
+[osu.Game.Resources.Localisation.Web.Sort]
+_=Rendezés
+all=Összes
+friends=Barátok
+last_visit=Legutóbb aktív volt
+new=Legutóbbi
+old=Régi
+rank=Rang
+top=Felső
+username=Felhasználónév
+
+[osu.Game.Resources.Localisation.Web.UserVerification]
+box.info.check_spam=Ellenőrizd a spam mappádat is, ha nem találod az e-mailt.
+box.info.recover_link=e-mail helyreállítási folyamat itt
+box.info.reissue_link=másik kód kérése
+box.info.logout_link=kijelentkezés
+box_totp.heading=Adjuk meg a hitelesítő alkalmazás által generált kódot.
+
+[osu.Game.Resources.Localisation.Web.Users]
+blocks.button.block=tiltás
+blocks.button.unblock=tiltás feloldása
+card.send_message=üzenet küldése
+login.button=Bejelentkezés
+login.password=Jelszó
+login.username=Felhasználónév
+report.button_text=jelentés
+report.comments=További megjegyzések
+report.placeholder=Kérlek minden információt adj meg, amiről úgy gondolod hogy hasznos lehet.
+report.reason=Ok
+report.thanks=Köszönjük a jelentést!
+report.actions.send=Jelentés küldése
+report.options.cheating=Tisztességtelen játék / Csalás
+report.options.inappropriate_chat=Nem megfelelő viselkedés a csevegés során
+report.options.insults=Engem / másokat sérteget
+report.options.multiple_accounts=Több fiók használata
+report.options.nonsense=Nonszensz
+report.options.other=Egyéb (alá írd)
+report.options.spam=Spam
+report.options.unwanted_content=Nem megfelelő tartalom linkelése
+show.first_members=Itt van a kezdetek óta
+show.lastvisit_online=Jelenleg elérhető
+show.previous_usernames=korábbi nevén
+show.cover.to_0=Lefedés
+show.cover.to_1=Felfedés
+show.daily_challenge.daily_streak_best=Legjobb Napi Streak
+show.daily_challenge.daily_streak_current=Jelenlegi Napi Streak
+show.daily_challenge.playcount=Összes Részvétel
+show.daily_challenge.title=Napi\\nKihívás
+show.daily_challenge.top_10p_placements=Top 10% Helyek
+show.daily_challenge.top_50p_placements=Top 50% Helyek
+show.daily_challenge.weekly_streak_best=Legjobb Heti Streak
+show.daily_challenge.weekly_streak_current=Jelenlegi Heti Streak
+show.edit.default_playmode.is_default_tooltip=alapértelmezett játékmód
+show.extra.unranked=Nem játszott mostanában
+show.extra.beatmaps.title=Beatmapek
+show.extra.beatmaps.favourite.title=Kedvenc beatmapek
+show.extra.beatmaps.graveyard.title=Eltemetett beatmapek
+show.extra.beatmaps.guest.title=Vendég részvételi beatmapek
+show.extra.beatmaps.loved.title=Szeretett beatmapek
+show.extra.beatmaps.nominated.title=Nominált rangsorolt beatmapek
+show.extra.beatmaps.pending.title=Függő beatmapek
+show.extra.beatmaps.ranked.title=Rangsorolt beatmapek
+show.extra.historical.title=Történelem
+show.extra.historical.monthly_playcounts.title=Játék előzmények
+show.extra.historical.monthly_playcounts.count_label=Játszások
+show.extra.historical.most_played.count=alkalommal lejátszva
+show.extra.historical.most_played.title=Legtöbbet játszott beatmapek
+show.extra.historical.recent_plays.title=Legutóbb Játszott (24ó)
+show.extra.historical.replays_watched_counts.title=Visszajátszás megtekintések előzménye
+show.extra.historical.replays_watched_counts.count_label=Megnézett Visszajátszások
+show.extra.kudosu.title=Kudosu!
+show.extra.kudosu.total=Összesen megszerzett Kudosu
+show.extra.kudosu.entry.empty=Ez a felhasználó még nem kapott kudosu-t!
+show.extra.me.title=rólam!
+show.extra.medals.title=Medálok
+show.extra.recent_activity.title=Legutóbbi
+show.extra.top_ranks.not_ranked=pp csak rangsorolt beatmapktől száramzik
+show.extra.top_ranks.pp_weight=súlyozott {0}
+show.extra.top_ranks.title=Rangok
+show.extra.top_ranks.best.title=Legjobb eredmények
+show.extra.top_ranks.first.title=Első Helyezéses Eredmények
+show.extra.top_ranks.pinned.title=Rögzített eredmények
+show.matchmaking.title=Ranked
+show.rank.country_simple=Országos Rangsor
+show.rank.global_simple=Globális Rangsor
+show.rank.highest=Legnagyobb rank: {0} elérve {1} dátumkor
+show.score_processing.title=Az új csillagbesorolási / PP-algoritmus a következő: {0} .
+show.score_processing.title_link=bevezetés alatt áll
+show.score_processing.message=Előfordulhat, hogy a legutóbbi pontszámok nem jelennek meg azonnal a felhasználói profilokban.
+show.season_stats.division_top_percentage=Legmagasabb {0}
+show.season_stats.label=Kiemeltek
+show.season_stats.total_score=Összpontszám
+show.solo.title=Egyjátékos
+show.stats.hit_accuracy=Találati Pontosság
+show.stats.hits_per_play=Látogatások lejátszásonként
+show.stats.level=Szint: {0}
+show.stats.level_progress=Haladás a következő szintre
+show.stats.maximum_combo=Legmagasabb Kombó
+show.stats.medals=Medálok
+show.stats.play_count=Játékszám
+show.stats.play_time=Teljes játékidő
+show.stats.ranked_score=Rangsorolt Pontszám
+show.stats.replays_watched_by_others=Mások Által Megtekintett Visszajátszások
+show.stats.total_hits=Találatok Száma
+show.stats.total_score=Összpontszám
+status.all=Összes
+status.online=Elérhető
+status.offline=Nem elérhető
+view_mode.brick=Tégla nézet
+view_mode.card=Kártya nézet
+view_mode.list=Lista nézet
+
+[osu.Game.Resources.Localisation.Web.Wiki]
+show.fallback_translation=A kért oldal még nem lett lefordítva a kiválasztott ({0}) nyelvre. Az angol verzió látható.
+show.incomplete_or_outdated=A tartalom ezen az oldalon befejezetlen vagy elavult. Ha segíteni bírnál ezen, kérlek frissítsd a cikket!
+show.needs_cleanup_or_rewrite=Ez az oldal elavult fordítást tartalmaz az eredeti g0v0! wikiről! Ha képes vagy rá, fontold meg a fordítás frissítését!
+show.stub=Ez a cikk befejezetlen, és várjuk, hogy valaki kibővítse.
+show.toc=Tartalom
+show.edit.link=Lásd GitHub-on
+show.translation.outdated=Ez az oldal elavult fordítást tartalmaz az eredeti tartalomról. Az {0} tartalmazza a legpontosabb információt, kérlek ezt tekintsd meg (és ha képes vagy rá, fontold meg a fordítás frissítését is)!
+show.translation.default=Angol verzió
+
+[osu.Game.Resources.Localisation.WindowsAssociationManager]
+osu_beatmap=g0v0! Beatmap
+osu_replay=g0v0! Visszajátszás
+osu_skin=g0v0! Kinézet
+osu_protocol=g0v0!
+osu_multiplayer=g0v0! Többjátékos
