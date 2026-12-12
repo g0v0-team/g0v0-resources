@@ -2269,6 +2269,7 @@ results_screen_style=Results screen style
 results_screen_style_description=Choose the layout for new solo play and replay results. Follow current skin to use its results layout.
 default_results_style=Original
 v2_results_style=g0v0 V2
+argon_results_style=Argon (New)
 legacy_results_style=Torii (Legacy)
 follow_skin_results_style=Follow current skin
 pinned_seasonal_background=Pin seasonal background
