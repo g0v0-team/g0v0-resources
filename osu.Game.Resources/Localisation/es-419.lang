@@ -192,7 +192,6 @@ delete_with_confrmation=Eliminar...
 
 [osu.Game.Resources.Localisation.ContextMenu]
 view_profile=Ver perfil
-view_beatmap=Ver mapa
 invite_player=Invitar al jugador a la sala
 spectate_player=Observar al jugador
 confirm_block_user=¿Estás seguro de que quieres bloquear a {0}?

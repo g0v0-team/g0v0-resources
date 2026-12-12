@@ -240,7 +240,6 @@ beatmaps_count={0} rytmikartta|{0} rytmikarttaa
 
 [osu.Game.Resources.Localisation.ContextMenu]
 view_profile=Näytä profiili
-view_beatmap=Näytä rytmikartta
 invite_player=Kutsu huoneeseen
 spectate_player=Katsele
 duel_player=Kaksintaistele

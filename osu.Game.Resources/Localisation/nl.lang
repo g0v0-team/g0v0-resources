@@ -151,7 +151,6 @@ copy_link=Koppeling kopiëren
 
 [osu.Game.Resources.Localisation.ContextMenu]
 view_profile=Profiel weergeven
-view_beatmap=Beatmap weergeven
 invite_player=Speler uitnodigen
 
 [osu.Game.Resources.Localisation.DailyChallenge]

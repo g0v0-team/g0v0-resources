@@ -145,7 +145,6 @@ details=Подробности...
 
 [osu.Game.Resources.Localisation.ContextMenu]
 view_profile=разглеждане на профил
-view_beatmap=разглеждане на бийтмап
 invite_player=покани играч
 spectate_player=Наблюдаване
 confirm_block_user=Сигурни ли сте, че искате да блокирате {0}?

@@ -184,7 +184,6 @@ copy_link=Copiază link
 
 [osu.Game.Resources.Localisation.ContextMenu]
 view_profile=Vizualizează profil
-view_beatmap=Vizualizează beatmap
 invite_player=Invită jucător
 spectate_player=Privește
 confirm_block_user=Ești sigur că dorești să îl blochezi pe {0}?

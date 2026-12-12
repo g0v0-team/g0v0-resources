@@ -240,7 +240,6 @@ beatmaps_count={0}개의 비트맵|{0}개의 비트맵
 
 [osu.Game.Resources.Localisation.ContextMenu]
 view_profile=프로필 보기
-view_beatmap=비트맵 보기
 invite_player=초대
 spectate_player=관전하기
 duel_player=1:1 대결

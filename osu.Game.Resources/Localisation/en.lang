@@ -344,7 +344,6 @@ off_state_label=Off
 
 [osu.Game.Resources.Localisation.ContextMenu]
 view_profile=View profile
-view_beatmap=View beatmap
 invite_player=Invite to room
 spectate_player=Spectate
 duel_player=Duel
@@ -1700,6 +1699,11 @@ timing_distribution_graph_panel_header=Timing Distribution
 health_graph_panel_header=Health
 performance_breakdown_panel_header=Performance Breakdown
 performance_breakdown_achieved_pp=Achieved PP
+rate_beatmap_panel_header=Rate the beatmap
+rate_beatmap_panel_like=Like
+rate_beatmap_panel_dislike=Dislike
+rate_beatmap_panel_favourite=Favourite
+rate_beatmap_panel_cannot_rate_offline=Cannot rate or favourite beatmaps which are not in a submitted state.
 
 [osu.Game.Resources.Localisation.RoomStatusPill]
 ended=Ended

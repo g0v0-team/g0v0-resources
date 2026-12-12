@@ -214,7 +214,6 @@ beatmaps_count={0} beatmap|{0} mga beatmaps
 
 [osu.Game.Resources.Localisation.ContextMenu]
 view_profile=Tingnan ang profile
-view_beatmap=Tingnan ang beatmap
 invite_player=Imbitahan sa room
 spectate_player=Panoorin
 duel_player=Labanan

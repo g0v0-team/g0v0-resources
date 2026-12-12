@@ -188,7 +188,6 @@ delete_with_confrmation=Slet...
 
 [osu.Game.Resources.Localisation.ContextMenu]
 view_profile=Vis profil
-view_beatmap=Vis beatmap
 invite_player=Invitér til rum
 spectate_player=Vær tilskuer
 confirm_block_user=Er du sikker på at du vil blokere {0}?

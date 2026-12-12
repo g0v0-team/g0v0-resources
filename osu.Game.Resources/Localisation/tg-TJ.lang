@@ -91,7 +91,6 @@ revert_to_default=Баргаштан бе пешфарз
 
 [osu.Game.Resources.Localisation.ContextMenu]
 view_profile=Намоиш ҳисоб
-view_beatmap=Намоиш битмап
 
 [osu.Game.Resources.Localisation.DebugSettings]
 import_files=Воред кардан файлҳо

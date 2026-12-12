@@ -240,7 +240,6 @@ beatmaps_count={0} карта|{0} карты|{0} карт
 
 [osu.Game.Resources.Localisation.ContextMenu]
 view_profile=Открыть профиль
-view_beatmap=Подробнее...
 invite_player=Пригласить в комнату
 spectate_player=Наблюдать
 duel_player=Вызвать на дуэль

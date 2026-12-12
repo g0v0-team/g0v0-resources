@@ -240,7 +240,6 @@ beatmaps_count={0} beatmap|{0} beatmaps
 
 [osu.Game.Resources.Localisation.ContextMenu]
 view_profile=Ver perfil
-view_beatmap=Ver mapa
 invite_player=Convidar para a sala
 spectate_player=Assistir
 duel_player=Duelo

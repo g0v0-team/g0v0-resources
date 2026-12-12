@@ -238,7 +238,6 @@ beatmaps_count={0} beatmap|{0} beatmapok
 
 [osu.Game.Resources.Localisation.ContextMenu]
 view_profile=Profil megtekintése
-view_beatmap=Beatmap megtekintése
 invite_player=Játékos meghívása
 spectate_player=Nézés
 duel_player=Párbaj

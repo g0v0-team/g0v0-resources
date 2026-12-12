@@ -238,7 +238,6 @@ beatmaps_count={0} bītkarte|{0} bītkartes
 
 [osu.Game.Resources.Localisation.ContextMenu]
 view_profile=Skatīt profilu
-view_beatmap=Skatīt bītmapi
 invite_player=Uzaicināt uz istabu
 spectate_player=Skatīties
 duel_player=Duelis

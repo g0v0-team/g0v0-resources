@@ -222,7 +222,6 @@ beatmaps_count={0} のビートマップ|{0} のビートマップ
 
 [osu.Game.Resources.Localisation.ContextMenu]
 view_profile=プロフィールを表示
-view_beatmap=ビートマップを表示
 invite_player=プレイヤーを招待
 spectate_player=観戦する
 duel_player=対戦する

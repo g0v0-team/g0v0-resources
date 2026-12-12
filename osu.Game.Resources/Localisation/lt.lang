@@ -191,7 +191,6 @@ delete_with_confrmation=Ištrinti...
 
 [osu.Game.Resources.Localisation.ContextMenu]
 view_profile=Rodyti porofilį
-view_beatmap=Rodyti beatmap'ą
 invite_player=Pakviesti į kambarį
 spectate_player=Stebėti
 confirm_block_user=Ar tikrai nori užblokuoti {0}?
