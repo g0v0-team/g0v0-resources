@@ -2264,6 +2264,7 @@ results_screen_style=成绩界面样式
 results_screen_style_description=选择单人游玩和回放结束后的结算布局。选择「跟随当前皮肤」可使用皮肤的结算布局。
 default_results_style=旧版
 v2_results_style=g0v0! V2
+argon_results_style=Argon（新版）
 legacy_results_style=Torii（Legacy）
 follow_skin_results_style=跟随当前皮肤
 pinned_seasonal_background=固定季节背景

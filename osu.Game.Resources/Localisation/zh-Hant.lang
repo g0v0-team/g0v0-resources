@@ -2264,6 +2264,7 @@ results_screen_style=結果畫面樣式
 results_screen_style_description=選擇單人遊玩和重播結束後的結算版面。選擇「跟隨目前皮膚」可使用皮膚的結算版面。
 default_results_style=舊版
 v2_results_style=g0v0 V2
+argon_results_style=Argon（新版）
 legacy_results_style=Torii（Legacy）
 follow_skin_results_style=跟隨目前皮膚
 pinned_seasonal_background=釘選季節性背景
