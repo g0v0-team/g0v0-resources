@@ -42,8 +42,6 @@ More than half of this document therefore deals with how to change upstream mate
 └── README.md                 Trademark and disclaimer notices (read first)
 ```
 
-No `crowdin.yml`: this repository no longer has its own Crowdin project. Translations arrive through §5.
-
 Things that bite:
 
 - Every top-level asset directory under `osu.Game.Resources/` is mounted in the csproj via
@@ -142,8 +140,6 @@ python -I tools/localisation/scan_strings.py osu.Game.Resources/Localisation/en.
 `check_lang.py` reports missing translations and placeholder mismatches (`{0}` vs none) but does not fail on
 them: upstream translations legitimately spell shortcuts out ("Ctrl-O" instead of `{0}`), so that noise is
 not a gate. `--strict` turns both into failures, `--all` lists every missing key.
-
-Both run in CI (`.github/workflows/localisation.yml`) against the `v2` branch of `GooGuTeam/g0v0`.
 
 ### 3.6 Brand normalisation is part of the pipeline
 
