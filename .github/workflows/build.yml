@@ -8,6 +8,10 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v7
+        with:
+          # LFS 资源必须以实体内容 checkout；否则包里打包的是 130 字节的指针，
+          # 构建仍然通过，只有客户端运行时会发现资源全部损坏。
+          lfs: true
 
       - name: Install .NET 10.0.x
         uses: actions/setup-dotnet@v6
