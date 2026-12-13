@@ -757,11 +757,6 @@ Common	buttons.back	CommonStrings	ButtonsBack
 Common	buttons.change	CommonStrings	ButtonsChange
 Common	buttons.click_to_copy	CommonStrings	ButtonsClickToCopy
 Common	buttons.click_to_copy_copied	CommonStrings	ButtonsClickToCopyCopied
-Common	buttons.close	CommonStrings	ButtonsClose
-Common	buttons.collapse	CommonStrings	ButtonsCollapse
-Common	buttons.expand	CommonStrings	ButtonsExpand
-Common	buttons.hide	CommonStrings	ButtonsHide
-Common	buttons.permalink	CommonStrings	ButtonsPermalink
 Common	buttons.pin	CommonStrings	ButtonsPin
 Common	buttons.read_more	CommonStrings	ButtonsReadMore
 Common	buttons.refresh	CommonStrings	ButtonsRefresh
@@ -770,7 +765,6 @@ Common	buttons.reply_resolve	CommonStrings	ButtonsReplyResolve
 Common	buttons.reset	CommonStrings	ButtonsReset
 Common	buttons.restore	CommonStrings	ButtonsRestore
 Common	buttons.retry	CommonStrings	ButtonsRetry
-Common	buttons.save	CommonStrings	ButtonsSave
 Common	buttons.saving	CommonStrings	ButtonsSaving
 Common	buttons.search	CommonStrings	ButtonsSearch
 Common	buttons.show	CommonStrings	ButtonsShow
@@ -778,7 +772,6 @@ Common	buttons.show_less	CommonStrings	ButtonsShowLess
 Common	buttons.show_more_options	CommonStrings	ButtonsShowMoreOptions
 Common	buttons.submit	CommonStrings	ButtonsSubmit
 Common	buttons.unpin	CommonStrings	ButtonsUnpin
-Common	buttons.update	CommonStrings	ButtonsUpdate
 Common	buttons.upload_image	CommonStrings	ButtonsUploadImage
 Common	buttons.watch.to_0	CommonStrings	ButtonsWatchTo0
 Common	buttons.watch.to_1	CommonStrings	ButtonsWatchTo1

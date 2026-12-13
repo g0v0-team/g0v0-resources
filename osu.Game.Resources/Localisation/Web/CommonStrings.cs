@@ -50,6 +50,16 @@ namespace osu.Game.Resources.Localisation.Web
         public static LocalisableString ButtonsClear => new TranslatableString(getKey(@"buttons.clear"), @"Clear");
 
         /// <summary>
+        /// "Close"
+        /// </summary>
+        public static LocalisableString ButtonsClose => new TranslatableString(getKey(@"buttons.close"), @"Close");
+
+        /// <summary>
+        /// "collapse"
+        /// </summary>
+        public static LocalisableString ButtonsCollapse => new TranslatableString(getKey(@"buttons.collapse"), @"collapse");
+
+        /// <summary>
         /// "Delete"
         /// </summary>
         public static LocalisableString ButtonsDelete => new TranslatableString(getKey(@"buttons.delete"), @"Delete");
@@ -60,6 +70,21 @@ namespace osu.Game.Resources.Localisation.Web
         public static LocalisableString ButtonsEdit => new TranslatableString(getKey(@"buttons.edit"), @"Edit");
 
         /// <summary>
+        /// "expand"
+        /// </summary>
+        public static LocalisableString ButtonsExpand => new TranslatableString(getKey(@"buttons.expand"), @"expand");
+
+        /// <summary>
+        /// "hide"
+        /// </summary>
+        public static LocalisableString ButtonsHide => new TranslatableString(getKey(@"buttons.hide"), @"hide");
+
+        /// <summary>
+        /// "permalink"
+        /// </summary>
+        public static LocalisableString ButtonsPermalink => new TranslatableString(getKey(@"buttons.permalink"), @"permalink");
+
+        /// <summary>
         /// "Post"
         /// </summary>
         public static LocalisableString ButtonsPost => new TranslatableString(getKey(@"buttons.post"), @"Post");
@@ -68,6 +93,11 @@ namespace osu.Game.Resources.Localisation.Web
         /// "Reply"
         /// </summary>
         public static LocalisableString ButtonsReply => new TranslatableString(getKey(@"buttons.reply"), @"Reply");
+
+        /// <summary>
+        /// "Save"
+        /// </summary>
+        public static LocalisableString ButtonsSave => new TranslatableString(getKey(@"buttons.save"), @"Save");
 
         /// <summary>
         /// "see more"
@@ -83,6 +113,11 @@ namespace osu.Game.Resources.Localisation.Web
         /// "show more"
         /// </summary>
         public static LocalisableString ButtonsShowMore => new TranslatableString(getKey(@"buttons.show_more"), @"show more");
+
+        /// <summary>
+        /// "Update"
+        /// </summary>
+        public static LocalisableString ButtonsUpdate => new TranslatableString(getKey(@"buttons.update"), @"Update");
 
         /// <summary>
         /// "{0} hour|{0} hours"
