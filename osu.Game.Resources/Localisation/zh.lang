@@ -1099,6 +1099,12 @@ all_offsets_reset=已成功重置所有谱面偏移设置！
 no_videos_found_to_delete=没有找到要删除的视频！
 
 [osu.Game.Resources.Localisation.ManageScreen]
+copy_selected=复制所选项目（{0}）
+move_selected=移动所选项目（{0}）
+delete_selected=删除所选项目（{0}）
+delete_selected_header=删除选中的 {0} 个项目？
+delete_selected_body=将永久删除 {1} 中「{0}」的所选项目。此操作无法撤销。
+delete_selected_completed=已删除 {0} 个项目
 sync_conflict=冲突：{0}
 transfer_summary=已复制：{0} · 已跳过：{1} · 冲突：{2}
 title=管理与同步
@@ -1127,13 +1133,9 @@ tab_collections=收藏
 tab_replays=回放
 tab_rulesets=模式
 tab_settings=设置
-copy_all=全部复制
 copy=复制
 sync=同步
-move_all=全部移动
 move=移动
-copy_all_tooltip=将本页的全部项目复制到另一侧。按住 Shift 则改为移动。
-copy_tooltip=将选中的项目复制到另一侧。按住 Shift 则改为移动。
 sync_tooltip=显示两侧的差异，然后让它们保持一致。
 reverse_direction=反转方向
 search_placeholder=搜索
