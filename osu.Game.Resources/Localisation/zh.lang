@@ -1099,6 +1099,8 @@ all_offsets_reset=已成功重置所有谱面偏移设置！
 no_videos_found_to_delete=没有找到要删除的视频！
 
 [osu.Game.Resources.Localisation.ManageScreen]
+sync_conflict=冲突：{0}
+transfer_summary=已复制：{0} · 已跳过：{1} · 冲突：{2}
 title=管理与同步
 disclaimer_header=注意：实验性功能
 disclaimer_body=该管理工具为实验性版本，在操作前请按需备份游戏数据。\n工具中的大多数操作都是永久性的，若不了解操作的具体作用，请不要使用。\n由此造成的数据损失后果自负。

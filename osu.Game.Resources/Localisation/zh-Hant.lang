@@ -1099,6 +1099,8 @@ all_offsets_reset=已重置所有延遲設定！
 no_videos_found_to_delete=未發現任何可被刪除的影片！
 
 [osu.Game.Resources.Localisation.ManageScreen]
+sync_conflict=衝突：{0}
+transfer_summary=已複製：{0} · 已略過：{1} · 衝突：{2}
 title=管理與同步
 disclaimer_header=注意：實驗性功能
 disclaimer_body=該管理工具為實驗性版本，在操作前請按需備份遊戲資料。\n工具中的大多數操作都是永久性的，若不瞭解操作的具體作用，請不要使用。\n由此造成的資料損失後果自負。
