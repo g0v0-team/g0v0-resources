@@ -249,7 +249,7 @@ running_latest_release=شما در حال اجرای آخرین نگارش هس�
 
 [osu.Game.Resources.Localisation.GlobalActionKeyBinding]
 toggle_chat=پوشش چت را تغییر دهید
-toggle_social=پوشش اجتماعی را تغییر دهید
+toggle_dashboard=پوشش اجتماعی را تغییر دهید
 reset_input_settings=تنظیم مجدد تنظیمات ورودی
 toggle_toolbar=تغییر وضعیت نوار ابزار
 toggle_settings=تنظیمات را تغییر دهید

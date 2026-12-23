@@ -372,7 +372,7 @@ running_latest_release=Вы карыстаецеся апошняй версія
 
 [osu.Game.Resources.Localisation.GlobalActionKeyBinding]
 toggle_chat=Пераключэнне накладання чата
-toggle_social=Пераключэнне сацыяльнай накладкі
+toggle_dashboard=Пераключэнне сацыяльнай накладкі
 reset_input_settings=Скінуць налады увода
 toggle_toolbar=Пераключэнне панэлі інструментаў
 toggle_settings=Адкрыць налады

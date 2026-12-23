@@ -354,7 +354,7 @@ running_latest_release=Du kjører den siste utgivelsen ({0})
 
 [osu.Game.Resources.Localisation.GlobalActionKeyBinding]
 toggle_chat=Åpne/lukke chat-overlay
-toggle_social=Åpne/lukke sosial-overlay
+toggle_dashboard=Åpne/lukke sosial-overlay
 reset_input_settings=Tilbakestill inndatainnstillingene
 toggle_toolbar=Åpne/lukke verktøyslinje
 toggle_settings=Åpne/lukke innstillinger

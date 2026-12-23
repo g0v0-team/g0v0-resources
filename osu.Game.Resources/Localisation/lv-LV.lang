@@ -560,7 +560,7 @@ running_latest_release=Tu izmanto jaunāko versiju ({0})
 
 [osu.Game.Resources.Localisation.GlobalActionKeyBinding]
 toggle_chat=Pārslēgt saraksta pārklājumu
-toggle_social=Pārslēgt sociālo pārklājumu
+toggle_dashboard=Pārslēgt sociālo pārklājumu
 reset_input_settings=Atiestatīt ievades iestatījumus
 toggle_toolbar=Pārslēgt rīkjoslu
 toggle_settings=Pārslēgt iestatījumus

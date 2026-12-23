@@ -521,7 +521,7 @@ running_latest_release=Du verwendest die aktuellste Version ({0})
 
 [osu.Game.Resources.Localisation.GlobalActionKeyBinding]
 toggle_chat=Chat-Overlay ein-/ausblenden
-toggle_social=Sozial-Overlay ein-/ausblenden
+toggle_dashboard=Sozial-Overlay ein-/ausblenden
 reset_input_settings=Eingabeeinstellungen zurücksetzen
 toggle_toolbar=Toolbar ein-/ausblenden
 toggle_settings=Einstellungen ein-/ausblenden
@@ -1158,7 +1158,7 @@ use_relative_size=Relative Größe verwenden
 collapse_during_gameplay=Während des Spiels ausblenden
 if_enabled_the_leaderboard_will=Wenn aktiviert, wird die Rangliste in einem kompakteren Format dargestellt.
 opacity=Deckkraft
-animation_sequence=Animationssequenz
+screen_animation_sequence=Animationssequenz
 
 [osu.Game.Resources.Localisation.SkinComponents.SkinnableModDisplay]
 show_extended_information=Erweiterte Informationen anzeigen

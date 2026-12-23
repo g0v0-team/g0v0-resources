@@ -350,7 +350,7 @@ running_latest_release=Използвате най-новото издание (
 
 [osu.Game.Resources.Localisation.GlobalActionKeyBinding]
 toggle_chat=Покажи чат
-toggle_social=Покажи приятели и играчи
+toggle_dashboard=Покажи приятели и играчи
 reset_input_settings=Възстанови входящи устройства
 toggle_toolbar=Покажи лента с инструменти
 toggle_settings=Покажи настройки

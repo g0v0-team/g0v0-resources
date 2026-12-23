@@ -678,7 +678,7 @@ running_latest_release=您目前執行的是最新版本 ({0})
 
 [osu.Game.Resources.Localisation.GlobalActionKeyBinding]
 toggle_chat=顯示/隱藏聊天室
-toggle_social=顯示/隱藏社交介面
+toggle_dashboard=顯示/隱藏儀表板
 reset_input_settings=重設輸入設定
 toggle_toolbar=顯示/隱藏工具列
 toggle_settings=顯示/隱藏設定選單
@@ -1663,12 +1663,18 @@ classic_scoring_always_used=該數據將使用經典分數模式。
 replay_failed=重播已失敗
 go_to_results=查看成績
 
+[osu.Game.Resources.Localisation.ReplayPlayer]
+watching_prefix=正在觀看\u0020
+watching_play=\u0020遊玩\u0020
+watching_on=，於
+
 [osu.Game.Resources.Localisation.ResultsScreen]
-achieved_on_date=達成於 {0:g}
+achieved_on_date=達成於 {0}
 no_pp_for_unranked_beatmaps=因為這個圖譜沒有進榜，無法在本次遊玩中獲得 pp。
 no_pp_for_unranked_mods=因為啟用了無計分的模組，無法在本次遊玩中獲得 pp。
 no_pp_for_failed_scores=失敗成績不會獲得 pp。
 performance_points_header=表現分
+perfect_performance_points_header=完美表現
 leaderboard_and_details=排行榜 / 更多資訊
 score_overview=成績概覽
 more_info=更多資訊
@@ -1995,10 +2001,13 @@ use_relative_size=使用相對大小
 collapse_during_gameplay=遊玩時折疊
 if_enabled_the_leaderboard_will=如果啟用，排行榜將在遊玩時變得更精簡。
 opacity=不透明度
-animation_sequence=動畫序列
+screen_animation_sequence=畫面動畫分組
+screen_animation_sequence_description=此畫面支援調整各元件出場順序。分組編號較小的元件會先出現，同一分組內的元件會同時出現。
 wireframe_opacity=線框不透明度
 wireframe_opacity_description=控制數字後方線框的不透明度。
 inverted_shear=反向傾斜
+text_animation=文字動畫
+text_animation_description=部分元件帶有內建文字動畫。關閉後文字將保持靜態。
 bar_height=血條高度
 
 [osu.Game.Resources.Localisation.SkinComponents.SkinnableModDisplay]
@@ -2233,6 +2242,13 @@ intro_sequence=啟動動畫
 intro_random=隨機
 background_source=背景來源
 seasonal_backgrounds=季節限定背景圖片
+seasonal_backgrounds_description=一年中的多個時段，我們會在選單展示同人作品。此設定可覆寫目前的季節性展示，改為始終顯示最近一次展示，或完全不顯示。
+festive_theming=節日主題
+festive_theming_description=在節日期間啟用節日主題！
+main_menu_lighting_style=主選單光效
+main_menu_lighting_style_description=選擇主選單顯示的光效樣式。節日效果需要開啟節日主題。
+main_menu_lighting_style_standard=標準
+main_menu_lighting_style_festive=節日效果
 song_select_header=歌曲選擇
 right_mouse_scroll=按住滑鼠右鍵並拖曳進行絕對捲動
 show_converts=顯示轉換圖譜
@@ -2505,6 +2521,12 @@ panel.playcount=遊玩次數：{0}
 panel.favourites=收藏次數：{0}
 variant.mania.4k=4K
 variant.mania.7k=7K
+rank.x=SS
+rank.s=S
+rank.a=A
+rank.b=B
+rank.c=C
+rank.d=D
 
 [osu.Game.Resources.Localisation.Web.Beatmapsets]
 availability.disabled=該圖譜現在無法下載。
@@ -2557,7 +2579,7 @@ show.stats.drain=扣血速度
 show.stats.accuracy=準確率
 show.stats.ar=縮圈速度
 show.stats.stars=難度星級
-show.stats.total_length=長度
+show.stats.total_length=長度（遊玩長度：{0}）
 show.stats.bpm=BPM
 show.stats.count_circles=圓圈總數
 show.stats.count_sliders=滑條總數
@@ -2576,6 +2598,7 @@ show.status.wip=製作中
 show.status.pending=待處理
 show.status.graveyard=閒置
 spotlight_badge.label=聚光燈
+show.scoreboard.headers.pp=pp
 
 [osu.Game.Resources.Localisation.Web.Chat]
 talking_in=在 {0} 聊天
@@ -2686,6 +2709,23 @@ user.attributes.user_email=電郵地址
 
 [osu.Game.Resources.Localisation.Web.ModelValidation.Fulfillments]
 supporter_tag.insufficient_paid=要獲得 supporter 的標籤，你的贊助金額還不夠喔。 ({0} > {1})
+username_change.only_one=每筆訂單履約僅允許變更 1 次使用者名稱。
+username_change.insufficient_paid=使用者名稱變更費用超過已支付金額 ({0} > {1})
+username_change.reverting_username_mismatch=目前使用者名稱 ({0}) 與要撤銷的變更 ({1}) 不一致
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Payments]
+signature.not_match=簽章不符
+notification_type=notification_type 無效：{0}
+order.invalid=訂單無效
+order.items.virtual_only=`{0}` 付款不適用於實體物品。
+order.status.not_checkout=嘗試接受處於錯誤狀態 `{0}` 的訂單付款。
+order.status.not_paid=嘗試為處於錯誤狀態 `{0}` 的訂單退款。
+param.invalid=`{0}` 參數不相符
+paypal.not_echeck=待處理付款不是電子支票。({0})
+purchase.checkout.amount=付款金額不相符：{0} != {1}
+purchase.checkout.currency=付款貨幣不是 USD。({0})
+order_number.malformed=收到的訂單交易 ID 格式錯誤
+order_number.user_id_mismatch=external_id 包含錯誤的使用者 ID
 
 [osu.Game.Resources.Localisation.Web.ModelValidation.Store.Product]
 insufficient_stock=這個物品沒有存貨了！
@@ -2757,6 +2797,9 @@ stat.total_score=總分
 stat.ranked_score=Ranked 總分
 stat.average_score=平均總分
 stat.average_performance=平均成績
+stat.ss=SS
+stat.s=S
+stat.a=A
 
 [osu.Game.Resources.Localisation.Web.Report]
 comment.button=檢舉

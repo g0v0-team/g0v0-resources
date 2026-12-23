@@ -562,7 +562,7 @@ running_latest_release=Você está executando a versão mais recente ({0})
 
 [osu.Game.Resources.Localisation.GlobalActionKeyBinding]
 toggle_chat=Mostrar/ocultar sobreposição do bate-papo
-toggle_social=Mostrar/ocultar sobreposição social
+toggle_dashboard=Mostrar/ocultar sobreposição social
 reset_input_settings=Redefinir configurações de entrada
 toggle_toolbar=Mostrar/ocultar barra de ferramentas
 toggle_settings=Mostrar/ocultar configurações
@@ -1199,7 +1199,7 @@ use_relative_size=Use tamanho relativo.
 collapse_during_gameplay=Esconder durante o jogo
 if_enabled_the_leaderboard_will=Se ativado, o placar se tornará mais compacto durante o jogo.
 opacity=Opacidade
-animation_sequence=Sequência de animação
+screen_animation_sequence=Sequência de animação
 
 [osu.Game.Resources.Localisation.SkinComponents.SkinnableModDisplay]
 show_extended_information=Exibir informações estendidas

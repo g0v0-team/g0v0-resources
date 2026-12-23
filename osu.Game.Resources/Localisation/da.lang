@@ -435,7 +435,7 @@ running_latest_release=Du bruger den seneste version ({0})
 
 [osu.Game.Resources.Localisation.GlobalActionKeyBinding]
 toggle_chat=Åbn/luk chat
-toggle_social=Åbn/luk instrumentbræt
+toggle_dashboard=Åbn/luk instrumentbræt
 reset_input_settings=Nulstil input-indstillinger
 toggle_toolbar=Vis/skjul værktøjslinje
 toggle_settings=Åbn/luk indstillinger

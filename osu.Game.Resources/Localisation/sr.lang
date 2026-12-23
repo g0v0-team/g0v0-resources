@@ -283,7 +283,7 @@ running_latest_release=Тренутно користите најновију в
 
 [osu.Game.Resources.Localisation.GlobalActionKeyBinding]
 toggle_chat=Укључи/Искључи ћаскање
-toggle_social=Покажи пријатеље и играче
+toggle_dashboard=Покажи пријатеље и играче
 reset_input_settings=Враћај подешавања уноса
 toggle_settings=Укључи подешавања
 toggle_beatmap_listing=Прикажи листу битмапа

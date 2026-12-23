@@ -678,7 +678,7 @@ running_latest_release=你正在运行最新版本 ({0})
 
 [osu.Game.Resources.Localisation.GlobalActionKeyBinding]
 toggle_chat=显示/隐藏聊天界面
-toggle_social=显示 / 隐藏好友界面
+toggle_dashboard=显示/隐藏仪表板
 reset_input_settings=重置输入设置
 toggle_toolbar=显示 / 隐藏工具栏
 toggle_settings=显示 / 隐藏设置界面
@@ -1663,12 +1663,18 @@ classic_scoring_always_used=该数据将使用经典记分模式。
 replay_failed=回放失败
 go_to_results=查看成绩
 
+[osu.Game.Resources.Localisation.ReplayPlayer]
+watching_prefix=正在观看\u0020
+watching_play=\u0020游玩\u0020
+watching_on=，于
+
 [osu.Game.Resources.Localisation.ResultsScreen]
-achieved_on_date=达成于 {0:g}
+achieved_on_date=达成于 {0}
 no_pp_for_unranked_beatmaps=因为谱面未上架，所以此成绩无法获取表现分。
 no_pp_for_unranked_mods=因为使用了不计表现分模组，所以无法在此成绩内获取表现分。
 no_pp_for_failed_scores=失败成绩不会获得表现分。
 performance_points_header=表现分
+perfect_performance_points_header=完美表现
 leaderboard_and_details=排行榜 / 更多信息
 score_overview=成绩概览
 more_info=更多信息
@@ -1995,10 +2001,13 @@ use_relative_size=使用相对大小
 collapse_during_gameplay=游戏中折叠
 if_enabled_the_leaderboard_will=如果启用，排行榜会在游戏进行时变得更紧凑。
 opacity=不透明度
-animation_sequence=动画序列
+screen_animation_sequence=画面动画分组
+screen_animation_sequence_description=此画面支持调整各组件出场顺序。分组编号较小的组件会先出现，同一分组内的组件会同时出现。
 wireframe_opacity=线框不透明度
 wireframe_opacity_description=控制数字后方线框的不透明度。
 inverted_shear=反向倾斜
+text_animation=文字动画
+text_animation_description=部分组件带有内置文字动画。关闭后文字将保持静态。
 bar_height=血条高度
 
 [osu.Game.Resources.Localisation.SkinComponents.SkinnableModDisplay]
@@ -2233,6 +2242,13 @@ intro_sequence=启动动画
 intro_random=随机
 background_source=背景图片来源
 seasonal_backgrounds=季节性背景图片
+seasonal_backgrounds_description=一年中的多个时段，我们会在主菜单展示同人作品。此设置可覆盖当前的季节性展示，改为始终显示最近一次展示，或完全不显示。
+festive_theming=节日主题
+festive_theming_description=在节日期间启用节日主题！
+main_menu_lighting_style=主菜单光效
+main_menu_lighting_style_description=选择主菜单显示的光效样式。节日效果需要开启节日主题。
+main_menu_lighting_style_standard=标准
+main_menu_lighting_style_festive=节日效果
 song_select_header=选择歌曲
 right_mouse_scroll=按住鼠标右键快速滚动
 show_converts=显示转谱
@@ -2505,6 +2521,12 @@ panel.playcount=游戏次数：{0}
 panel.favourites=收藏次数：{0}
 variant.mania.4k=4K
 variant.mania.7k=7K
+rank.x=SS
+rank.s=S
+rank.a=A
+rank.b=B
+rank.c=C
+rank.d=D
 
 [osu.Game.Resources.Localisation.Web.Beatmapsets]
 availability.disabled=该谱面现在无法下载。
@@ -2576,6 +2598,7 @@ show.status.wip=制作中
 show.status.pending=待定
 show.status.graveyard=坟场
 spotlight_badge.label=聚光灯
+show.scoreboard.headers.pp=pp
 
 [osu.Game.Resources.Localisation.Web.Chat]
 talking_in=在 {0} 中聊天
@@ -2686,6 +2709,23 @@ user.attributes.user_email=邮箱
 
 [osu.Game.Resources.Localisation.Web.ModelValidation.Fulfillments]
 supporter_tag.insufficient_paid=捐赠数量少于 g0v0! support 所需的最小数额（{0} > {1}）
+username_change.only_one=每个订单履约仅允许更改 1 次用户名。
+username_change.insufficient_paid=用户名更改费用超过已支付金额 ({0} > {1})
+username_change.reverting_username_mismatch=当前用户名 ({0}) 与要撤销的更改 ({1}) 不一致
+
+[osu.Game.Resources.Localisation.Web.ModelValidation.Payments]
+signature.not_match=签名不匹配
+notification_type=notification_type 无效：{0}
+order.invalid=订单无效
+order.items.virtual_only=`{0}` 付款不适用于实体物品。
+order.status.not_checkout=尝试接受处于错误状态 `{0}` 的订单付款。
+order.status.not_paid=尝试为处于错误状态 `{0}` 的订单退款。
+param.invalid=`{0}` 参数不匹配
+paypal.not_echeck=待处理付款不是电子支票。({0})
+purchase.checkout.amount=付款金额不匹配：{0} != {1}
+purchase.checkout.currency=付款货币不是 USD。({0})
+order_number.malformed=收到的订单交易 ID 格式错误
+order_number.user_id_mismatch=external_id 包含错误的用户 ID
 
 [osu.Game.Resources.Localisation.Web.ModelValidation.Store.Product]
 insufficient_stock=该物品存货不足！
@@ -2757,6 +2797,9 @@ stat.total_score=总分
 stat.ranked_score=计分成绩总分
 stat.average_score=平均得分
 stat.average_performance=平均表现
+stat.ss=SS
+stat.s=S
+stat.a=A
 
 [osu.Game.Resources.Localisation.Web.Report]
 comment.button=举报

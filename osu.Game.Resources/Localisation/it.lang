@@ -562,7 +562,7 @@ running_latest_release=Stai utilizzando la versione più recente ({0})
 
 [osu.Game.Resources.Localisation.GlobalActionKeyBinding]
 toggle_chat=Apri l'overlay chat
-toggle_social=Apri l'overlay social
+toggle_dashboard=Apri l'overlay social
 reset_input_settings=Resetta impostazioni input
 toggle_toolbar=Apri la barra degli strumenti
 toggle_settings=Apri le impostazioni
@@ -1199,7 +1199,7 @@ use_relative_size=Adatta dimensioni
 collapse_during_gameplay=Comprimi in partita
 if_enabled_the_leaderboard_will=Se abilitato, la classifica diventerà più compatta in partita.
 opacity=Opacità
-animation_sequence=Sequenza animazione
+screen_animation_sequence=Sequenza animazione
 
 [osu.Game.Resources.Localisation.SkinComponents.SkinnableModDisplay]
 show_extended_information=Mostra informazioni estese

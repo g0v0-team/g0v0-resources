@@ -562,7 +562,7 @@ running_latest_release=Вы играете в последнюю версию g0
 
 [osu.Game.Resources.Localisation.GlobalActionKeyBinding]
 toggle_chat=Открыть чат
-toggle_social=Открыть список друзей
+toggle_dashboard=Открыть список друзей
 reset_input_settings=Сбросить настройки ввода
 toggle_toolbar=Показать/скрыть панель инструментов
 toggle_settings=Открыть настройки
@@ -1199,7 +1199,7 @@ use_relative_size=Применять размер относительно
 collapse_during_gameplay=Сворачивать во время игры
 if_enabled_the_leaderboard_will=Если включено, таблица рекордов будет компактной во время игры.
 opacity=Непрозрачность
-animation_sequence=Порядок анимации
+screen_animation_sequence=Порядок анимации
 
 [osu.Game.Resources.Localisation.SkinComponents.SkinnableModDisplay]
 show_extended_information=Показывать подробную информацию

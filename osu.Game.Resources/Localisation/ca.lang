@@ -498,7 +498,7 @@ running_latest_release=Esteu executant la darrera versió ({0})
 
 [osu.Game.Resources.Localisation.GlobalActionKeyBinding]
 toggle_chat=Commuta la superposició del xat
-toggle_social=Commuta la superposició social
+toggle_dashboard=Commuta la superposició social
 reset_input_settings=Reinicia la configuració de l'entrada
 toggle_toolbar=Commuta la barra d'eines
 toggle_settings=Commuta la configuració

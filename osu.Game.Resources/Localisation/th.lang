@@ -358,7 +358,7 @@ running_latest_release=คุณกำลังใช้เวอร์ชัน
 
 [osu.Game.Resources.Localisation.GlobalActionKeyBinding]
 toggle_chat=เปิด/ปิดโอเวอร์เลย์แชท
-toggle_social=เปิด/ปิดโอเวอร์เลย์โซเชียล
+toggle_dashboard=เปิด/ปิดโอเวอร์เลย์โซเชียล
 reset_input_settings=รีเซ็ตการตั้งค่าอินพุต
 toggle_toolbar=เปิด/ปิดแถบเครื่องมือ
 toggle_settings=เปิด/ปิดการตั้งค่า

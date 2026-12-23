@@ -562,7 +562,7 @@ running_latest_release=Používáš nejnovější verzi ({0})
 
 [osu.Game.Resources.Localisation.GlobalActionKeyBinding]
 toggle_chat=Otevřít/zavřít překrytí chatu
-toggle_social=Otevřít/zavřít nástěnku
+toggle_dashboard=Otevřít/zavřít nástěnku
 reset_input_settings=Obnovit nastavení vstupu
 toggle_toolbar=Zobrazit/schovat nástrojovou lištu
 toggle_settings=Otevřít/zavřít nastavení
@@ -1199,7 +1199,7 @@ use_relative_size=Použít relativní velikost
 collapse_during_gameplay=Sbalit během hraní
 if_enabled_the_leaderboard_will=Pokud je povoleno, žebříček bude kompaktnější během aktivní hry.
 opacity=Neprůhlednost
-animation_sequence=Pořadí animace
+screen_animation_sequence=Pořadí animace
 
 [osu.Game.Resources.Localisation.SkinComponents.SkinnableModDisplay]
 show_extended_information=Zobrazit rozšířené informace

@@ -562,7 +562,7 @@ running_latest_release=Vous utilisez la dernière version ({0})
 
 [osu.Game.Resources.Localisation.GlobalActionKeyBinding]
 toggle_chat=Afficher/masquer le tchat
-toggle_social=Activer/masquer la liste des joueurs
+toggle_dashboard=Activer/masquer la liste des joueurs
 reset_input_settings=Réinitialiser les paramètres des contrôles
 toggle_toolbar=Afficher/masquer la barre d'outils
 toggle_settings=Afficher/masquer les paramètres
@@ -1199,7 +1199,7 @@ use_relative_size=Utiliser la taille relative
 collapse_during_gameplay=Cacher lorsque vous jouez
 if_enabled_the_leaderboard_will=Si cette option est activée, le classement sera plus compact lorsque vous êtes en train de jouer.
 opacity=Opacité
-animation_sequence=Séquence d'animation
+screen_animation_sequence=Séquence d'animation
 
 [osu.Game.Resources.Localisation.SkinComponents.SkinnableModDisplay]
 show_extended_information=Afficher les informations détaillées

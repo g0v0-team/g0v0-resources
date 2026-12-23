@@ -396,7 +396,7 @@ running_latest_release=Du kör den senaste versionen ({0})
 
 [osu.Game.Resources.Localisation.GlobalActionKeyBinding]
 toggle_chat=Växla chattöverlägg
-toggle_social=Stäng/öppna socialt lager
+toggle_dashboard=Stäng/öppna socialt lager
 reset_input_settings=Återställ inmatningsinställningar
 toggle_toolbar=Växla verktygsfält
 toggle_settings=Öppna/stäng inställningar

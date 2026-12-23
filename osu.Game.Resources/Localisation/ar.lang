@@ -274,7 +274,7 @@ running_latest_release=أنت تستخدم أحدث إصدار ({0})
 
 [osu.Game.Resources.Localisation.GlobalActionKeyBinding]
 toggle_chat=إظهار\\إخفاء الدردشة
-toggle_social=إظهار\\إخفاء القائِمة الإجتماعية
+toggle_dashboard=إظهار\\إخفاء القائِمة الإجتماعية
 reset_input_settings=إعادة تعيين إعدادات الإدخال
 toggle_toolbar=إظهار\\إخفاء شريط الأدوات
 toggle_settings=إظهار\\إخفاء الإعدادات

@@ -415,7 +415,7 @@ running_latest_release=Jūs naudojate naujausią versiją ({0})
 
 [osu.Game.Resources.Localisation.GlobalActionKeyBinding]
 toggle_chat=Pokalbių lango perdangą
-toggle_social=Socialinė perdanga
+toggle_dashboard=Socialinė perdanga
 reset_input_settings=Atsatyti numatytuosius nustatymus
 toggle_toolbar=Įjungti / Išjungti įrankių juostą
 toggle_settings=Įjungti / Išjungti nustatymus

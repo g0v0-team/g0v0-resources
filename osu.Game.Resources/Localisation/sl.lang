@@ -230,7 +230,7 @@ running_latest_release=Uporabljaš najnovejšo različico ({0})
 
 [osu.Game.Resources.Localisation.GlobalActionKeyBinding]
 toggle_chat=Preklopi prekrivanje klepeta
-toggle_social=Preklopi prekrivanje družabnih omrežij
+toggle_dashboard=Preklopi prekrivanje družabnih omrežij
 reset_input_settings=Ponastavitev vhodnih nastavitev
 toggle_toolbar=Preklopi orodno vrstico
 toggle_settings=Preklopi nastavitve

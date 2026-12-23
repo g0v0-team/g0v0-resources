@@ -560,7 +560,7 @@ running_latest_release=Bạn đang chạy phiên bản mới nhất ({0})
 
 [osu.Game.Resources.Localisation.GlobalActionKeyBinding]
 toggle_chat=Bật/tắt giao diện trò chuyện
-toggle_social=Bật / tắt giao diện xã hội
+toggle_dashboard=Bật / tắt giao diện xã hội
 reset_input_settings=Đặt lại thiết lập đầu vào
 toggle_toolbar=Bật / tắt thanh công cụ
 toggle_settings=Bật / tắt thanh cài đặt

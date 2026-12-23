@@ -560,7 +560,7 @@ running_latest_release=En son sürümü çalıştırıyorsunuz ({0})
 
 [osu.Game.Resources.Localisation.GlobalActionKeyBinding]
 toggle_chat=Sohbet arayüzünü aç/kapat
-toggle_social=Sosyal arayüzünü aç/kapa
+toggle_dashboard=Sosyal arayüzünü aç/kapa
 reset_input_settings=Giriş ayarlarını sıfırla
 toggle_toolbar=Araç çubuğunu aç/kapat
 toggle_settings=Ayarları aç/kapat

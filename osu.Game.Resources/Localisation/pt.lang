@@ -562,7 +562,7 @@ running_latest_release=Está a executar a versão mais recente ({0})
 
 [osu.Game.Resources.Localisation.GlobalActionKeyBinding]
 toggle_chat=Alternar a sobreposição da conversa
-toggle_social=Alternar a sobreposição social
+toggle_dashboard=Alternar a sobreposição social
 reset_input_settings=Repor definições de entrada
 toggle_toolbar=Alternar a barra de ferramentas
 toggle_settings=Alternar as definições
@@ -1199,7 +1199,7 @@ use_relative_size=Usar tamanho relativo
 collapse_during_gameplay=Esconder durante o jogo
 if_enabled_the_leaderboard_will=Se ativada, a tabela de classificações ficará mais compacta durante a partida.
 opacity=Opacidade
-animation_sequence=Sequência de animação
+screen_animation_sequence=Sequência de animação
 
 [osu.Game.Resources.Localisation.SkinComponents.SkinnableModDisplay]
 show_extended_information=Exibir mais informações

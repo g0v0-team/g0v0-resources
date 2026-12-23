@@ -341,7 +341,7 @@ running_latest_release=Je gebruikt nu de nieuwste versie van g0v0! ({0})
 
 [osu.Game.Resources.Localisation.GlobalActionKeyBinding]
 toggle_chat=Chat-overlay tonen/verbergen
-toggle_social=Social-overlay tonen/verbergen
+toggle_dashboard=Social-overlay tonen/verbergen
 reset_input_settings=Invoeropties resetten
 toggle_toolbar=Toolbar in-/uitschakelen
 toggle_settings=Instellingen openen/sluiten
@@ -776,7 +776,7 @@ use_relative_size=Maak de grootte relatief
 collapse_during_gameplay=Verbergen tijdens gameplay
 if_enabled_the_leaderboard_will=Indien ingeschakeld, zal het scorebord compacter worden tijdens actieve gameplay.
 opacity=Transparantie
-animation_sequence=Animatievolgorde
+screen_animation_sequence=Animatievolgorde
 
 [osu.Game.Resources.Localisation.SkinComponents.SkinnableModDisplay]
 show_extended_information=Extra informatie weergeven

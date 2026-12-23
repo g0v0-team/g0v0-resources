@@ -251,7 +251,7 @@ running_latest_release=אתם מריצים את הגרסה העדכנית ביו
 
 [osu.Game.Resources.Localisation.GlobalActionKeyBinding]
 toggle_chat=מתג שכבת הצ'ט
-toggle_social=מתג שכבת החברה
+toggle_dashboard=מתג שכבת החברה
 reset_input_settings=איפוס הגדרות
 toggle_toolbar=מתג סרגל הכלים
 toggle_settings=מתג הגדרות

@@ -393,7 +393,7 @@ running_latest_release=Τρέχεις την τελευταία έκδοση ({0
 
 [osu.Game.Resources.Localisation.GlobalActionKeyBinding]
 toggle_chat=Εναλλαγή επικάλυψης συνομιλίας
-toggle_social=Εναλλαγή κοινωνικής επικάλυψης
+toggle_dashboard=Εναλλαγή κοινωνικής επικάλυψης
 reset_input_settings=Επαναφορά ρυθμίσεων εισόδου
 toggle_toolbar=Εναλλαγή γραμμής εργαλείων
 toggle_settings=Εναλλαγή ρυθμίσεων

@@ -462,7 +462,7 @@ running_latest_release=Ikaw ay tumatakbosa pinakabagong release ({0})
 
 [osu.Game.Resources.Localisation.GlobalActionKeyBinding]
 toggle_chat=I-toggle ang chat overlay
-toggle_social=I-toggle ang social overlay
+toggle_dashboard=I-toggle ang social overlay
 reset_input_settings=I-reset ang input settings
 toggle_toolbar=I-toggle ang toolbar
 toggle_settings=I-toggle ang mga setting

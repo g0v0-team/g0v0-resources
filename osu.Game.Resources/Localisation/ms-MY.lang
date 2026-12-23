@@ -399,7 +399,7 @@ running_latest_release=Anda sedang menjalankan edaran terkini ({0})
 
 [osu.Game.Resources.Localisation.GlobalActionKeyBinding]
 toggle_chat=Togol tindanan bualan
-toggle_social=Togol tindanan sosial
+toggle_dashboard=Togol tindanan sosial
 reset_input_settings=Tetap semula tetapan masukan
 toggle_toolbar=Togol palang alat
 toggle_settings=Togol tetapan

@@ -479,7 +479,7 @@ running_latest_release=A legfrissebb verziót futtatod ({0})
 
 [osu.Game.Resources.Localisation.GlobalActionKeyBinding]
 toggle_chat=Csevegésátfedés fel-/lehúzása
-toggle_social=Közösségátfedés fel-/lehúzása
+toggle_dashboard=Közösségátfedés fel-/lehúzása
 reset_input_settings=Bemeneti beállítások visszaállítása
 toggle_toolbar=Eszköztár fel-/lehúzása
 toggle_settings=Beállítások fel-/lehúzása

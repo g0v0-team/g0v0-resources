@@ -439,7 +439,7 @@ running_latest_release=Utilizați cea mai recentă versiune ({0})
 
 [osu.Game.Resources.Localisation.GlobalActionKeyBinding]
 toggle_chat=Comutare overlay discuții
-toggle_social=Comutare overlay social
+toggle_dashboard=Comutare overlay social
 reset_input_settings=Resetează setări de intrare
 toggle_toolbar=Comută bară de instrumente
 toggle_settings=Comutare setări

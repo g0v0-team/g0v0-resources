@@ -496,7 +496,7 @@ running_latest_release=Ви використовуєте останню верс
 
 [osu.Game.Resources.Localisation.GlobalActionKeyBinding]
 toggle_chat=Відкрити чат
-toggle_social=Відкрити список друзів
+toggle_dashboard=Відкрити список друзів
 reset_input_settings=Скинути параметри вводу
 toggle_toolbar=Сховати/Показати верхню панель
 toggle_settings=Відкрити налаштування

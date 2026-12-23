@@ -467,7 +467,7 @@ running_latest_release=既に最新版を実行中です ({0})
 
 [osu.Game.Resources.Localisation.GlobalActionKeyBinding]
 toggle_chat=チャットオーバーレイの切り替え
-toggle_social=ソーシャルオーバーレイの切り替え
+toggle_dashboard=ソーシャルオーバーレイの切り替え
 reset_input_settings=入力設定をリセット
 toggle_toolbar=ツールバーの切り替え
 toggle_settings=設定の切り替え

@@ -682,8 +682,8 @@ release_stream_non_stable_upgrade_information=Note that when using a non-stable 
 running_latest_release=You are running the latest release ({0})
 
 [osu.Game.Resources.Localisation.GlobalActionKeyBinding]
-toggle_chat=Toggle chat overlay
-toggle_social=Toggle social overlay
+toggle_chat=Toggle chat
+toggle_dashboard=Toggle dashboard
 reset_input_settings=Reset input settings
 toggle_toolbar=Toggle toolbar
 toggle_settings=Toggle settings
@@ -704,7 +704,7 @@ quick_exit=Quick exit (hold)
 music_next=Next track
 music_prev=Previous track
 music_play=Play / pause
-toggle_now_playing=Toggle now playing overlay
+toggle_now_playing=Toggle now playing
 select_previous=Previous selection
 select_next=Next selection
 activate_previous_set=Activate previous set
@@ -736,7 +736,7 @@ toggle_mod_selection=Toggle mod select
 deselect_all_mods=Deselect all mods
 select_next_random=Random
 select_previous_random=Rewind
-toggle_beatmap_options=Beatmap Options
+toggle_beatmap_options=Toggle beatmap options
 editor_verify_mode=Verify mode
 editor_nudge_left=Nudge selection left
 editor_nudge_right=Nudge selection right
@@ -1668,12 +1668,18 @@ classic_scoring_always_used=Classic scoring mode is always used for this statist
 replay_failed=Replay failed
 go_to_results=Go to results
 
+[osu.Game.Resources.Localisation.ReplayPlayer]
+watching_prefix=Watching\u0020
+watching_play=\u0020play\u0020
+watching_on=\u0020on\u0020
+
 [osu.Game.Resources.Localisation.ResultsScreen]
-achieved_on_date=Achieved on {0:g}
+achieved_on_date=Achieved on {0}
 no_pp_for_unranked_beatmaps=Performance points are not granted for this score because the beatmap is not ranked.
 no_pp_for_unranked_mods=Performance points are not granted for this score because of unranked mods.
 no_pp_for_failed_scores=Performance points are not granted for failed scores.
 performance_points_header=Performance
+perfect_performance_points_header=Perfect performance
 leaderboard_and_details=Leaderboard / More info
 score_overview=Score overview
 more_info=More info
@@ -2000,10 +2006,13 @@ use_relative_size=Use relative size
 collapse_during_gameplay=Collapse during gameplay
 if_enabled_the_leaderboard_will=If enabled, the leaderboard will become more compact during active gameplay.
 opacity=Opacity
-animation_sequence=Animation sequence
+screen_animation_sequence=Screen animation group
+screen_animation_sequence_description=This screen supports reordering the sequence of individual components appearing. Earlier group numbers play before later ones. Using the same group for more than one component makes them appear together.
 wireframe_opacity=Wireframe opacity
 wireframe_opacity_description=Controls the opacity of the wireframes behind the digits.
 inverted_shear=Inverted shear
+text_animation=Text animation
+text_animation_description=Some components have a built-in text animation. Toggling this off will make the text static
 bar_height=Bar height
 
 [osu.Game.Resources.Localisation.SkinComponents.SkinnableModDisplay]
@@ -2238,6 +2247,13 @@ intro_sequence=Intro sequence
 intro_random=Random
 background_source=Background source
 seasonal_backgrounds=Seasonal backgrounds
+seasonal_backgrounds_description=Multiple times throughout the year, we showcase fanart on the main menu. This setting allows overriding the current seasonal display to always display the last showcase, or never show any.
+festive_theming=Festive theming
+festive_theming_description=Enable festive theming during the season!
+main_menu_lighting_style=Main menu lighting
+main_menu_lighting_style_description=Choose the lighting effects shown on the main menu. Festive effects require festive theming to be enabled.
+main_menu_lighting_style_standard=Standard
+main_menu_lighting_style_festive=Festive
 song_select_header=Song Select
 right_mouse_scroll=Right mouse drag to absolute scroll
 show_converts=Show converts

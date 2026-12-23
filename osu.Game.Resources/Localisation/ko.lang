@@ -562,7 +562,7 @@ running_latest_release=현재 최신 버전을 실행 중이에요. ({0})
 
 [osu.Game.Resources.Localisation.GlobalActionKeyBinding]
 toggle_chat=채팅 오버레이 켬/끔
-toggle_social=소셜 오버레이 켬/끔
+toggle_dashboard=소셜 오버레이 켬/끔
 reset_input_settings=입력 설정을 초기화
 toggle_toolbar=툴바 켬/끔
 toggle_settings=설정 켬/끔
@@ -1199,7 +1199,7 @@ use_relative_size=창 크기에 맞는 사이즈 사용
 collapse_during_gameplay=게임 플레이 시 축소
 if_enabled_the_leaderboard_will=활성화 시, 게임 플레이 중에 표시되는 순위표가 더 작게 표시돼요.
 opacity=불투명도
-animation_sequence=애니메이션 시퀀스
+screen_animation_sequence=애니메이션 시퀀스
 
 [osu.Game.Resources.Localisation.SkinComponents.SkinnableModDisplay]
 show_extended_information=자세히 보기

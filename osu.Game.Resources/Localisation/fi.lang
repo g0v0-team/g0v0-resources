@@ -551,7 +551,7 @@ running_latest_release=Käytössäsi on uusin julkaisu ({0})
 
 [osu.Game.Resources.Localisation.GlobalActionKeyBinding]
 toggle_chat=Näytä / piilota viestien peitetaso
-toggle_social=Näytä / piilota yleiskatsauksen peitetaso
+toggle_dashboard=Näytä / piilota yleiskatsauksen peitetaso
 reset_input_settings=Palauta syöteasetukset
 toggle_toolbar=Näytä / piilota työkalupalkki
 toggle_settings=Näytä / piilota asetukset
@@ -1146,7 +1146,7 @@ use_relative_size=Käytä suhteellista kokoa
 collapse_during_gameplay=Tiivistä pelattaessa
 if_enabled_the_leaderboard_will=Jos käytössä, tulostaulu on pelin aikana tiiviimpi.
 opacity=Läpinäkyvyys
-animation_sequence=Animaation järjestys
+screen_animation_sequence=Animaation järjestys
 
 [osu.Game.Resources.Localisation.SkinComponents.SkinnableModDisplay]
 show_extended_information=Näytä lisätiedot

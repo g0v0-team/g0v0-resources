@@ -521,7 +521,7 @@ running_latest_release=Korzystasz z najnowszej wersji g0v0! ({0})
 
 [osu.Game.Resources.Localisation.GlobalActionKeyBinding]
 toggle_chat=Wyświetl nakładkę czatu
-toggle_social=Wyświetl nakładkę społeczności
+toggle_dashboard=Wyświetl nakładkę społeczności
 reset_input_settings=Zresetuj ustawienia sterowania
 toggle_toolbar=Wyświetl pasek narzędzi
 toggle_settings=Wyświetl ustawienia
@@ -1147,7 +1147,7 @@ use_relative_size=Użyj rozmiaru względnego
 collapse_during_gameplay=Zwiń podczas rozgrywki
 if_enabled_the_leaderboard_will=Zwęża tabelę wyników podczas rozgrywki.
 opacity=Nieprzezroczystość
-animation_sequence=Sekwencja Animacji
+screen_animation_sequence=Sekwencja Animacji
 
 [osu.Game.Resources.Localisation.SkinComponents.SkinnableModDisplay]
 show_extended_information=Pokaż szczegółowe informacje
