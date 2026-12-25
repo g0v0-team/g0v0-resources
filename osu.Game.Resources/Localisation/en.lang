@@ -1134,9 +1134,6 @@ tab_settings=Settings
 copy=Copy
 sync=Sync
 move=Move
-copy_selected=Copy selected items ({0})
-move_selected=Move selected items ({0})
-delete_selected=Delete selected items ({0})
 delete_selected_header=Delete {0} selected item(s)?
 delete_selected_body=The selected items in {0} will be permanently removed from {1}. This cannot be undone.
 delete_selected_completed=Deleted {0} item(s)
@@ -1189,6 +1186,17 @@ setting_type_boolean=Boolean
 setting_type_number=Number
 setting_type_text=Text
 save=Save
+help=Help
+close_all=Close all
+swap_sides=Swap sides
+menu_left=Left
+menu_right=Right
+invert_selection=Invert selection
+clear_selection=Clear selection
+export_selected=Export selected
+copy_selected_items=Copy selected items
+move_selected_items=Move selected items
+delete_selected_items=Delete selected items
 
 [osu.Game.Resources.Localisation.Mania.Action]
 key=Key {0}

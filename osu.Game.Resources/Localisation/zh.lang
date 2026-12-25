@@ -1099,9 +1099,6 @@ all_offsets_reset=已成功重置所有谱面偏移设置！
 no_videos_found_to_delete=没有找到要删除的视频！
 
 [osu.Game.Resources.Localisation.ManageScreen]
-copy_selected=复制所选项目（{0}）
-move_selected=移动所选项目（{0}）
-delete_selected=删除所选项目（{0}）
 delete_selected_header=删除选中的 {0} 个项目？
 delete_selected_body=将永久删除 {1} 中「{0}」的所选项目。此操作无法撤销。
 delete_selected_completed=已删除 {0} 个项目
@@ -1184,6 +1181,17 @@ setting_type_boolean=布尔值
 setting_type_number=数值
 setting_type_text=文本
 save=保存
+help=帮助
+close_all=关闭所有
+swap_sides=交换两侧
+menu_left=左侧
+menu_right=右侧
+invert_selection=反转选区
+clear_selection=清空选区
+export_selected=导出所选
+copy_selected_items=复制所选项目
+move_selected_items=移动所选项目
+delete_selected_items=删除所选项目
 
 [osu.Game.Resources.Localisation.Mania.Action]
 key=键位 {0}
