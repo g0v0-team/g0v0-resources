@@ -369,6 +369,10 @@ import_all_files_from_directory=从目录导入所有文件
 import_all_files_from_directory_tooltip=从所选目录导入所有 g0v0! 相关的文件
 select_file=选择文件
 run_latency_certifier=运行延迟验证器
+logging_header=日志
+log_output_level=日志输出级别
+debug_log_level_warning=Debug 级别会向日志文件写入大量数据，包括按键等输入事件，其中可能包含密码等敏感信息。
+debug_log_level_notification_heading=已启用 Debug 日志
 
 [osu.Game.Resources.Localisation.DefaultRankDisplay]
 play_samples_on_rank_change=在排名变化时播放音效
@@ -1655,6 +1659,13 @@ loading_paused=加载已暂停…
 [osu.Game.Resources.Localisation.PopupDialog]
 update_locally_modified_text=您确定要更新此谱面吗？
 update_locally_modified_description=这将丢弃此谱面的所有本地更改。
+
+[osu.Game.Resources.Localisation.PureMode]
+hold_to_enter=长按进入纯享模式
+hold_to_exit=长按退出纯享模式
+shuffle=随机播放
+song_list=歌曲列表
+pin=固定底栏
 
 [osu.Game.Resources.Localisation.RankedPlay]
 rating_to_next_division=分即可晋级下一段位

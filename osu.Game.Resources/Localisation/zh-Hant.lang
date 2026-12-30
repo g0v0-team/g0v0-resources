@@ -369,6 +369,10 @@ import_all_files_from_directory=匯入目錄中所有檔案
 import_all_files_from_directory_tooltip=匯入目錄中所有 g0v0! 相關的檔案
 select_file=選擇檔案
 run_latency_certifier=執行延遲驗證程式
+logging_header=日誌
+log_output_level=日誌輸出等級
+debug_log_level_warning=Debug 等級會向日誌檔寫入大量資料，包括按鍵等輸入事件，其中可能包含密碼等敏感資訊。
+debug_log_level_notification_heading=已啟用 Debug 日誌
 
 [osu.Game.Resources.Localisation.DefaultRankDisplay]
 play_samples_on_rank_change=在評分改變時播放音效
@@ -1655,6 +1659,13 @@ loading_paused=暫停載入……
 [osu.Game.Resources.Localisation.PopupDialog]
 update_locally_modified_text=您確定要更新此圖譜嗎？
 update_locally_modified_description=這將捨棄您對該圖譜所做的所有本機變更。
+
+[osu.Game.Resources.Localisation.PureMode]
+hold_to_enter=長按進入純享模式
+hold_to_exit=長按退出純享模式
+shuffle=隨機播放
+song_list=歌曲列表
+pin=固定底欄
 
 [osu.Game.Resources.Localisation.RankedPlay]
 rating_to_next_division=分即可晉級下一段位

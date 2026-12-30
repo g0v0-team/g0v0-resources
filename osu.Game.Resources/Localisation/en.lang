@@ -374,6 +374,10 @@ import_all_files_from_directory=Import all files from directory
 import_all_files_from_directory_tooltip=Imports all g0v0! files from selected directory
 select_file=Select a file
 run_latency_certifier=Run latency certifier
+logging_header=Logging
+log_output_level=Log output level
+debug_log_level_warning=Debug level writes a large amount of data to the log files, including input events such as key presses. This can contain sensitive information, including passwords.
+debug_log_level_notification_heading=Debug logging enabled
 
 [osu.Game.Resources.Localisation.DefaultRankDisplay]
 play_samples_on_rank_change=Play samples on rank change
@@ -1660,6 +1664,13 @@ loading_paused=Loading paused...
 [osu.Game.Resources.Localisation.PopupDialog]
 update_locally_modified_text=Are you sure you want to update this beatmap?
 update_locally_modified_description=This will discard all local changes you have on that beatmap.
+
+[osu.Game.Resources.Localisation.PureMode]
+hold_to_enter=Hold to enter pure mode
+hold_to_exit=Hold to exit pure mode
+shuffle=Shuffle
+song_list=Song list
+pin=Pin bar
 
 [osu.Game.Resources.Localisation.RankedPlay]
 rating_to_next_division=to next division
