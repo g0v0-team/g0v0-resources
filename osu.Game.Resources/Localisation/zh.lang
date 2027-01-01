@@ -1508,6 +1508,10 @@ populating_submission_dates=正在补全缺失的提交日期和排名日期
 submission_dates_populated=谱面集现已拥有正确的提交日期和排名日期。
 updating_user_tags=正在更新用户标签
 user_tags_updated=谱面标签已更新。此操作每月运行一次，以便搜索用户标签。
+background_task_progress={0}（{1}/{2}）
+background_task_completed=已完成 {0} 项：{1}
+background_task_incomplete={0}/{1}：{2}
+with_failed_items={0} 有 {1} 个项目失败，请查看日志。
 
 [osu.Game.Resources.Localisation.NowPlaying]
 header_title=正在播放

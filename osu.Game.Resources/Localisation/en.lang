@@ -1513,6 +1513,10 @@ populating_submission_dates=Populating missing submission and rank dates
 submission_dates_populated=beatmap sets now have correct submission and rank dates.
 updating_user_tags=Updating user tags
 user_tags_updated=beatmaps have had their tags updated. This runs once a month to allow searching user tags.
+background_task_progress={0} ({1} of {2})
+background_task_completed={0} {1}
+background_task_incomplete={0} of {1} {2}
+with_failed_items={0} Check logs for issues with {1} failed items.
 
 [osu.Game.Resources.Localisation.NowPlaying]
 header_title=now playing
