@@ -152,9 +152,6 @@ daily_challenge=thử thách hằng ngày
 lounge=phòng chờ
 quick_play=chơi nhanh
 ranked_play=chơi xếp hạng
-mobile_disclaimer_header=Đôi lời quan trọng từ nhóm phát triển của bạn!
-mobile_disclaimer_body=Mặc dù chúng tôi đã phát hành g0v0! trên các nền tảng di động để nhiều người có thể tận hưởng trò chơi nhất có thể, trọng tâm chính của chúng tôi vẫn là ở phiên bản PC.\n\nTrải nghiệm của bạn sẽ không hoàn hảo, và thậm chí sẽ phèn hơn so với những trờ chơi được thiết kế trước tiên cho di động.\n\nXin hãy kiên nhẫn trong khi chúng tôi tiếp tục cải tiến trò chơi này cho bạn!
-mobile_disclaimer_ok_button=Đã hiểu
 
 [osu.Game.Resources.Localisation.Catch.Action]
 move_left=Di chuyển qua trái

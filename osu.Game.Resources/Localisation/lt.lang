@@ -114,8 +114,6 @@ settings=nustatymai
 back=atgal
 exit=išeiti
 daily_challenge=kasdienis iššūkis
-mobile_disclaimer_header=Keletas svarbių žodžių iš kūrėjų komandos!
-mobile_disclaimer_body=Nors mes išleidome g0v0! ant mobilių platformų, kad kiek įmanoma daugiau žmonių galėtu mėgautis žaidimu, mūsų didžiausias dėmesys yra skiriamas PC versijai.\n\nJūsų patirtis nebus ideali ir net gali atrodyti prastesnė nei žaidimai kurti mobiliems pirmiau.\n\nPrašome kantrybės kol mes dirbame prie jūsų žaidimo patirties gerinimo!
 
 [osu.Game.Resources.Localisation.Catch.Action]
 move_left=Judėti į kairę

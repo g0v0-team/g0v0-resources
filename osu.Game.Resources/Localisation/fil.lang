@@ -126,9 +126,6 @@ daily_challenge=pang-araw-araw na challenge
 lounge=lounge
 quick_play=mabilis na laro
 ranked_play=nakaranggong laro
-mobile_disclaimer_header=Ilang mahahalagang salita mula sa inyong dev team!
-mobile_disclaimer_body=Kahit na nailabas na namin ang g0v0! sa mobile platforms para maparami ang mga taong makakapag-enjoy sa laro, ang PC version pa rin ang aming pinagtutuunan ng pansin.\n\nAng inyong karanasan ay hindi magiging perpekto, at maging malala kumpara sa mga laro na ginawa muna para sa mobile.\n\nMangyaring makisama sa amin habang patuloy naming pinapabuti ang laro para sa inyo!
-mobile_disclaimer_ok_button=Naiintindihan
 
 [osu.Game.Resources.Localisation.Catch.Action]
 move_left=Gumalaw sa kaliwa

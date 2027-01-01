@@ -152,9 +152,6 @@ daily_challenge=repte diari
 lounge=saló
 quick_play=partida ràpida
 ranked_play=partida classificatòria
-mobile_disclaimer_header=Unes paraules importants dels vostres desenvolupadors!
-mobile_disclaimer_body=Encara que hem llançat g0v0! per a mòbils perquè el màxim de persones puguin gaudir-lo, els nostres esforços se centren en la versió per a ordinador.\n\nLa teva experiència no serà perfecta, i potser et semblarà pitjor comparada amb altres jocs que s'han creat expressament per a mòbils.\n\nPerò us demanem tenir paciència mentre millorem el joc per a vosaltres!
-mobile_disclaimer_ok_button=Entès
 
 [osu.Game.Resources.Localisation.Catch.CatchEditor]
 fruit_tool=Fruita

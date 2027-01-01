@@ -152,9 +152,6 @@ daily_challenge=desafio diário
 lounge=salas
 quick_play=partida rápida
 ranked_play=partida classificada
-mobile_disclaimer_header=Algumas palavras importantes da sua equipa de desenvolvimento!
-mobile_disclaimer_body=Embora tenhamos lançado o g0v0! em plataformas móveis para maximizar o número de pessoas que podem desfrutar do jogo, o nosso foco continua a ser a versão para PC.\n\nA sua experiência poderá não ser perfeita e até parecer inferior em comparação com jogos desenvolvidos primeiro para dispositivos móveis.\n\nPedimos a sua compreensão enquanto continuamos a melhorar o jogo para si!
-mobile_disclaimer_ok_button=Entendido
 
 [osu.Game.Resources.Localisation.Catch.Action]
 move_left=Andar para a esquerda

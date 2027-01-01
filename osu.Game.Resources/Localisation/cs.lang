@@ -152,9 +152,6 @@ daily_challenge=denní výzva
 lounge=klubovna
 quick_play=rychlá hra
 ranked_play=hodnocená hra
-mobile_disclaimer_header=Pár důležitých slov od vašeho vývojářského týmu!
-mobile_disclaimer_body=Přestože jsme vydali g0v0! na mobilních platformách, abychom maximalizovali počet lidí, kteří si mohou hru užít, naše zaměření je stále na počítačové verzi.\n\nTvůj zážitek nemusí být dokonalý a může se dokonce zdát méně kvalitní ve srovnání s hrami, které jsou vytvořeny primárně pro mobilní zařízení.\n\nProsíme o trpělivost, zatímco budeme pro vás hru dále vylepšovat!
-mobile_disclaimer_ok_button=Rozumím
 
 [osu.Game.Resources.Localisation.Catch.Action]
 move_left=Pohyb vlevo

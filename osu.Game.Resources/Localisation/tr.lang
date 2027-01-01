@@ -152,9 +152,6 @@ daily_challenge=günlük meydan okuma
 lounge=oda
 quick_play=hızlı oyun
 ranked_play=dereceli
-mobile_disclaimer_header=Geliştirme ekibinden önemli mesaj!
-mobile_disclaimer_body=g0v0!yu oyunun tadını çıkartabilecek kişi sayısını en yükseğe çıkarmak için mobil platformlara da yayınlamış olsak da, odak noktamız hala bilgisayar sürümüdür.\n\nDeneyiminiz mükemmel olmayacaktır, ve hatta mobil odaklı yapılan oyunlar ile kıyaslayacak olursanız vasatın altında bir deneyim bile yaşayabilirsiniz.\n\nOyunu sizin için geliştirmeye devam ederken lütfen bize destek olun!
-mobile_disclaimer_ok_button=Anlaşıldı
 
 [osu.Game.Resources.Localisation.Catch.Action]
 move_left=Sola hareket et

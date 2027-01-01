@@ -152,9 +152,6 @@ daily_challenge=päivittäinen haaste
 lounge=aula
 quick_play=pikapeli
 ranked_play=kilpailullinen
-mobile_disclaimer_header=Muutama tärkeä lause devaus tiimiltä!
-mobile_disclaimer_body=Vaikka olemme julkaisseet g0v0!:n mobiilialustoille, jotta mahdollisimman moni voisi nauttia pelistä, keskitymme yhä pääasiassa PC-versioon.\n\nKokemuksesi ei välttämättä ole täydellinen, ja se saattaa jopa tuntua kankealta verrattuna peleihin, jotka on suunniteltu ensisijaisesti puhelimille.\n\nPyydämme kärsivällisyyttä, kun jatkamme pelin kehittämistä paremmaksi!
-mobile_disclaimer_ok_button=Ymmärrän
 
 [osu.Game.Resources.Localisation.Catch.Action]
 move_left=Liiku vasemmalle

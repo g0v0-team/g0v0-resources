@@ -152,9 +152,6 @@ daily_challenge=napi kihívás
 lounge=társalgó
 quick_play=gyors játék
 ranked_play=ranked
-mobile_disclaimer_header=Néhány fontos szó a fejlesztőcsapatunktól!
-mobile_disclaimer_body=Bár az g0v0!-t mobil platformokon is kiadtuk, hogy minél több ember élvezhesse a játékot, a hangsúlyunk továbbra is a PC-s verzión van.\n\nA játékélmény nem lesz tökéletes, sőt, a kifejezetten mobilra fejlesztett játékokhoz képest akár elmaradottnak is tűnhet.\n\nKérjük, legyetek türelmesek, miközben tovább fejlesztjük a játékot számotokra!
-mobile_disclaimer_ok_button=Rendben
 
 [osu.Game.Resources.Localisation.Catch.Action]
 move_left=Mozgás balra

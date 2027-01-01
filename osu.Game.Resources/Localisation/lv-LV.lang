@@ -152,9 +152,6 @@ daily_challenge=ikdienas izaicinājums
 lounge=istabas
 quick_play=ātrā spēle
 ranked_play=rangota spēle
-mobile_disclaimer_header=Daži svarīgi vārdi no tavas dev komandas!
-mobile_disclaimer_body=Lai pēc iespējas vairāk cilvēki varētu izbaudīt spēli, mūsu uzmanība vēl joprojām tiek veltīta datora versijai, kaut arī ir izlaista g0v0! mobīlā versija.\n\nTava pieredze nebūs perfekta, un iespējams liksies sliktāka, salīdzinot ar citām spēlēm, kuras ir sākotnēji uztaisītas priekš telefoniem.\n\nLūdzam būt pacietīgiem, kamēr strādājam pie spēles uzlabošanas!
-mobile_disclaimer_ok_button=Sapratu
 
 [osu.Game.Resources.Localisation.Catch.Action]
 move_left=Aizej pa kreisi

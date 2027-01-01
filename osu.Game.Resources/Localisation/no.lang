@@ -94,9 +94,6 @@ daily_challenge=daglig utfordring
 lounge=venterom
 quick_play=kvikk spill
 ranked_play=rangert spill
-mobile_disclaimer_header=Et par viktige ord fra utviklerne!
-mobile_disclaimer_body=Selv om vi har gitt ut g0v0! på mobile plattformer for at så mange som mulig kan nyte spillet, ligger fokusen vårt fortsatt på PC-versjonen.\n\nTiden din med spillet vil ikke være perfekt, og kan til og med oppleves som dårligere, i forhold til spill som er laget spesifikt for mobil.\n\nVær så snill og vær tålmodig med oss mens vi gjør spillet bedre for deg!
-mobile_disclaimer_ok_button=Forstått
 
 [osu.Game.Resources.Localisation.Chat]
 header_title=chat

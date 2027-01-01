@@ -118,8 +118,6 @@ settings=tetapan
 back=kembali
 exit=keluar
 daily_challenge=cabaran harian
-mobile_disclaimer_header=Sepatah dua kata dari pasukan pembangun!
-mobile_disclaimer_body=Walaupun kami telah edarkan g0v0! pada pelantar bimbit untuk memaksimumkan jumlah orang yang dapat menikmati mainan kami, tumpuan kami masih pada versi PC.\n\nPengalaman anda tidak akan sempurna malah mungkin kurang memuaskan berbanding mainan yang dicipta mendahulukan peranti bimbit.\n\nMohon bersabar, kami akan terus memperbaik mainan ini untuk anda!
 
 [osu.Game.Resources.Localisation.Chat]
 header_title=bualan

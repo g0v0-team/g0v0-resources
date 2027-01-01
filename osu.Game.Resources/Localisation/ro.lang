@@ -126,9 +126,6 @@ daily_challenge=provocare zilnică
 lounge=salon
 quick_play=joc rapid
 ranked_play=joc clasat
-mobile_disclaimer_header=Câteva cuvinte importante din partea echipei tale de dezvoltatori!
-mobile_disclaimer_body=Chiar dacă am lansat g0v0! și pe platformele mobile pentru a maximiza numărul de persoane care se pot bucura de joc,  încă ne concentrăm asupra versiunii PC.\n\nExperiența ta nu va fi perfectă și s-ar putea chiar simți mediocră în comparație cu jocurile făcute special pentru platforme mobile.\n\nVă rugăm să aveți răbdare cât timp ne concentrăm să îmbunatațim jocul pentru voi!
-mobile_disclaimer_ok_button=Înțeles
 
 [osu.Game.Resources.Localisation.Chat]
 header_title=conversație

@@ -152,9 +152,6 @@ daily_challenge=tantangan harian
 lounge=lobi
 quick_play=permainan kilat
 ranked_play=permainan ranked
-mobile_disclaimer_header=Sekapur sirih dari tim pengembang kamu!
-mobile_disclaimer_body=Walaupun kami sudah merilis g0v0! pada platform mobile untuk memaksimalkan jumlah pemain yang bisa menikmati permainan ini, fokus utama kami tetaplah g0v0! versi PC.\n\nPengalaman bermainmu tidak akan sempurna, dan bahkan bisa terasa kurang apabila dibandingkan dengan permainan lain yang dibuat untuk platform mobile lebih dulu.\n\nMohon bersabar selagi kami terus meningkatkan performa permainan kami untukmu!
-mobile_disclaimer_ok_button=Mengerti
 
 [osu.Game.Resources.Localisation.Catch.Action]
 move_left=Geser ke kiri

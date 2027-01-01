@@ -87,8 +87,6 @@ settings=instellingen
 back=terug
 exit=afsluiten
 daily_challenge=uitdaging van de dag
-mobile_disclaimer_header=Een belangrijk woordje van de ontwikkelaars!
-mobile_disclaimer_body=We hebben g0v0! op mobiele apparaten uitgebracht zodat zoveel mogelijk mensen van ons spel kunnen genieten. Maar, onze focus ligt nog steeds op de pc-versie.\n\nJe zal niet een perfecte ervaring krijgen. Misschien voelt het een beetje nalatig aan vergeleken met spellen die origineel voor mobiele apparaten gemaakt zijn.\n\nHeb nog eventjes geduld; we zijn hard aan het werk om het spel steeds beter voor jou te maken!
 
 [osu.Game.Resources.Localisation.Catch.Action]
 move_left=Naar links

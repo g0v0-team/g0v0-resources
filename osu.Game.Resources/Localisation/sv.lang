@@ -109,8 +109,6 @@ settings=inställningar
 back=tillbaka
 exit=avsluta
 daily_challenge=Daglig utmaning
-mobile_disclaimer_header=Några viktiga ord från ert utvecklingsteam!
-mobile_disclaimer_body=Även om vi har släppt g0v0! på mobila plattformar för att maximera antalet personer som kan njuta av spelet, ligger vårt fokus fortfarande på PC-versionen.\n\nDin upplevelse kommer inte att vara perfekt, och kan till och med kännas undermålig jämfört med spel som är gjorda för mobiler.\n\nHa tålamod med oss medan vi fortsätter att förbättra spelet för dig!
 
 [osu.Game.Resources.Localisation.Chat]
 header_title=chatt

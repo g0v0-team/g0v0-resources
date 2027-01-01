@@ -152,9 +152,6 @@ daily_challenge=デイリーチャレンジ
 lounge=ラウンジ
 quick_play=クイックプレイ
 ranked_play=ランクマッチ
-mobile_disclaimer_header=開発チームからの重要な言葉！
-mobile_disclaimer_body=多くの方にゲームを楽しんでいただくため、g0v0!をモバイルプラットフォームでリリースしましたが、私達はまだPC版を優先しています。\n\nゲーム体験は完璧ではありません。そして、他のスマートフォン向けゲームと比べて劣っていると思うかもしれません。\n\nゲームを素晴らしいものにするため、私達と一緒に頑張りましょう！
-mobile_disclaimer_ok_button=わかりました
 
 [osu.Game.Resources.Localisation.Chat]
 header_title=チャット
